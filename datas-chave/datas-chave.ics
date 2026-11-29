@@ -6,6 +6,40 @@ X-WR-CALNAME:Datas-chave do ano académico (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:dc-universidade-fernando-pessoa-doutoramento-2028-01-10-@lykeion.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Fecham as candidaturas: Doutoramento · UFP
+DESCRIPTION:Universidade Fernando Pessoa. https://www.ufp.pt/ufp-abre-candi
+ daturas-a-ii-edicao-do-pos-doutoramento-em-direitos-humanos-na-era-digital
+ /
+URL:https://www.ufp.pt/ufp-abre-candidaturas-a-ii-edicao-do-pos-doutorament
+ o-em-direitos-humanos-na-era-digital/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-politecnico-de-leiria-doutoramento-2027-01-06-@lykeion.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Fecham as candidaturas: Doutoramento · IPLeiria
+DESCRIPTION:Politécnico de Leiria. https://www.ipleiria.pt/estudar/candida
+ turas/calendarios-e-resultados/calendario-doutoramentos/
+URL:https://www.ipleiria.pt/estudar/candidaturas/calendarios-e-resultados/c
+ alendario-doutoramentos/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-politecnico-do-cavado-e-do-ave-doutoramento-2027-01-04-@lykeion.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Fecham as candidaturas: Doutoramento · IPCA
+DESCRIPTION:Politécnico do Cávado e do Ave. https://estudar.ipca.pt/candi
+ daturas/doutoramento-engenharia-digitalizacao/
+URL:https://estudar.ipca.pt/candidaturas/doutoramento-engenharia-digitaliza
+ cao/
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-fct-2026-12-15-Estímulo ao Emprego @lykeion.pt
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270128

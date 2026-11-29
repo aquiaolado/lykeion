@@ -438,3 +438,13 @@ body.lyk{
 .lyk-ficha{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:.6rem 0 .8rem}
 .lyk-ficha dt{color:var(--suave);font-size:.9rem}.lyk-ficha dd{margin:0}
 @media(max-width:560px){.lyk-ficha{grid-template-columns:1fr;gap:0}.lyk-ficha dd{margin-bottom:.5rem}}
+/* 29/11/2026: «A semana na ciência», inscrição só com o email (conta/semana.php) */
+.lyk .lyk-nl{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.2rem 0 .6rem;position:relative}
+.lyk .lyk-nl input[type=email]{font:inherit;flex:1 1 14rem;min-width:0;padding:.55rem .7rem;border:1px solid var(--linha);border-radius:8px;background:var(--papel);color:var(--tinta)}
+.lyk .lyk-nl .lyk-nl-rot{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.lyk .lyk-nl .lyk-nl-armadilha{position:absolute;left:-9999px;width:1px;height:1px}
+.lyk .lyk-voltar .lyk-nl input[type=email]{border-color:rgba(255,255,255,.5)}
+.lyk .lyk-voltar .sub a{color:#fff}
+.lyk .lyk-rod-nl{border-bottom:1px solid var(--linha);padding-bottom:.9rem;margin-bottom:.9rem;max-width:40rem}
+.lyk .lyk-rod-nl p{margin:0 0 .4rem}
+.lyk .lyk-voltar .sub{color:rgba(255,255,255,.8)}

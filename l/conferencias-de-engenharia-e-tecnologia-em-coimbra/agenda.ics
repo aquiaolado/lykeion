@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia em Coim
+ bra (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:cees-2027-4th-international-conference-on-construction-energ-345cc-2027
+ -02-03@lagenda.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270203
+SUMMARY:CEES 2027 - 4th International Conference on Construction\, Energy\,
+  Environment and Sustainability
+LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
+ Construção Energia Ambiente e Sustentabilidade\, Coimbra
+DESCRIPTION:https://www.itecons.uc.pt/services/events/39
+URL:https://lykeion.pt/e/cees-2027-4th-international-conference-on-construc
+ tion-energ-345cc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fct-increases-investment-and-phd-scholarships-for-2026-call-0d83a-2027-
+ 02-24@lagenda.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270224
+SUMMARY:FCT increases Investment and PhD Scholarships for 2026 Call
+LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
+ tabilidade\, Coimbra
+DESCRIPTION:https://www.uc.pt/ceres/noticias/ceres-talks-de-novembro-susana
+ -simoes-13/
+URL:https://lykeion.pt/e/fct-increases-investment-and-phd-scholarships-for-
+ 2026-call-0d83a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
+ 4@lagenda.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270304
+SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
+LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
+ tabilidade\, Coimbra
+DESCRIPTION:https://www.uc.pt/ceres/noticias/projeto-era-chair-do-ceres-apr
+ ovado-1/
+URL:https://lykeion.pt/e/h2oforall-nominated-for-the-ersar-innovation-award
+ -2025-c657c.html
+END:VEVENT
+END:VCALENDAR

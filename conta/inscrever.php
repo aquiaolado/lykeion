@@ -148,7 +148,10 @@ try {
   $id = mb_substr((string)($_GET['ev'] ?? $_GET['org'] ?? $_GET['ics'] ?? ''), 0, 16);
 
   // ---- tarefas (lembretes e limpeza): chamadas pelo vigia do servidor e, de passagem, por quem abre uma página ----
-  if (isset($_GET['tarefas'])) { header('Content-Type: text/plain; charset=utf-8'); exit(tarefas()); }
+  // 29/11/2026: à segunda, também um lote de «A semana na ciência» (conta/semana.php); o vigia chama isto de 15 em 15 min
+  if (isset($_GET['tarefas'])) { header('Content-Type: text/plain; charset=utf-8'); $t = tarefas(); $sm = '';
+    if (is_file(__DIR__ . '/semana.php')) try { if (!defined('SEMANA_LIB')) define('SEMANA_LIB', 1); include_once __DIR__ . '/semana.php'; $sm = 'Semana na ciência: ' . json_encode(semana_lote(), JSON_UNESCAPED_UNICODE) . "\n"; } catch (Throwable $e) { error_log('lykeion semana: ' . $e->getMessage()); }
+    exit($t . $sm); }
 
   // ---- contagem para a página do evento ----
   if (isset($_GET['n'])) {
