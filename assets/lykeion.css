@@ -434,3 +434,7 @@ body.lyk{
 .lyk .lyk-oque{margin-top:1.2rem;padding-top:.8rem;border-top:1px solid var(--linha)}
 .lyk .social:empty{display:none}
 @media (max-width:640px){.lyk .ev-corpo{margin-top:0}}
+/* ficha dos centros (29/11/2026) */
+.lyk-ficha{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:.6rem 0 .8rem}
+.lyk-ficha dt{color:var(--suave);font-size:.9rem}.lyk-ficha dd{margin:0}
+@media(max-width:560px){.lyk-ficha{grid-template-columns:1fr;gap:0}.lyk-ficha dd{margin-bottom:.5rem}}

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Prazos//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Datas-chave do ano académico (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:dc-fct-2026-12-15-Estímulo ao Emprego @lykeion.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fecha: Estímulo ao Emprego Científico Individual\, 9.ª edição 
+ (previsto no calendário FCT 2026 ·  resultados em setembro de 2027)
+DESCRIPTION:FCT. https://www.fct.pt/wp-content/uploads/2026/03/CalendarioCo
+ ncursosFCT_2026.pdf
+URL:https://www.fct.pt/wp-content/uploads/2026/03/CalendarioConcursosFCT_20
+ 26.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-fct-2026-12-18-FCT Tenure, 2.ª ediç@lykeion.pt
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Fecha: FCT Tenure\, 2.ª edição (previsto no calendário FCT 2026
+  ·  resultados em novembro de 2027)
+DESCRIPTION:FCT. https://www.fct.pt/wp-content/uploads/2026/03/CalendarioCo
+ ncursosFCT_2026.pdf
+URL:https://www.fct.pt/wp-content/uploads/2026/03/CalendarioConcursosFCT_20
+ 26.pdf
+END:VEVENT
+END:VCALENDAR
