@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:gea-30-11-26-prova-de-doutoramento-6bc2c-2026-11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:Prova de doutoramento Maria de Vasconcelos Cardoso
 LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
@@ -18,7 +18,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-da-biomedica-da-l-c66c3-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T163000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica da Biomédica da Licenc
  iada Lídia Felisbela Lopes Ribeiro
@@ -32,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-ele-df7ce-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T140000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Elena Rhe
  ann Simões Furk
@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-ema-5f88e-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T140000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Ema Cintr
  a Duarte
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-mat-534e2-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T100000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Matilde P
  eralta Gonçalves
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-do-licenciado-joa-f799b-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T090000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica do Licenciado João Gil
   Barreiros Teles
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-de-vasconcelos-cardoso-progr-5bfc0-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:Provas de doutoramento de Maria de Vasconcelos Cardoso — Programa
   de Doutoramento em Ciências da Saúde\, Ciências Biomédicas (FMUC)
@@ -95,9 +95,45 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-de-vasconcelos-car
  doso-progr-5bfc0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-beatriz-manuel-domingos-mestrado-em-in-f8913-2026
+ -11-30@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Provas de mestrado de Beatriz Manuel Domingos . — Mestrado em Inv
+ estigação Biomédica
+LOCATION:NOVA Medical School
+DESCRIPTION:https://www.nms.unl.pt/pt-pt/ensino/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-beatriz-manuel-domingos-mest
+ rado-em-in-f8913.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-luisa-santos-souza-freitas-mestrado-em-d6ea1-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Provas de mestrado de Luisa Santos Souza Freitas . — Mestrado em 
+ Investigação Biomédica
+LOCATION:NOVA Medical School
+DESCRIPTION:https://www.nms.unl.pt/pt-pt/ensino/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-luisa-santos-souza-freitas-m
+ estrado-em-d6ea1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:shared-lectures-da-e3udres2-ciencias-da-vida-524c2-2026-12-02@lagenda.p
+ t
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T153000
+SUMMARY:Shared Lectures da E3UDRES2 | Ciências da Vida
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://www.unips.pt/eventos/shared-lectures-da-e%c2%b3udres%c2
+ %b2-ciencias-da-vida/
+URL:https://lykeion.pt/e/shared-lectures-da-e3udres2-ciencias-da-vida-524c2
+ .html
+END:VEVENT
+BEGIN:VEVENT
 UID:economia-azul-biotecnologia-e-empreendedorismo-de-base-cient-7e84e-2026
  -12-03@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T160000
 SUMMARY:Economia azul\, biotecnologia e empreendedorismo de base científic
  a
@@ -110,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exploring-physical-and-chemical-foaming-routes-for-sustainab-9b992-2026
  -12-04@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Exploring physical and chemical foaming routes for sustainable pack
  aging
@@ -121,9 +157,34 @@ URL:https://lykeion.pt/e/exploring-physical-and-chemical-foaming-routes-for
  -sustainab-9b992.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-sara-margarida-almeida-mestrado-em-inv-346c4-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Sara Margarida Almeida . — Mestrado em Inve
+ stigação Biomédica
+LOCATION:NOVA Medical School
+DESCRIPTION:https://www.nms.unl.pt/pt-pt/ensino/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-sara-margarida-almeida-mestr
+ ado-em-inv-346c4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-biomedica-de-oriana-martins-62392-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de Mestrado em Engenharia Biomédica de Oriana Martins — M
+ onitorização da Resposta Magnética em Hidrogéis à base de Alginato us
+ ando Imagem de Partículas Magnéticas
+LOCATION:Universidade de Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100453
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-de-oria
+ na-martins-62392.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-biomedica-de-marta-antu-1be27-2027
  -01-04@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Provas de doutoramento em Engenharia Biomédica de Marta Antunes Ev
  angelista Loures Xavier — Resting-State Brain Network Dynamics: Characte
@@ -137,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20th-international-joint-conference-on-biomedical-engineerin-1c23b-2027
  -02-19@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:20th International Joint Conference on Biomedical Engineering Syste
  ms and Technologies
@@ -150,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fct-increases-investment-and-phd-scholarships-for-2026-call-0d83a-2027-
  02-24@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:FCT increases Investment and PhD Scholarships for 2026 Call
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -163,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
  4@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Centro Ciência Viva de Bragança (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:desafio-das-pontes-c27cb-2026-12-17@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T140000
+SUMMARY:«Desafio das Pontes»
+LOCATION:Centro Ciência Viva de Bragança\, Bragança
+DESCRIPTION:https://braganca.cienciaviva.pt/4678/_desafio-das-pontes_---17-
+ de-dezembro
+URL:https://lykeion.pt/e/desafio-das-pontes-c27cb.html
+END:VEVENT
+END:VCALENDAR

@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:convento-de-s-francisco-coimbra-8-a-reuniao-internacional-da-33da4-2026
  -12-09@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Convento de S. Francisco\, Coimbra 8.ª Reunião Internacional da R
  ACS
@@ -19,9 +19,22 @@ URL:https://lykeion.pt/e/convento-de-s-francisco-coimbra-8-a-reuniao-intern
  acional-da-33da4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-marta-isabel-dos-santos-carvalho-influ-bec7a-2026
+UID:provas-de-mestrado-de-aniana-raquel-varela-santos-martins-re-a5b26-2026
  -12-18@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T113000
+SUMMARY:Provas de mestrado de Aniana Raquel Varela Santos Martins — Resul
+ tados hemodinâmicos e clínicos em pacientes submetidos a Implantação T
+ ranscateter de Válvula Aórtica (TAVI): Um estudo retrospectivo co
+LOCATION:Escola Superior de Tecnologia da Saúde de Coimbra\, Coimbra
+DESCRIPTION:https://www.estesc.ipc.pt/alunos/provas-publicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-aniana-raquel-varela-santos-
+ martins-re-a5b26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-marta-isabel-dos-santos-carvalho-influ-e37d9-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T113000
 SUMMARY:Provas de mestrado de Marta Isabel dos Santos Carvalho — Influên
  cia da cardiotoxicidade na função cardíaca avaliada por ecocardiografia
@@ -29,17 +42,6 @@ SUMMARY:Provas de mestrado de Marta Isabel dos Santos Carvalho — Influên
 LOCATION:Escola Superior de Tecnologia da Saúde de Coimbra\, Coimbra
 DESCRIPTION:https://www.estesc.ipc.pt/alunos/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-marta-isabel-dos-santos-carv
- alho-influ-bec7a.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-defendidas-na-estesc-1dc45-2026-12-18@lagen
- da.pt
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:Provas públicas de Mestrado defendidas na ESTeSC
-LOCATION:Escola Superior de Tecnologia da Saúde de Coimbra\, Coimbra
-DESCRIPTION:https://www.estesc.ipc.pt/index.php/mestres-destesc/
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-defendidas-na-estesc-1
- dc45.html
+ alho-influ-e37d9.html
 END:VEVENT
 END:VCALENDAR

@@ -6,20 +6,9 @@ X-WR-CALNAME:Ordem dos Engenheiros (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:workshop-c7c69-2026-11-29@lagenda.pt
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Lisbon:20261129T160000
-SUMMARY:Workshop introdução ao Georadar gpr e aquisição de dados no ter
- reno
-LOCATION:Ordem dos Engenheiros
-DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/workshop-introduc
- ao-ao-georadar-gpr-e-aquisicao-de-dados-no-terreno/
-URL:https://lykeion.pt/e/workshop-c7c69.html
-END:VEVENT
-BEGIN:VEVENT
 UID:apresentacao-do-livro-de-newton-a-einstein-de-arlindo-olivei-471b4-2026
  -11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:Apresentação do Livro - De Newton a Einstein\, de Arlindo Oliveir
  a
@@ -28,5 +17,16 @@ DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/apresentacao-do-l
  ivro-de-newton-a-einstein-de-arlindo-oliveira/
 URL:https://lykeion.pt/e/apresentacao-do-livro-de-newton-a-einstein-de-arli
  ndo-olivei-471b4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-c7c69-2026-11-30@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261130T160000
+SUMMARY:Workshop introdução ao Georadar gpr e aquisição de dados no ter
+ reno
+LOCATION:Ordem dos Engenheiros
+DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/workshop-introduc
+ ao-ao-georadar-gpr-e-aquisicao-de-dados-no-terreno/
+URL:https://lykeion.pt/e/workshop-c7c69.html
 END:VEVENT
 END:VCALENDAR

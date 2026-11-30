@@ -6,51 +6,8 @@ X-WR-CALNAME:Conferências e seminários de saúde em Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hospital-dos-pequeninos-ef85a-2026-11-29@lagenda.pt
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261129
-SUMMARY:Hospital dos Pequeninos
-LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
- ões
-DESCRIPTION:https://www.agendalx.pt/events/event/hospital-dos-pequeninos-2/
-URL:https://lykeion.pt/e/hospital-dos-pequeninos-ef85a.html
-END:VEVENT
-BEGIN:VEVENT
-UID:info-10-a-conferencia-anual-da-redesaude-47e8a-2026-11-29@lagenda.pt
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261129
-SUMMARY:Info — 10.ª Conferência Anual da redeSAÚDE
-LOCATION:Centro de Estudos de Medicina Baseada na Evidência
-DESCRIPTION:https://www.medicina.ulisboa.pt/events/10a-conferencia-anual-da
- -redesaude/
-URL:https://lykeion.pt/e/info-10-a-conferencia-anual-da-redesaude-47e8a.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:seminario-a-etica-na-prestacao-de-cuidados-de-saude-67088-2026-11-29@la
- genda.pt
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Lisbon:20261129T120000
-SUMMARY:Seminário: A Ética na Prestação de Cuidados de Saúde
-LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
-DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/29-de-novembro-a-etica-na-
- prestacao-de-cuidados-de-saude
-URL:https://lykeion.pt/e/seminario-a-etica-na-prestacao-de-cuidados-de-saud
- e-67088.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminarios-clinicos-clinica-e-migracao-0fd68-2026-11-29@lagenda.pt
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Lisbon:20261129T163000
-SUMMARY:Seminários Clínicos – Clínica e Migração
-LOCATION:ISPA – Instituto Universitário
-DESCRIPTION:https://www.ispa.pt/agenda/eventos/seminarios-clinicos-clinica-
- e-migracao/
-URL:https://lykeion.pt/e/seminarios-clinicos-clinica-e-migracao-0fd68.html
-END:VEVENT
-BEGIN:VEVENT
 UID:14-a-conferencia-da-british-hernia-society-80550-2026-11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:14.ª Conferência da British Hernia Society
 LOCATION:Sociedade Portuguesa de Cirurgia
@@ -59,8 +16,33 @@ URL:https://lykeion.pt/e/14-a-conferencia-da-british-hernia-society-80550.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:47-o-ciclo-de-conferencias-sobre-doencas-infeciosas-8776c-2026-11-30@la
+ genda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:47.º Ciclo de Conferências sobre Doenças Infeciosas
+LOCATION:Centro de Estudos de Medicina Baseada na Evidência
+DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
+ s-sobre-doencas-infeciosas-dr-germano-do-carmo/
+URL:https://lykeion.pt/e/47-o-ciclo-de-conferencias-sobre-doencas-infeciosa
+ s-8776c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:47o-ciclo-de-conferencias-sobre-doencas-infeciosas-dr-german-8776c-2026
+ -11-30@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:47o Ciclo de Conferências sobre Doenças Infeciosas Dr. Germano do
+  Carmo
+LOCATION:Faculdade de Medicina da Universidade de Lisboa
+DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
+ s-sobre-doencas-infeciosas-dr-germano-do-carmo/
+URL:https://lykeion.pt/e/47o-ciclo-de-conferencias-sobre-doencas-infeciosas
+ -dr-german-8776c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conferencia-programa-intestino-9f8e8-2026-11-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261130T120000
 SUMMARY:Conferência – Programa + INTESTINO
 LOCATION:Escola Superior de Saúde da Cruz Vermelha Portuguesa
@@ -68,9 +50,39 @@ DESCRIPTION:https://www.esscvp.eu/events/conferencia-programa-intestino/
 URL:https://lykeion.pt/e/conferencia-programa-intestino-9f8e8.html
 END:VEVENT
 BEGIN:VEVENT
+UID:info-10-a-conferencia-anual-da-redesaude-47e8a-2026-11-30@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Info — 10.ª Conferência Anual da redeSAÚDE
+LOCATION:Centro de Estudos de Medicina Baseada na Evidência
+DESCRIPTION:https://www.medicina.ulisboa.pt/events/10a-conferencia-anual-da
+ -redesaude/
+URL:https://lykeion.pt/e/info-10-a-conferencia-anual-da-redesaude-47e8a.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:seminarios-clinicos-clinica-e-migracao-0fd68-2026-11-30@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261130T163000
+SUMMARY:Seminários Clínicos – Clínica e Migração
+LOCATION:ISPA – Instituto Universitário
+DESCRIPTION:https://www.ispa.pt/agenda/eventos/seminarios-clinicos-clinica-
+ e-migracao/
+URL:https://lykeion.pt/e/seminarios-clinicos-clinica-e-migracao-0fd68.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vii-edicao-do-congresso-nutri2go-5816f-2026-12-02@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:VII Edição do Congresso Nutri2Go
+LOCATION:Departamento de Apoio ao Museu e ao IICT
+DESCRIPTION:https://www.ulisboa.pt/evento/vii-edicao-do-congresso-nutri2go
+URL:https://lykeion.pt/e/vii-edicao-do-congresso-nutri2go-5816f.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-de-apresentacao-dos-mestrados-em-enfermagem-26-27-6ef06-2026-12
  -02@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T180000
 SUMMARY:Webinar de Apresentação dos Mestrados em Enfermagem 26/27
 LOCATION:Escola Superior de Saúde da Cruz Vermelha Portuguesa\, Alcântara
@@ -80,9 +92,57 @@ URL:https://lykeion.pt/e/webinar-de-apresentacao-dos-mestrados-em-enfermage
  m-26-27-6ef06.html
 END:VEVENT
 BEGIN:VEVENT
+UID:8-a-reuniao-internacional-da-racs-de5e1-2026-12-03@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:8.ª Reunião Internacional da RACS
+LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
+DESCRIPTION:https://www.essl.upl.pt/eventos/8a-reuniao-internacional-da-rac
+ s
+URL:https://lykeion.pt/e/8-a-reuniao-internacional-da-racs-de5e1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencia-esterilizacao-forcada-de-pessoas-deficientes-em-5558c-2026-
+ 12-03@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261203T130000
+SUMMARY:Conferência - Esterilização Forçada de Pessoas Deficientes em P
+ ortugal
+LOCATION:Centro de Estudos Avançados em Direito Francisco Suárez
+DESCRIPTION:https://cead.ulusofona.pt/pt/eventos/conferencia-esterilizacao-
+ forcada-de-pessoas-deficientes-em-portugal
+URL:https://lykeion.pt/e/conferencia-esterilizacao-forcada-de-pessoas-defic
+ ientes-em-5558c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:grip-spio-promove-webinar-sobre-a-abordagem-multidisciplinar-cb14b-2026
+ -12-03@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261203T190000
+SUMMARY:GRIP-SPIO promove webinar sobre a abordagem multidisciplinar da inf
+ eção osteoarticular
+LOCATION:Sociedade Portuguesa de Ortopedia e Traumatologia
+DESCRIPTION:https://spot.pt/grip-spio-promove-webinar-sobre-a-abordagem-mul
+ tidisciplinar-da-infecao-osteoarticular/
+URL:https://lykeion.pt/e/grip-spio-promove-webinar-sobre-a-abordagem-multid
+ isciplinar-cb14b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:reacender-2026-enfermagem-ciencia-e-inspiracao-8f777-2026-12-03@lagenda
+ .pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:REACENDER 2026 – Enfermagem\, Ciência e Inspiração
+LOCATION:Ordem dos Enfermeiros
+DESCRIPTION:https://www.ordemenfermeiros.pt/eventos/conteudos/reacender-202
+ 6/
+URL:https://lykeion.pt/e/reacender-2026-enfermagem-ciencia-e-inspiracao-8f7
+ 77.html
+END:VEVENT
+BEGIN:VEVENT
 UID:3as-jornadas-de-medicina-ipo-porto-a-4-dezembro-com-desconto-448bc-2026
  -12-04@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:3as Jornadas de Medicina – IPO Porto a 4 dezembro com desconto na
   inscrição para sócios APMGF!
@@ -93,18 +153,18 @@ URL:https://lykeion.pt/e/3as-jornadas-de-medicina-ipo-porto-a-4-dezembro-co
  m-desconto-448bc.html
 END:VEVENT
 BEGIN:VEVENT
-UID:8-a-reuniao-internacional-da-racs-8e5df-2026-12-07@lagenda.pt
-DTSTAMP:20261129T000000Z
+UID:aula-aberta-3-saude-mental-e-bem-estar-824d7-2026-12-07@lagenda.pt
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261207
-SUMMARY:8.ª Reunião Internacional da RACS
-LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
-DESCRIPTION:https://www.essl.upl.pt/eventos/8a-reuniao-internacional-da-rac
- s
-URL:https://lykeion.pt/e/8-a-reuniao-internacional-da-racs-8e5df.html
+SUMMARY:Aula aberta #3 — Saúde mental e bem-estar...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-3-sa
+ 250de-mental-e-bem-estar-no-servi231o-social-dr170-pilar-sousa-lara
+URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-824d7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8-a-reuniao-internacional-da-racs-acb83-2026-12-09@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:8.ª Reunião Internacional da RACS
 LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
@@ -115,7 +175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-esclarecimento-de-duvidas-competencia-farmaceutica-e-92015-2026
  -12-09@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T210000
 SUMMARY:Webinar | Esclarecimento de Dúvidas | Competência Farmacêutica e
  m Gestão e Administração em Saúde
@@ -129,7 +189,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gip-talks-imunodeficincias-101-o-que-um-pediatra-precisa-de-e5e60-2026-
  12-10@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:GIP Talks: Imunodefici – ncias 101: o que um Pediatra precisa de 
  saber
@@ -141,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:birth-congress-clinical-challenges-in-labor-and-deliver-11th-548ac-2026
  -12-11@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T210000
 SUMMARY:Birth Congress – Clinical Challenges in Labor and Deliver – 11t
  h Edition
@@ -154,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-participa-na-2-a-conferencia-repo-sudoe-em-a-corunha-15a92-2026-12
  -15@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:SPSP participa na 2.ª Conferência RePo-SUDOE\, em A Corunha
 LOCATION:Sociedade Portuguesa de Saúde Pública
@@ -164,8 +224,21 @@ URL:https://lykeion.pt/e/spsp-participa-na-2-a-conferencia-repo-sudoe-em-a-
  corunha-15a92.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinar-objecao-de-consciencia-questoes-eticas-na-pratica-fa-ce96a-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T180000
+SUMMARY:Webinar «Objeção de Consciência – questões éticas na práti
+ ca farmacêutica»
+LOCATION:Ordem dos Farmaceuticos
+DESCRIPTION:https://www.ordemfarmaceuticos.pt/pt/eventos/webinar-objecao-de
+ -consciencia-questoes-eticas-na-pratica-farmaceutica/
+URL:https://lykeion.pt/e/webinar-objecao-de-consciencia-questoes-eticas-na-
+ pratica-fa-ce96a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:10-a-conferencia-anual-da-redesaude-caadc-2026-12-16@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:10.ª Conferência Anual da redeSAÚDE
 LOCATION:Biblioteca Noronha Feio\, Oeiras
@@ -176,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10-a-conferencia-anual-da-redesaude-da-universidade-de-lisbo-52e26-2026
  -12-16@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T090000
 SUMMARY:10.ª Conferência Anual da redeSAÚDE da Universidade de Lisboa 
  “Citizen Science in Health: from Individual Participation to Societal Im
@@ -191,7 +264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6-o-meeting-de-casos-clinicos-da-seccao-da-coluna-da-spot-1beb4-2027-01
  -06@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:6.º Meeting de Casos Clínicos da Secção da Coluna da SPOT
 LOCATION:Sociedade Portuguesa de Ortopedia e Traumatologia
@@ -202,7 +275,7 @@ URL:https://lykeion.pt/e/6-o-meeting-de-casos-clinicos-da-seccao-da-coluna-
 END:VEVENT
 BEGIN:VEVENT
 UID:submission-deadline-january-15-2027-e5c8b-2027-01-15@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Submission deadline: January 15\, 2027
 LOCATION:Centro de Estudos de Medicina Baseada na Evidência
@@ -213,7 +286,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6-o-meeting-de-casos-clinicos-da-seccao-de-coluna-da-spot-de-a1df7-2027
  -01-23@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:6.º Meeting de Casos Clínicos da Secção de Coluna da SPOT debat
  e o futuro da coluna degenerativa
@@ -226,7 +299,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1-a-reuniao-nacional-de-capsula-endoscopica-e-enteroscopia-6254e-2027-0
  1-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:1.ª Reunião Nacional de Cápsula Endoscópica e Enteroscopia
 LOCATION:Sociedade Portuguesa de Gastrenterologia
@@ -238,7 +311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:submission-deadline-february-2-2027-5-00-pm-cet-paris-time-58efb-2027-0
  2-02@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Submission deadline: February 2\, 2027 - 5:00 PM (CET\, Paris Time)
 LOCATION:Centro de Estudos de Medicina Baseada na Evidência
@@ -249,7 +322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-speed-o-ativismo-judicial-e-a-reserva-do-possivel-d55d1-2027-
  02-07@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20270207T120000
 SUMMARY:Seminário: SPEED 'O ativismo judicial e a reserva do possível na 
  Saúde Pública Brasileira: impactos negativos da concretização de direi
@@ -265,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-de-olhos-postos-nas-manifestacoes-oculares-de-doenca-7bc58-2027
  -02-23@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T130000
 SUMMARY:Webinar: De Olhos Postos nas Manifestações Oculares de Doenças S
  istémicas no Cão
@@ -279,7 +352,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
  -02-24@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
  ricárdio
@@ -291,7 +364,7 @@ URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
 END:VEVENT
 BEGIN:VEVENT
 UID:xviii-jornadas-de-farmacia-hospitalar-a40d4-2027-02-26@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:XVIII Jornadas de Farmácia Hospitalar
 LOCATION:Ordem dos Farmaceuticos
@@ -302,7 +375,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-congresso-spdmov-2027-12-e-13-de-marco-de-2027-4a4d7-2027
  -03-12@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:Save the Date – Congresso SPDMov 2027 – 12 e 13 de março de 20
  27
@@ -313,8 +386,21 @@ URL:https://lykeion.pt/e/save-the-date-congresso-spdmov-2027-12-e-13-de-mar
  co-de-2027-4a4d7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:vii-reuniao-anual-do-colegio-de-especialidade-de-farmacia-co-2bce8-2027
+ -03-13@lagenda.pt
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:VII Reunião Anual do Colégio de Especialidade de Farmácia Comuni
+ tária
+LOCATION:Ordem dos Farmaceuticos
+DESCRIPTION:https://www.ordemfarmaceuticos.pt/pt/eventos/vii-reuniao-anual-
+ do-colegio-de-especialidade-de-farmacia-comunitaria/
+URL:https://lykeion.pt/e/vii-reuniao-anual-do-colegio-de-especialidade-de-f
+ armacia-co-2bce8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-portugues-de-cardiologia-cpc2027-5714b-2027-03-18@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:Congresso Português de Cardiologia (CPC2027)
 LOCATION:Sociedade Portuguesa de Cardiologia
@@ -326,7 +412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-internacional-do-projeto-free-choices-f2d31-2027-03-20@lagend
  a.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Seminário Internacional do projeto Free Choices
 LOCATION:Centro Interdisciplinar de Estudos de Género
@@ -338,7 +424,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-gender-mainstreaming-in-medicine-and-medical-res-f2d31-2027
  -03-24@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270324
 SUMMARY:Conferência Gender Mainstreaming in Medicine and Medical Research
 LOCATION:Centro Interdisciplinar de Estudos de Género
@@ -351,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-disponibiliza-novos-cadernos-cientificos-no-ambito-do-e-51c04-2027
  -03-26@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:SPSP disponibiliza novos Cadernos Científicos no âmbito do Encont
  ro “One Health
@@ -364,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-transfronteirica-sobre-o-futuro-da-europa-f4775-2027-03-31@
  lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Lisbon:20270331T120000
 SUMMARY:Conferência transfronteiriça sobre o Futuro da Europa
 LOCATION:Centro de Informação Europeia Jacques Delors
@@ -376,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-congress-of-tropical-medicine-of-ihmt-nova-abstract-subm-9fce9-2027
  -04-21@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:7th Congress of Tropical Medicine of Ihmt Nova | Abstract Submissio
  ns open!
@@ -389,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-d-cc57d-2027
  -04-22@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:7.º Congresso de Medicina Tropical do Ihmt Nova • One Health –
   Doenças Transmitidas por Vetores
@@ -403,10 +489,10 @@ URL:https://lykeion.pt/e/7-o-congresso-de-medicina-tropical-do-ihmt-nova-on
 END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-22-a-24-de-abril-de-2027-cc57d-2027-04-22@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Save the date: 22 a 24 de abril de 2027
-LOCATION:Unidade de Ensino e Investigação em Saúde Pública Global
+LOCATION:Unidade de Microbiologia Médica
 DESCRIPTION:https://www.ihmt.unl.pt/events/7-o-congresso-de-medicina-tropic
  al-do-ihmt-nova-one-health-doencas-transmitidas-por-vetores-https-www-ihmt
  -unl-pt-events-7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-
@@ -414,17 +500,17 @@ DESCRIPTION:https://www.ihmt.unl.pt/events/7-o-congresso-de-medicina-tropic
 URL:https://lykeion.pt/e/save-the-date-22-a-24-de-abril-de-2027-cc57d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:submission-deadline-april-30-2027-0ac67-2027-04-30@lagenda.pt
-DTSTAMP:20261129T000000Z
+UID:submission-deadline-april-30-2027-9964c-2027-04-30@lagenda.pt
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:Submission deadline: April 30\, 2027
 LOCATION:Centro de Estudos de Medicina Baseada na Evidência
-DESCRIPTION:
-URL:https://lykeion.pt/e/submission-deadline-april-30-2027-0ac67.html
+DESCRIPTION:https://ulices.letras.ulisboa.pt/calls/
+URL:https://lykeion.pt/e/submission-deadline-april-30-2027-9964c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-nacional-dos-farmaceuticos-2027-f4d8d-2027-05-20@lagenda.pt
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:Congresso Nacional dos Farmacêuticos 2027
 LOCATION:Ordem dos Farmaceuticos
