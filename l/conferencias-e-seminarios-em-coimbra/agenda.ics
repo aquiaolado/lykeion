@@ -6,36 +6,10 @@ X-WR-CALNAME:Conferências e seminários em Coimbra (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:auditorio-h1-seminario-por-dentro-de-um-matadouro-processos-b826b-2026-
- 11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T083000
-SUMMARY:Auditório H1 Seminário “Por dentro de um matadouro: processos\,
-  controlo e oportunidades profissionais
-LOCATION:Escola Superior Agrária de Coimbra\, Coimbra
-DESCRIPTION:https://www.esac.pt/index.php/eventos/seminario-por-dentro-de-u
- m-matadouro-processos-controlo-e-oportunidades-profissionais/
-URL:https://lykeion.pt/e/auditorio-h1-seminario-por-dentro-de-um-matadouro-
- processos-b826b.html
-END:VEVENT
-BEGIN:VEVENT
-UID:11-11-2026-30-11-2026-conferencias-estudos-europeus-1-o-sem-8348d-2026-
- 11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Conferências Estudos Europeus 1.º sem. 2026/27 Ciclo 11 novembro 
- Faculdade de Letras (vários espaços)
-LOCATION:Faculdade de Letras da Universidade de Coimbra\, Coimbra
-DESCRIPTION:https://www.uc.pt/fluc/agenda-fluc/ciclo-de-conferencias-estudo
- s-europeus/
-URL:https://lykeion.pt/e/11-11-2026-30-11-2026-conferencias-estudos-europeu
- s-1-o-sem-8348d.html
-END:VEVENT
-BEGIN:VEVENT
 UID:20-11-2026-31-12-2026-exposicao-90-anos-90-historias-90-voze-861f5-2026
- -11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T173000
+ -12-01@lagenda.pt
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Lisbon:20261201T173000
 SUMMARY:Exposição 90 Anos\, 90 Histórias\, 90 Vozes\, Milhares de Memór
  ias
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
@@ -46,10 +20,10 @@ URL:https://lykeion.pt/e/20-11-2026-31-12-2026-exposicao-90-anos-90-histori
  as-90-voze-861f5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:17-10-2026-18-12-2026-exposicao-belem-lima-novissimo-24f29-2026-11-30@l
+UID:17-10-2026-18-12-2026-exposicao-belem-lima-novissimo-24f29-2026-12-01@l
  agenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T160000
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Lisbon:20261201T160000
 SUMMARY:Exposição Belém Lima Novíssimo
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
  oimbra
@@ -60,9 +34,9 @@ URL:https://lykeion.pt/e/17-10-2026-18-12-2026-exposicao-belem-lima-novissi
 END:VEVENT
 BEGIN:VEVENT
 UID:22-10-2026-22-12-2026-exposicao-itinerante-landscape-togethe-275dc-2026
- -11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T170000
+ -12-01@lagenda.pt
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Lisbon:20261201T170000
 SUMMARY:Exposição itinerante Landscape Together
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
  oimbra
@@ -72,22 +46,10 @@ URL:https://lykeion.pt/e/22-10-2026-22-12-2026-exposicao-itinerante-landsca
  pe-togethe-275dc.html
 END:VEVENT
 BEGIN:VEVENT
-UID:30-11-2026-jornada-internacional-de-estudos-fenomenologicos-018c0-2026-
- 11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Jornada Internacional de Estudos Fenomenológicos: Fenomenologia e 
- Política
-LOCATION:Centro de Estudos Clássicos e Humanísticos\, Coimbra
-DESCRIPTION:https://www.uc.pt/cech/agenda/jorn-fenomenologia/
-URL:https://lykeion.pt/e/30-11-2026-jornada-internacional-de-estudos-fenome
- nologicos-018c0.html
-END:VEVENT
-BEGIN:VEVENT
 UID:26-11-2026-03-12-2026-raquel-lima-aulas-abertas-26-novembro-3285a-2026-
- 11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
+ 12-01@lagenda.pt
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
 SUMMARY:Raquel Lima Aulas abertas 26 novembro Sala 11 (piso 6\, FLUC)
 LOCATION:Faculdade de Letras da Universidade de Coimbra\, Coimbra
 DESCRIPTION:https://www.uc.pt/fluc/agenda-fluc/raquel-lima/
@@ -95,18 +57,9 @@ URL:https://lykeion.pt/e/26-11-2026-03-12-2026-raquel-lima-aulas-abertas-26
  -novembro-3285a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:safety-culture-just-culture-72f1c-2026-11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Safety Culture & Just Culture
-LOCATION:Laboratório de Ensaios Desgaste e Materiais\, Coimbra
-DESCRIPTION:https://www.ipn.pt/evento/safety-culture-just-culture/
-URL:https://lykeion.pt/e/safety-culture-just-culture-72f1c.html
-END:VEVENT
-BEGIN:VEVENT
 UID:arranque-do-projeto-safebot-uma-iniciativa-europeia-para-o-b-23b03-2026
  -12-02@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T210000
 SUMMARY:Arranque do Projeto SAFEBOT: uma iniciativa europeia para o bem-est
  ar socioemocional nas escolas
@@ -118,7 +71,7 @@ URL:https://lykeion.pt/e/arranque-do-projeto-safebot-uma-iniciativa-europei
 END:VEVENT
 BEGIN:VEVENT
 UID:03-12-26-conferencia-por-paulo-pereira-e7a8d-2026-12-03@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T180000
 SUMMARY:Conferência por Paulo Pereira
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
@@ -130,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uc-acolhe-a-conferencia-integridade-publica-promover-a-confi-66238-2026
  -12-03@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:UC acolhe a conferência “Integridade Pública: Promover a Confia
  nça\, Prevenir a Corrupção” a 3 de dezembro
@@ -143,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a-investigacao-em-ciencias-sociais-na-era-da-inteligencia-ar-30cf5-2026
  -12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T093000
 SUMMARY:A investigação em Ciências Sociais na era da Inteligência Artif
  icial
@@ -156,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-26-brian-kibuuka-aulas-abertas-04-dezembro-sala-jorge-c4a40-2026-
  12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Brian Kibuuka Aulas abertas 04 dezembro Sala Jorge Faria (piso 5\, 
  FLUC)
@@ -168,7 +121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-26-organizational-reform-in-primary-health-care-and-tu-6e7ec-2026
  -12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T140000
 SUMMARY:Organizational reform in primary health care and tuberculosis treat
  ment outcomes: evidence from Portugal using the Synthetic Control Method
@@ -182,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-26-padre-antonio-vieira-os-sermoes-italianos-conferenc-8ff2b-2026
  -12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Padre António Vieira: Os Sermões Italianos Conferência 04 dezemb
  ro Instituto de Estudos Brasileiros (piso 5\, FLUC)
@@ -195,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20-11-2026-public-funding-and-non-frontier-entrepreneurship-7bc14-2026-
  12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Public Funding and Non-Frontier Entrepreneurship
 LOCATION:Centro de Investigação em Economia e Gestão\, Coimbra
@@ -207,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-26-seminario-new-trends-in-international-politics-and-bef19-2026-
  12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Seminário New Trends in International Politics and Conflict Resolu
  tion
@@ -221,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-2026-seminario-aberto-quem-responde-pelas-palavras-do-26e89-2026-
  12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:[Seminário Aberto] Quem responde pelas palavras do poeta? Tragédi
  a\, citação e autoridade na palavra pública
@@ -233,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:04-12-2026-seminario-aberto-solon-em-disputa-a-lei-entre-a-c-9bf7b-2026
  -12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:[Seminário Aberto] Sólon em disputa: a lei entre a cena trágica 
  e a tribuna ateniense
@@ -245,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:17-a-conferencia-lusofona-de-ciencia-aberta-aberta-a-chamada-e9810-2026
  -12-05@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261205
 SUMMARY:17.ª Conferência Lusófona de Ciência Aberta: aberta a chamada d
  e trabalhos
@@ -258,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8-a-reuniao-internacional-da-rede-academica-das-ciencias-da-05150-2026-
  12-09@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:8.ª Reunião Internacional da Rede Académica das Ciências da Sa
  úde da Lusofonia
@@ -271,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ativismo-migracao-e-direitos-trans-em-italia-conversa-com-le-6636b-2026
  -12-09@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T150000
 SUMMARY:Ativismo\, Migração e Direitos Trans em Itália: conversa com Lei
  la Pereira (Associazione Libellula Italia)
@@ -284,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:convento-de-s-francisco-coimbra-8-a-reuniao-internacional-da-33da4-2026
  -12-09@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Convento de S. Francisco\, Coimbra 8.ª Reunião Internacional da R
  ACS
@@ -296,7 +249,7 @@ URL:https://lykeion.pt/e/convento-de-s-francisco-coimbra-8-a-reuniao-intern
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-3-d265e-2026-12-09@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T180000
 SUMMARY:Encontro 3
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -307,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:09-12-26-vii-seminario-internacional-do-projeto-o-usar-ser-l-8a385-2026
  -12-09@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:VII Seminário Internacional do Projeto (O)Usar & Ser Laço Branco:
   Tecnologia e Violência. Ligados\, mas seguros? No dia
@@ -320,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:simposio-ferramentas-para-uma-saude-inclusiva-12468-2026-12-10@lagenda.
  pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T093000
 SUMMARY:Simpósio: Ferramentas para uma saúde inclusiva
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -332,7 +285,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:as-vicissitudes-de-ser-professora-de-fisica-na-universidade-23706-2026-
  12-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:As vicissitudes de ser Professora de Física na Universidade de Coi
  mbra – entre a Ditadura e a Liberdade
@@ -344,7 +297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-mulheres-rurais-sistemas-alimentares-e-agroecologia-fac66-2026
  -12-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Encontro: Mulheres Rurais\, Sistemas Alimentares e Agroecologia
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -356,7 +309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mtrs-conference-vi-simposio-de-argamassas-e-solucoes-termica-512ff-2026
  -12-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:MTRS Conference / VI Simpósio de Argamassas e Soluções Térmicas
   de Revestimento
@@ -369,7 +322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:11-12-26-seminario-new-trends-in-international-politics-and-3c3b5-2026-
  12-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Seminário New Trends in International Politics and Conflict Resolu
  tion
@@ -382,7 +335,7 @@ URL:https://lykeion.pt/e/11-12-26-seminario-new-trends-in-international-pol
 END:VEVENT
 BEGIN:VEVENT
 UID:futuros-encontros-6a6fa-2026-12-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T110000
 SUMMARY:Workshop tertúlia online vamos conversar sobre “progenitores det
  idos e direitos de visita”
@@ -394,7 +347,7 @@ URL:https://lykeion.pt/e/futuros-encontros-6a6fa.html
 END:VEVENT
 BEGIN:VEVENT
 UID:12-12-26-aula-aberta-09efd-2026-12-12@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:Aula aberta desigualdades digitais acesso literacia e representativ
  idade bia Carneiro
@@ -405,7 +358,7 @@ URL:https://lykeion.pt/e/12-12-26-aula-aberta-09efd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:15-12-26-aula-aberta-523f7-2026-12-15@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Aula aberta behind the Business global careers João Tomé Mariana 
  Simões Vieira
@@ -417,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:escola-superior-agraria-de-coimbra-campus-de-bencanta-iii-es-de4ca-2026
  -12-16@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T093000
 SUMMARY:Escola Superior Agrária de Coimbra Campus de Bencanta III Escola d
  e Inverno da Agrária de Coimbra – Projeto Farm4Future
@@ -430,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-a-cooperacao-na-era-da-crise-como-as-relacoes-econ-07b65-2026
  -12-16@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T150000
 SUMMARY:Seminário: A Cooperação na Era da Crise: como as relações econ
  ómicas estão a definir novas cartografias da Ajuda Pública ao Desenvolv
@@ -444,7 +397,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:18-12-26-i-jornadas-qualidade-e-inovacao-em-enfermagem-desaf-096c3-2026
  -12-18@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:I Jornadas: Qualidade e Inovação em Enfermagem: desafios para o e
  nsino e a prática na era da Inteligência Artificial A ESEUC promove\,…
@@ -457,7 +410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:memory-and-political-competition-in-eastern-europe-0bc48-2026-12-18@lag
  enda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T143000
 SUMMARY:Memory and Political Competition in Eastern Europe
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -469,7 +422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gea-18-12-26-programa-de-doutoramento-frederico-teixeira-gab-30d83-2026
  -12-18@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Programa de Doutoramento | Frederico Teixeira Gabriel Furriel 18 de
  zembro Anfiteatro do iCBR Polo das Ciências da Saúde\, FMUC
@@ -482,7 +435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:18-12-26-seminario-new-trends-in-international-politics-and-bef19-2026-
  12-18@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Seminário New Trends in International Politics and Conflict Resolu
  tion
@@ -496,7 +449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:slovenian-premiere-of-outlasting-living-archives-of-older-qu-03a6e-2026
  -12-18@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T100000
 SUMMARY:Slovenian Premiere of Outlasting – Living Archives of Older Queer
  s \, followed by panel discussion
@@ -509,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-lisboa-ed588-2027-01-05
  @lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Lisboa)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -519,7 +472,7 @@ URL:https://lykeion.pt/e/estados-gerais-salvaguardar-e-transformar-o-sns-li
 END:VEVENT
 BEGIN:VEVENT
 UID:simposio-e2h-janelas-e-fachadas-eficientes-d0849-2027-01-14@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T020000
 SUMMARY:Simpósio E2H - Janelas e Fachadas Eficientes
 LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
@@ -531,7 +484,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuidin-2-0-avaliar-saude-mental-dos-cuidadores-informais-3f479-2027-01-
  16@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:CuidIn 2.0: Avaliar saúde mental dos cuidadores informais
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -543,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:21-01-2027-22-01-2027-ii-congresso-internacional-de-enfermag-dd8e7-2027
  -01-21@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:II Congresso Internacional de Enfermagem de Saúde Infantil e Pedi
  átrica - Garantir Direitos\, Humanizar Cuidados\, Transformar Vidas Congr
@@ -556,7 +509,7 @@ URL:https://lykeion.pt/e/21-01-2027-22-01-2027-ii-congresso-internacional-d
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T093000
 SUMMARY:Congresso 'Direito da Saúde em Transição'
 LOCATION:Centro de Direito Biomédico\, Coimbra
@@ -567,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-01-27-seminario-novos-horizontes-na-vigilancia-do-carcino-97507-2027
  -01-29@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T093000
 SUMMARY:Seminário Novos horizontes na Vigilância do Carcinoma Orofarínge
  o
@@ -579,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cees-2027-4th-international-conference-on-construction-energ-345cc-2027
  -02-03@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:CEES 2027 - 4th International Conference on Construction\, Energy\,
   Environment and Sustainability
@@ -592,7 +545,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:03-02-2027-05-02-2027-iv-congresso-internacional-de-enfermag-c7c83-2027
  -02-03@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:IV Congresso Internacional de Enfermagem Médico-Cirúrgica Cuidar 
  com Inovação: Tecnologia\, Evidência e Humanização na Resposta à Com
@@ -606,7 +559,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:relatorio-sns-em-foco-expectativas-e-realidade-do-observator-73a7e-2027
  -02-13@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:Relatório «SNS em FOCO: Expectativas e Realidade» do Observatór
  io
@@ -619,7 +572,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:longevidade-e-saude-oral-comunitaria-intervencao-em-odontoge-23014-2027
  -02-18@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Longevidade e Saúde Oral Comunitária: Intervenção em Odontogeri
  atria no Grande Porto
@@ -632,7 +585,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fct-increases-investment-and-phd-scholarships-for-2026-call-0d83a-2027-
  02-24@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:FCT increases Investment and PhD Scholarships for 2026 Call
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -645,7 +598,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-departamento-de-fisica-da-uc-50-primaveras-1950-2000-e-out-8814c-2027
  -02-27@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:O Departamento de Física da UC: 50 Primaveras (1950-2000). E outra
  s histórias
@@ -657,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-braga-7049a-2027-03-04@
  lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Braga)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -668,7 +621,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
  4@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -681,7 +634,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-emissor-radiofonico-do-laboratorio-de-fisica-1932-23c10-2027-03-04@la
  genda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:O Emissor Radiofónico do Laboratório de Física (1932)
 LOCATION:Centro de Física\, Coimbra
@@ -692,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -703,7 +656,7 @@ URL:https://lykeion.pt/e/iii-simposio-internacional-de-harmonizacao-orofaci
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-4bdb6-2027-03-11@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20270311T143000
 SUMMARY:Webinar human centric Manufacturing
 LOCATION:Laboratório Associado de Energia\, Transportes e Aeronáutica\, C
@@ -715,7 +668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:oncofem-2027-congresso-luso-brasileiro-de-oncologia-feminina-182b4-2027
  -03-12@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:OncoFem 2027 – Congresso Luso-Brasileiro de Oncologia Feminina
 LOCATION:Sociedade Portuguesa de Genética Humana\, Coimbra
@@ -727,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:advances-in-the-population-ecology-of-stream-salmonids-vii-a705a-2027-0
  3-15@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:Advances in the Population Ecology of Stream Salmonids VII
 LOCATION:MARE - Centro de Ciências do Mar e do Ambiente\, Coimbra
@@ -739,7 +692,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-internacionais-memorias-do-carvao-9c8b1-2027-03-18@lagenda.
  pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:IV Jornadas Internacionais ‘Memórias do Carvão
 LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
@@ -750,7 +703,7 @@ URL:https://lykeion.pt/e/iv-jornadas-internacionais-memorias-do-carvao-9c8b
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-miguel-bandeira-jeronimo-f2b84-2027-04-05@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Seminário: Miguel Bandeira Jerónimo
 LOCATION:Centro de História da Sociedade e da Cultura\, Coimbra
@@ -760,7 +713,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:como-acabar-com-o-sns-em-nove-passos-dicas-para-uma-governac-7c5cd-2027
  -04-06@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:Como acabar com o SNS em nove passos: dicas para uma governação e
  fetiva
@@ -773,7 +726,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-a1cef-2027
  -04-08@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
   Da Memória ao Conhecimento: Investigação\, Interpretação e Participa
@@ -788,7 +741,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1o-forum-internacional-de-investigacao-de-enfermagem-em-doen-55a9e-2027
  -04-13@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:1o Forúm Internacional de Investigação de Enfermagem em Doente C
  rítico
@@ -801,7 +754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cibb-classificado-como-excelente-na-avaliacao-de-unidades-de-31ba1-2027
  -04-16@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:CiBB classificado como Excelente na avaliação de Unidades de I&D 
  da FCT
@@ -814,7 +767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tripla-cooperacao-internacional-para-uma-economia-circular-g-b8bd9-2027
  -04-20@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:Tripla Cooperação Internacional para uma Economia Circular Global
 LOCATION:Associação CECOLAB – Collaborative Laboratory Towards Circular

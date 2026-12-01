@@ -7,19 +7,10 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia no Port
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:academia-da-robotica-20262027-4e764-2026-11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T020000
-SUMMARY:Academia da Robótica 2026–2027
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
-URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -11-30@lagenda.pt
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Lisbon:20261130T083000
+ -12-01@lagenda.pt
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Lisbon:20261201T083000
 SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
  9 de novembro a 31 de dezembro
 LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
@@ -31,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2nd-mobilise-symposium-in-molecular-bioengineering-3a930-2026-12-03@lag
  enda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:2nd MOBILIsE Symposium in Molecular Bioengineering
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
@@ -42,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:economia-azul-biotecnologia-e-empreendedorismo-de-base-cient-7e84e-2026
  -12-03@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T160000
 SUMMARY:Economia azul\, biotecnologia e empreendedorismo de base científic
  a
@@ -55,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exploring-physical-and-chemical-foaming-routes-for-sustainab-9b992-2026
  -12-04@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Exploring physical and chemical foaming routes for sustainable pack
  aging
@@ -68,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:moderacao-do-seminario-biometano-perspetivas-para-portugal-2924f-2027-0
  3-20@lagenda.pt
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Moderação do Seminário «Biometano: Perspetivas para Portugal»
 LOCATION:CoLAB BIOREF\, Porto
