@@ -7,6 +7,20 @@ X-WR-CALNAME:Conferências e seminários de humanidades e artes em Setúbal
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:seminario-lignin-multiphase-plastics-fundamentals-and-proces-9d4a1-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T113000
+SUMMARY:Seminário | «Lignin Multiphase Plastics: Fundamentals and Process
+ ing by Extrusion-based 3D Printing» | Prof. Marie-Pierre Laborie
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/09/seminario-lignin-mu
+ ltiphase-plastics-fundamentals-and-processing-extrusion-based-3d-printing-
+ prof-ma
+URL:https://lykeion.pt/e/seminario-lignin-multiphase-plastics-fundamentals-
+ and-proces-9d4a1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:jornadas-interdisciplinares-das-minas-de-sao-domingos-e-inau-57f31-2026
  -12-04@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -169,7 +183,7 @@ DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270418T100000
 SUMMARY:Seminário | Trajetórias e Perfis dos Profissionais de Gestão de 
  Recursos Humanos: Testemunhos na 1a Pessoa
-LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/seminario-trajetorias-e-perfis-do
  s-profissionais-de-gestao-de-recursos-humanos-testemunhos-na-1a-pessoa/
 URL:https://lykeion.pt/e/seminario-trajetorias-e-perfis-dos-profissionais-d
@@ -183,5 +197,18 @@ SUMMARY:Ciclo de Cinema CO2
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
 DESCRIPTION:https://estbarreiro.unips.pt/eventos/ciclo-de-cinema-co2/
 URL:https://lykeion.pt/e/ciclo-de-cinema-co2-383f9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-proibido-por-inconveniente-materiais-da-censura-do-d5584-2027
+ -04-30@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270430T173000
+SUMMARY:Exposição | Proibido por inconveniente – Materiais da censura d
+ o Arquivo Ephemera
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://www.unips.pt/eventos/exposicao-proibido-por-inconvenien
+ te-materiais-da-censura-do-arquivo-ephemera/
+URL:https://lykeion.pt/e/exposicao-proibido-por-inconveniente-materiais-da-
+ censura-do-d5584.html
 END:VEVENT
 END:VCALENDAR

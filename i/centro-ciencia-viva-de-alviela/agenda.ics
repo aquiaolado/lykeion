@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Centro Ciência Viva de Alviela (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:horarios-15235-2027-05-01@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270501T103000
+SUMMARY:Horários
+LOCATION:Centro Ciência Viva de Alviela\, Alcanena
+DESCRIPTION:https://alviela.cienciaviva.pt/26/festas-de-aniversario
+URL:https://lykeion.pt/e/horarios-15235.html
+END:VEVENT
+END:VCALENDAR

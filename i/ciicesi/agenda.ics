@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CIICESI (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:aula-aberta-a83bb-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T143000
+SUMMARY:Aula aberta sistemas de segurança anti queda requisitos e aplicaç
+ ão prática
+LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
+ Sistemas de Informação\, Felgueiras
+DESCRIPTION:https://www.estg.ipp.pt/noticias/aula-aberta-sistemas-de-segura
+ nca-anti-queda-requisitos-e-aplicacao-pratica
+URL:https://lykeion.pt/e/aula-aberta-a83bb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-publicas-de-mestrado-87e4b-2026-12-31@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261231T090000
+SUMMARY:Provas Públicas de Mestrado
+LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
+ Sistemas de Informação\, Felgueiras
+DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
+ iqas-1
+URL:https://lykeion.pt/e/provas-publicas-de-mestrado-87e4b.html
+END:VEVENT
+END:VCALENDAR

@@ -7,6 +7,20 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia em Lisb
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:6th-international-conference-on-information-technology-in-ge-52c92-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:6th International Conference on Information Technology in Geo-Engin
+ eering (ICITG 2026) / JTC2 Workshop\, 2 a 4 de dezembro de 2026
+LOCATION:Sociedade Portuguesa de Geotecnia
+DESCRIPTION:https://spgeotecnia.pt/noticias/6th-international-conference-on
+ -information-technology-in-geo-engineering-icitg-2026-jtc2-workshop-2-a-4-
+ de-dezembro-de-2026/
+URL:https://lykeion.pt/e/6th-international-conference-on-information-techno
+ logy-in-ge-52c92.html
+END:VEVENT
+BEGIN:VEVENT
 UID:herwig-hauser-2026-12-02-10-00-00-00-10h-integration-of-vect-c1345-2026
  -12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -70,15 +84,6 @@ URL:https://lykeion.pt/e/xangai-participacao-portuguesa-na-exposicao-betwee
  n-elsewher-4b65b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciencia-e-tecnologia-23c20-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T140000
-SUMMARY:Ciência e Tecnologia · Instituto Superior Técnico
-LOCATION:Instituto Superior Técnico\, Olivais
-DESCRIPTION:https://tecnico.ulisboa.pt/pt/noticias/ciencia-tecnologia/
-URL:https://lykeion.pt/e/ciencia-e-tecnologia-23c20.html
-END:VEVENT
-BEGIN:VEVENT
 UID:herwig-hauser-2026-12-03-10-00-00-00-10h-mini-course-on-elli-c1345-2026
  -12-03@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -117,16 +122,17 @@ URL:https://lykeion.pt/e/encontro-comunicacao-estrategica-sustentabilidade-
  e-greenwas-3e89c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:inauguracao-da-exposicao-uma-aventura-em-lisboa-4d658-2026-12-04@lagend
- a.pt
+UID:seminario-politica-energetica-em-portugal-gerir-a-inovacao-c-06896-2026
+ -12-04@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T180000
-SUMMARY:Inauguração da Exposição “Uma Aventura em Lisboa
+DTSTART;TZID=Europe/Lisbon:20261204T150000
+SUMMARY:Seminário “Política energética em Portugal: gerir a inovação
+  com previsibilidade
 LOCATION:Instituto Superior Técnico
-DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/inauguracao-da-exposicao-
- uma-aventura-em-lisboa/
-URL:https://lykeion.pt/e/inauguracao-da-exposicao-uma-aventura-em-lisboa-4d
- 658.html
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/seminario-politica-energe
+ tica-em-portugal-gerir-a-inovacao-com-previsibilidade/
+URL:https://lykeion.pt/e/seminario-politica-energetica-em-portugal-gerir-a-
+ inovacao-c-06896.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2026-12-04@lagenda.
@@ -164,15 +170,15 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-excel-funcoes-essenciais-af6
  e7.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lisbon-wade-webinar-in-analysis-and-differential-equations-e721d-2026-1
+UID:lisbon-wade-webinar-in-analysis-and-differential-equations-79a8a-2026-1
  2-11@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261211T180000
+DTSTART;VALUE=DATE:20261211
 SUMMARY:Lisbon WADE — Webinar in Analysis and Differential Equations
 LOCATION:Departamento de Matemática (DM)
-DESCRIPTION:https://math.tecnico.ulisboa.pt/seminars/
+DESCRIPTION:https://wade.ulisboa.pt
 URL:https://lykeion.pt/e/lisbon-wade-webinar-in-analysis-and-differential-e
- quations-e721d.html
+ quations-79a8a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:nicolas-gues-2026-12-11-10-00-00-00-10h-on-the-tame-homotopy-793ca-2026
@@ -230,6 +236,20 @@ URL:https://lykeion.pt/e/10-a-conferencia-anual-da-redesaude-da-universidad
  e-de-lisbo-52e26.html
 END:VEVENT
 BEGIN:VEVENT
+UID:maretec-talks-4-oceans-and-whale-twin-european-projects-for-97751-2026-
+ 12-16@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:MARETEC Talks “4-Oceans and Whale-Twin: European projects for a g
+ lobal and local history of marine life
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/maretec-talks-4-oceans-an
+ d-whale-twin-european-projects-for-a-global-and-local-history-of-marine-li
+ fe/
+URL:https://lykeion.pt/e/maretec-talks-4-oceans-and-whale-twin-european-pro
+ jects-for-97751.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conferencia-a-nova-lei-das-financas-locais-desafios-desempen-72cf5-2026
  -12-17@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -252,6 +272,15 @@ LOCATION:Instituto Superior Técnico
 DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-zotero-essenci
  al-e-complementar/
 URL:https://lykeion.pt/e/webinar-zotero-essencial-e-complementar-88559.html
+END:VEVENT
+BEGIN:VEVENT
+UID:symposium-d06c6-2027-01-07@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Symposium
+LOCATION:Departamento de Matemática (DM)
+DESCRIPTION:https://symposium.math.tecnico.ulisboa.pt/
+URL:https://lykeion.pt/e/symposium-d06c6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sessao-cienciavitae-a15ac-2027-01-08@lagenda.pt
@@ -433,7 +462,7 @@ BEGIN:VEVENT
 UID:webinar-0e2fc-2027-02-24@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270224T100000
-SUMMARY:Webinar ebsco discovery Service pesquisa de informação para os tr
+SUMMARY:Webinar ebsco Discovery Service pesquisa de informação para os tr
  abalhos académicos
 LOCATION:Instituto Superior Técnico
 DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-ebsco-discover
@@ -668,7 +697,7 @@ UID:site-thumbnail-ai-robotics-in-healthcare-a-challenge-for-law-e9e3c-2027
  -04-17@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T090000
-SUMMARY:Ai robotics in Healthcare a challenge for Law and Tech
+SUMMARY:Ai robotics in Healthcare a challenge for Law and tech
 LOCATION:NOVA School of Law
 DESCRIPTION:https://novalaw.unl.pt/ai-robotics-in-healthcare-a-challenge-fo
  r-law-and-tech/

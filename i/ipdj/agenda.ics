@@ -6,19 +6,6 @@ X-WR-CALNAME:IPDJ (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:nao-fiques-a-porta-proximo-webinar-do-canal-aberto-foca-incl-17cb9-2026
- -12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T170000
-SUMMARY:«Não fiques à porta!»: próximo webinar do Canal Aberto foca in
- clusão e prática desportiva
-LOCATION:Instituto Português do Desporto e Juventude IP
-DESCRIPTION:https://ipdj.gov.pt/-/webinar-canal-aberto-debate-inclusao-e-pr
- atica-desportiva
-URL:https://lykeion.pt/e/nao-fiques-a-porta-proximo-webinar-do-canal-aberto
- -foca-incl-17cb9.html
-END:VEVENT
-BEGIN:VEVENT
 UID:sao-silvestre-de-vila-do-conde-35927-2026-12-20@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261220T180000
@@ -86,5 +73,31 @@ SUMMARY:Ipdj Tour Madeira 2026
 LOCATION:Instituto Português do Desporto e Juventude IP
 DESCRIPTION:https://ipdj.gov.pt/-/ipdj-tour-madeira-2026
 URL:https://lykeion.pt/e/ipdj-tour-madeira-2026-dc642.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-voluntariado-sau-c6044-2027
+ -04-29@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:IPDJ dinamiza espaço na Ovibeja com foco no Voluntariado\, Saúde 
+ e Mobilidade
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/ipdj-dinamiza-espaco-na-ovibeja-com-foco-
+ no-voluntariado-saude-e-mobilidade
+URL:https://lykeion.pt/e/ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-volunt
+ ariado-sau-c6044.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-do-associativismo-jovem-assinalado-a-30-de-abril-no-ambi-ab642-2027
+ -04-30@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:Dia do Associativismo Jovem assinalado a 30 de abril no âmbito da 
+ Semana Europeia da Juventude
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/dia-associativismo-jovem-assinalado-a-30-
+ de-abril
+URL:https://lykeion.pt/e/dia-do-associativismo-jovem-assinalado-a-30-de-abr
+ il-no-ambi-ab642.html
 END:VEVENT
 END:VCALENDAR

@@ -6,6 +6,18 @@ X-WR-CALNAME:IPP (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:aula-aberta-a83bb-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T143000
+SUMMARY:Aula aberta sistemas de segurança anti queda requisitos e aplicaç
+ ão prática
+LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
+ Sistemas de Informação\, Felgueiras
+DESCRIPTION:https://www.estg.ipp.pt/noticias/aula-aberta-sistemas-de-segura
+ nca-anti-queda-requisitos-e-aplicacao-pratica
+URL:https://lykeion.pt/e/aula-aberta-a83bb.html
+END:VEVENT
+BEGIN:VEVENT
 UID:workshop-ce43f-2026-12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T190000
@@ -14,6 +26,21 @@ LOCATION:CIICESI\, Felgueiras
 DESCRIPTION:https://ciicesi.estg.ipp.pt/event/workshop-structural-equation-
  modeling-pls-sem
 URL:https://lykeion.pt/e/workshop-ce43f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2026
+ -12-03@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261203T183000
+SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business “Fr
+ om Our Experience to Your Future: Graduates Share their Experience”\, 3/
+ 12/26
+LOCATION:Centro de Estudos Interculturais\, Matosinhos
+DESCRIPTION:https://www.iscap.pt/cei/masterclass-do-mestrado-em-intercultur
+ al-studies-for-business-from-our-experience-to-your-future-graduates-share
+ -their-experience-3-12-26-1830-sala-015/
+URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
+ or-busines-b760c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-ma-in-intercultural-studies-for-business-entrepr-4dd89-2026
@@ -63,14 +90,15 @@ DESCRIPTION:https://ciicesi.estg.ipp.pt/event/workshop-mapping-science-with
 URL:https://lykeion.pt/e/workshop-6aa3d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
+UID:provas-publicas-de-mestrado-87e4b-2026-12-31@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Provas Públicas de Mestrado
-LOCATION:Escola Superior de Tecnologia e Gestão\, Felgueiras
+LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
+ Sistemas de Informação\, Felgueiras
 DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
  iqas-1
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-e3dc2.html
+URL:https://lykeion.pt/e/provas-publicas-de-mestrado-87e4b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:workshop-d22b0-2027-01-13@lagenda.pt
@@ -98,23 +126,11 @@ BEGIN:VEVENT
 UID:workshop-998e8-2027-01-27@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270127T190000
-SUMMARY:Workshop knowledge discovery using altair ai studio
+SUMMARY:Workshop knowledge Discovery using altair ai studio
 LOCATION:CIICESI\, Felgueiras
 DESCRIPTION:https://ciicesi.estg.ipp.pt/event/workshop-knowledge-discovery-
  using-altair-ai-studio-2
 URL:https://lykeion.pt/e/workshop-998e8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
- -03-14@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20270314T183000
-SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business
-LOCATION:Centro de Estudos Interculturais\, Matosinhos
-DESCRIPTION:https://www.iscap.pt/cei/masterclass-do-mestrado-em-intercultur
- al-studies-for-business-14-de-marco/
-URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
- or-busines-b760c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
@@ -181,6 +197,21 @@ DESCRIPTION:https://ined.ese.ipp.pt/pt/eventos/apresentacao-publica-do-proj
  eto-o-25-de-abril-e-democracia-portuguesa-visibilidade-e
 URL:https://lykeion.pt/e/apresentacao-publica-do-projeto-o-25-de-abril-e-a-
  democracia-134c6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
+ -04-29@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business: “R
+ eading the World Through Art”\, Rita Marques (Porto Business School & Pe
+ stana Hotel Group)
+LOCATION:Centro de Estudos Interculturais\, Matosinhos
+DESCRIPTION:https://www.iscap.pt/cei/masterclass-do-mestrado-em-intercultur
+ al-studies-for-business-reading-the-world-through-art-rita-marques-porto-b
+ usiness-school-pestana-hotel-group-29-de-abril-1830-sala-015/
+URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
+ or-busines-b760c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gmb-conference-global-marketing-business-innovation-strategy-dfcc6-2027

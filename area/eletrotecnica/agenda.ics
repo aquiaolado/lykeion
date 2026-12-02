@@ -6,6 +6,15 @@ X-WR-CALNAME:Engenharia Eletrotécnica e de Computadores (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:academia-da-robotica-20262027-4e764-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T020000
+SUMMARY:Academia da Robótica 2026–2027
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
+URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
+END:VEVENT
+BEGIN:VEVENT
 UID:icst2026-19th-international-conference-on-sensing-technology-21438-2026
  -12-07@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -178,7 +187,7 @@ UID:site-thumbnail-ai-robotics-in-healthcare-a-challenge-for-law-e9e3c-2027
  -04-17@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T090000
-SUMMARY:Ai robotics in Healthcare a challenge for Law and Tech
+SUMMARY:Ai robotics in Healthcare a challenge for Law and tech
 LOCATION:NOVA School of Law
 DESCRIPTION:https://novalaw.unl.pt/ai-robotics-in-healthcare-a-challenge-fo
  r-law-and-tech/

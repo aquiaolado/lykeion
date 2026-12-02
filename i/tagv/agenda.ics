@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:TAGV (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:marionet-isto-e-aquilo-sobre-teatro-e-ciencia-6571c-2026-12-05@lagenda.
+ pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261205T213000
+SUMMARY:Marionet\, Isto e Aquilo Sobre Teatro e Ciência
+LOCATION:Teatro Académico de Gil Vicente\, Coimbra
+DESCRIPTION:https://tagv.pt/agenda/marionet-isto-e-aquilo-sobre-teatro-e-ci
+ encia-de-tiago-cerveira-marionet/
+URL:https://lykeion.pt/e/marionet-isto-e-aquilo-sobre-teatro-e-ciencia-6571
+ c.html
+END:VEVENT
+END:VCALENDAR

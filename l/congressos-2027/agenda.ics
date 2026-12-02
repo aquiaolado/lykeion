@@ -50,6 +50,15 @@ URL:https://lykeion.pt/e/first-lisbon-research-workshop-on-economics-and-ec
  onometrics-92dae.html
 END:VEVENT
 BEGIN:VEVENT
+UID:symposium-d06c6-2027-01-07@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Symposium
+LOCATION:Departamento de Matemática (DM)
+DESCRIPTION:https://symposium.math.tecnico.ulisboa.pt/
+URL:https://lykeion.pt/e/symposium-d06c6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:10-a-edicao-do-industrial-marketing-management-imm-summit-856f4-2027-01
  -12@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -60,6 +69,19 @@ DESCRIPTION:https://porto.ucp.pt/eventos/10a-edicao-do-industrial-marketing
  -management-imm-summit
 URL:https://lykeion.pt/e/10-a-edicao-do-industrial-marketing-management-imm
  -summit-856f4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mtrs-conference-vi-simposio-de-argamassas-e-solucoes-termica-c23a5-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:MTRS Conference / VI Simpósio de Argamassas e Soluções Térmicas
+  de Revestimento
+LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
+ Construção Energia Ambiente e Sustentabilidade\, Coimbra
+DESCRIPTION:https://www.itecons.uc.pt/services/events/36
+URL:https://lykeion.pt/e/mtrs-conference-vi-simposio-de-argamassas-e-soluco
+ es-termica-c23a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:simposio-e2h-janelas-e-fachadas-eficientes-d0849-2027-01-14@lagenda.pt
@@ -132,16 +154,13 @@ URL:https://lykeion.pt/e/ciac-pldis-promove-3-o-summit-internacional-sobre-
  literacia-045ab.html
 END:VEVENT
 BEGIN:VEVENT
-UID:airesearch-summit-ciac-pldis-ipsantarem-2026-a8e96-2027-01-20@lagenda.p
- t
+UID:congresso-portugues-como-lingua-global-8fd44-2027-01-19@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20270120T150000
-SUMMARY:AIResearch Summit Ciac-pldis | IPSantarém 2026
-LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
-DESCRIPTION:https://ciac.pt/noticias/airesearch-summit-ciac-pldis-ipsantare
- m-2026/
-URL:https://lykeion.pt/e/airesearch-summit-ciac-pldis-ipsantarem-2026-a8e96
- .html
+DTSTART;TZID=Europe/Lisbon:20270119T090000
+SUMMARY:Congresso: Português como Língua Global
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
+DESCRIPTION:https://www.fcsh.unl.pt/eventos/portugues-como-lingua-global/
+URL:https://lykeion.pt/e/congresso-portugues-como-lingua-global-8fd44.html
 END:VEVENT
 BEGIN:VEVENT
 UID:21-01-2027-22-01-2027-ii-congresso-internacional-de-enfermag-dd8e7-2027
@@ -166,6 +185,18 @@ LOCATION:Centro de Direito Biomédico\, Coimbra
 DESCRIPTION:https://centrodedireitobiomedico.org/curso/congresso-direito-da
  -saude-em-transicao/32/
 URL:https://lykeion.pt/e/congresso-direito-da-saude-em-transicao-9335d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-a-crise-do-capitalismo-neoliberal-e-a-necropolitic-eb51a-2027
+ -01-22@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T143000
+SUMMARY:Congresso: A Crise do Capitalismo Neoliberal e a Necropolítica
+LOCATION:Centro de Estudos Sociais\, Coimbra
+DESCRIPTION:https://ces.uc.pt/pt/agenda/14880/content/0/query?offset=20&mos
+ aic=1
+URL:https://lykeion.pt/e/congresso-a-crise-do-capitalismo-neoliberal-e-a-ne
+ cropolitic-eb51a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:circulo-ifs-2o-encontro-de-psicoterapeutas-ifs-de-lingua-por-b23ba-2027
@@ -225,16 +256,16 @@ DESCRIPTION:https://cemapre.iseg.ulisboa.pt/events/event.php?id=163
 URL:https://lykeion.pt/e/combinatorial-game-theory-colloquium-ii-b41af.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5-o-encontro-nacional-dos-profissionais-de-enoturismo-a177c-2027-01-27@
+UID:5-o-encontro-nacional-dos-profissionais-de-enoturismo-62a4c-2027-01-27@
  lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20270127T090000
+DTSTART;VALUE=DATE:20270127
 SUMMARY:5.º Encontro Nacional dos Profissionais de Enoturismo
-LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
-DESCRIPTION:https://www.ulusofona.pt/evento/5-encontro-nacional-dos-profiss
- ionais-de-enoturismo
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/5-encontro-nacional-dos-profis
+ sionais-de-enoturismo
 URL:https://lykeion.pt/e/5-o-encontro-nacional-dos-profissionais-de-enoturi
- smo-a177c.html
+ smo-62a4c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ii-encontros-participativos-e-interculturais-5-a-sessao-8911b-2027-01-2
@@ -258,14 +289,14 @@ DESCRIPTION:https://spavc.org/20o-congresso-portugues-do-avc/
 URL:https://lykeion.pt/e/20o-congresso-portugues-do-avc-8d789.html
 END:VEVENT
 BEGIN:VEVENT
-UID:iii-congresso-de-cristianismo-contemporaneo-5de35-2027-01-28@lagenda.pt
+UID:iii-congresso-de-cristianismo-contemporaneo-6c2ee-2027-01-28@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20270128T100000
+DTSTART;VALUE=DATE:20270128
 SUMMARY:III Congresso de Cristianismo Contemporâneo
-LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
-DESCRIPTION:https://www.ulusofona.pt/evento/iii-congresso-de-cristianismo-c
- ontemporaneo
-URL:https://lykeion.pt/e/iii-congresso-de-cristianismo-contemporaneo-5de35.
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/iii-congresso-de-cristianismo-
+ contemporaneo
+URL:https://lykeion.pt/e/iii-congresso-de-cristianismo-contemporaneo-6c2ee.
  html
 END:VEVENT
 BEGIN:VEVENT
@@ -326,27 +357,14 @@ URL:https://lykeion.pt/e/ensaio-geral-26-27-ter-02-fev-19-00-a-sagracao-da-
  primavera-44297.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5th-cqm-annual-meeting-38b77-2027-02-03@lagenda.pt
+UID:4o-simposio-de-acustica-e-vibracoes-d0082-2027-02-03@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270203
-SUMMARY:5th CQM Annual Meeting
-LOCATION:Centro de Química da Madeira\, Funchal
-DESCRIPTION:https://cqm.uma.pt/cqm/news-archive/20-english/general/news/eve
- nts/406-5th-cqm-annual-meeting
-URL:https://lykeion.pt/e/5th-cqm-annual-meeting-38b77.html
-END:VEVENT
-BEGIN:VEVENT
-UID:cees-2027-4th-international-conference-on-construction-energ-345cc-2027
- -02-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270203
-SUMMARY:CEES 2027 - 4th International Conference on Construction\, Energy\,
-  Environment and Sustainability
+SUMMARY:4o Simpósio de Acústica e Vibrações
 LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
  Construção Energia Ambiente e Sustentabilidade\, Coimbra
-DESCRIPTION:https://www.itecons.uc.pt/services/events/39
-URL:https://lykeion.pt/e/cees-2027-4th-international-conference-on-construc
- tion-energ-345cc.html
+DESCRIPTION:https://www.itecons.uc.pt/services/events/38
+URL:https://lykeion.pt/e/4o-simposio-de-acustica-e-vibracoes-d0082.html
 END:VEVENT
 BEGIN:VEVENT
 UID:03-02-2027-05-02-2027-iv-congresso-internacional-de-enfermag-c7c83-2027
@@ -361,17 +379,6 @@ DESCRIPTION:https://www.uc.pt/eseuc/agenda/iv-congresso-internacional-de-en
  fermagem-medico-cirurgica-cuidar-com-inovacao/
 URL:https://lykeion.pt/e/03-02-2027-05-02-2027-iv-congresso-internacional-d
  e-enfermag-c7c83.html
-END:VEVENT
-BEGIN:VEVENT
-UID:tecnico-innovation-summit-2027-tis-2027-5da28-2027-02-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270203
-SUMMARY:Técnico Innovation Summit 2027 (TIS 2027)
-LOCATION:Instituto de Engenharia de Sistemas e Computadores Investigação 
- e Desenvolvimento
-DESCRIPTION:https://www.inesc-id.pt/event/tecnico-innovation-summit-2027-ti
- s-2027/
-URL:https://lykeion.pt/e/tecnico-innovation-summit-2027-tis-2027-5da28.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-conhecer-os-servicos-da-biblioteca-do-tecnico-via-zo-18ab0-2027
@@ -666,17 +673,17 @@ URL:https://lykeion.pt/e/38o-encontro-nacional-de-epileptologia-ene-5d924.h
  tml
 END:VEVENT
 BEGIN:VEVENT
-UID:innovdelivery-27-iii-encontro-lusofono-sobre-sistemas-de-vei-87f56-2027
+UID:innovdelivery-27-iii-encontro-lusofono-sobre-sistemas-de-vei-cbcfb-2027
  -03-05@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20270305T090000
+DTSTART;VALUE=DATE:20270305
 SUMMARY:InnovDelivery'27- III Encontro Lusófono sobre Sistemas de Veicula
  ção Inovadores
-LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
-DESCRIPTION:https://www.ulusofona.pt/evento/-innovdelivery27-iii-encontro-l
- usofono-sobre-sistemas-de-veiculacao-inovadores
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/-innovdelivery27-iii-encontro-
+ lusofono-sobre-sistemas-de-veiculacao-inovadores
 URL:https://lykeion.pt/e/innovdelivery-27-iii-encontro-lusofono-sobre-siste
- mas-de-vei-87f56.html
+ mas-de-vei-cbcfb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:formacao-conhecer-os-servicos-da-biblioteca-do-tecnico-via-z-4e0ca-2027
@@ -750,6 +757,16 @@ URL:https://lykeion.pt/e/oncofem-2027-congresso-luso-brasileiro-de-oncologi
  a-feminina-182b4.html
 END:VEVENT
 BEGIN:VEVENT
+UID:praxis-research-forum-2aabc-2027-03-12@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Praxis Research Forum
+LOCATION:Praxis – Centro de Filosofia\, Política e Cultura\, Covilhã
+DESCRIPTION:https://www.praxis.ubi.pt/pt/detail/events/outros/praxis-resear
+ ch-forum
+URL:https://lykeion.pt/e/praxis-research-forum-2aabc.html
+END:VEVENT
+BEGIN:VEVENT
 UID:save-the-date-congresso-spdmov-2027-12-e-13-de-marco-de-2027-4a4d7-2027
  -03-12@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -809,6 +826,19 @@ DESCRIPTION:https://www.spommf.pt/evento/8th-european-congress-on-intrapart
  um-care-making-birth-safer-ecic-2027/
 URL:https://lykeion.pt/e/8th-european-congress-on-intrapartum-care-making-b
  irth-safer-a7acf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cees-2027-4th-international-conference-on-construction-energ-313ba-2027
+ -03-18@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:CEES 2027 - 4th International Conference on Construction\, Energy\,
+  Environment and Sustainability
+LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
+ Construção Energia Ambiente e Sustentabilidade\, Coimbra
+DESCRIPTION:https://www.itecons.uc.pt/services/events/39
+URL:https://lykeion.pt/e/cees-2027-4th-international-conference-on-construc
+ tion-energ-313ba.html
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-portugues-de-cardiologia-cpc2027-5714b-2027-03-18@lagenda.pt
@@ -1095,6 +1125,18 @@ URL:https://lykeion.pt/e/v-conferencia-internacional-de-investigacao-em-sau
  de-das-tec-b2a0c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-42f49-2027
+ -04-08@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270408
+SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
+LOCATION:Laboratório Associado TERRA
+DESCRIPTION:https://labterra.pt/agenda/vii-encontro-memoria-para-todos-para
+ -que-serve-a-historia-oral/
+URL:https://lykeion.pt/e/vii-encontro-memoria-para-todos-para-que-serve-a-h
+ istoria-or-42f49.html
+END:VEVENT
+BEGIN:VEVENT
 UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-a1cef-2027
  -04-08@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -1292,16 +1334,16 @@ URL:https://lykeion.pt/e/clube-de-leitura-encontros-com-escritores-das-plan
  tas-num-li-3fbc5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:i-conferencia-internacional-de-marketing-cim-2026-cc923-2027-04-16@lage
+UID:i-conferencia-internacional-de-marketing-cim-2026-016ad-2027-04-16@lage
  nda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270416T150000
-SUMMARY:I Conferência Internacional de Marketing – CIM 2026
-LOCATION:Instituto Politécnico de Setúbal\, Setúbal
-DESCRIPTION:https://www.unips.pt/eventos/i-conferencia-internacional-de-mar
- keting-cim-2026/
+SUMMARY:I Conferência Internacional de Marketing (cim 2026)
+LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+DESCRIPTION:https://esce.unips.pt/eventos/i-conferencia-internacional-de-ma
+ rketing-cim-2026/
 URL:https://lykeion.pt/e/i-conferencia-internacional-de-marketing-cim-2026-
- cc923.html
+ 016ad.html
 END:VEVENT
 BEGIN:VEVENT
 UID:17th-international-conference-on-cloud-computing-and-service-8b586-2027
@@ -1399,7 +1441,7 @@ UID:nexus-international-conference-2026-f2488-2027-04-20@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:Nexus International Conference 2026
-LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/nexus-international-conference-20
  26-submissao-de-resumos/
 URL:https://lykeion.pt/e/nexus-international-conference-2026-f2488.html
@@ -1429,6 +1471,15 @@ LOCATION:Instituto Para Os Sistemas e Tecnologias de Informação Controlo
 DESCRIPTION:https://portal.insticc.org/conferences
 URL:https://lykeion.pt/e/9th-international-conference-on-finance-economics-
  management-e8c5e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-internacional-99c84-2027-04-21@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:Congresso Internacional
+LOCATION:Instituto Politécnico de Viseu\, Viseu
+DESCRIPTION:https://esev.univiseu.pt/congresso-internacional/
+URL:https://lykeion.pt/e/congresso-internacional-99c84.html
 END:VEVENT
 BEGIN:VEVENT
 UID:21-e-22-de-abril-jornadas-de-mediacao-familiar-8855f-2027-04-21@lagenda
@@ -1553,6 +1604,16 @@ URL:https://lykeion.pt/e/formacao-utilizar-a-biblioteca-do-conhecimento-onl
  ine-b-on-v-f1140.html
 END:VEVENT
 BEGIN:VEVENT
+UID:6a-reuniao-internacional-da-spce-tc-243b0-2027-04-28@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270428
+SUMMARY:6a Reunião Internacional da SPCE-TC
+LOCATION:Sociedade Portuguesa de Células Estaminais e Terapia Celular\, Po
+ rto
+DESCRIPTION:https://spce-tc.org/eventos/congressos-spce-tc/
+URL:https://lykeion.pt/e/6a-reuniao-internacional-da-spce-tc-243b0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ii-encontros-participativos-e-interculturais-8-a-sessao-b9d43-2027-04-2
  8@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -1565,17 +1626,15 @@ URL:https://lykeion.pt/e/ii-encontros-participativos-e-interculturais-8-a-s
  essao-b9d43.html
 END:VEVENT
 BEGIN:VEVENT
-UID:9-o-congresso-internacional-de-servico-social-0aee4-2027-04-29@lagenda.
+UID:9-o-congresso-internacional-de-servico-social-cbb99-2027-04-29@lagenda.
  pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:9.º Congresso Internacional de Serviço Social...
 LOCATION:CLISSIS\, Vila Nova de Famalicão
-DESCRIPTION:https://web3.lis.ulusiada.pt/news/Home/Detalhe/Detalhes/9186-co
- ngresso-internacional-de-servi231o-social-interseccionalidade-justi231a-so
- cial-e-cultura-de-paz-futuros-e-compromissos-do-servi231o-social
-URL:https://lykeion.pt/e/9-o-congresso-internacional-de-servico-social-0aee
- 4.html
+DESCRIPTION:https://clissis.ulusiada.pt/category/eventos
+URL:https://lykeion.pt/e/9-o-congresso-internacional-de-servico-social-cbb9
+ 9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-de-ativismo-corporativo-regressam-a-nova-fcsh-em-966dd-2027
@@ -1589,6 +1648,51 @@ DESCRIPTION:https://www.icnova.fcsh.unl.pt/iv-jornadas-ativismo-corporativo
  /
 URL:https://lykeion.pt/e/iv-jornadas-de-ativismo-corporativo-regressam-a-no
  va-fcsh-em-966dd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-oficial-da-5a-edicao-do-congresso-internacional-8d0a0-2027-0
+ 4-29@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Lançamento Oficial da 5a Edição do Congresso Internacional
+LOCATION:Instituto Superior Politécnico Gaya\, Vila Nova de Gaia
+DESCRIPTION:https://ispgaya.pt/pt/vida-academica/eventos/lancamento-oficial
+ -da-5a-edicao-do-congresso-internacional
+URL:https://lykeion.pt/e/lancamento-oficial-da-5a-edicao-do-congresso-inter
+ nacional-8d0a0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:29-e-30-de-abril-vi-condilp-congresso-do-direito-de-lingua-p-4679b-2027
+ -04-29@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270429T120000
+SUMMARY:VI CONDILP - Congresso do Direito de Língua Portuguesa
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/29-e-30-de-abril-vi-condil
+ p-congresso-do-direito-de-lingua-portuguesa
+URL:https://lykeion.pt/e/29-e-30-de-abril-vi-condilp-congresso-do-direito-d
+ e-lingua-p-4679b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:atee-winter-conference-2026-49e4e-2027-04-30@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270430T090000
+SUMMARY:ATEE Winter Conference 2026
+LOCATION:Centro de Investigação em Educação\, Braga
+DESCRIPTION:https://cied.uminho.pt/evento-cientifico/atee-winter-conference
+ -2026/
+URL:https://lykeion.pt/e/atee-winter-conference-2026-49e4e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshops-e-congressos-d987e-2027-05-01@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:Workshops e Congressos
+LOCATION:Sociedade Portuguesa de Disfunção Temporomandibular e Dor Orofac
+ ial\, Porto
+DESCRIPTION:https://spdof.pt/workshops-e-congressos/4o-congresso-disfuncao-
+ temporamandibular-e-dor-orofacial-as-guidelines/
+URL:https://lykeion.pt/e/workshops-e-congressos-d987e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:10th-portuguese-young-chemists-meeting-853bd-2027-05-02@lagenda.pt
@@ -1664,6 +1768,15 @@ URL:https://lykeion.pt/e/20o-congresso-da-sociedade-portuguesa-de-neuropedi
  atria-5109b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:18-o-congresso-eucornea-80a2a-2027-05-14@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:18.º Congresso EuCornea
+LOCATION:Sociedade Portuguesa de Oftalmologia
+DESCRIPTION:https://spoftalmologia.pt/evento/eucornea-2027-budapeste/
+URL:https://lykeion.pt/e/18-o-congresso-eucornea-80a2a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:41-a-reuniao-anual-do-grupo-de-estudos-de-envelhecimento-cer-b9afb-2027
  -05-14@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -1712,5 +1825,16 @@ DESCRIPTION:https://www.ulusofona.pt/eventos/ii-encontros-participativos-e-
  interculturais-9-sessao
 URL:https://lykeion.pt/e/ii-encontros-participativos-e-interculturais-9-a-s
  essao-41689.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-6dbef-2027-05-31@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Congresso a casa senhorial anatomia dos interiores realidades e mat
+ erialidades
+LOCATION:Instituto de Historia da Arte
+DESCRIPTION:https://institutodehistoriadaarte.com/event/congresso-a-casa-se
+ nhorial-anatomia-dos-interiores-realidades-e-materialidades/
+URL:https://lykeion.pt/e/congresso-6dbef.html
 END:VEVENT
 END:VCALENDAR

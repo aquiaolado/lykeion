@@ -6,6 +6,27 @@ X-WR-CALNAME:Ciências da Terra e do Mar (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:earth-systems-seminars-e06f3-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T130000
+SUMMARY:Earth Systems Seminars
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/earth-systems-seminars-aust
+ ralia
+URL:https://lykeion.pt/e/earth-systems-seminars-e06f3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:o-consorcio-fable-e-os-microbiomas-ambientais-em-5ef2f-2026-12-02@lagen
+ da.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T140000
+SUMMARY:O Consórcio FABLE e os Microbiomas Ambientais em...
+LOCATION:Universidade de Évora\, Évora
+DESCRIPTION:https://www.uevora.pt/ue-media/agenda?item=48120
+URL:https://lykeion.pt/e/o-consorcio-fable-e-os-microbiomas-ambientais-em-5
+ ef2f.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-gabriel-eleuterio-da-cruz-cartografia-8d099-2026-
  12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -19,15 +40,39 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-gabriel-eleuterio-da-cruz-ca
  rtografia-8d099.html
 END:VEVENT
 BEGIN:VEVENT
-UID:workshop-c7c69-2026-12-02@lagenda.pt
+UID:iv-forum-da-biodiversidade-do-pnsc-os-desafios-para-o-restau-7fde7-2026
+ -12-04@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T160000
-SUMMARY:Workshop introdução ao Georadar gpr e aquisição de dados no ter
- reno
-LOCATION:Ordem dos Engenheiros
-DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/workshop-introduc
- ao-ao-georadar-gpr-e-aquisicao-de-dados-no-terreno/
-URL:https://lykeion.pt/e/workshop-c7c69.html
+DTSTART;VALUE=DATE:20261204
+SUMMARY:IV Fórum da Biodiversidade do PNSC: os desafios para o restauro ec
+ ológico face às alterações climáticas
+LOCATION:Laboratório Associado TERRA
+DESCRIPTION:https://labterra.pt/agenda/iv-forum-da-biodiversidade-do-pnsc-o
+ s-desafios-para-o-restauro-ecologico-face-as-alteracoes-climaticas/
+URL:https://lykeion.pt/e/iv-forum-da-biodiversidade-do-pnsc-os-desafios-par
+ a-o-restau-7fde7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-mega-incendios-durante-o-aquecimento-global-do-pale-3f3c2-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T100000
+SUMMARY:Palestra | Mega-incêndios durante o aquecimento global do Paleozó
+ ico superior
+LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/palestra-paleoincendios
+URL:https://lykeion.pt/e/palestra-mega-incendios-durante-o-aquecimento-glob
+ al-do-pale-3f3c2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-final-do-projeto-waterqb-cfcc2-2026-12-04@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T143000
+SUMMARY:Workshop Final do Projeto WaterQB
+LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
+DESCRIPTION:https://www.isa.ulisboa.pt/evento/workshop-final-do-projeto-wat
+ erqb-0
+URL:https://lykeion.pt/e/workshop-final-do-projeto-waterqb-cfcc2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:europeia-conferencia-sobre-o-futuro-da-europa-4b75c-2026-12-06@lagenda.
@@ -92,7 +137,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-rui-joao-ramos-afonso-o-arti
  co-e-as-ro-39223.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-barbara-figueiredo-luzia-santos-vestin-7a031-2026
+UID:prova-de-mestrado-em-engenharia-geologica-de-catarina-isabel-acdee-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Prova de Mestrado em Engenharia Geológica de Catarina Isabel Mende
+ s Neves Reis — Caraterização laboratorial de misturas solo-cimento e s
+ olo-cal
+LOCATION:Universidade de Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100548
+URL:https://lykeion.pt/e/prova-de-mestrado-em-engenharia-geologica-de-catar
+ ina-isabel-acdee.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-barbara-figueiredo-luzia-santos-vestin-a2b20-2026
  -12-11@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
@@ -100,10 +158,10 @@ SUMMARY:Provas de Mestrado de Bárbara Figueiredo Luzia Santos «Vestindo o
   Antropoceno: moda\, crise climática e narrativas de consumo na Vogue Bra
  sil (2010-2020)»
 LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/flup/noticias_geral.ver_noticia?p_nr=2032
- 31
+DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
+ 03231
 URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-figueiredo-luzia-san
- tos-vestin-7a031.html
+ tos-vestin-a2b20.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-diogo-nascimento-santos-a-glaciacao-do-75379-2026
@@ -186,19 +244,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-henrique-de-oliveira-santos-
  producao-e-17d2a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-ciencias-do-mar-e-da-atmosfera-de-beat-46f10-2026
- -12-15@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Provas de Mestrado em Ciências do Mar e da Atmosfera de Beatriz Co
- rreia — Caracterização do Nível Máximo de Espraio em Ambientes Coste
- iros Contrastantes
-LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100454
-URL:https://lykeion.pt/e/provas-de-mestrado-em-ciencias-do-mar-e-da-atmosfe
- ra-de-beat-46f10.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-isabel-maria-melo-mendes-passos-o-e44a3-2026-
  12-15@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -263,19 +308,6 @@ LOCATION:Instituto de Geografia e Ordenamento do Território
 DESCRIPTION:https://www.igot.ulisboa.pt/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
  no-supervi-b1adf.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-em-ciencias-do-mar-e-da-atmosfera-de-cord-850ce-2026
- -12-16@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Provas de Mestrado em Ciências do Mar e da Atmosfera de Cordeiro J
- oão — Caracterização da qualidade do ar em Moçambique e análise da 
- sua relação com variáveis meteorológicas
-LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100455
-URL:https://lykeion.pt/e/provas-de-mestrado-em-ciencias-do-mar-e-da-atmosfe
- ra-de-cord-850ce.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-guilherme-miguel-rocha-goncalves-terri-67dea-2026

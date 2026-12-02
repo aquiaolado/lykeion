@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Académico (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ferramentas-de-ia-para-o-ensino-a-aprendizagem-e-a-avaliacao-c59bf-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T110000
+SUMMARY:Ferramentas de IA para o Ensino\, a Aprendizagem e a Avaliação no
+  Ensino Superior
+LOCATION:Departamento de Académico
+DESCRIPTION:https://www.ulisboa.pt/evento/ferramentas-de-ia-para-o-ensino-a
+ prendizagem-e-avaliacao-no-ensino-superior
+URL:https://lykeion.pt/e/ferramentas-de-ia-para-o-ensino-a-aprendizagem-e-a
+ -avaliacao-c59bf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vii-edicao-do-congresso-nutri2go-5816f-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:VII Edição do Congresso Nutri2Go
+LOCATION:Departamento de Académico
+DESCRIPTION:https://www.ulisboa.pt/evento/vii-edicao-do-congresso-nutri2go
+URL:https://lykeion.pt/e/vii-edicao-do-congresso-nutri2go-5816f.html
+END:VEVENT
+END:VCALENDAR

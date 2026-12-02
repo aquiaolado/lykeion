@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Instituto Piaget (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:encontro-internacional-interdisciplinar-em-saude-debate-comu-e7fd3-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T183000
+SUMMARY:Encontro Internacional Interdisciplinar em Saúde debate comunicaç
+ ão e disseminação do conhecimento científico
+LOCATION:Instituto Piaget\, Viseu
+DESCRIPTION:https://www.ipiaget.org/2026/11/23/encontro-internacional-inter
+ disciplinar-em-saude-reune-comunidade-academica-de-quatro-paises/
+URL:https://lykeion.pt/e/encontro-internacional-interdisciplinar-em-saude-d
+ ebate-comu-e7fd3.html
+END:VEVENT
+END:VCALENDAR

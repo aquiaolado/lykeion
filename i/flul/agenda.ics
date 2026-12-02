@@ -6,6 +6,32 @@ X-WR-CALNAME:Faculdade de Letras da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:artis-workshops-de-historia-da-arte-e-patrimonio-1db2b-2026-12-02@lagen
+ da.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T110000
+SUMMARY:Artis + [workshops de História da Arte e Património
+LOCATION:Faculdade de Letras da Universidade de Lisboa\, Santo António
+DESCRIPTION:http://www.artis.letras.ulisboa.pt/eventos\,9\,2454\,detalhe.as
+ px
+URL:https://lykeion.pt/e/artis-workshops-de-historia-da-arte-e-patrimonio-1
+ db2b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cecomp-series-ii-poetica-da-traducao-e-transferencia-cultura-38a00-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T103000
+SUMMARY:Cecomp Series II: Poética da tradução e transferência cultural:
+  Eça de Queirós em italiano
+LOCATION:Centro de Estudos Comparatistas
+DESCRIPTION:http://cecomp.letras.ulisboa.pt/atividades/eventos/cecomp-serie
+ s-ii-poetica-da-traducao-e-transferencia-cultural-eca-de-queiros-em-italia
+ no/
+URL:https://lykeion.pt/e/cecomp-series-ii-poetica-da-traducao-e-transferenc
+ ia-cultura-38a00.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-doacoes-na-area-das-literaturas-e-culturas-do-mund-ecfaa-2026
  -12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -208,18 +234,6 @@ DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/book-launch-estudos-mem
  orias-collection-28-uniarq
 URL:https://lykeion.pt/e/book-launch-estudos-memorias-collection-28-uniarq-
  exploring-d5b8f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:praxis-seminar-series-2026-2027-session-11-irene-borges-duar-0dd7e-2026
- -12-15@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T160000
-SUMMARY:Praxis Seminar Series 2026-2027: Session 11 [Irene Borges Duarte
-LOCATION:Centro de Filosofia
-DESCRIPTION:https://cful.letras.ulisboa.pt/events/praxis-seminar-2026-27-s1
- 1/
-URL:https://lykeion.pt/e/praxis-seminar-series-2026-2027-session-11-irene-b
- orges-duar-0dd7e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:workshop-de-filosofia-e-literatura-d8dde-2026-12-15@lagenda.pt
@@ -432,5 +446,17 @@ DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/classics-in-the
  -public-sphere-education-outreach-and-engagement-cfp/
 URL:https://lykeion.pt/e/classics-in-the-public-sphere-education-outreach-a
  nd-engagem-6b1b8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:on-the-paths-of-peace-literature-myth-and-reception-f4b2f-2027-04-30@la
+ genda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:On the Paths of Peace: Literature\, Myth and Reception
+LOCATION:Centro de Estudos Clássicos
+DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/on-the-paths-of
+ -peace-literature-myth-and-reception/
+URL:https://lykeion.pt/e/on-the-paths-of-peace-literature-myth-and-receptio
+ n-f4b2f.html
 END:VEVENT
 END:VCALENDAR

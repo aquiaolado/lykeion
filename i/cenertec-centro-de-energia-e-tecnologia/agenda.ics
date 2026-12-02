@@ -6,46 +6,6 @@ X-WR-CALNAME:CENERTEC Centro de Energia e Tecnologia (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:medidas-de-seguranca-aplicadas-a-gases-industriais-83e38-2026-12-02@lag
- enda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T080000
-SUMMARY:Medidas de Segurança aplicadas a Gases Industriais
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/medidas-de-seguranca-aplicadas-a
- -gases-industriais/
-URL:https://lykeion.pt/e/medidas-de-seguranca-aplicadas-a-gases-industriais
- -83e38.html
-END:VEVENT
-BEGIN:VEVENT
-UID:monitorizacao-da-condicao-e-diagnostico-de-maquinas-por-ultr-7d0c3-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Monitorização da Condição e Diagnóstico de Máquinas por Ultra
- sons
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/monitorizacao-da-condicao-e-diag
- nostico-de-maquinas-por-ultrasons/
-URL:https://lykeion.pt/e/monitorizacao-da-condicao-e-diagnostico-de-maquina
- s-por-ultr-7d0c3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:qualidade-da-agua-em-hemodialise-seguranca-e-controlo-de-pro-63d05-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Qualidade da Água em Hemodiálise: Segurança e Controlo de Proces
- sos (Requisitos Legais\, Normas Técnicas e Boas Práticas para a Seguran
- ça do Doente)
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/qualidade-da-agua-em-hemodialise
- -seguranca-e-controlo-de-processos-requisitos-legais-normas-tecnicas-e-boa
- s-praticas-para-a-seguranca-do-doente/
-URL:https://lykeion.pt/e/qualidade-da-agua-em-hemodialise-seguranca-e-contr
- olo-de-pro-63d05.html
-END:VEVENT
-BEGIN:VEVENT
 UID:gestao-de-stocks-e-armazens-bd796-2026-12-03@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -816,6 +776,18 @@ DESCRIPTION:https://www.cenertec.pt/cursos/vsm-value-stream-mapping/
 URL:https://lykeion.pt/e/vsm-value-stream-mapping-8e1c3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:feedback-conversas-dificeis-e-avaliacao-de-desempenho-efaf1-2027-03-30@
+ lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270330T060000
+SUMMARY:Feedback\, Conversas Difíceis e Avaliação de Desempenho
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/feedback-conversas-dificeis-e-av
+ aliacao-de-desempenho/
+URL:https://lykeion.pt/e/feedback-conversas-dificeis-e-avaliacao-de-desempe
+ nho-efaf1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-de-fornecedores-e-compras-industriais-b7c95-2027-03-30@lagenda.p
  t
 DTSTAMP:20261202T000000Z
@@ -901,5 +873,17 @@ DESCRIPTION:https://www.cenertec.pt/seminarios/como-evitar-falhas-nos-proje
  tos-do-pedido-do-cliente-aos-requisitos/
 URL:https://lykeion.pt/e/como-evitar-falhas-nos-projetos-do-pedido-do-clien
  te-aos-req-b0d2e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sustentabilidade-industrial-e-economia-circular-974b4-2027-04-27@lagend
+ a.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270427
+SUMMARY:Sustentabilidade Industrial e Economia Circular
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/sustentabilidade-e-economia-circ
+ ular/
+URL:https://lykeion.pt/e/sustentabilidade-industrial-e-economia-circular-97
+ 4b4.html
 END:VEVENT
 END:VCALENDAR

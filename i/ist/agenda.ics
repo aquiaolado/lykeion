@@ -68,15 +68,6 @@ DESCRIPTION:https://dei.tecnico.ulisboa.pt/eventos/dei-quartas/wednesdaysde
 URL:https://lykeion.pt/e/wednesdays-dei-talks-02-12-2026-2b624.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciencia-e-tecnologia-23c20-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T140000
-SUMMARY:Ciência e Tecnologia · Instituto Superior Técnico
-LOCATION:Instituto Superior Técnico\, Olivais
-DESCRIPTION:https://tecnico.ulisboa.pt/pt/noticias/ciencia-tecnologia/
-URL:https://lykeion.pt/e/ciencia-e-tecnologia-23c20.html
-END:VEVENT
-BEGIN:VEVENT
 UID:herwig-hauser-2026-12-03-10-00-00-00-10h-mini-course-on-elli-c1345-2026
  -12-03@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -102,18 +93,6 @@ URL:https://lykeion.pt/e/tecnico-expert-talks-a-gestao-de-empresas-familiar
  es-82cc9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:inauguracao-da-exposicao-uma-aventura-em-lisboa-4d658-2026-12-04@lagend
- a.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T180000
-SUMMARY:Inauguração da Exposição “Uma Aventura em Lisboa
-LOCATION:Instituto Superior Técnico
-DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/inauguracao-da-exposicao-
- uma-aventura-em-lisboa/
-URL:https://lykeion.pt/e/inauguracao-da-exposicao-uma-aventura-em-lisboa-4d
- 658.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-quimica-de-flavia-sorai-ae67a-2026
  -12-04@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -126,6 +105,19 @@ DESCRIPTION:https://posgraduacao.tecnico.ulisboa.pt/calendario-de-provas-ac
  ademicas/
 URL:https://lykeion.pt/e/provas-de-doutoramento-em-engenharia-quimica-de-fl
  avia-sorai-ae67a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-politica-energetica-em-portugal-gerir-a-inovacao-c-06896-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T150000
+SUMMARY:Seminário “Política energética em Portugal: gerir a inovação
+  com previsibilidade
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/seminario-politica-energe
+ tica-em-portugal-gerir-a-inovacao-com-previsibilidade/
+URL:https://lykeion.pt/e/seminario-politica-energetica-em-portugal-gerir-a-
+ inovacao-c-06896.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2026-12-04@lagenda.
@@ -152,15 +144,15 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-excel-funcoes-essenciais-af6
  e7.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lisbon-wade-webinar-in-analysis-and-differential-equations-e721d-2026-1
+UID:lisbon-wade-webinar-in-analysis-and-differential-equations-79a8a-2026-1
  2-11@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261211T180000
+DTSTART;VALUE=DATE:20261211
 SUMMARY:Lisbon WADE — Webinar in Analysis and Differential Equations
 LOCATION:Departamento de Matemática (DM)
-DESCRIPTION:https://math.tecnico.ulisboa.pt/seminars/
+DESCRIPTION:https://wade.ulisboa.pt
 URL:https://lykeion.pt/e/lisbon-wade-webinar-in-analysis-and-differential-e
- quations-e721d.html
+ quations-79a8a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:nicolas-gues-2026-12-11-10-00-00-00-10h-on-the-tame-homotopy-793ca-2026
@@ -221,7 +213,7 @@ UID:prova-de-doutoramento-do-aluno-rui-orlando-magalhaes-ribeiro-18cd9-2026
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T150000
 SUMMARY:Prova de Doutoramento do aluno Rui Orlando Magalhães Ribeiro
-LOCATION:Instituto Superior Técnico
+LOCATION:Departamento de Engenharia Informática (DEI)
 DESCRIPTION:https://dei.tecnico.ulisboa.pt/eventos/provas-de-doutoramento/p
  rova-de-doutoramento-do-aluno-rui-orlando-magalhaes-ribeiro
 URL:https://lykeion.pt/e/prova-de-doutoramento-do-aluno-rui-orlando-magalha
@@ -269,6 +261,20 @@ DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/10-a-conferencia-anual-da
  dual-participation-to-societal-impact/
 URL:https://lykeion.pt/e/10-a-conferencia-anual-da-redesaude-da-universidad
  e-de-lisbo-52e26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:maretec-talks-4-oceans-and-whale-twin-european-projects-for-97751-2026-
+ 12-16@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:MARETEC Talks “4-Oceans and Whale-Twin: European projects for a g
+ lobal and local history of marine life
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/maretec-talks-4-oceans-an
+ d-whale-twin-european-projects-for-a-global-and-local-history-of-marine-li
+ fe/
+URL:https://lykeion.pt/e/maretec-talks-4-oceans-and-whale-twin-european-pro
+ jects-for-97751.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-civil-de-joao-pedro-gas-bfccb-2026
@@ -320,6 +326,15 @@ LOCATION:Instituto Superior Técnico
 DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-zotero-essenci
  al-e-complementar/
 URL:https://lykeion.pt/e/webinar-zotero-essencial-e-complementar-88559.html
+END:VEVENT
+BEGIN:VEVENT
+UID:symposium-d06c6-2027-01-07@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Symposium
+LOCATION:Departamento de Matemática (DM)
+DESCRIPTION:https://symposium.math.tecnico.ulisboa.pt/
+URL:https://lykeion.pt/e/symposium-d06c6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-arquitetura-de-ines-maria-melo-gat-20fbf-2027
@@ -494,7 +509,7 @@ BEGIN:VEVENT
 UID:webinar-0e2fc-2027-02-24@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270224T100000
-SUMMARY:Webinar ebsco discovery Service pesquisa de informação para os tr
+SUMMARY:Webinar ebsco Discovery Service pesquisa de informação para os tr
  abalhos académicos
 LOCATION:Instituto Superior Técnico
 DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-ebsco-discover

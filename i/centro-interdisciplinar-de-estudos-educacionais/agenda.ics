@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CIED (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:provas-publicas-de-mestrados-profissionalizantes-21c61-2026-12-02@lagen
+ da.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T143000
+SUMMARY:Provas Públicas de Mestrados Profissionalizantes: Ana Beatriz Cana
+ da Silva
+LOCATION:Centro Interdisciplinar de Estudos Educacionais
+DESCRIPTION:https://www.eselx.upl.pt/eventos/provas-publicas-de-mestrados-p
+ rofissionalizantes-1
+URL:https://lykeion.pt/e/provas-publicas-de-mestrados-profissionalizantes-2
+ 1c61.html
+END:VEVENT
+END:VCALENDAR

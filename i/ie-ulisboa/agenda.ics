@@ -6,42 +6,6 @@ X-WR-CALNAME:Instituto de Educação da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-gilda-eduarda-martins-da-silva-e824c-2026-12-
- 10@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T113000
-SUMMARY:Provas de doutoramento de Gilda Eduarda Martins da Silva
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-educacao-inclusiva-de-gilda-da-silva
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-gilda-eduarda-martins-da
- -silva-e824c.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-margarida-maria-segurado-cortinhal-79b04-2026-12-
- 14@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T103000
-SUMMARY:Provas de mestrado de Margarida Maria Segurado Cortinhal
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
- educacao-e-formacao-de-margarida-cortinhal
-URL:https://lykeion.pt/e/provas-de-mestrado-de-margarida-maria-segurado-cor
- tinhal-79b04.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-doutoramento-de-bianca-maria-santos-fernandes-b7592-2026-12-1
- 5@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T163000
-SUMMARY:Provas de doutoramento de Bianca Maria Santos Fernandes
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-doutoramento
- -em-educacao-inclusiva-de-bianca-fernandes
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-bianca-maria-santos-fern
- andes-b7592.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-david-alexandre-assuncao-da-paz-be-ef345-2026
  -12-15@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -55,7 +19,19 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-david-alexandre-assuncao
  -da-paz-be-ef345.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-catia-manuela-guerra-sacadura-3de17-2026-12-1
+UID:provas-de-doutoramento-de-diana-marisa-mendes-fernandes-23a73-2026-12-1
+ 5@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T193000
+SUMMARY:Provas de doutoramento de Diana Marisa Mendes Fernandes
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
+ ese-de-diana-fernandes
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-diana-marisa-mendes-fern
+ andes-23a73.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-catia-manuela-guerra-sacadura-9ea88-2026-12-1
  6@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T140000
@@ -64,7 +40,7 @@ LOCATION:Instituto de Educação da Universidade de Lisboa
 DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-doutoramento
  -em-educacao-inclusiva-de-catia-sacadura
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-catia-manuela-guerra-sac
- adura-3de17.html
+ adura-9ea88.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-helena-maria-saraiva-barros-3592d-2026-12-16@
@@ -209,7 +185,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-diana-alexandra-ignac-da-sil
  va-77d07.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-goreti-maria-felix-sousa-961c8-2027-01-07@lagenda
+UID:provas-de-mestrado-de-goreti-maria-felix-sousa-4ffd9-2027-01-07@lagenda
  .pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T113000
@@ -217,8 +193,8 @@ SUMMARY:Provas de mestrado de Goreti Maria Félix Sousa
 LOCATION:Instituto de Educação da Universidade de Lisboa
 DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
  educacao-de-goreti-sousa
-URL:https://lykeion.pt/e/provas-de-mestrado-de-goreti-maria-felix-sousa-961
- c8.html
+URL:https://lykeion.pt/e/provas-de-mestrado-de-goreti-maria-felix-sousa-4ff
+ d9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-mariana-marques-goncalves-78e68-2027-01-07@lagend
@@ -231,6 +207,42 @@ DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
  educacao-e-formacao-de-mariana-goncalves
 URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-marques-goncalves-78
  e68.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-patricia-da-silva-fernandes-de96e-2027-01-08@
+ lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T143000
+SUMMARY:Provas de mestrado de Ana Patrícia da Silva Fernandes
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-tecnologias-digitais-ead-de-ana-patricia-fernandes
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-patricia-da-silva-fernan
+ des-de96e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-aline-ellem-de-oliveira-sales-14e05-2027-01-11@la
+ genda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270111T110000
+SUMMARY:Provas de mestrado de Aline Ellem de Oliveira Sales
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-de-aline-sales
+URL:https://lykeion.pt/e/provas-de-mestrado-de-aline-ellem-de-oliveira-sale
+ s-14e05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-alexandre-santos-de-souza-fa29f-2027-01-12@lagend
+ a.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T143000
+SUMMARY:Provas de mestrado de Alexandre Santos de Souza
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-tecnologias-digitais-ead-de-alexandre-de-souza
+URL:https://lykeion.pt/e/provas-de-mestrado-de-alexandre-santos-de-souza-fa
+ 29f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-luis-alexandre-de-fonseca-tinoca-78258-2027-01-1

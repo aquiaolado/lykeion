@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:NERE (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:4-a-gala-empresarial-do-nere-arraiolos-2026-8bd4e-2026-12-11@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T183000
+SUMMARY:4.ª Gala Empresarial do NERE | Arraiolos 2026
+LOCATION:Núcleo Empresarial da Região de Évora\, Évora
+DESCRIPTION:https://nere.pt/blog/2026/11/30/4-a-gala-empresarial-do-nere-ar
+ raiolos-2026/
+URL:https://lykeion.pt/e/4-a-gala-empresarial-do-nere-arraiolos-2026-8bd4e.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:save-the-date-4-a-gala-comemorativa-do-37-o-aniversario-do-n-539b2-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Save The Date | 4.ª Gala Comemorativa do 37.º Aniversário do NER
+ E
+LOCATION:Núcleo Empresarial da Região de Évora\, Évora
+DESCRIPTION:https://nere.pt/blog/2026/11/25/save-the-date-4-a-gala-comemora
+ tiva-do-37-o-aniversario-do-nere/
+URL:https://lykeion.pt/e/save-the-date-4-a-gala-comemorativa-do-37-o-aniver
+ sario-do-n-539b2.html
+END:VEVENT
+END:VCALENDAR

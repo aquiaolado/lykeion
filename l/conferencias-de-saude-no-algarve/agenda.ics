@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Conferências e seminários de saúde no Algarve (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:hospitality-next-level-summit-29dfd-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T090000
+SUMMARY:Hospitality Next Level Summit
+LOCATION:Associação KIPT Inovação e Turismo Laboratório Colaborativo\,
+  Loulé
+DESCRIPTION:https://kipt.pt/eventos/hospitality-next-level-summit/
+URL:https://lykeion.pt/e/hospitality-next-level-summit-29dfd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mental-health-in-stem-from-awareness-to-action-webinar-wiley-36add-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Mental Health in Stem: From Awareness to Action (webinar Wiley)
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/mental-health-stem-awareness-action-webinar
+ -wiley
+URL:https://lykeion.pt/e/mental-health-in-stem-from-awareness-to-action-web
+ inar-wiley-36add.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminarios-de-farmacia-industrial-2026-6911f-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T140000
+SUMMARY:Seminários de Farmácia Industrial 2026
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://www.ualg.pt/seminarios-de-farmacia-industrial-2026
+URL:https://lykeion.pt/e/seminarios-de-farmacia-industrial-2026-6911f.html
+END:VEVENT
+END:VCALENDAR

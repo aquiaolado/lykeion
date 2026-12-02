@@ -6,14 +6,53 @@ X-WR-CALNAME:Ciência Viva (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:clube-da-ciencia-75173-2026-12-02@lagenda.pt
+UID:2-dezembro-190ac-2026-12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T100000
-SUMMARY:Clube da Ciência
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16162-clube-da-ciênc
- ia_16162
-URL:https://lykeion.pt/e/clube-da-ciencia-75173.html
+DTSTART;VALUE=DATE:20261202
+SUMMARY:2 Dezembro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
+URL:https://lykeion.pt/e/2-dezembro-190ac.html
+END:VEVENT
+BEGIN:VEVENT
+UID:manha-astronomica-65666-2026-12-03@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261203T103000
+SUMMARY:Manhã Astronómica
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/manhas-astronomicas-observacao-do-sol
+URL:https://lykeion.pt/e/manha-astronomica-65666.html
+END:VEVENT
+BEGIN:VEVENT
+UID:atlas-do-imaginario-093f1-2026-12-05@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261205T103000
+SUMMARY:Atlas do imaginário
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/manhas-de-ciencia
+URL:https://lykeion.pt/e/atlas-do-imaginario-093f1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:116-o-cafe-de-ciencia-c929d-2026-12-11@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T213000
+SUMMARY:116.º Café de Ciência
+LOCATION:Centro Ciência Viva de Bragança\, Bragança
+DESCRIPTION:https://braganca.cienciaviva.pt/15148/116-_-cafe-de-ciencia---1
+ 1-de-dezembro
+URL:https://lykeion.pt/e/116-o-cafe-de-ciencia-c929d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mais-do-que-jogos-de-tabuleiro-e1384-2026-12-12@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Mais do que jogos de tabuleiro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/desafios-gratuitos/mais-do-que
+ -jogos-de-tabuleiro
+URL:https://lykeion.pt/e/mais-do-que-jogos-de-tabuleiro-e1384.html
 END:VEVENT
 BEGIN:VEVENT
 UID:historias-vivas-aqui-estamos-nos-de-oliver-jeffers-13-dezemb-9e2a2-2026
@@ -52,16 +91,32 @@ URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
  mbro-19h00-3ca98.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ferias-com-ciencia-oficinas-de-natal-18-30-dez-centro-cienci-15577-2026
- -12-18@lagenda.pt
+UID:laboratorio-de-engenhocarias-b1383-2026-12-20@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261218T093000
-SUMMARY:Férias Com Ciência | Oficinas de Natal 18 - 30 dez. * Centro Ciê
- ncia Viva de Lagos
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16344-férias-com-ci
- ência-oficinas-de-natal
-URL:https://lykeion.pt/e/ferias-com-ciencia-oficinas-de-natal-18-30-dez-cen
- tro-cienci-15577.html
+DTSTART;TZID=Europe/Lisbon:20261220T103000
+SUMMARY:Laboratório de Engenhocarias
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/laboratorio-engenhocarias
+URL:https://lykeion.pt/e/laboratorio-de-engenhocarias-b1383.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coisas-de-nanocientista-0918d-2026-12-22@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T130000
+SUMMARY:Coisas de nanocientista
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/oficinas-de-ferias-natal-com-o-ccvalg
+URL:https://lykeion.pt/e/coisas-de-nanocientista-0918d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:horarios-15235-2027-05-01@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270501T103000
+SUMMARY:Horários
+LOCATION:Centro Ciência Viva de Alviela\, Alcanena
+DESCRIPTION:https://alviela.cienciaviva.pt/26/festas-de-aniversario
+URL:https://lykeion.pt/e/horarios-15235.html
 END:VEVENT
 END:VCALENDAR

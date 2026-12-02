@@ -7,6 +7,16 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia em Coim
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:02-12-26-dcv-talks-7df3d-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:DCV Talks
+LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
+ oimbra
+DESCRIPTION:https://www.uc.pt/fctuc/dcv/eventos/dcv-talks-4/
+URL:https://lykeion.pt/e/02-12-26-dcv-talks-7df3d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:03-12-26-conferencia-por-paulo-pereira-e7a8d-2026-12-03@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T180000
@@ -16,19 +26,6 @@ LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
 DESCRIPTION:https://www.uc.pt/fctuc/darq/eventos/conferencia-por-paulo-pere
  ira/
 URL:https://lykeion.pt/e/03-12-26-conferencia-por-paulo-pereira-e7a8d.html
-END:VEVENT
-BEGIN:VEVENT
-UID:cees-2027-4th-international-conference-on-construction-energ-345cc-2027
- -02-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270203
-SUMMARY:CEES 2027 - 4th International Conference on Construction\, Energy\,
-  Environment and Sustainability
-LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
- Construção Energia Ambiente e Sustentabilidade\, Coimbra
-DESCRIPTION:https://www.itecons.uc.pt/services/events/39
-URL:https://lykeion.pt/e/cees-2027-4th-international-conference-on-construc
- tion-energ-345cc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fct-increases-investment-and-phd-scholarships-for-2026-call-0d83a-2027-

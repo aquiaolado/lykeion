@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CEG (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:o-evento-realiza-se-em-formato-online-no-dia-9-de-dezembro-e-88c82-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T183000
+SUMMARY:O evento realiza-se em formato online no dia 9 de dezembro\, entre 
+ as 18h30
+LOCATION:Centro de Estudos Globais
+DESCRIPTION:http://newsletter.uab.pt/phplist/phplist/lt.php?tid=PuZBHVvzEB+
+ xHVXQaIH+Y%2FRk4jDEI2iyrSYajC9Q%2FYmHgZD16waljpvztDesa7mC
+URL:https://lykeion.pt/e/o-evento-realiza-se-em-formato-online-no-dia-9-de-
+ dezembro-e-88c82.html
+END:VEVENT
+END:VCALENDAR

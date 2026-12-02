@@ -7,6 +7,19 @@ X-WR-CALNAME:Conferências e seminários de ciências sociais em Braga (Lyk
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
+ as
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69336
+URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
+ e-conferen-9d57d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciclo-de-conferencias-o-que-diz-o-direito-civil-974d7-2026-12-02@lagend
  a.pt
 DTSTAMP:20261202T000000Z
@@ -56,6 +69,15 @@ DESCRIPTION:https://cied.uminho.pt/evento-cientifico/3-o-coloquio-desafios-
  curriculares-e-pedagogicos-na-formacao-docente/
 URL:https://lykeion.pt/e/3-o-coloquio-desafios-curriculares-e-pedagogicos-n
  a-formacao-8def4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cnn-summit-e8632-2026-12-10@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:CNN Summit
+LOCATION:Laboratório da Paisagem\, Guimarães
+DESCRIPTION:https://labpaisagem.pt
+URL:https://lykeion.pt/e/cnn-summit-e8632.html
 END:VEVENT
 BEGIN:VEVENT
 UID:i-am-dissatisfied-with-my-energy-supply-contract-can-i-switc-979a9-2026
@@ -247,5 +269,42 @@ DESCRIPTION:https://cied.uminho.pt/evento-cientifico/simposio-internacional
  -de-educacao-de-adultos-educar-para-a-pratica-da-liberdade/
 URL:https://lykeion.pt/e/simposio-internacional-de-educacao-de-adultos-educ
  ar-para-a-db93e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-de-educacao-de-adultos-e-intervencao-comunitaria-t-d8a1a-2027
+ -04-29@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270429T143000
+SUMMARY:Seminário de Educação de Adultos e Intervenção Comunitária 
+ – Temáticas\, Contextos e Práticas Emergentes
+LOCATION:Centro de Investigação em Educação\, Braga
+DESCRIPTION:https://cied.uminho.pt/evento-cientifico/seminario-de-educacao-
+ de-adultos-e-intervencao-comunitaria-tematicas-contextos-e-praticas-emerge
+ ntes/
+URL:https://lykeion.pt/e/seminario-de-educacao-de-adultos-e-intervencao-com
+ unitaria-t-d8a1a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:atee-winter-conference-2026-49e4e-2027-04-30@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270430T090000
+SUMMARY:ATEE Winter Conference 2026
+LOCATION:Centro de Investigação em Educação\, Braga
+DESCRIPTION:https://cied.uminho.pt/evento-cientifico/atee-winter-conference
+ -2026/
+URL:https://lykeion.pt/e/atee-winter-conference-2026-49e4e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:simuladores-y-laboratorios-virtuales-en-la-ensenanza-de-las-11da4-2027-
+ 04-30@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270430T143000
+SUMMARY:Simuladores y laboratorios virtuales en la enseñanza de las cienci
+ as: potenciales y desafíos
+LOCATION:Centro de Investigação em Educação\, Braga
+DESCRIPTION:https://cied.uminho.pt/evento-conferencia/simuladores-y-laborat
+ orios-virtuales-en-la-ensenanza-de-las-ciencias-potenciales-y-desafios/
+URL:https://lykeion.pt/e/simuladores-y-laboratorios-virtuales-en-la-ensenan
+ za-de-las-11da4.html
 END:VEVENT
 END:VCALENDAR

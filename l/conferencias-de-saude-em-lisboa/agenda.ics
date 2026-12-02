@@ -18,19 +18,6 @@ URL:https://lykeion.pt/e/47-o-ciclo-de-conferencias-sobre-doencas-infeciosa
  s-8776c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:47o-ciclo-de-conferencias-sobre-doencas-infeciosas-dr-german-8776c-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T110000
-SUMMARY:47o Ciclo de Conferências sobre Doenças Infeciosas Dr. Germano do
-  Carmo
-LOCATION:Faculdade de Medicina da Universidade de Lisboa
-DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
- s-sobre-doencas-infeciosas-dr-germano-do-carmo/
-URL:https://lykeion.pt/e/47o-ciclo-de-conferencias-sobre-doencas-infeciosas
- -dr-german-8776c.html
-END:VEVENT
-BEGIN:VEVENT
 UID:info-10-a-conferencia-anual-da-redesaude-47e8a-2026-12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -40,6 +27,19 @@ DESCRIPTION:https://www.medicina.ulisboa.pt/events/10a-conferencia-anual-da
  -redesaude/
 URL:https://lykeion.pt/e/info-10-a-conferencia-anual-da-redesaude-47e8a.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:info-47o-ciclo-de-conferencias-sobre-doencas-infeciosas-dr-g-8776c-2026
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T110000
+SUMMARY:Info — 47o Ciclo de Conferências sobre Doenças Infeciosas Dr. G
+ ermano do Carmo
+LOCATION:Faculdade de Medicina da Universidade de Lisboa
+DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
+ s-sobre-doencas-infeciosas-dr-germano-do-carmo/
+URL:https://lykeion.pt/e/info-47o-ciclo-de-conferencias-sobre-doencas-infec
+ iosas-dr-g-8776c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminarios-clinicos-clinica-e-migracao-0fd68-2026-12-02@lagenda.pt
@@ -56,7 +56,7 @@ UID:vii-edicao-do-congresso-nutri2go-5816f-2026-12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 SUMMARY:VII Edição do Congresso Nutri2Go
-LOCATION:Departamento de Apoio ao Museu e ao IICT
+LOCATION:Departamento de Académico
 DESCRIPTION:https://www.ulisboa.pt/evento/vii-edicao-do-congresso-nutri2go
 URL:https://lykeion.pt/e/vii-edicao-do-congresso-nutri2go-5816f.html
 END:VEVENT
@@ -134,14 +134,17 @@ URL:https://lykeion.pt/e/3as-jornadas-de-medicina-ipo-porto-a-4-dezembro-co
  m-desconto-448bc.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aula-aberta-3-saude-mental-e-bem-estar-824d7-2026-12-07@lagenda.pt
+UID:aula-aberta-3-saude-mental-e-bem-estar-no-servico-social-dr-824d7-2026-
+ 12-07@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261207
-SUMMARY:Aula aberta #3 — Saúde mental e bem-estar...
+SUMMARY:Aula aberta #3 — Saúde mental e bem-estar no Serviço Social / D
+ r.a Pilar Sousa Lara. (2026-12-07
 LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-3-sa
  250de-mental-e-bem-estar-no-servi231o-social-dr170-pilar-sousa-lara
-URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-824d7.html
+URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-no-servico-
+ social-dr-824d7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8-a-reuniao-internacional-da-racs-acb83-2026-12-09@lagenda.pt
@@ -191,6 +194,18 @@ DESCRIPTION:https://www.spommf.pt/evento/birth-congress-clinical-challenges
  -in-labor-and-deliver-11th-edition/
 URL:https://lykeion.pt/e/birth-congress-clinical-challenges-in-labor-and-de
  liver-11th-548ac.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gestao-de-stress-e-ansiedade-na-epoca-de-exames-sessao-onlin-7b271-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T150000
+SUMMARY:Gestão de Stress e Ansiedade na Época de Exames: Sessão Online
+LOCATION:Departamento de Ciências Farmacêuticas e do Medicamento
+DESCRIPTION:https://www.ff.ulisboa.pt/eventos/gestao-de-stress-e-ansiedade-
+ na-epoca-de-exames-sessao-online/
+URL:https://lykeion.pt/e/gestao-de-stress-e-ansiedade-na-epoca-de-exames-se
+ ssao-onlin-7b271.html
 END:VEVENT
 BEGIN:VEVENT
 UID:spsp-participa-na-2-a-conferencia-repo-sudoe-em-a-corunha-15a92-2026-12
@@ -255,16 +270,6 @@ URL:https://lykeion.pt/e/6-o-meeting-de-casos-clinicos-da-seccao-da-coluna-
  da-spot-1beb4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:submission-deadline-january-15-2027-e5c8b-2027-01-15@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:Submission deadline: January 15\, 2027
-LOCATION:Centro de Estudos de Medicina Baseada na Evidência
-DESCRIPTION:https://www.tlu.ee/en/ht/memory-and-environment-intersection-fa
- st-and-slow-violence-transnational-european-literatures
-URL:https://lykeion.pt/e/submission-deadline-january-15-2027-e5c8b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:6-o-meeting-de-casos-clinicos-da-seccao-de-coluna-da-spot-de-a1df7-2027
  -01-23@lagenda.pt
 DTSTAMP:20261202T000000Z
@@ -288,17 +293,6 @@ DESCRIPTION:https://www.spg.pt/events/1-a-reuniao-nacional-de-capsula-endos
  copica-e-enteroscopia/
 URL:https://lykeion.pt/e/1-a-reuniao-nacional-de-capsula-endoscopica-e-ente
  roscopia-6254e.html
-END:VEVENT
-BEGIN:VEVENT
-UID:submission-deadline-february-2-2027-5-00-pm-cet-paris-time-58efb-2027-0
- 2-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270202
-SUMMARY:Submission deadline: February 2\, 2027 - 5:00 PM (CET\, Paris Time)
-LOCATION:Centro de Estudos de Medicina Baseada na Evidência
-DESCRIPTION:https://www.lestudium-ias.com/news/call-projects-2027-open
-URL:https://lykeion.pt/e/submission-deadline-february-2-2027-5-00-pm-cet-pa
- ris-time-58efb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-speed-o-ativismo-judicial-e-a-reserva-do-possivel-d55d1-2027-
@@ -473,7 +467,7 @@ UID:save-the-date-22-a-24-de-abril-de-2027-cc57d-2027-04-22@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Save the date: 22 a 24 de abril de 2027
-LOCATION:Unidade de Microbiologia Médica
+LOCATION:Unidade de Ensino e Investigação em Saúde Pública Global
 DESCRIPTION:https://www.ihmt.unl.pt/events/7-o-congresso-de-medicina-tropic
  al-do-ihmt-nova-one-health-doencas-transmitidas-por-vetores-https-www-ihmt
  -unl-pt-events-7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-
@@ -481,13 +475,30 @@ DESCRIPTION:https://www.ihmt.unl.pt/events/7-o-congresso-de-medicina-tropic
 URL:https://lykeion.pt/e/save-the-date-22-a-24-de-abril-de-2027-cc57d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:submission-deadline-april-30-2027-9964c-2027-04-30@lagenda.pt
+UID:ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-voluntariado-sau-c6044-2027
+ -04-29@lagenda.pt
 DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20270430
-SUMMARY:Submission deadline: April 30\, 2027
-LOCATION:Centro de Estudos de Medicina Baseada na Evidência
-DESCRIPTION:https://ulices.letras.ulisboa.pt/calls/
-URL:https://lykeion.pt/e/submission-deadline-april-30-2027-9964c.html
+DTSTART;VALUE=DATE:20270429
+SUMMARY:IPDJ dinamiza espaço na Ovibeja com foco no Voluntariado\, Saúde 
+ e Mobilidade
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/ipdj-dinamiza-espaco-na-ovibeja-com-foco-
+ no-voluntariado-saude-e-mobilidade
+URL:https://lykeion.pt/e/ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-volunt
+ ariado-sau-c6044.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-aplicacoes-de-inteligencia-artificial-na-saude-c7a2e-2027-04-2
+ 9@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270429T100000
+SUMMARY:Palestra Aplicações de Inteligência Artificial na Saúde
+LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
+ e Arquitetura
+DESCRIPTION:https://istar.iscte-iul.pt/news-posts/palestra-aplicacoes-de-in
+ teligencia-artificial-na-saude/
+URL:https://lykeion.pt/e/palestra-aplicacoes-de-inteligencia-artificial-na-
+ saude-c7a2e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-nacional-dos-farmaceuticos-2027-f4d8d-2027-05-20@lagenda.pt

@@ -6,6 +6,18 @@ X-WR-CALNAME:CCB (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:para-alem-do-apocalipse-a-procura-de-respostas-c4477-2026-12-02@lagenda
+ .pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T080000
+SUMMARY:Para Além do Apocalipse: À Procura de Respostas
+LOCATION:Centro Cultural de Belém\, Belém
+DESCRIPTION:https://www.ccb.pt/evento/para-alem-do-apocalipse-a-procura-de-
+ respostas/2027-01-19/
+URL:https://lykeion.pt/e/para-alem-do-apocalipse-a-procura-de-respostas-c44
+ 77.html
+END:VEVENT
+BEGIN:VEVENT
 UID:visitas-as-exposicoes-72bb2-2026-12-02@lagenda.pt
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T150000
@@ -148,6 +160,17 @@ SUMMARY:Oficina Guerra & Paz
 LOCATION:Centro Cultural de Belém\, Belém
 DESCRIPTION:https://www.ccb.pt/evento/oficina-guerra-paz/
 URL:https://lykeion.pt/e/oficina-guerra-paz-df567.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aprender-a-paz-conversas-para-quem-educa-00c0a-2027-02-20@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20270220T100000
+SUMMARY:Aprender a Paz — Conversas para quem educa
+LOCATION:Centro Cultural de Belém\, Belém
+DESCRIPTION:https://www.ccb.pt/evento/aprender-a-paz-conversas-para-quem-ed
+ uca/
+URL:https://lykeion.pt/e/aprender-a-paz-conversas-para-quem-educa-00c0a.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:zip-zap-circus-school-0a84a-2027-02-28@lagenda.pt
