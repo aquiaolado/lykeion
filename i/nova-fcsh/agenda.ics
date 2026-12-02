@@ -7,29 +7,8 @@ X-WR-CALNAME:NOVA FCSH – Faculdade de Ciências Sociais e Humanas (Lykeio
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-01@lagen
- da.pt
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:26 Exposição Etnografias da Pastorícia
-LOCATION:Centro Interdisciplinar de Ciências Sociais
-DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/exposicao-etnografias-
- da-pastoricia/
-URL:https://lykeion.pt/e/26-17-dez-26-exposicao-etnografias-da-pastoricia-a
- 35a7.html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-nas-margens-do-possivel-d26f2-2026-12-01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Lisbon:20261201T183000
-SUMMARY:Encontro: Nas Margens do Possível
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
-DESCRIPTION:https://www.fcsh.unl.pt/eventos/nas-margens-do-possivel/
-URL:https://lykeion.pt/e/encontro-nas-margens-do-possivel-d26f2.html
-END:VEVENT
-BEGIN:VEVENT
 UID:1-o-encontro-poder-politica-e-ativismo-15a47-2026-12-02@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T090000
 SUMMARY:1.º Encontro «Poder\, Política e Ativismo»
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -38,8 +17,29 @@ DESCRIPTION:https://www.fcsh.unl.pt/eventos/1-o-encontro-poder-politica-e-a
 URL:https://lykeion.pt/e/1-o-encontro-poder-politica-e-ativismo-15a47.html
 END:VEVENT
 BEGIN:VEVENT
+UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-02@lagen
+ da.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:26 Exposição Etnografias da Pastorícia
+LOCATION:Centro Interdisciplinar de Ciências Sociais
+DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/exposicao-etnografias-
+ da-pastoricia/
+URL:https://lykeion.pt/e/26-17-dez-26-exposicao-etnografias-da-pastoricia-a
+ 35a7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-nas-margens-do-possivel-d26f2-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T183000
+SUMMARY:Encontro: Nas Margens do Possível
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
+DESCRIPTION:https://www.fcsh.unl.pt/eventos/nas-margens-do-possivel/
+URL:https://lykeion.pt/e/encontro-nas-margens-do-possivel-d26f2.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conferencia-iem-philippe-josserand-3178a-2026-12-03@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T180000
 SUMMARY:Conferência IEM: Philippe Josserand
 LOCATION:Instituto de Estudos Medievais
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:evanildo-costeski-no-seminario-permanente-de-ensino-de-filos-b2784-2026
  -12-03@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T180000
 SUMMARY:Evanildo Costeski no Seminário Permanente de Ensino de Filosofia
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -61,7 +61,7 @@ URL:https://lykeion.pt/e/evanildo-costeski-no-seminario-permanente-de-ensin
 END:VEVENT
 BEGIN:VEVENT
 UID:programa-completo-pdf-cb3c3-2026-12-03@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:Programa completo (📎 PDF)
 LOCATION:Instituto de História Contemporânea
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:26-ciclo-de-conferencias-sobre-condicoes-de-trabalho-9ad21-2026-12-04@l
  agenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:26 Ciclo De Conferências Sobre Condições De Trabalho
 LOCATION:Centro Interdisciplinar de Ciências Sociais
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-comunicacao-estrategica-sustentabilidade-e-greenwas-3e89c-2026
  -12-04@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T093000
 SUMMARY:Encontro: Comunicação Estratégica\, Sustentabilidade e Greenwash
  ing
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:historia-da-ciencia-da-tecnologia-e-do-ambiente-bc430-2026-12-04@lagend
  a.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:História da Ciência\, da Tecnologia e do Ambiente
 LOCATION:Instituto de História Contemporânea
@@ -109,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-carlo-burelli-sobre-maquiavel-e-o-valor-realista-d-b976e-2026
  -12-04@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T100000
 SUMMARY:Seminário: Carlo Burelli sobre Maquiavel e o Valor Realista da Ver
  dade
@@ -121,7 +121,7 @@ URL:https://lykeion.pt/e/seminario-carlo-burelli-sobre-maquiavel-e-o-valor-
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-rosario-martins-b14d9-2026-12-07@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T023000
 SUMMARY:Provas de Doutoramento de Rosário Martins
 LOCATION:Instituto de História Contemporânea
@@ -131,7 +131,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-rosario-martins-b14d9.ht
 END:VEVENT
 BEGIN:VEVENT
 UID:cesem-annual-meeting-7eddd-2026-12-09@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T110000
 SUMMARY:CESEM Annual Meeting
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -140,7 +140,7 @@ URL:https://lykeion.pt/e/cesem-annual-meeting-7eddd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-anual-do-cesem-72eb9-2026-12-09@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T110000
 SUMMARY:Encontro Anual do CESEM
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -150,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:12-30-pm-2-00-pm-inquietacoes-apetitosas-12-30-pm-2-00-pm-no-be67d-2026
  -12-10@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T123000
 SUMMARY:Inquietações Apetitosas 12:30 pm - 2:00 pm Nova Fcsh\, Colégio A
  lmada Negreiros\, Copa \, Campus de Campolide da NOVA — 1099-085 Lisboa 
@@ -163,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:investigar-na-idade-media-o-lugar-dos-estudos-medievais-num-a4614-2026-
  12-10@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Investigar na Idade Média – O lugar dos Estudos Medievais num Ec
  ossistema hostil
@@ -175,7 +175,7 @@ URL:https://lykeion.pt/e/investigar-na-idade-media-o-lugar-dos-estudos-medi
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-ressurreicao-de-lev-tolstoi-8ecd3-2026-12-10@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T140000
 SUMMARY:Seminário: Ressurreição\, de Lev Tolstoi
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -184,7 +184,7 @@ URL:https://lykeion.pt/e/seminario-ressurreicao-de-lev-tolstoi-8ecd3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-vinho-velho-em-barris-novos-bef1f-2026-12-10@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T103000
 SUMMARY:Seminário: Vinho velho em barris novos?
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -194,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:album-presentation-as-part-of-the-portuguese-keyboard-music-2d677-2026-
  12-12@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T150000
 SUMMARY:Album presentation as part of the ‘Portuguese Keyboard Music in 3
  D’ project
@@ -207,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mesa-redonda-pensar-entre-filosofia-e-literatura-052f3-2026-12-14@lagen
  da.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T140000
 SUMMARY:Mesa Redonda: Pensar entre: filosofia e literatura
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
@@ -219,7 +219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-de-estudos-medievais-tiago-viula-faria-d2fc0-2026-12-15@lagen
  da.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T160000
 SUMMARY:Seminário de Estudos Medievais | Tiago Viúla Faria
 LOCATION:Instituto de Estudos Medievais
@@ -230,7 +230,7 @@ URL:https://lykeion.pt/e/seminario-de-estudos-medievais-tiago-viula-faria-d
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-congresso-karl-marx-51ec1-2027-01-22@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:IV Congresso Karl Marx
 LOCATION:Instituto de História Contemporânea
@@ -239,7 +239,7 @@ URL:https://lykeion.pt/e/iv-congresso-karl-marx-51ec1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:infrastructuring-the-global-commons-4250a-2027-01-27@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Infrastructuring the Global Commons
 LOCATION:Instituto de História Contemporânea
@@ -249,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:new-perspectives-on-soft-power-and-cultural-diplomacy-5379e-2027-02-24@
  lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:New Perspectives on Soft Power and Cultural Diplomacy
 LOCATION:Instituto de História Contemporânea\, Alvalade
@@ -260,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxi-forum-de-partilha-linguistica-chamada-de-trabalhos-25fbb-2027-04-15
  @lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:XXI Fórum de Partilha Linguística: Chamada de Trabalhos
 LOCATION:Centro de Linguística
@@ -271,7 +271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-de-ativismo-corporativo-regressam-a-nova-fcsh-em-966dd-2027
  -04-29@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:IV Jornadas de Ativismo Corporativo regressam à Nova Fcsh em abril
   de 2027
@@ -284,7 +284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nova-contemporary-music-meeting-2027-displaced-sounds-music-9bbc1-2027-
  05-05@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T110000
 SUMMARY:Nova Contemporary Music Meeting 2027 – Displaced Sounds: Music an
  d Algorithms

@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ciencia-entre-paginas-livros-para-questionar-e-compreender-a-f60de-2026
- -12-01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
+ -12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
 SUMMARY:Ciência entre páginas. Livros para questionar e compreender a ci
  ência
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -21,9 +21,9 @@ URL:https://lykeion.pt/e/ciencia-entre-paginas-livros-para-questionar-e-com
  preender-a-f60de.html
 END:VEVENT
 BEGIN:VEVENT
-UID:frank-hackathon-winter-2026-2c05c-2026-12-01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Lisbon:20261201T143000
+UID:frank-hackathon-winter-2026-2c05c-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Lisbon:20261202T143000
 SUMMARY:FRANK Hackathon Winter 2026
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -32,43 +32,8 @@ DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/frank-hackathon-
 URL:https://lykeion.pt/e/frank-hackathon-winter-2026-2c05c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:neste-natal-entre-em-jogo-com-a-nova-366d2-2026-12-01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;TZID=Europe/Lisbon:20261201T093000
-SUMMARY:Neste Natal\, entre em jogo com a NOVA
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/neste-natal-entr
- e-em-jogo-com-nova
-URL:https://lykeion.pt/e/neste-natal-entre-em-jogo-com-a-nova-366d2.html
-END:VEVENT
-BEGIN:VEVENT
-UID:programa-de-mentoria-da-nova-fct-7489c-2026-12-01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:Programa de Mentoria da NOVA FCT
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/programa-de-ment
- oria-da-nova-fct
-URL:https://lykeion.pt/e/programa-de-mentoria-da-nova-fct-7489c.html
-END:VEVENT
-BEGIN:VEVENT
-UID:trial-elsevier-knovel-e-engineering-village-patents-plus-11943-2026-12-
- 01@lagenda.pt
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:Trial Elsevier: Knovel e Engineering Village + Patents Plus
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/trial-elsevier-k
- novel-e-engineering-village-patents-plus
-URL:https://lykeion.pt/e/trial-elsevier-knovel-e-engineering-village-patent
- s-plus-11943.html
-END:VEVENT
-BEGIN:VEVENT
 UID:palestra-licenciamento-aquicola-90cfb-2026-12-02@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T163000
 SUMMARY:Palestra | Licenciamento Aquícola
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -77,9 +42,20 @@ DESCRIPTION:https://estsetubal.unips.pt/eventos/palestra-licenciamento-aqui
 URL:https://lykeion.pt/e/palestra-licenciamento-aquicola-90cfb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:programa-de-mentoria-da-nova-fct-7489c-2026-12-02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Programa de Mentoria da NOVA FCT
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/programa-de-ment
+ oria-da-nova-fct
+URL:https://lykeion.pt/e/programa-de-mentoria-da-nova-fct-7489c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:shared-lectures-da-e3udres2-ciencias-da-vida-524c2-2026-12-02@lagenda.p
  t
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261202T153000
 SUMMARY:Shared Lectures da E3UDRES2 | Ciências da Vida
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -89,8 +65,21 @@ URL:https://lykeion.pt/e/shared-lectures-da-e3udres2-ciencias-da-vida-524c2
  .html
 END:VEVENT
 BEGIN:VEVENT
+UID:trial-elsevier-knovel-e-engineering-village-patents-plus-11943-2026-12-
+ 02@lagenda.pt
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Trial Elsevier: Knovel e Engineering Village + Patents Plus
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/trial-elsevier-k
+ novel-e-engineering-village-patents-plus
+URL:https://lykeion.pt/e/trial-elsevier-knovel-e-engineering-village-patent
+ s-plus-11943.html
+END:VEVENT
+BEGIN:VEVENT
 UID:see-more-details-e34e5-2026-12-04@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:See more details
 LOCATION:NOVAMath Center for Mathematics and Applications\, Almada
@@ -102,7 +91,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scopus-and-sciencedirect-advanced-searching-analysis-and-res-4b0b9-2026
  -12-05@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261205
 SUMMARY:Scopus and ScienceDirect : Advanced searching\, analysis and result
  s management (Part 2)
@@ -116,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estudo-da-reabilitacao-de-fachada-de-edificio-de-escritorio-99c1b-2026-
  12-07@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T150000
 SUMMARY:Estudo da reabilitação de fachada de edifício de escritório com
   recurso a simulação numérica: Optimização de conforto e eficiência 
@@ -131,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scopus-and-sciencedirect-advanced-searching-analysis-and-res-4b0b9-2026
  -12-08@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261208
 SUMMARY:Scopus and ScienceDirect : Advanced searching\, analysis and result
  s management (Part 2)
@@ -145,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sessao-comemorativa-dos-50-anos-do-departamento-e56e1-2026-12-08@lagend
  a.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261208T090000
 SUMMARY:Sessão comemorativa dos 50 anos do Departamento
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -158,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sessao-comemorativa-dos-50-anos-do-departamento-e56e1-2026-12-09@lagend
  a.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T090000
 SUMMARY:Sessão comemorativa dos 50 anos do Departamento
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -170,7 +159,7 @@ URL:https://lykeion.pt/e/sessao-comemorativa-dos-50-anos-do-departamento-e5
 END:VEVENT
 BEGIN:VEVENT
 UID:hitech-2027-information-session-at-nova-fct-6e837-2026-12-10@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T143000
 SUMMARY:HiTech 2027 | Information Session at NOVA FCT
 LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
@@ -181,7 +170,7 @@ URL:https://lykeion.pt/e/hitech-2027-information-session-at-nova-fct-6e837.
 END:VEVENT
 BEGIN:VEVENT
 UID:agrifood-open-day-10c94-2026-12-11@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Agrifood Open Day
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -192,7 +181,7 @@ URL:https://lykeion.pt/e/agrifood-open-day-10c94.html
 END:VEVENT
 BEGIN:VEVENT
 UID:portugal-crypto-day-2026-06324-2026-12-11@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Portugal Crypto Day 2026
 LOCATION:Laboratório para a Ciência da Computação e Informática\, Alma
@@ -203,7 +192,7 @@ URL:https://lykeion.pt/e/portugal-crypto-day-2026-06324.html
 END:VEVENT
 BEGIN:VEVENT
 UID:open-data-academy-challenge-0727e-2026-12-31@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Open Data Academy Challenge
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -215,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20th-international-joint-conference-on-biomedical-engineerin-1c23b-2027
  -02-19@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:20th International Joint Conference on Biomedical Engineering Syste
  ms and Technologies
@@ -228,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-international-conference-on-robotics-computer-vision-and-3b720-2027
  -02-27@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:7th International Conference on Robotics\, Computer Vision and Inte
  lligent Systems
@@ -241,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-international-conference-on-image-processing-and-vision-7f40a-2027-
  04-18@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:7th International Conference on Image Processing and Vision Enginee
  ring
@@ -254,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:22nd-international-conference-on-evaluation-of-novel-approac-38281-2027
  -04-20@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:22nd International Conference on Evaluation of Novel Approaches to 
  Software Engineering
@@ -267,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-sistemas-de-armazenamento-de-energia-em-baterias-2ff0b-2027-0
  4-23@lagenda.pt
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Lisbon:20270423T150000
 SUMMARY:Seminário | Sistemas de Armazenamento de Energia em Baterias
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
