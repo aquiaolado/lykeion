@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+ -12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
  as
 LOCATION:Universidade do Minho\, Braga
@@ -20,9 +20,9 @@ URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
 END:VEVENT
 BEGIN:VEVENT
 UID:arqueologia-urbana-e-preservacao-do-patrimonio-artistico-e-c-11161-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+ -12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:Arqueologia Urbana e preservação do património artístico e cult
  ural
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
@@ -32,10 +32,10 @@ URL:https://lykeion.pt/e/arqueologia-urbana-e-preservacao-do-patrimonio-art
  istico-e-c-11161.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciclo-de-conferencias-o-que-diz-o-direito-civil-974d7-2026-12-02@lagend
+UID:ciclo-de-conferencias-o-que-diz-o-direito-civil-974d7-2026-12-03@lagend
  a.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:Ciclo de conferências «O que diz o Direito Civil?»
 LOCATION:Universidade do Minho\, Braga
 DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
@@ -44,10 +44,20 @@ URL:https://lykeion.pt/e/ciclo-de-conferencias-o-que-diz-o-direito-civil-97
  4d7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:engineering-talks-71423-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:Engineering Talks
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=68464
+URL:https://lykeion.pt/e/engineering-talks-71423.html
+END:VEVENT
+BEGIN:VEVENT
 UID:noticia-olhar-a-veiga-pensar-no-futuro-exposicao-e-tertulia-9e372-2026-
- 12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+ 12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:Notícia Olhar a Veiga. Pensar no Futuro | Exposição e Tertúlia 
  sobre a Veiga de Creixomil 2 a 4 de dezembro de 2026 | Associação Conví
  vio - Guimarães
@@ -58,54 +68,18 @@ URL:https://lykeion.pt/e/noticia-olhar-a-veiga-pensar-no-futuro-exposicao-e
  -tertulia-9e372.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-consuelo-micheli-immune-pathways-u-aa302-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Provas de doutoramento de Consuelo Micheli — Immune pathways unde
- rlying resistance or susceptibility to Mycobacterium tuberculosis infectio
- n
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.med.uminho.pt/pt/Pos-Graduacao/provasacademicas
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-consuelo-micheli-immune-
- pathways-u-aa302.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-doutoramento-de-consuelo-micheli-investigadora-aux-b2558-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Provas de doutoramento de Consuelo Micheli — Investigadora Auxili
- ar do Instituto de Investigação em Ciências da Vida e Saúde da Escola 
- de Medicina da Universidade do Minho
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.med.uminho.pt/pt/Pos-Graduacao/provasacademicas
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-consuelo-micheli-investi
- gadora-aux-b2558.html
-END:VEVENT
-BEGIN:VEVENT
-UID:vi-coloquio-do-atlantico-2af8b-2026-12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+UID:vi-coloquio-do-atlantico-2af8b-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:VI Colóquio do Atlântico
 LOCATION:Centro de Estudos Humanísticos\, Ponta Delgada
 DESCRIPTION:https://cehu.uac.pt/destaques/vi-coloquio-do-atlantico/
 URL:https://lykeion.pt/e/vi-coloquio-do-atlantico-2af8b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:engineering-talks-71423-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Engineering Talks
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
- o.aspx?Codigo=68464
-URL:https://lykeion.pt/e/engineering-talks-71423.html
-END:VEVENT
-BEGIN:VEVENT
 UID:conferencia-internacional-nos-30-anos-da-classificacao-do-ce-5e7fd-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T093000
 SUMMARY:Conferência Internacional nos 30 Anos da classificação do Centro
   Histórico do Porto como Património Mundial da UNESCO
@@ -119,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-isabel-oliveira-da-silva-novel-8e144-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Provas de doutoramento de Ana Isabel Oliveira da Silva — Novel th
  erapeutic approaches for bladder cancer
@@ -131,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-andreia-sofia-mota-mendes-relatorio-de-2d3aa-2026
  -12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Andreia Sofia Mota Mendes — Relatório de e
  stágio: “Abordagem à Pessoa em Situação Crítica pelo Enfermeiro no 
@@ -145,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joana-cristina-vieira-de-melo-relatori-53147-2026
  -12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Joana Cristina Vieira de Melo — Relatório 
  de estágio: “O desmame ventilatório do doente crítico sob ventilaçã
@@ -159,7 +133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-of-biological-engineering-annual-meeting-2026-strateg-1716b-2026
  -12-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T100000
 SUMMARY:Centre of Biological Engineering Annual Meeting 2026 – Strategic 
  Reflection\, Community and Science
@@ -171,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-giuliano-guidi-braga-european-parl-a9159-2026
  -12-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Provas de doutoramento de Giuliano Guidi Braga — European Parliam
  ent’s Democracy Promotion in South America
@@ -184,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-carmo-franco-ribeiro-o-processo-68ea1-2026-
  12-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de mestrado de Maria Carmo Franco Ribeiro — O processo con
  strutivo dos sistemas defensivos urbanos medievais portugueses: O caso da 
@@ -198,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-vanessa-costa-rodrigues-da-sil-d7c33-2026
  -12-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Provas de doutoramento de Ana Vanessa Costa Rodrigues da Silva — 
  Functional hypothalamic amenorrhea and polycystic ovary syndrome: a comple
@@ -211,7 +185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-museu-eaad-be94e-2026-
  12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T180000
 SUMMARY:Exposição Até 18 de dezembro de 2026 | 10h00-18h00 | Museu EAAD\
  , Campus de Azurém\, Guimarães
@@ -223,7 +197,7 @@ URL:https://lykeion.pt/e/exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-m
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-be94e-2026-12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T180000
 SUMMARY:Exposição ensaios de tectónica digital
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
@@ -234,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-48641-2026
  -12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
  e Supervisão Pedagógica
@@ -247,7 +221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:i-am-dissatisfied-with-my-energy-supply-contract-can-i-switc-979a9-2026
  -12-19@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261219T110000
 SUMMARY:I am dissatisfied with my energy supply contract. Can I switch supp
  liers? Am I required to have a fixed-term contract?
@@ -261,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-743a1-2026
  -12-21@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
  e Desenvolvimento Curricular
@@ -274,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b-2026-12-31@lagenda.p
  t
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Chamada de trabalhos para a Revista PSIAX#10
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
@@ -286,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-31333-2027
  -01-07@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
   Educação Especial
@@ -299,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-09cbb-2027-
  01-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Rogério Augusto Fernandes Domingues — O pa
  pel da equipa de apoio e ligação à unidade de cuidados intensivos na tr
@@ -313,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-60a6e-2027
  -01-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
   Saúde Infantil e Educação Física
@@ -325,7 +299,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-da-crianca-na-es
 END:VEVENT
 BEGIN:VEVENT
 UID:ars-em-salas-de-aula-b778c-2027-01-24@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270124
 SUMMARY:ARS em salas de aula
 LOCATION:Centro IDEA\, Braga
@@ -335,7 +309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2027
  -01-29@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
  as
@@ -348,7 +322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fernanda-eugenia-puga-de-magalhaes-a-e-5116d-2027
  -02-01@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:Provas de mestrado de Fernanda Eugénia Puga de Magalhães — A ev
  olução do sistema viário em Braga: desde a cidade romana à cidade mode
@@ -361,7 +335,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-fernanda-eugenia-puga-de-mag
 END:VEVENT
 BEGIN:VEVENT
 UID:short-training-course-in-sports-law-3c685-2027-02-06@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T180000
 SUMMARY:Short Training Course in Sports Law
 LOCATION:Centro de Investigação em Justiça e Governação\, Braga
@@ -372,7 +346,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-berta-oliveira-monteiro-relatorio-9bb2d-2027-
  02-08@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Provas de mestrado de Ana Berta Oliveira Monteiro — Relatório de
   estágio: «Transporte Intra-hospitalar da Pessoa em Situação Crítica:
@@ -386,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marlene-ramos-hipolito-relatorio-de-es-3d7d6-2027
  -02-08@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Provas de mestrado de Marlene Ramos Hipólito — Relatório de est
  ágio: «Abordagem do doente crítico com Hemorragia Digestiva: Cuidados d
@@ -400,7 +374,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marta-sonia-loureiro-neto-relatorio-de-f7151-2027
  -02-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Provas de mestrado de Marta Sónia Loureiro Neto — Relatório de 
  estágio: «Implementação da técnica ISBAR num serviço de urgência»
@@ -413,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nuno-alexandre-brandao-nogueira-relato-6e960-2027
  -02-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Provas de mestrado de Nuno Alexandre Brandão Nogueira — Relatór
  io de estágio: «Intervenções autónomas de enfermagem na pessoa em sit
@@ -427,7 +401,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-carla-cristina-maiato-amorim-competenc-f02b3-2027
  -02-22@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Provas de mestrado de Carla Cristina Maiato Amorim — Competência
   Emocional do Enfermeiro do Serviço de Urgência no Cuidado à Pessoa em 
@@ -441,7 +415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-internacional-shifts-in-world-geopolitics-cooperat-6721e-2027
  -02-25@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270225T140000
 SUMMARY:Seminário internacional “Shifts in world geopolitics: cooperatio
  n and competition in the Atlantic
@@ -454,7 +428,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-pedro-miguel-dos-santos-gomes-relatori-b2f93-2027
  -02-27@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:Provas de mestrado de Pedro Miguel dos Santos Gomes — Relatório 
  de estágio: "Prevenção da Síndrome de Pós-Internamento de Cuidados In
@@ -468,7 +442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sara-manuela-santos-ribeiro-relatorio-69932-2027-
  02-28@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:Provas de mestrado de Sara Manuela Santos Ribeiro — Relatório de
   estágio: "A importância da formação dos enfermeiros na gestão de ala

@@ -6,31 +6,9 @@ X-WR-CALNAME:Escolas de verão e cursos avançados (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:curso-breve-centro-historico-do-porto-30-anos-olhares-cruzad-088b8-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T180000
-SUMMARY:Curso Breve — Centro Histórico do Porto — 30 Anos: Olhares Cru
- zados
-LOCATION:Bib. M. Almeida Garrett\, Porto
-DESCRIPTION:
-URL:https://lykeion.pt/e/curso-breve-centro-historico-do-porto-30-anos-olha
- res-cruzad-088b8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:masterclass-de-canto-com-olesya-tutova-04770-2026-12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Masterclass de Canto com Olesya Tutova
-LOCATION:Porto\, Porto
-DESCRIPTION:https://www.esmae.ipp.pt/noticias/masterclass-de-canto-com-oles
- ya-tutova
-URL:https://lykeion.pt/e/masterclass-de-canto-com-olesya-tutova-04770.html
-END:VEVENT
-BEGIN:VEVENT
 UID:aplicacoes-informaticas-na-otica-do-utilizador-07331-2026-12-03@lagenda
  .pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T123000
 SUMMARY:Aplicações informáticas na ótica do utilizador
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -41,7 +19,7 @@ URL:https://lykeion.pt/e/aplicacoes-informaticas-na-otica-do-utilizador-073
 END:VEVENT
 BEGIN:VEVENT
 UID:dietas-alimentares-mitos-e-factos-df581-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T120000
 SUMMARY:Dietas alimentares-mitos e factos
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -51,7 +29,7 @@ URL:https://lykeion.pt/e/dietas-alimentares-mitos-e-factos-df581.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-stocks-e-armazens-bd796-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:Gestão de Stocks e Armazéns
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -61,7 +39,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:informatica-folha-de-calculo-e-base-de-dados-46df8-2026-12-03@lagenda.p
  t
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:Informática - folha de cálculo e base de dados
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -73,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:introducao-aos-principios-da-gestao-e-controlo-de-custos-6378e-2026-12-
  03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T080000
 SUMMARY:Introdução aos princípios da gestão e controlo de custos
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -84,7 +62,7 @@ URL:https://lykeion.pt/e/introducao-aos-principios-da-gestao-e-controlo-de-
 END:VEVENT
 BEGIN:VEVENT
 UID:manutencao-de-grupos-geradores-e-upss-3a029-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T080000
 SUMMARY:Manutenção de Grupos Geradores e UPSs
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -93,8 +71,18 @@ DESCRIPTION:https://www.cenertec.pt/cursos/manutencao-de-grupos-geradores-e
 URL:https://lykeion.pt/e/manutencao-de-grupos-geradores-e-upss-3a029.html
 END:VEVENT
 BEGIN:VEVENT
+UID:masterclass-de-canto-com-olesya-tutova-04770-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:Masterclass de Canto com Olesya Tutova
+LOCATION:Porto\, Porto
+DESCRIPTION:https://www.esmae.ipp.pt/noticias/masterclass-de-canto-com-oles
+ ya-tutova
+URL:https://lykeion.pt/e/masterclass-de-canto-com-olesya-tutova-04770.html
+END:VEVENT
+BEGIN:VEVENT
 UID:masterclass-de-trombone-com-justin-clark-79d84-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:Masterclass de Trombone com Justin Clark
 LOCATION:Escola Superior de Música de Lisboa
@@ -105,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2026
  -12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T183000
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business “Fr
  om Our Experience to Your Future: Graduates Share their Experience”\, 3/
@@ -119,7 +107,7 @@ URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
 END:VEVENT
 BEGIN:VEVENT
 UID:projeto-de-uma-micro-empresa-2ccc1-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T193000
 SUMMARY:Projeto de uma micro-empresa
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -130,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-ma-in-intercultural-studies-for-business-entrepr-4dd89-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T183000
 SUMMARY:Masterclass MA in Intercultural Studies for Business “Entrepreneu
  rial Mindset For/By Master’s Students
@@ -144,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-construindo-novos-horizontes-sobre-a-acessibilid-6e2e2-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Masterclass «Construindo Novos Horizontes sobre a Acessibilidade d
  a Pessoa Portadora de Deficiência Motora»
@@ -159,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-active-breaks-in-healthcare-settings-a-workplace-9d544-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Masterclass “Active Breaks in Healthcare Settings: A Workplace St
  rategy to Promote Occupational Well-Being
@@ -171,7 +159,7 @@ URL:https://lykeion.pt/e/masterclass-active-breaks-in-healthcare-settings-a
 END:VEVENT
 BEGIN:VEVENT
 UID:workshop-amendoas-de-chocolate-7b914-2026-12-05@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261205T050000
 SUMMARY:Workshop Amêndoas de chocolate
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -181,7 +169,7 @@ URL:https://lykeion.pt/e/workshop-amendoas-de-chocolate-7b914.html
 END:VEVENT
 BEGIN:VEVENT
 UID:corrosao-fundamentos-e-prevencao-f2ea0-2026-12-07@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T080000
 SUMMARY:Corrosão: Fundamentos e Prevenção
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -192,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3-a-master-class-em-felicidade-organizacional-4752e-2026-12-09@lagenda.
  pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T110000
 SUMMARY:3.ª Master Class em Felicidade Organizacional
 LOCATION:Instituto Superior Manuel Teixeira Gomes\, Portimão
@@ -203,7 +191,7 @@ URL:https://lykeion.pt/e/3-a-master-class-em-felicidade-organizacional-4752
 END:VEVENT
 BEGIN:VEVENT
 UID:comer-com-sustentabilidade-b6088-2026-12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T120000
 SUMMARY:Comer com Sustentabilidade
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -213,7 +201,7 @@ URL:https://lykeion.pt/e/comer-com-sustentabilidade-b6088.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-do-stress-do-profissional-98296-2026-12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T173000
 SUMMARY:Gestão do stress do profissional
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -224,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:implementar-as-regras-de-cortesia-etiqueta-e-protocolo-no-at-f17dc-2026
  -12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T170000
 SUMMARY:Implementar as regras de cortesia\, etiqueta e protocolo no atendim
  ento ao cliente
@@ -236,7 +224,7 @@ URL:https://lykeion.pt/e/implementar-as-regras-de-cortesia-etiqueta-e-proto
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-masterclass-2026-7f5d6-2026-12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T083000
 SUMMARY:PR MasterClass 2026
 LOCATION:Escola Superior de Comunicação Social
@@ -246,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:certificacao-e-manutencao-de-quadros-eletricos-9d7df-2026-12-10@lagenda
  .pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Certificação e Manutenção de Quadros Elétricos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -258,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:equipamentos-de-medicao-em-redes-de-agua-gestao-e-calibracao-4d3eb-2026
  -12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T080000
 SUMMARY:Equipamentos de Medição em Redes de Água – Gestão e Calibraç
  ão
@@ -270,7 +258,7 @@ URL:https://lykeion.pt/e/equipamentos-de-medicao-em-redes-de-agua-gestao-e-
 END:VEVENT
 BEGIN:VEVENT
 UID:excel-avancado-com-inteligencia-artificial-b7c3e-2026-12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:Excel Avançado com Inteligência Artificial
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -281,7 +269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:infraestruturas-de-carregamento-de-veiculos-eletricos-aplica-524f7-2026
  -12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Infraestruturas de Carregamento de Veículos Elétricos – Aplica
  ção das RTIEBT
@@ -293,7 +281,7 @@ URL:https://lykeion.pt/e/infraestruturas-de-carregamento-de-veiculos-eletri
 END:VEVENT
 BEGIN:VEVENT
 UID:curso-livre-b99d8-2026-12-11@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T180000
 SUMMARY:Curso livre matérias primas da indústria litica reconhecer invent
  ariar interpretar
@@ -304,7 +292,7 @@ URL:https://lykeion.pt/e/curso-livre-b99d8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-3f95d-2026-12-12@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T190000
 SUMMARY:Winter School
 LOCATION:United Nations University\, Guimarães
@@ -314,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exploracao-de-instalacoes-eletricas-nova-legislacao-53a7d-2026-12-14@la
  genda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Exploração de Instalações Elétricas – Nova Legislação
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -326,7 +314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-do-tempo-stress-e-conflitos-no-trabalho-motivar-para-15a7a-2026-
  12-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Gestão do Tempo\, Stress e Conflitos no Trabalho – Motivar para 
  2027
@@ -339,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:termografia-conceitos-praticos-fundamentais-aplicados-a-manu-ad5b2-2026
  -12-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T080000
 SUMMARY:Termografia – Conceitos Práticos Fundamentais Aplicados à Manut
  enção
@@ -351,7 +339,7 @@ URL:https://lykeion.pt/e/termografia-conceitos-praticos-fundamentais-aplica
 END:VEVENT
 BEGIN:VEVENT
 UID:analise-de-dados-e-power-bi-5125a-2026-12-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Análise de Dados e Power BI
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -361,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:escola-superior-agraria-de-coimbra-campus-de-bencanta-iii-es-de4ca-2026
  -12-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T093000
 SUMMARY:Escola Superior Agrária de Coimbra Campus de Bencanta III Escola d
  e Inverno da Agrária de Coimbra – Projeto Farm4Future
@@ -373,7 +361,7 @@ URL:https://lykeion.pt/e/escola-superior-agraria-de-coimbra-campus-de-benca
 END:VEVENT
 BEGIN:VEVENT
 UID:nova-winter-school-in-epistemology-fc8a6-2026-12-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T110000
 SUMMARY:NOVA Winter School in Epistemology
 LOCATION:Instituto de Filosofia da Nova
@@ -382,7 +370,7 @@ URL:https://lykeion.pt/e/nova-winter-school-in-epistemology-fc8a6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:materiais-em-contacto-com-a-agua-67289-2026-12-17@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T080000
 SUMMARY:Materiais em Contacto com a Água
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -392,7 +380,7 @@ URL:https://lykeion.pt/e/materiais-em-contacto-com-a-agua-67289.html
 END:VEVENT
 BEGIN:VEVENT
 UID:lideranca-motivacao-e-gestao-de-equipas-472a5-2026-12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Liderança\, Motivação e Gestão de Equipas
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -402,7 +390,7 @@ URL:https://lykeion.pt/e/lideranca-motivacao-e-gestao-de-equipas-472a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-de-viola-0b565-2026-12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Masterclass de Viola
 LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
@@ -413,7 +401,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:novo-regulamento-das-embalagens-e-residuos-de-embalagens-obr-10a8a-2026
  -12-21@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Novo Regulamento das Embalagens e Resíduos de Embalagens: Obrigaç
  ões a Cumprir e sua Calendarização
@@ -425,7 +413,7 @@ URL:https://lykeion.pt/e/novo-regulamento-das-embalagens-e-residuos-de-emba
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-da-mudanca-organizacional-366c1-2027-01-05@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T080000
 SUMMARY:Gestão da Mudança Organizacional
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -436,7 +424,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tratamento-de-agua-por-osmose-inversa-dessalinizacao-dc9f3-2027-01-05@l
  agenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Tratamento de Água por Osmose Inversa – Dessalinização
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -448,7 +436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:utilizacao-de-ms-project-no-planeamento-e-controlo-de-projet-7bb9c-2027
  -01-05@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T160000
 SUMMARY:Utilização de MS Project no Planeamento e Controlo de Projetos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -460,7 +448,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:curso-livre-da-ideia-a-publicacao-investigacao-em-humanidade-a97d9-2027
  -01-06@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T140000
 SUMMARY:Curso livre - Da Ideia à publicação: Investigação em Humanidad
  es
@@ -473,7 +461,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:analise-e-medicao-de-qualidade-de-energia-eletrica-a-norma-e-33503-2027
  -01-11@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Análise e Medição de Qualidade de Energia Elétrica: A Norma EN 
  50160
@@ -486,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-45937-2027
  -01-12@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:7th Lisbon Winter School for the Study of Communication: Media and 
  Dignity
@@ -498,7 +486,7 @@ URL:https://lykeion.pt/e/7th-lisbon-winter-school-for-the-study-of-communic
 END:VEVENT
 BEGIN:VEVENT
 UID:introducao-pratica-a-ia-na-gestao-ambiental-29125-2027-01-12@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Introdução Prática à IA na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -510,7 +498,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-e-validacao-de-certificados-de-calibracao-analise-de-2cacc-2027-
  01-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T090000
 SUMMARY:Gestão e Validação de Certificados de Calibração – Análise 
  de Casos Práticos
@@ -522,7 +510,7 @@ URL:https://lykeion.pt/e/gestao-e-validacao-de-certificados-de-calibracao-a
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-de-flauta-b92b1-2027-01-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Masterclass de Flauta
 LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
@@ -531,7 +519,7 @@ URL:https://lykeion.pt/e/masterclass-de-flauta-b92b1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eficiencia-energetica-em-ar-comprimido-f822d-2027-01-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T080000
 SUMMARY:Eficiência Energética em Ar Comprimido
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -542,7 +530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-on-stochastic-dynamics-and-control-in-finance-23482-2027-
  01-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Winter School on Stochastic Dynamics and Control in Finance and Eco
  nomics
@@ -553,7 +541,7 @@ URL:https://lykeion.pt/e/winter-school-on-stochastic-dynamics-and-control-i
 END:VEVENT
 BEGIN:VEVENT
 UID:comunicacoes-ambientais-obrigatorias-bf8f6-2027-01-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Comunicações Ambientais Obrigatórias
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -564,7 +552,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:projeto-eletrico-instalacoes-industriais-privadas-de-media-e-075b1-2027
  -01-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Projeto Elétrico – Instalações Industriais Privadas de Média 
  e Baixa Tensão – Nível Inicial
@@ -577,7 +565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-emergencias-em-contexto-industrial-75a8a-2027-01-19@lagenda.p
  t
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Gestão de Emergências em Contexto Industrial
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -588,7 +576,7 @@ URL:https://lykeion.pt/e/gestao-de-emergencias-em-contexto-industrial-75a8a
 END:VEVENT
 BEGIN:VEVENT
 UID:pontes-rolantes-e-acessorios-de-elevacao-618ed-2027-01-19@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T080000
 SUMMARY:Pontes Rolantes e Acessórios de Elevação
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -600,7 +588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:avaliacao-de-sistemas-de-terras-protecao-contra-sobretensoes-d5c91-2027
  -01-20@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T080000
 SUMMARY:Avaliação de Sistemas de Terras: Proteção Contra Sobretensões
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -612,7 +600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-energia-e-eficiencia-energetica-em-sistemas-de-dis-d9e8b-2027
  -01-21@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Gestão de Energia e Eficiência Energética em Sistemas de Distrib
  uição e Tratamento de Água – Conceitos Básicos
@@ -626,7 +614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-residuos-de-construcao-e-demolicao-rcd-praticas-e-7f44e-2027-
  01-21@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T080000
 SUMMARY:Gestão de Resíduos de Construção e Demolição (RCD) – Práti
  cas e Conformidade Legal
@@ -638,7 +626,7 @@ URL:https://lykeion.pt/e/gestao-de-residuos-de-construcao-e-demolicao-rcd-p
 END:VEVENT
 BEGIN:VEVENT
 UID:logistica-industrial-stocks-e-armazens-f801b-2027-01-21@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Logística Industrial\, Stocks e Armazéns
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -649,7 +637,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2-a-edicao-do-curso-breve-de-psicofarmacologia-em-oncologia-e8ced-2027-
  01-22@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T090000
 SUMMARY:2.ª Edição do Curso Breve de Psicofarmacologia em Oncologia
 LOCATION:Sociedade Portuguesa de Psiquiatria e Saúde Mental
@@ -661,7 +649,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iscte-sintra-will-host-istars-winter-school-intensive-course-9e597-2027
  -01-22@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T030000
 SUMMARY:Iscte-Sintra will host ISTAR’s Winter School “Intensive Course 
  of Python Object Oriented
@@ -674,7 +662,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:compatibilidade-eletromagnetica-requisitos-boas-praticas-e-r-bb56d-2027
  -01-25@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Compatibilidade Eletromagnética – Requisitos\, Boas Práticas e 
  Resolução de Interferências
@@ -687,7 +675,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:curso-breve-revisao-do-codigo-de-procedimento-administrativo-b90dc-2027
  -01-26@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270126T120000
 SUMMARY:Curso Breve «Revisão do Código de Procedimento Administrativo»
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -699,7 +687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:investigacao-de-acidentes-e-incidentes-foco-na-analise-de-ca-871df-2027
  -01-28@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T080000
 SUMMARY:Investigação de Acidentes e Incidentes – Foco na Análise de Ca
  usas (Métodos Árvore das Causas e 5 Porquês)
@@ -712,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-do-stress-e-resiliencia-nas-organizacoes-5ddc7-2027-01-29@lagend
  a.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Gestão do Stress e Resiliência nas Organizações
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -724,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:acionamento-e-controlo-de-motores-eletricos-na-industria-ae408-2027-02-
  01@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:Acionamento e Controlo de Motores Elétricos na Indústria
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -736,7 +724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eletricidade-para-engenheiros-nao-eletrotecnicos-ded03-2027-02-02@lagen
  da.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270202T080000
 SUMMARY:Eletricidade para Engenheiros não Eletrotécnicos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -748,7 +736,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-compras-e-fornecedores-num-mundo-vuca-volatility-u-2f6c2-2027
  -02-02@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Gestão de Compras e Fornecedores num mundo VUCA (Volatility\, Unce
  rtainty\, Complexity e Ambiguity)
@@ -761,7 +749,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:controlo-das-fontes-de-energia-loto-lockout-tagout-f3f11-2027-02-03@lag
  enda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T080000
 SUMMARY:Controlo das Fontes de Energia – LOTO – Lockout Tagout
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -773,7 +761,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:novas-tendencias-da-agua-reutilizacao-nexus-agua-energia-emi-c683d-2027
  -02-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Novas Tendências da Água: Reutilização\, Nexus Água-Energia\, 
  Emissões de GEE\, Gestão de Dados e Desafios Futuros
@@ -787,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:manutencao-de-instalacoes-eletricas-industriais-c49f9-2027-02-05@lagend
  a.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Manutenção de Instalações Elétricas Industriais
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -798,7 +786,7 @@ URL:https://lykeion.pt/e/manutencao-de-instalacoes-eletricas-industriais-c4
 END:VEVENT
 BEGIN:VEVENT
 UID:financas-para-nao-financeiros-1f2ae-2027-02-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270215T200000
 SUMMARY:Finanças Para Não Financeiros
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -808,7 +796,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:manobras-de-exploracao-e-manutencao-em-celas-de-media-tensao-1ffc3-2027
  -02-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:Manobras de Exploração e Manutenção em Celas de Média Tensão
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -819,7 +807,7 @@ URL:https://lykeion.pt/e/manobras-de-exploracao-e-manutencao-em-celas-de-me
 END:VEVENT
 BEGIN:VEVENT
 UID:microbiologia-para-os-nao-microbiologos-e27da-2027-02-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:Microbiologia para os não Microbiólogos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -830,7 +818,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:amarracao-estiva-e-acondicionamento-de-cargas-95c42-2027-02-16@lagenda.
  pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270216T080000
 SUMMARY:Amarração\, Estiva e Acondicionamento de Cargas
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -842,7 +830,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:emissoes-difusas-de-cov-enquadramento-legal-plano-de-gestao-29b59-2027-
  02-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Emissões Difusas de COV: Enquadramento Legal\, Plano de Gestão de
   Solventes e Monitorização de Efluentes Gasosos
@@ -856,7 +844,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-da-seguranca-em-ambiente-industrial-e-construcao-c7670-2027-02-1
  6@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Gestão da Segurança em Ambiente Industrial e Construção
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -868,7 +856,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lean-manufacturing-e-sistema-puxado-por-kanban-720ca-2027-02-16@lagenda
  .pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Lean Manufacturing e Sistema Puxado por Kanban
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -879,7 +867,7 @@ URL:https://lykeion.pt/e/lean-manufacturing-e-sistema-puxado-por-kanban-720
 END:VEVENT
 BEGIN:VEVENT
 UID:tecnicas-de-vendas-e-negociacao-36c83-2027-02-17@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270217T090000
 SUMMARY:Técnicas de Vendas e Negociação
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -888,7 +876,7 @@ URL:https://lykeion.pt/e/tecnicas-de-vendas-e-negociacao-36c83.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dados-e-relatorios-ambientais-com-ia-26935-2027-02-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270218T160000
 SUMMARY:Dados e Relatórios Ambientais com IA
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -899,7 +887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:riscos-eletricos-trabalhos-em-tensao-em-instalacoes-eletrica-ef2b4-2027
  -02-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Riscos Elétricos – Trabalhos em Tensão em Instalações Elétri
  cas
@@ -912,7 +900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:acidentes-de-trabalho-enquadramento-legal-responsabilidades-fab50-2027-
  02-19@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T080000
 SUMMARY:Acidentes de Trabalho: Enquadramento Legal\, Responsabilidades e Pr
  evenção
@@ -924,7 +912,7 @@ URL:https://lykeion.pt/e/acidentes-de-trabalho-enquadramento-legal-responsa
 END:VEVENT
 BEGIN:VEVENT
 UID:industrial-maintenance-fundamentals-7f155-2027-02-19@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:Industrial Maintenance Fundamentals
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -935,7 +923,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seguranca-maquinas-e-equipamentos-de-trabalho-aplicacao-prat-9d595-2027
  -02-22@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270222T080000
 SUMMARY:Segurança Máquinas e Equipamentos de Trabalho – Aplicação Pr
  ática (DL No 50/2005 de 25 de Fevereiro e DL No 103/2008\, de 24 de Junho
@@ -950,7 +938,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:incoterms-2020-e-gestao-de-risco-no-comercio-internacional-2f220-2027-0
  2-23@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T080000
 SUMMARY:Incoterms 2020 e Gestão de Risco no Comércio Internacional
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -962,7 +950,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:metodologias-ageis-e-scrum-da-teoria-a-pratica-81621-2027-02-23@lagenda
  .pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T120000
 SUMMARY:Metodologias Ágeis e Scrum — Da Teoria à Prática
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -973,7 +961,7 @@ URL:https://lykeion.pt/e/metodologias-ageis-e-scrum-da-teoria-a-pratica-816
 END:VEVENT
 BEGIN:VEVENT
 UID:melhoria-continua-e-qualidade-analitica-19182-2027-03-02@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270302T120000
 SUMMARY:Melhoria Contínua e Qualidade Analítica
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -984,7 +972,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:elaboracao-de-planos-de-manutencao-estudo-de-casos-praticos-5d43a-2027-
  03-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270303T020000
 SUMMARY:Elaboração de Planos de Manutenção: Estudo de Casos Práticos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -996,7 +984,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:projeto-eletrico-instalacoes-industriais-privadas-de-media-e-075b1-2027
  -03-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:Projeto Elétrico – Instalações Industriais Privadas de Média 
  e Baixa Tensão – Nível Avançado
@@ -1009,7 +997,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seguranca-eletrica-em-instalacoes-eletricas-de-baixa-media-a-46da1-2027
  -03-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Segurança Elétrica em Instalações Elétricas de Baixa\, Média\
  , Alta e Muito Alta Tensão
@@ -1021,7 +1009,7 @@ URL:https://lykeion.pt/e/seguranca-eletrica-em-instalacoes-eletricas-de-bai
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-de-violoncelo-20785-2027-03-08@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:Masterclass de Violoncelo
 LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
@@ -1031,7 +1019,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eletronica-de-potencia-analise-de-circuitos-e-mitigacao-de-a-ca4f2-2027
  -03-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270309T160000
 SUMMARY:Eletrónica de Potência – Análise de Circuitos e Mitigação de
   Avarias
@@ -1044,7 +1032,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:variadores-de-velocidade-de-nivel-avancado-diagnostico-e-int-794e1-2027
  -03-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270309
 SUMMARY:Variadores de Velocidade de Nível Avançado – Diagnóstico e Int
  egração com PLC Siemens
@@ -1056,7 +1044,7 @@ URL:https://lykeion.pt/e/variadores-de-velocidade-de-nivel-avancado-diagnos
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-avancada-na-gestao-ambiental-d242b-2027-03-10@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:IA Avançada na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1065,7 +1053,7 @@ URL:https://lykeion.pt/e/ia-avancada-na-gestao-ambiental-d242b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:simulacros-industriais-e-exercicios-de-mesa-bdfed-2027-03-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270316T080000
 SUMMARY:Simulacros Industriais e Exercícios de Mesa
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1076,7 +1064,7 @@ URL:https://lykeion.pt/e/simulacros-industriais-e-exercicios-de-mesa-bdfed.
 END:VEVENT
 BEGIN:VEVENT
 UID:vsm-value-stream-mapping-8e1c3-2027-03-16@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270316T080000
 SUMMARY:VSM – Value Stream Mapping
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1086,7 +1074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feedback-conversas-dificeis-e-avaliacao-de-desempenho-efaf1-2027-03-30@
  lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270330T060000
 SUMMARY:Feedback\, Conversas Difíceis e Avaliação de Desempenho
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1098,7 +1086,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-fornecedores-e-compras-industriais-b7c95-2027-03-30@lagenda.p
  t
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270330T080000
 SUMMARY:Gestão de Fornecedores e Compras Industriais
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1110,7 +1098,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lean-para-principiantes-5s-gestao-visual-standard-work-vsm-s-4a72d-2027
  -04-01@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270401
 SUMMARY:Lean para Principiantes: 5S\, Gestão Visual\, Standard Work\, VSM\
  , SMED e PDCA
@@ -1123,7 +1111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:correcao-do-fator-potencia-projeto-e-dimensionamento-de-bate-ab2ce-2027
  -04-02@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270402
 SUMMARY:Correção do Fator Potência: Projeto e Dimensionamento de Bateria
  s de Condensadores
@@ -1135,7 +1123,7 @@ URL:https://lykeion.pt/e/correcao-do-fator-potencia-projeto-e-dimensionamen
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-de-violino-527a2-2027-04-05@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Masterclass de Violino
 LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
@@ -1145,7 +1133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-projetos-tecnologicos-dos-requisitos-a-estimativa-00c87-2027-
  04-08@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T160000
 SUMMARY:Gestão de Projetos Tecnológicos — Dos Requisitos à Estimativa 
  e Orçamentação
@@ -1158,7 +1146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-curso-breve-o-novo-codigo-de-procedimento-administrativo-ac88e-2027
  -04-13@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270413T120000
 SUMMARY:III Curso Breve - O Novo Código de Procedimento Administrativo
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -1169,7 +1157,7 @@ URL:https://lykeion.pt/e/iii-curso-breve-o-novo-codigo-de-procedimento-admi
 END:VEVENT
 BEGIN:VEVENT
 UID:introducao-a-programacao-de-arduino-37582-2027-04-13@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:Introdução à Programação de Arduino
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1180,7 +1168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-14@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T183000
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business “Sh
  adows of the Past\, Narratives of the Present
@@ -1194,7 +1182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:manutencao-de-instalacoes-eletricas-em-atmosferas-explosivas-b77b3-2027
  -04-15@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:Manutenção de Instalações Elétricas em Atmosferas Explosivas 
  – ATEX
@@ -1206,7 +1194,7 @@ URL:https://lykeion.pt/e/manutencao-de-instalacoes-eletricas-em-atmosferas-
 END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-de-violino-ea2e1-2027-04-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:Masterclass de Violino
 LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
@@ -1216,7 +1204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sustentabilidade-industrial-e-economia-circular-974b4-2027-04-27@lagend
  a.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Sustentabilidade Industrial e Economia Circular
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1228,7 +1216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-29@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business: “R
  eading the World Through Art”\, Rita Marques (Porto Business School & Pe
@@ -1242,7 +1230,7 @@ URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
 END:VEVENT
 BEGIN:VEVENT
 UID:phd-summer-school-2025-eac72-2027-05-01@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270501T090000
 SUMMARY:PhD Summer School 2025
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal

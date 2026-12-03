@@ -6,19 +6,9 @@ X-WR-CALNAME:ISPA (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:seminarios-clinicos-clinica-e-migracao-0fd68-2026-12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T163000
-SUMMARY:Seminários Clínicos – Clínica e Migração
-LOCATION:ISPA – Instituto Universitário
-DESCRIPTION:https://www.ispa.pt/agenda/eventos/seminarios-clinicos-clinica-
- e-migracao/
-URL:https://lykeion.pt/e/seminarios-clinicos-clinica-e-migracao-0fd68.html
-END:VEVENT
-BEGIN:VEVENT
 UID:conferencia-o-lado-invisivel-da-comunicacao-humana-emocoes-o-ddae8-2026
  -12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T150000
 SUMMARY:CONFERÊNCIA | O lado invisível da comunicação humana: emoções
  \, odores corporais e comportamento
@@ -30,7 +20,7 @@ URL:https://lykeion.pt/e/conferencia-o-lado-invisivel-da-comunicacao-humana
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-13627-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T110000
 SUMMARY:Provas de Doutoramento: João Carlos Gil Almeida
 LOCATION:ISPA – Instituto Universitário
@@ -39,9 +29,19 @@ DESCRIPTION:https://www.ispa.pt/agenda/eventos/provas-doutoramento-joao-car
 URL:https://lykeion.pt/e/provas-de-doutoramento-13627.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminarios-clinicos-clinica-e-migracao-0fd68-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Lisbon:20261203T163000
+SUMMARY:Seminários Clínicos – Clínica e Migração
+LOCATION:ISPA – Instituto Universitário
+DESCRIPTION:https://www.ispa.pt/agenda/eventos/seminarios-clinicos-clinica-
+ e-migracao/
+URL:https://lykeion.pt/e/seminarios-clinicos-clinica-e-migracao-0fd68.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conferencia-navigating-emotional-waters-to-support-learning-42939-2026-
  12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T143000
 SUMMARY:CONFERÊNCIA | Navigating emotional waters to support learning and 
  resilience
@@ -54,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-do-prof-doutor-daniel-cunha-monteiro-de-bc275-2027-
  02-26@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T110000
 SUMMARY:Provas de Agregação do Prof. Doutor Daniel Cunha Monteiro de Sous
  a

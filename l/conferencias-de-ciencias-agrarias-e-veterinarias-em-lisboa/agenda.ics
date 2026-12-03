@@ -7,10 +7,19 @@ X-WR-CALNAME:Conferências e seminários de ciências agrárias e veteriná
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:2a-palestra-37bb4-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:2a palestra
+LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
+DESCRIPTION:https://www.isa.ulisboa.pt/evento/2a-palestra-inclusive-spaces
+URL:https://lykeion.pt/e/2a-palestra-37bb4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-viagens-com-ciencia-o-olhar-dos-investigadores-8501f-2026-12-
- 02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+ 03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:Exposição “Viagens com Ciência: O Olhar dos Investigadores
 LOCATION:Laboratório Associado TERRA
 DESCRIPTION:https://labterra.pt/agenda/exposicao-viagens-com-ciencia-o-olha
@@ -19,9 +28,9 @@ URL:https://lykeion.pt/e/exposicao-viagens-com-ciencia-o-olhar-dos-investig
  adores-8501f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
+UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-03@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
 SUMMARY:Floresta: Uma Experiência de Raiz
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
  ões
@@ -30,18 +39,9 @@ DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
 URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2a-palestra-37bb4-2026-12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:2a palestra
-LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
-DESCRIPTION:https://www.isa.ulisboa.pt/evento/2a-palestra-inclusive-spaces
-URL:https://lykeion.pt/e/2a-palestra-37bb4.html
-END:VEVENT
-BEGIN:VEVENT
 UID:lancamento-do-livro-manter-a-peste-textos-reunidos-fea0e-2026-12-04@lag
  enda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T183000
 SUMMARY:Lançamento do livro: Manter a Peste – Textos Reunidos
 LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
@@ -54,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:professor-antonio-guerreiro-de-brito-apresenta-investigacao-c8da5-2026-
  12-05@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261205T150000
 SUMMARY:Professor António Guerreiro de Brito apresenta investigação sobr
  e a recuperação de recursos a partir de águas residuais
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-floresta-e-agricultura-perante-o-eudr-desafios-em-cae5e-2026-
  12-09@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T090000
 SUMMARY:Seminário | Floresta e agricultura perante o EUDR: desafios em deb
  ate
@@ -79,7 +79,7 @@ URL:https://lykeion.pt/e/seminario-floresta-e-agricultura-perante-o-eudr-de
 END:VEVENT
 BEGIN:VEVENT
 UID:viii-jornadas-do-gtie-a6c40-2026-12-13@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:VIII Jornadas do GTIE
 LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
@@ -90,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:horizon-europe-info-dayscluster-6-food-bioeconomy-natural-re-ed404-2027
  -01-13@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Horizon Europe info days—Cluster 6 Food\, Bioeconomy\, Natural Re
  sources\, Agriculture and Environment

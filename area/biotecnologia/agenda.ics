@@ -6,43 +6,9 @@ X-WR-CALNAME:Biotecnologia (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-luisa-santos-souza-freitas-mestrado-em-d6ea1-2026
- -12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Provas de mestrado de Luisa Santos Souza Freitas . — Mestrado em 
- Investigação Biomédica
-LOCATION:NOVA Medical School
-DESCRIPTION:https://www.nms.unl.pt/pt-pt/ensino/provas-academicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-luisa-santos-souza-freitas-m
- estrado-em-d6ea1.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminar-cycle-in-biomedical-engineering-2a728-2026-12-02@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Seminar Cycle in Biomedical Engineering
-LOCATION:Centro de Biotecnologia e Química Fina\, Porto
-DESCRIPTION:https://cbqf.esb.ucp.pt/events/seminar-cycle-biomedical-enginee
- ring
-URL:https://lykeion.pt/e/seminar-cycle-in-biomedical-engineering-2a728.html
-END:VEVENT
-BEGIN:VEVENT
-UID:shared-lectures-da-e3udres2-ciencias-da-vida-524c2-2026-12-02@lagenda.p
- t
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Lisbon:20261202T153000
-SUMMARY:Shared Lectures da E3UDRES2 | Ciências da Vida
-LOCATION:Instituto Politécnico de Setúbal\, Setúbal
-DESCRIPTION:https://www.unips.pt/eventos/shared-lectures-da-e%c2%b3udres%c2
- %b2-ciencias-da-vida/
-URL:https://lykeion.pt/e/shared-lectures-da-e3udres2-ciencias-da-vida-524c2
- .html
-END:VEVENT
-BEGIN:VEVENT
 UID:economia-azul-biotecnologia-e-empreendedorismo-de-base-cient-7e84e-2026
  -12-03@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261203T160000
 SUMMARY:Economia azul\, biotecnologia e empreendedorismo de base científic
  a
@@ -55,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exploring-physical-and-chemical-foaming-routes-for-sustainab-9b992-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Exploring physical and chemical foaming routes for sustainable pack
  aging
@@ -68,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sara-margarida-almeida-mestrado-em-inv-346c4-2026
  -12-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Provas de mestrado de Sara Margarida Almeida . — Mestrado em Inve
  stigação Biomédica
@@ -78,10 +44,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-sara-margarida-almeida-mestr
  ado-em-inv-346c4.html
 END:VEVENT
 BEGIN:VEVENT
+UID:defesa-publica-de-dissertacao-do-mestrado-em-toxicologia-e-c-3d95b-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T100000
+SUMMARY:Defesa Pública de Dissertação do Mestrado em Toxicologia e Conta
+ minação Ambientais
+LOCATION:ICBAS – Instituto de Ciências Biomédicas Abel Salazar\, Porto
+DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
+ 83472
+URL:https://lykeion.pt/e/defesa-publica-de-dissertacao-do-mestrado-em-toxic
+ ologia-e-c-3d95b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-de-marta-da-costa-83708-2026
  -12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T110000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica de Marta da Costa Sousa
   — Espumas de proteínas humanas como uma nova estratégia para melhorar
   a regeneração de tecidos
@@ -93,8 +72,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-de-nicole-da-silv-45dfd-2026
  -12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica de Nicole da Silva Teix
  eira — Aplicação de Sensores Óticos na Avaliação da Rigidez Arteria
  l Carotídea e Parâmetros Hemodinâmicos
@@ -106,8 +85,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-de-sumeja-ferreir-4ae83-2026
  -12-10@lagenda.pt
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T113000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica de Sumeja Ferreira — 
  Avaliação eletroquímica de elétrodos à base de péptidos para bateria
  s biocompatíveis
@@ -119,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-nanomateriais-em-bioengenharia-proprieda-14eb2-2026
  -12-18@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T110000
 SUMMARY:Provas de Agregação: ''Nanomateriais em bioengenharia: propriedad
  es\, síntese e aplicações''
@@ -132,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-biomedica-de-marta-antu-1be27-2027
  -01-04@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Provas de doutoramento em Engenharia Biomédica de Marta Antunes Ev
  angelista Loures Xavier — Resting-State Brain Network Dynamics: Characte
@@ -146,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20th-international-joint-conference-on-biomedical-engineerin-1c23b-2027
  -02-19@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:20th International Joint Conference on Biomedical Engineering Syste
  ms and Technologies
@@ -159,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fct-increases-investment-and-phd-scholarships-for-2026-call-0d83a-2027-
  02-24@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:FCT increases Investment and PhD Scholarships for 2026 Call
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -172,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
  4@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -184,7 +163,7 @@ URL:https://lykeion.pt/e/h2oforall-nominated-for-the-ersar-innovation-award
 END:VEVENT
 BEGIN:VEVENT
 UID:phd-defence-29abc-2027-04-29@lagenda.pt
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Provas de doutoramento Beatriz Sales bandarra
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
