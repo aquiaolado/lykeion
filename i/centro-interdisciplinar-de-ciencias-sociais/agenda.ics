@@ -6,21 +6,9 @@ X-WR-CALNAME:CICS.NOVA (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-03@lagen
- da.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:26 Exposição Etnografias da Pastorícia
-LOCATION:Centro Interdisciplinar de Ciências Sociais
-DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/exposicao-etnografias-
- da-pastoricia/
-URL:https://lykeion.pt/e/26-17-dez-26-exposicao-etnografias-da-pastoricia-a
- 35a7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:26-ciclo-de-conferencias-sobre-condicoes-de-trabalho-9ad21-2026-12-04@l
  agenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:26 Ciclo De Conferências Sobre Condições De Trabalho
 LOCATION:Centro Interdisciplinar de Ciências Sociais
@@ -30,8 +18,20 @@ URL:https://lykeion.pt/e/26-ciclo-de-conferencias-sobre-condicoes-de-trabal
  ho-9ad21.html
 END:VEVENT
 BEGIN:VEVENT
+UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-04@lagen
+ da.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:26 Exposição Etnografias da Pastorícia
+LOCATION:Centro Interdisciplinar de Ciências Sociais
+DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/exposicao-etnografias-
+ da-pastoricia/
+URL:https://lykeion.pt/e/26-17-dez-26-exposicao-etnografias-da-pastoricia-a
+ 35a7.html
+END:VEVENT
+BEGIN:VEVENT
 UID:9-a-10-dez-2026-torre-b-avenida-de-berna-b276d-2026-12-09@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T123000
 SUMMARY:Música e poesia Paul énéour Yvon e Jianan hua
 LOCATION:Centro Interdisciplinar de Ciências Sociais

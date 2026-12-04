@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:6th-international-conference-on-information-technology-in-ge-52c92-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
 SUMMARY:6th International Conference on Information Technology in Geo-Engin
  eering (ICITG 2026) / JTC2 Workshop\, 2 a 4 de dezembro de 2026
 LOCATION:Sociedade Portuguesa de Geotecnia
@@ -21,48 +21,9 @@ URL:https://lykeion.pt/e/6th-international-conference-on-information-techno
  logy-in-ge-52c92.html
 END:VEVENT
 BEGIN:VEVENT
-UID:herwig-hauser-2026-12-03-10-00-00-00-10h-mini-course-on-elli-c1345-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Herwig Hauser\, 2026-12-03/10:00:00+00\, 10h\, Mini-course on Ellip
- tic Curves: Number Theory
-LOCATION:Centro de Análise Matemática Geometria e Sistemas Dinâmicos
-DESCRIPTION:https://math.tecnico.ulisboa.pthttps://geolis.math.tecnico.ulis
- boa.pt/seminars?action=show&amp\,id=7893
-URL:https://lykeion.pt/e/herwig-hauser-2026-12-03-10-00-00-00-10h-mini-cour
- se-on-elli-c1345.html
-END:VEVENT
-BEGIN:VEVENT
-UID:tecnico-expert-talks-a-gestao-de-empresas-familiares-82cc9-2026-12-03@l
- agenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T180000
-SUMMARY:Técnico+Expert Talks: A Gestão de Empresas Familiares
-LOCATION:Instituto Superior Técnico
-DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/tecnicoexpert-talks-a-ges
- tao-de-empresas-familiares-2/
-URL:https://lykeion.pt/e/tecnico-expert-talks-a-gestao-de-empresas-familiar
- es-82cc9.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xangai-participacao-portuguesa-na-exposicao-between-elsewher-4b65b-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Xangai: Participação portuguesa na exposição “Between Elsewhe
- res: Memory and Identity Across Cultures
-LOCATION:Camões - Instituto da Cooperação e da Língua
-DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
- portuguesa/agenda/xangai-participacao-portuguesa-na-exposicao-between-else
- wheres-memory-and-identity-across-cultures
-URL:https://lykeion.pt/e/xangai-participacao-portuguesa-na-exposicao-betwee
- n-elsewher-4b65b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:encontro-comunicacao-estrategica-sustentabilidade-e-greenwas-3e89c-2026
  -12-04@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T093000
 SUMMARY:Encontro: Comunicação Estratégica\, Sustentabilidade e Greenwash
  ing
@@ -75,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-politica-energetica-em-portugal-gerir-a-inovacao-c-06896-2026
  -12-04@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T150000
 SUMMARY:Seminário “Política energética em Portugal: gerir a inovação
   com previsibilidade
@@ -88,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2026-12-04@lagenda.
  pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T153000
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -98,9 +59,23 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-zotero-via-zoom-meeting-770e
  6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:xangai-participacao-portuguesa-na-exposicao-between-elsewher-4b65b-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Xangai: Participação portuguesa na exposição “Between Elsewhe
+ res: Memory and Identity Across Cultures
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/xangai-participacao-portuguesa-na-exposicao-between-else
+ wheres-memory-and-identity-across-cultures
+URL:https://lykeion.pt/e/xangai-participacao-portuguesa-na-exposicao-betwee
+ n-elsewher-4b65b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:icst2026-19th-international-conference-on-sensing-technology-21438-2026
  -12-07@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261207
 SUMMARY:ICST2026 - 19th International Conference on Sensing Technology
 LOCATION:Instituto de Telecomunicações
@@ -111,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-excel-funcoes-essenciais-af6e7-2026-12-09@lagenda
  .pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T140000
 SUMMARY:Webinar – Introdução ao Excel: funções essenciais
 LOCATION:Instituto Superior Técnico
@@ -122,7 +97,7 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-excel-funcoes-essenciais-af6
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-a-vida-como-materia-1226d-2026-12-10@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T093000
 SUMMARY:Seminário: A Vida como Matéria
 LOCATION:Jardim Botânico Tropical
@@ -132,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lisbon-wade-webinar-in-analysis-and-differential-equations-79a8a-2026-1
  2-11@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Lisbon WADE — Webinar in Analysis and Differential Equations
 LOCATION:Departamento de Matemática (DM)
@@ -143,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nicolas-gues-2026-12-11-10-00-00-00-10h-on-the-tame-homotopy-793ca-2026
  -12-11@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Nicolas Guès\, 2026-12-11/10:00:00+00\, 10h\, On the tame homotopy
   type of knot spaces
@@ -156,7 +131,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-energias-sonoras-o-impacto-das-transicoes-energeti-35018-2026
  -12-11@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
 SUMMARY:Seminário: Energias Sonoras. O impacto das transições energétic
  as nos instrumentos tradicionais de sopro do Sul de Itália
@@ -171,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2026-12-12@lagenda.
  pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T153000
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -183,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10-a-conferencia-anual-da-redesaude-da-universidade-de-lisbo-52e26-2026
  -12-16@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T090000
 SUMMARY:10.ª Conferência Anual da redeSAÚDE da Universidade de Lisboa 
  “Citizen Science in Health: from Individual Participation to Societal Im
@@ -198,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:maretec-talks-4-oceans-and-whale-twin-european-projects-for-97751-2026-
  12-16@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T110000
 SUMMARY:MARETEC Talks “4-Oceans and Whale-Twin: European projects for a g
  lobal and local history of marine life
@@ -212,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-a-nova-lei-das-financas-locais-desafios-desempen-72cf5-2026
  -12-17@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T091500
 SUMMARY:Conferência «A Nova Lei das Finanças Locais – Desafios\, desem
  penho e sustentabilidade financeira»
@@ -225,7 +200,7 @@ URL:https://lykeion.pt/e/conferencia-a-nova-lei-das-financas-locais-desafio
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-zotero-essencial-e-complementar-88559-2027-01-05@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 SUMMARY:Webinar – Zotero essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -235,7 +210,7 @@ URL:https://lykeion.pt/e/webinar-zotero-essencial-e-complementar-88559.html
 END:VEVENT
 BEGIN:VEVENT
 UID:symposium-d06c6-2027-01-07@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Symposium
 LOCATION:Departamento de Matemática (DM)
@@ -244,7 +219,7 @@ URL:https://lykeion.pt/e/symposium-d06c6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sessao-cienciavitae-a15ac-2027-01-08@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T103000
 SUMMARY:Sessão CIENCIAVITAE
 LOCATION:Instituto Superior Técnico
@@ -254,7 +229,7 @@ URL:https://lykeion.pt/e/sessao-cienciavitae-a15ac.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-workshop-de-latex-ef2eb-2027-01-13@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T140000
 SUMMARY:Webinar – Workshop de LaTeX
 LOCATION:Instituto Superior Técnico
@@ -265,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spe-distinguished-lecture-the-exceptional-price-performance-0bf27-2027-
  01-14@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T120000
 SUMMARY:SPE Distinguished Lecture-“The Exceptional Price Performance of O
  il- Explanati...
@@ -278,7 +253,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-evitar-o-plagio-na-escrita-de-trabalhos-academi-ae1c8-2027
  -01-20@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T163000
 SUMMARY:Webinar – Como evitar o plágio na escrita de trabalhos académic
  os
@@ -291,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cerena-seminar-managing-our-land-back-to-the-future-making-u-a7787-2027
  -01-25@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270125T113000
 SUMMARY:CERENA Seminar: Managing our land back to the future: making use of
   the vantag...
@@ -303,7 +278,7 @@ URL:https://lykeion.pt/e/cerena-seminar-managing-our-land-back-to-the-futur
 END:VEVENT
 BEGIN:VEVENT
 UID:sessao-cienciavitae-b9cb1-2027-01-26@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Sessão CIÊNCIAVITAE apresentação e vídeo disponíveis
 LOCATION:Instituto Superior Técnico
@@ -314,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-recommendations-for-publishing-in-international-jour-37b83-2027
  -02-03@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T163000
 SUMMARY:Webinar – Recommendations for publishing in international journal
  s
@@ -327,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-conhecer-os-servicos-da-biblioteca-do-tecnico-via-zo-18ab0-2027
  -02-06@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T153000
 SUMMARY:Webinar – Conhecer os serviços da Biblioteca do Técnico – via
   Zoom meeting
@@ -340,7 +315,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-compliance-e-sustentabilidade-uma-perspetiva-luso-a6402-2027-
  02-08@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270208T120000
 SUMMARY:Seminário: Compliance e Sustentabilidade - uma perspetiva luso-bra
  sileira
@@ -352,7 +327,7 @@ URL:https://lykeion.pt/e/seminario-compliance-e-sustentabilidade-uma-perspe
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-53ff7-2027-02-10@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270210T100000
 SUMMARY:Webinar oficina do canva como criar apresentações dinâmicas e in
  clusivas
@@ -364,7 +339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-aceder-ao-conhecimento-a-biblioteca-do-tecnico-ajuda-84af5-2027
  -02-12@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270212T100000
 SUMMARY:Webinar – Aceder ao conhecimento: a Biblioteca do Técnico ajuda!
 LOCATION:Instituto Superior Técnico
@@ -375,7 +350,7 @@ URL:https://lykeion.pt/e/webinar-aceder-ao-conhecimento-a-biblioteca-do-tec
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-8bb2b-2027-02-17@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270217T100000
 SUMMARY:Webinar como fazer uma apresentação de sucesso
 LOCATION:Instituto Superior Técnico
@@ -386,7 +361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:europeia-conferencia-sobre-o-futuro-da-europa-3af97-2027-02-18@lagenda.
  pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270218T113000
 SUMMARY:Europeia Conferência sobre o Futuro da Europa
 LOCATION:Centro de Informação Europeia Jacques Delors
@@ -397,7 +372,7 @@ URL:https://lykeion.pt/e/europeia-conferencia-sobre-o-futuro-da-europa-3af9
 END:VEVENT
 BEGIN:VEVENT
 UID:os-valores-europeus-e-o-futuro-da-uniao-3af97-2027-02-18@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270218T113000
 SUMMARY:Os valores europeus e o futuro da União
 LOCATION:Centro de Informação Europeia Jacques Delors
@@ -408,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-conhecer-os-servicos-da-biblioteca-do-ist-via-zoom-4e0ca-2027-
  02-22@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270222T100000
 SUMMARY:Formação – Conhecer os serviços da Biblioteca do IST – via Z
  oom meeting
@@ -420,7 +395,7 @@ URL:https://lykeion.pt/e/formacao-conhecer-os-servicos-da-biblioteca-do-ist
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-0e2fc-2027-02-24@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270224T100000
 SUMMARY:Webinar ebsco Discovery service pesquisa de informação para os tr
  abalhos académicos
@@ -432,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cerena-seminar-innovation-in-the-geo-modelling-workflow-a-ge-5d7ce-2027
  -02-25@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270225T110000
 SUMMARY:CERENA Seminar: Innovation in the geo-modelling workflow: a geophys
  ical perspec...
@@ -445,7 +420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-scholar-desvendando-o-labirinto-guia-para-o-deposito-181f7-2027
  -02-26@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T170000
 SUMMARY:Webinar – Scholar\, desvendando o labirinto: guia para o depósit
  o no Repositório Institucional
@@ -458,7 +433,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-comportamento-etico-na-ciencia-citar-e-referenciar-e-90894-2027
  -02-27@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T163000
 SUMMARY:Webinar – Comportamento ético na ciência: citar e referenciar e
  m trabalhos científicos – via Zoom meeting
@@ -472,7 +447,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-conhecer-os-servicos-da-biblioteca-do-tecnico-via-z-4e0ca-2027
  -03-07@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T100000
 SUMMARY:Formação – Conhecer os serviços da Biblioteca do Técnico – 
  via Zoom meeting
@@ -484,7 +459,7 @@ URL:https://lykeion.pt/e/formacao-conhecer-os-servicos-da-biblioteca-do-tec
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-5e6cb-2027-03-10@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Webinar revistas científicas onde publicar
 LOCATION:Instituto Superior Técnico
@@ -495,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-recuperar-informacao-com-a-b-on-via-zoom-meetin-bc18b-2027
  -03-13@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270313T153000
 SUMMARY:Webinar – Como recuperar informação com a b-on – via Zoom mee
  ting
@@ -508,7 +483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-comportamento-etico-na-ciencia-citar-e-referenciar-dd840-2027-
  03-21@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T170000
 SUMMARY:Formação – Comportamento ético na ciência: citar e referencia
  r em trabalhos científicos – via Zoom meeting
@@ -521,7 +496,7 @@ URL:https://lykeion.pt/e/formacao-comportamento-etico-na-ciencia-citar-e-re
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-0aa15-2027-03-21@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T153000
 SUMMARY:Webinar integração da IA na Academia ferramentas e reflexões ét
  icas
@@ -533,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aerobest-2027-iv-eccomas-thematic-conference-on-multidiscipl-e4255-2027
  -03-25@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:AeroBest 2027 – IV ECCOMAS Thematic Conference on Multidisciplina
  ry Design Optimization of Aerospace Systems
@@ -547,7 +522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-descubra-os-recursos-de-informacao-da-universidade-f0e89-2027-
  03-28@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T100000
 SUMMARY:Formação – Descubra os recursos de informação da Universidade
   de Lisboa: EDS e B-on – via Zoom meeting
@@ -560,7 +535,7 @@ URL:https://lykeion.pt/e/formacao-descubra-os-recursos-de-informacao-da-uni
 END:VEVENT
 BEGIN:VEVENT
 UID:webinars-mendeley-20-1357c-2027-03-28@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T153000
 SUMMARY:Webinars Mendeley ― 20
 LOCATION:Instituto Superior Técnico
@@ -570,7 +545,7 @@ URL:https://lykeion.pt/e/webinars-mendeley-20-1357c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-549f9-2027-03-31@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270331T100000
 SUMMARY:Webinar Mendeley essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -581,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-de-latex-4-de-abril-via-zoom-meeting-9aad7-2027-04-04@lagenda.
  pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270404T140000
 SUMMARY:Workshop de LaTeX ― 4 de abril ― via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -592,7 +567,7 @@ URL:https://lykeion.pt/e/workshop-de-latex-4-de-abril-via-zoom-meeting-9aad
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-9883d-2027-04-07@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Webinar google sites para promover projetos de investigação
 LOCATION:Instituto Superior Técnico
@@ -603,7 +578,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-recuperar-informacao-com-a-b-on-17687-2027-04-08@lagenda.p
  t
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T100000
 SUMMARY:Webinar ― Como recuperar informação com a b-on
 LOCATION:Instituto Superior Técnico
@@ -615,7 +590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-como-encontrar-publicacoes-na-b-on-conheca-a-nova-i-afdf8-2027
  -04-11@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270411T100000
 SUMMARY:Formação – Como encontrar publicações na B-on: conheça a nov
  a interface de pesquisa – via Zoom meeting
@@ -629,7 +604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-utilizar-a-biblioteca-do-conhecimento-online-b-on-v-f1140-2027
  -04-13@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270413T150000
 SUMMARY:Formação – Utilizar a Biblioteca do Conhecimento Online (b-on) 
  – via Zoom meeting
@@ -642,7 +617,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-fazer-uma-apresentacao-de-sucesso-via-zoom-meet-8bb2b-2027
  -04-15@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270415T100000
 SUMMARY:Webinar – Como fazer uma apresentação de sucesso – via Zoom m
  eeting
@@ -655,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:site-thumbnail-ai-robotics-in-healthcare-a-challenge-for-law-e9e3c-2027
  -04-17@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T090000
 SUMMARY:Ai robotics in Healthcare a challenge for Law and tech
 LOCATION:NOVA School of Law
@@ -666,7 +641,7 @@ URL:https://lykeion.pt/e/site-thumbnail-ai-robotics-in-healthcare-a-challen
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-aberto-do-tecnico-2027-06b66-2027-04-17@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T093000
 SUMMARY:Dia Aberto do Técnico 2027
 LOCATION:Instituto Superior Técnico
@@ -676,7 +651,7 @@ URL:https://lykeion.pt/e/dia-aberto-do-tecnico-2027-06b66.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinars-research-smarter-web-of-science-5b9bd-2027-04-20@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270420T103000
 SUMMARY:Webinars “Research. Smarter.” – Web of Science
 LOCATION:Instituto Superior Técnico
@@ -687,7 +662,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-repositorio-institucional-do-tecnico-scholar-822fb-2027-04-21@l
  agenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270421T163000
 SUMMARY:Webinar – Repositório Institucional do Técnico: Scholar
 LOCATION:Instituto Superior Técnico
@@ -699,7 +674,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-introducao-ao-mendeley-via-zoom-meeting-2dd7e-2027-04-27@lagen
  da.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270427T150000
 SUMMARY:Formação – Introdução ao Mendeley – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -711,7 +686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-utilizar-a-biblioteca-do-conhecimento-online-b-on-v-f1140-2027
  -04-27@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270427T100000
 SUMMARY:Formação – Utilizar a Biblioteca do Conhecimento Online (b-on) 
  – via Zoom meeting

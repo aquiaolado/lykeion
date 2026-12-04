@@ -7,10 +7,10 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia no Port
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:2nd-mobilise-symposium-in-molecular-bioengineering-3a930-2026-12-03@lag
+UID:2nd-mobilise-symposium-in-molecular-bioengineering-3a930-2026-12-04@lag
  enda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
 SUMMARY:2nd MOBILIsE Symposium in Molecular Bioengineering
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
 DESCRIPTION:https://www.i3s.up.pt/event.php?v=425
@@ -18,68 +18,9 @@ URL:https://lykeion.pt/e/2nd-mobilise-symposium-in-molecular-bioengineering
  -3a930.html
 END:VEVENT
 BEGIN:VEVENT
-UID:academia-da-robotica-20262027-4e764-2026-12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T020000
-SUMMARY:Academia da Robótica 2026–2027
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
-URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
-END:VEVENT
-BEGIN:VEVENT
-UID:creativity-talks-alternative-approaches-to-creative-ai-diver-c2b71-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T173000
-SUMMARY:Creativity Talks: ''Alternative Approaches to Creative AI: Diversit
- y\, Literacy and Depolarization''\, por Prof. Philippe Pasquier (SIAT - Si
- mon Fraser University)
-LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/feup/pt/noticias_geral.ver_noticia?P_NR=2
- 04122
-URL:https://lykeion.pt/e/creativity-talks-alternative-approaches-to-creativ
- e-ai-diver-c2b71.html
-END:VEVENT
-BEGIN:VEVENT
-UID:economia-azul-biotecnologia-e-empreendedorismo-de-base-cient-7e84e-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T160000
-SUMMARY:Economia azul\, biotecnologia e empreendedorismo de base científic
- a
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/eventos/economia-azul-biotecnologia-e-empr
- eendedorismo-de-base-cientifica
-URL:https://lykeion.pt/e/economia-azul-biotecnologia-e-empreendedorismo-de-
- base-cient-7e84e.html
-END:VEVENT
-BEGIN:VEVENT
-UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Lisbon:20261203T083000
-SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
- 9 de novembro a 31 de dezembro
-LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
-DESCRIPTION:https://www.up.pt/eventos/event/exposicao-100-anos-da-faculdade
- -de-engenharia-1926
-URL:https://lykeion.pt/e/exposicao-100-anos-da-faculdade-de-engenharia-1926
- -2026-19-d-ba4ec.html
-END:VEVENT
-BEGIN:VEVENT
-UID:palestras-ambiente-e-sustentabilidade-319f7-2026-12-03@lagenda.pt
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Palestras «Ambiente e Sustentabilidade»
-LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
-DESCRIPTION:https://www.up.pt/eventos/event/palestras-ambiente-e-sustentabi
- lidade
-URL:https://lykeion.pt/e/palestras-ambiente-e-sustentabilidade-319f7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exploring-physical-and-chemical-foaming-routes-for-sustainab-9b992-2026
  -12-04@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Exploring physical and chemical foaming routes for sustainable pack
  aging
@@ -90,9 +31,22 @@ URL:https://lykeion.pt/e/exploring-physical-and-chemical-foaming-routes-for
  -sustainab-9b992.html
 END:VEVENT
 BEGIN:VEVENT
+UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T083000
+SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
+ 9 de novembro a 31 de dezembro
+LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/exposicao-100-anos-da-faculdade
+ -de-engenharia-1926
+URL:https://lykeion.pt/e/exposicao-100-anos-da-faculdade-de-engenharia-1926
+ -2026-19-d-ba4ec.html
+END:VEVENT
+BEGIN:VEVENT
 UID:moderacao-do-seminario-biometano-perspetivas-para-portugal-2924f-2027-0
  3-20@lagenda.pt
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Moderação do Seminário «Biometano: Perspetivas para Portugal»
 LOCATION:CoLAB BIOREF\, Porto
