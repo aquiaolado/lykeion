@@ -6,6 +6,15 @@ X-WR-CALNAME:Centro Ciência Viva do Algarve (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:4-dezembro-b65f6-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:4 Dezembro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
+URL:https://lykeion.pt/e/4-dezembro-b65f6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:atlas-do-imaginario-093f1-2026-12-05@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261205T103000

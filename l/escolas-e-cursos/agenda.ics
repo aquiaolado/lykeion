@@ -6,25 +6,6 @@ X-WR-CALNAME:Escolas de verão e cursos avançados (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gestao-de-stocks-e-armazens-bd796-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-SUMMARY:Gestão de Stocks e Armazéns
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/gestao-de-stocks-e-armazens/
-URL:https://lykeion.pt/e/gestao-de-stocks-e-armazens-bd796.html
-END:VEVENT
-BEGIN:VEVENT
-UID:manutencao-de-grupos-geradores-e-upss-3a029-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T080000
-SUMMARY:Manutenção de Grupos Geradores e UPSs
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/manutencao-de-grupos-geradores-e
- -upss/
-URL:https://lykeion.pt/e/manutencao-de-grupos-geradores-e-upss-3a029.html
-END:VEVENT
-BEGIN:VEVENT
 UID:masterclass-ma-in-intercultural-studies-for-business-entrepr-4dd89-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -49,13 +30,14 @@ DESCRIPTION:https://www.esmae.ipp.pt/noticias/masterclass-de-canto-com-oles
 URL:https://lykeion.pt/e/masterclass-de-canto-com-olesya-tutova-04770.html
 END:VEVENT
 BEGIN:VEVENT
-UID:masterclass-de-trombone-com-justin-clark-79d84-2026-12-04@lagenda.pt
+UID:masterclass-de-trombone-com-justin-clark-56dd8-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
+DTSTART;TZID=Europe/Lisbon:20261204T170000
 SUMMARY:Masterclass de Trombone com Justin Clark
 LOCATION:Escola Superior de Música de Lisboa
-DESCRIPTION:https://www.esml.upl.pt/en/events
-URL:https://lykeion.pt/e/masterclass-de-trombone-com-justin-clark-79d84.htm
+DESCRIPTION:https://www.esml.upl.pt/programacao/masterclass-de-trombone-com
+ -justin-clark
+URL:https://lykeion.pt/e/masterclass-de-trombone-com-justin-clark-56dd8.htm
  l
 END:VEVENT
 BEGIN:VEVENT
@@ -85,16 +67,6 @@ LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
 DESCRIPTION:https://www.ubi.pt/Evento/24242
 URL:https://lykeion.pt/e/masterclass-active-breaks-in-healthcare-settings-a
  -workplace-9d544.html
-END:VEVENT
-BEGIN:VEVENT
-UID:workshop-amendoas-de-chocolate-7b914-2026-12-05@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261205T050000
-SUMMARY:Workshop Amêndoas de chocolate
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/18166.html?order_by=-1
-URL:https://lykeion.pt/e/workshop-amendoas-de-chocolate-7b914.html
 END:VEVENT
 BEGIN:VEVENT
 UID:corrosao-fundamentos-e-prevencao-f2ea0-2026-12-07@lagenda.pt
@@ -129,6 +101,16 @@ DESCRIPTION:https://www.cfpsa.pt/courses/show/18512.html?order_by=-1
 URL:https://lykeion.pt/e/comer-com-sustentabilidade-b6088.html
 END:VEVENT
 BEGIN:VEVENT
+UID:fritos-e-broinhas-de-natal-b2ade-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T070000
+SUMMARY:Fritos e broinhas de Natal
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18514.html?order_by=-1
+URL:https://lykeion.pt/e/fritos-e-broinhas-de-natal-b2ade.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-do-stress-do-profissional-98296-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T173000
@@ -150,6 +132,18 @@ LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
 DESCRIPTION:https://www.cfpsa.pt/courses/show/18311.html?order_by=-1
 URL:https://lykeion.pt/e/implementar-as-regras-de-cortesia-etiqueta-e-proto
  colo-no-at-f17dc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:introducao-aos-principios-da-gestao-e-controlo-de-custos-de78b-2026-12-
+ 09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T080000
+SUMMARY:Introdução aos princípios da gestão e controlo de custos
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17755.html?order_by=-1
+URL:https://lykeion.pt/e/introducao-aos-principios-da-gestao-e-controlo-de-
+ custos-de78b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-masterclass-2026-7f5d6-2026-12-09@lagenda.pt
@@ -209,6 +203,29 @@ URL:https://lykeion.pt/e/infraestruturas-de-carregamento-de-veiculos-eletri
  cos-aplica-524f7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:masterclass-a-estrategia-de-retalho-de-marcas-globais-o-caso-bfbd3-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T183000
+SUMMARY:Masterclass | A estratégia de retalho de marcas globais: o caso Te
+ zenis e Intimissimi
+LOCATION:Faculdade de Economia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/masterclass-a-estrategia-de-ret
+ alho-de-marcas
+URL:https://lykeion.pt/e/masterclass-a-estrategia-de-retalho-de-marcas-glob
+ ais-o-caso-bfbd3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-ceia-de-natal-914d6-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T040000
+SUMMARY:Workshop Ceia de Natal
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17539.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-ceia-de-natal-914d6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:curso-livre-b99d8-2026-12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T180000
@@ -222,11 +239,42 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-3f95d-2026-12-12@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261212T190000
+DTSTART;TZID=Europe/Lisbon:20261212T090000
 SUMMARY:Winter School
-LOCATION:United Nations University\, Guimarães
+LOCATION:United Nations University Operating Unit on Policy-Driven Electron
+ ic Governance\, Guimarães
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/winter-school-3f95d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolachas-e-biscoitos-f3bb2-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolachas e biscoitos
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17805.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolachas-e-biscoitos-f3bb2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolo-rei-e-escangalhado-f178f-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolo rei e escangalhado
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17906.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolo-rei-e-escangalhado-f178f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolos-sem-gluten-e-lactose-e0380-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolos sem glúten e lactose
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18164.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolos-sem-gluten-e-lactose-e0380.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exploracao-de-instalacoes-eletricas-nova-legislacao-53a7d-2026-12-14@la
@@ -318,29 +366,6 @@ DESCRIPTION:https://www.cenertec.pt/cursos/lideranca-motivacao-e-gestao-de-
 URL:https://lykeion.pt/e/lideranca-motivacao-e-gestao-de-equipas-472a5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:masterclass-de-viola-0b565-2026-12-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:Masterclass de Viola
-LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
-DESCRIPTION:https://www.emnsc.pt/assets/images/atividades/concursos-masterc
- lasses/MasterclassViola.pdf
-URL:https://lykeion.pt/e/masterclass-de-viola-0b565.html
-END:VEVENT
-BEGIN:VEVENT
-UID:novo-regulamento-das-embalagens-e-residuos-de-embalagens-obr-10a8a-2026
- -12-21@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Novo Regulamento das Embalagens e Resíduos de Embalagens: Obrigaç
- ões a Cumprir e sua Calendarização
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/novo-regulamento-das-embalagens-
- e-residuos-de-embalagens-obrigacoes-a-cumprir-e-sua-calendarizacao/
-URL:https://lykeion.pt/e/novo-regulamento-das-embalagens-e-residuos-de-emba
- lagens-obr-10a8a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:gestao-da-mudanca-organizacional-366c1-2027-01-05@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T080000
@@ -401,17 +426,17 @@ URL:https://lykeion.pt/e/analise-e-medicao-de-qualidade-de-energia-eletrica
  -a-norma-e-33503.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-45937-2027
+UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-59627-2027
  -01-12@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:7th Lisbon Winter School for the Study of Communication: Media and 
  Dignity
 LOCATION:Centro de Estudos de Comunicação e Cultura
-DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/en/events/7th-lisbon-winter-scho
- ol-study-communication-media-and-dignity
+DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/index%2Ephp/en/events/7th-lisbon
+ -winter-school-study-communication-media-and-dignity
 URL:https://lykeion.pt/e/7th-lisbon-winter-school-for-the-study-of-communic
- ation-medi-45937.html
+ ation-medi-59627.html
 END:VEVENT
 BEGIN:VEVENT
 UID:introducao-pratica-a-ia-na-gestao-ambiental-29125-2027-01-12@lagenda.pt
@@ -425,6 +450,19 @@ URL:https://lykeion.pt/e/introducao-pratica-a-ia-na-gestao-ambiental-29125.
  html
 END:VEVENT
 BEGIN:VEVENT
+UID:novo-regulamento-das-embalagens-e-residuos-de-embalagens-obr-10a8a-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Novo Regulamento das Embalagens e Resíduos de Embalagens: Obrigaç
+ ões a Cumprir e sua Calendarização
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/novo-regulamento-das-embalagens-
+ e-residuos-de-embalagens-obrigacoes-a-cumprir-e-sua-calendarizacao/
+URL:https://lykeion.pt/e/novo-regulamento-das-embalagens-e-residuos-de-emba
+ lagens-obr-10a8a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-e-validacao-de-certificados-de-calibracao-analise-de-2cacc-2027-
  01-14@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -436,15 +474,6 @@ DESCRIPTION:https://www.cenertec.pt/cursos/gestao-e-validacao-de-certificad
  os-de-calibracao-analise-de-casos-praticos/
 URL:https://lykeion.pt/e/gestao-e-validacao-de-certificados-de-calibracao-a
  nalise-de-2cacc.html
-END:VEVENT
-BEGIN:VEVENT
-UID:masterclass-de-flauta-b92b1-2027-01-14@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270114
-SUMMARY:Masterclass de Flauta
-LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
-DESCRIPTION:https://www.emnsc.pt/cm.html
-URL:https://lykeion.pt/e/masterclass-de-flauta-b92b1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eficiencia-energetica-em-ar-comprimido-f822d-2027-01-15@lagenda.pt
@@ -600,6 +629,19 @@ DESCRIPTION:https://www.cenertec.pt/cursos/compatibilidade-eletromagnetica-
  requisitos-boas-praticas-e-resolucao-de-interferencias/
 URL:https://lykeion.pt/e/compatibilidade-eletromagnetica-requisitos-boas-pr
  aticas-e-r-bb56d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gestao-de-obras-para-nao-construtores-contratar-acompanhar-e-d8962-2027
+ -01-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270125T080000
+SUMMARY:Gestão de Obras para Não Construtores – Contratar\, Acompanhar 
+ e Receber Obras
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/gestao-de-obras-para-nao-constru
+ tores-contratar-acompanhar-e-receber-obras/
+URL:https://lykeion.pt/e/gestao-de-obras-para-nao-construtores-contratar-ac
+ ompanhar-e-d8962.html
 END:VEVENT
 BEGIN:VEVENT
 UID:curso-breve-revisao-do-codigo-de-procedimento-administrativo-b90dc-2027
@@ -937,15 +979,6 @@ URL:https://lykeion.pt/e/seguranca-eletrica-em-instalacoes-eletricas-de-bai
  xa-media-a-46da1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:masterclass-de-violoncelo-20785-2027-03-08@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270308
-SUMMARY:Masterclass de Violoncelo
-LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
-DESCRIPTION:https://www.emnsc.pt/cm.html
-URL:https://lykeion.pt/e/masterclass-de-violoncelo-20785.html
-END:VEVENT
-BEGIN:VEVENT
 UID:eletronica-de-potencia-analise-de-circuitos-e-mitigacao-de-a-ca4f2-2027
  -03-09@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1001,6 +1034,18 @@ DESCRIPTION:https://www.cenertec.pt/cursos/vsm-value-stream-mapping/
 URL:https://lykeion.pt/e/vsm-value-stream-mapping-8e1c3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:feedback-conversas-dificeis-e-avaliacao-de-desempenho-efaf1-2027-03-30@
+ lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270330T060000
+SUMMARY:Feedback\, Conversas Difíceis e Avaliação de Desempenho
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/feedback-conversas-dificeis-e-av
+ aliacao-de-desempenho/
+URL:https://lykeion.pt/e/feedback-conversas-dificeis-e-avaliacao-de-desempe
+ nho-efaf1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-de-fornecedores-e-compras-industriais-b7c95-2027-03-30@lagenda.p
  t
 DTSTAMP:20261204T000000Z
@@ -1037,15 +1082,6 @@ DESCRIPTION:https://www.cenertec.pt/cursos/correcao-do-fator-potencia-proje
  to-e-dimensionamento-de-baterias-de-condensadores/
 URL:https://lykeion.pt/e/correcao-do-fator-potencia-projeto-e-dimensionamen
  to-de-bate-ab2ce.html
-END:VEVENT
-BEGIN:VEVENT
-UID:masterclass-de-violino-527a2-2027-04-05@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270405
-SUMMARY:Masterclass de Violino
-LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
-DESCRIPTION:https://www.emnsc.pt/cm.html
-URL:https://lykeion.pt/e/masterclass-de-violino-527a2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-projetos-tecnologicos-dos-requisitos-a-estimativa-00c87-2027-
@@ -1108,15 +1144,6 @@ DESCRIPTION:https://www.cenertec.pt/cursos/manutencao-de-instalacoes-eletri
  cas-em-atmosferas-explosivas-atex/
 URL:https://lykeion.pt/e/manutencao-de-instalacoes-eletricas-em-atmosferas-
  explosivas-b77b3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:masterclass-de-violino-ea2e1-2027-04-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270418
-SUMMARY:Masterclass de Violino
-LOCATION:Escola de Música Nossa Senhora do Cabo\, Amadora
-DESCRIPTION:https://www.emnsc.pt/cm.html
-URL:https://lykeion.pt/e/masterclass-de-violino-ea2e1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sustentabilidade-industrial-e-economia-circular-974b4-2027-04-27@lagend

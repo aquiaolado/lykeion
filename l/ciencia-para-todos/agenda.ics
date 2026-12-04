@@ -6,16 +6,6 @@ X-WR-CALNAME:Ciência para todos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:a-memoria-do-angelo-obra-em-exposicao-a69d7-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T155800
-SUMMARY:'À memória do Ângelo': obra em exposição
-LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
- 49968
-URL:https://lykeion.pt/e/a-memoria-do-angelo-obra-em-exposicao-a69d7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-04@lagen
  da.pt
 DTSTAMP:20261204T000000Z
@@ -26,6 +16,24 @@ DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/exposicao-etnografias-
  da-pastoricia/
 URL:https://lykeion.pt/e/26-17-dez-26-exposicao-etnografias-da-pastoricia-a
  35a7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4-dezembro-b65f6-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:4 Dezembro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
+URL:https://lykeion.pt/e/4-dezembro-b65f6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:academia-da-robotica-20262027-4e764-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T020000
+SUMMARY:Academia da Robótica 2026–2027
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
+URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
 END:VEVENT
 BEGIN:VEVENT
 UID:banguecoque-e-chiang-mai-exposicao-weaving-futures-a-cross-c-6fb40-2026
@@ -68,14 +76,16 @@ URL:https://lykeion.pt/e/cartografias-poeticas-por-helena-cardoso-exposicao
  -b2aba.html
 END:VEVENT
 BEGIN:VEVENT
-UID:clube-da-ciencia-75173-2026-12-04@lagenda.pt
+UID:dcm-de-portas-abertas-para-58-alunos-do-ensino-secundario-4893e-2026-12
+ -04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T100000
-SUMMARY:Clube da Ciência
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16162-clube-da-ciênc
- ia_16162
-URL:https://lykeion.pt/e/clube-da-ciencia-75173.html
+DTSTART;VALUE=DATE:20261204
+SUMMARY:DCM de portas abertas para 58 alunos do Ensino Secundário
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/11/dcm-de-portas-abert
+ as-para-58-alunos-do-ensino-secundario
+URL:https://lykeion.pt/e/dcm-de-portas-abertas-para-58-alunos-do-ensino-sec
+ undario-4893e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dublin-portugal-na-exposicao-vision-fotografia-contemporanea-3ef75-2026
@@ -119,6 +129,24 @@ URL:https://lykeion.pt/e/20-11-2026-31-12-2026-exposicao-90-anos-90-histori
  as-90-voze-861f5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:exposicao-alexandre-estrela-51da4-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Exposição Alexandre Estrela
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13478&lang=pt
+URL:https://lykeion.pt/e/exposicao-alexandre-estrela-51da4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-ana-vieira-06a44-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Exposição Ana Vieira
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13334&lang=pt
+URL:https://lykeion.pt/e/exposicao-ana-vieira-06a44.html
+END:VEVENT
+BEGIN:VEVENT
 UID:17-10-2026-18-12-2026-exposicao-belem-lima-novissimo-24f29-2026-12-04@l
  agenda.pt
 DTSTAMP:20261204T000000Z
@@ -130,18 +158,6 @@ DESCRIPTION:https://www.uc.pt/fctuc/darq/eventos/exposicao-belem-lima-novis
  simo/
 URL:https://lykeion.pt/e/17-10-2026-18-12-2026-exposicao-belem-lima-novissi
  mo-24f29.html
-END:VEVENT
-BEGIN:VEVENT
-UID:18-00-exposicao-exposicao-uma-aventura-em-lisboa-aa119-2026-12-04@lagen
- da.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T180000
-SUMMARY:Exposição Exposição «Uma aventura em Lisboa»
-LOCATION:Faculdade de Ciências da Universidade de Lisboa
-DESCRIPTION:https://ciencias.ulisboa.pt/eventos/exposicao-uma-aventura-em-l
- isboa
-URL:https://lykeion.pt/e/18-00-exposicao-exposicao-uma-aventura-em-lisboa-a
- a119.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-figurino-traje-masculino-sec-xviii-7a096-2026-12-04@lagenda.p
@@ -167,6 +183,31 @@ LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
 DESCRIPTION:https://www.ubi.pt/Evento/24252
 URL:https://lykeion.pt/e/exposicao-de-arte-ceramica-a-terra-tambem-escreve-
  de-pedro-r-fdbd3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Exposição de Fotografia | Mundo Visível
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/exposicao-de-fot
+ ografia-mundo-visivel
+URL:https://lykeion.pt/e/exposicao-de-fotografia-mundo-visivel-9c352.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-de-pintura-entre-ordem-e-variacao-simetria-progres-247e2-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Exposição de Pintura | Entre ordem e variação: simetria\, progr
+ essões e gradientes
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/10/exposicao-de-pin
+ tura-entre-ordem-e-variacao-simetria-progressoes-e-gradientes
+URL:https://lykeion.pt/e/exposicao-de-pintura-entre-ordem-e-variacao-simetr
+ ia-progres-247e2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-fotografia-de-augusto-lemos-imagens-anunciadas-13a55-2026-
@@ -291,6 +332,25 @@ URL:https://lykeion.pt/e/exposicao-one-memory-worth-a-thousand-pieces-of-pa
  per-bedc5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:exposicao-uma-aventura-em-lisboa-4f9d4-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T180000
+SUMMARY:Exposição «Uma Aventura em Lisboa»
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/exposicao-uma-aventura-
+ em-lisboa
+URL:https://lykeion.pt/e/exposicao-uma-aventura-em-lisboa-4f9d4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-angela-ferreira-2b9f6-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Exposição Ângela Ferreira
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13466&lang=pt
+URL:https://lykeion.pt/e/exposicao-angela-ferreira-2b9f6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-haizhuan-a-escrita-do-mar-entre-a-china-e-portugal-a5afb-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -368,13 +428,13 @@ URL:https://lykeion.pt/e/istambul-artista-portuguesa-monica-baptista-na-exp
  osicao-flo-6a1bf.html
 END:VEVENT
 BEGIN:VEVENT
-UID:kit-1-a-vida-do-jardim-f8662-2026-12-04@lagenda.pt
+UID:kit-1-a-vida-do-jardim-2fb01-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T100000
 SUMMARY:Kit 1 a Vida do Jardim
 LOCATION:Galeria da Biodiversidade - Centro Ciência Viva\, Porto
 DESCRIPTION:
-URL:https://lykeion.pt/e/kit-1-a-vida-do-jardim-f8662.html
+URL:https://lykeion.pt/e/kit-1-a-vida-do-jardim-2fb01.html
 END:VEVENT
 BEGIN:VEVENT
 UID:madrid-exposicao-camoes-vida-obra-e-permanencia-na-cultura-h-0f0e2-2026
@@ -405,6 +465,20 @@ URL:https://lykeion.pt/e/noticia-olhar-a-veiga-pensar-no-futuro-exposicao-e
  -tertulia-9e372.html
 END:VEVENT
 BEGIN:VEVENT
+UID:nova-deli-exposicao-fotografica-still-goa-a-place-in-its-peo-51e99-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Nova Deli: Exposição fotográfica «STILL/GOA – A Place in its 
+ People»\, de Inês Gonçalves
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/nova-deli-exposicao-fotografica-still-goa-a-place-in-its
+ -people-de-ines-goncalves
+URL:https://lykeion.pt/e/nova-deli-exposicao-fotografica-still-goa-a-place-
+ in-its-peo-51e99.html
+END:VEVENT
+BEGIN:VEVENT
 UID:open-day-1180c-vicarte-2026-dd590-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T180000
@@ -425,6 +499,20 @@ DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
  portuguesa/agenda/toquio-exposicao-paku-paku-de-ema-gaspar
 URL:https://lykeion.pt/e/toquio-exposicao-paku-paku-de-ema-gaspar-dc37f.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-vaz-de-40406-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T180000
+SUMMARY:Varsóvia: Exposição «As plantas na obra poética de Luís Vaz d
+ e Camões»
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-va
+ z-de-camoes
+URL:https://lykeion.pt/e/varsovia-exposicao-as-plantas-na-obra-poetica-de-l
+ uis-vaz-de-40406.html
 END:VEVENT
 BEGIN:VEVENT
 UID:vigo-inauguracao-da-exposicao-carta-universal-dos-deveres-e-40406-2026-
@@ -475,18 +563,14 @@ DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
 URL:https://lykeion.pt/e/atlas-do-imaginario-093f1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciclo-de-cinema-na-cadeia-05-dezembro-17h00-lac-laboratorio-4f561-2026-
- 12-05@lagenda.pt
+UID:clube-de-ciencia-0d849-2026-12-05@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261205T170000
-SUMMARY:Ciclo de Cinema Na Cadeia 05 dezembro 17h00 LAC - Laboratório de A
- ctividades Criativas
-LOCATION:LAC - Laboratório de Actividades Criativas Org.: LAC e TASC - Tra
- ga A Sua Cadeira\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16324-ciclo-de-cinema
- -na-cadeia
-URL:https://lykeion.pt/e/ciclo-de-cinema-na-cadeia-05-dezembro-17h00-lac-la
- boratorio-4f561.html
+DTSTART;TZID=Europe/Lisbon:20261205T100000
+SUMMARY:Clube de Ciência
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://lagos.cienciaviva.pt/17997/clube-de-ciencia-|-5-de-deze
+ mbro
+URL:https://lykeion.pt/e/clube-de-ciencia-0d849.html
 END:VEVENT
 BEGIN:VEVENT
 UID:em-pleno-dia-astronomia-9db97-2026-12-05@lagenda.pt
@@ -719,17 +803,14 @@ URL:https://lykeion.pt/e/visita-orientada-em-lingua-gestual-portuguesa-expo
  sicao-ilus-944ae.html
 END:VEVENT
 BEGIN:VEVENT
-UID:historias-vivas-aqui-estamos-nos-de-oliver-jeffers-13-dezemb-9e2a2-2026
- -12-13@lagenda.pt
+UID:historias-vivas-eceaa-2026-12-13@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261213T103000
-SUMMARY:Histórias Vivas | Aqui Estamos Nós\, de Oliver Jeffers 13 dezembr
- o 10h30 Centro Ciência Viva de Lagos
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Histórias vivas | aqui estamos nos |
 LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16339-histórias-viva
- s-aqui-estamos-nós\,-de-oliver-jeffers
-URL:https://lykeion.pt/e/historias-vivas-aqui-estamos-nos-de-oliver-jeffers
- -13-dezemb-9e2a2.html
+DESCRIPTION:https://lagos.cienciaviva.pt/13112/historias-vivas-|-aqui-estam
+ os-nos-|-13-de-dezembro
+URL:https://lykeion.pt/e/historias-vivas-eceaa.html
 END:VEVENT
 BEGIN:VEVENT
 UID:minicursos-de-astronomia-a4124-2026-12-14@lagenda.pt
@@ -739,6 +820,15 @@ SUMMARY:Minicursos de Astronomia
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
 DESCRIPTION:https://planetario.up.pt/pt/evento/minicurso-astro26
 URL:https://lykeion.pt/e/minicursos-de-astronomia-a4124.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fep-open-day-mestrados-2026-0edf1-2026-12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T133000
+SUMMARY:FEP Open Day Mestrados 2026
+LOCATION:Faculdade de Economia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/FEP-Open-Day-Mestrados-2026
+URL:https://lykeion.pt/e/fep-open-day-mestrados-2026-0edf1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-transformar-conhecimento-formacao-cuidado-futuro-d3b53-2026-12
@@ -771,19 +861,6 @@ LOCATION:Centro Ciência Viva de Bragança\, Bragança
 DESCRIPTION:https://braganca.cienciaviva.pt/4678/_desafio-das-pontes_---17-
  de-dezembro
 URL:https://lykeion.pt/e/desafio-das-pontes-c27cb.html
-END:VEVENT
-BEGIN:VEVENT
-UID:astronomia-no-centro-ciencia-viva-de-lagos-18-dezembro-19h00-3ca98-2026
- -12-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261218T190000
-SUMMARY:Astronomia No Centro Ciência Viva de Lagos 18 dezembro 19h00 Centr
- o Ciência Viva de Lagos
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16345-astronomia-no-c
- entro-ciência-viva-de-lagos_16345
-URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
- mbro-19h00-3ca98.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-museu-eaad-be94e-2026-
@@ -826,7 +903,7 @@ UID:exposicao-de-aguarela-circular-idade-helena-martins-4b83c-2026-12-19@la
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261219T150000
 SUMMARY:Exposição de Aguarela “circular-idade” | Helena Martins
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+LOCATION:Departamento de Contabilidade e Finanças\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/exposicao-de-aguarela-circular-id
  ade-helena-martins/
 URL:https://lykeion.pt/e/exposicao-de-aguarela-circular-idade-helena-martin
@@ -985,19 +1062,6 @@ URL:https://lykeion.pt/e/ciclo-de-cinema-co2-observa-olha-conversa-9b05c.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
-UID:o-murmurio-da-lava-em-exposicao-no-museu-de-historia-natural-0af9b-2027
- -02-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270204T080000
-SUMMARY:O Murmúrio da Lava” em exposição no Museu de História Natural
-  do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/o-murmurio-da-lava-em-exposicao-no-museu
- -de-historia-natural-do-funchal/
-URL:https://lykeion.pt/e/o-murmurio-da-lava-em-exposicao-no-museu-de-histor
- ia-natural-0af9b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
  -02-06@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1010,20 +1074,6 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/exposicao-ods-agenda-2030-peq
  uenas-acoes-locais-grandes-mudancas-globais/
 URL:https://lykeion.pt/e/exposicao-ods-agenda-2030-pequenas-acoes-locais-gr
  andes-muda-17086.html
-END:VEVENT
-BEGIN:VEVENT
-UID:inauguracao-da-exposicao-interativa-biotopia-o-patrimonio-na-517dd-2027
- -02-11@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270211T080000
-SUMMARY:Inauguração da Exposição Interativa “Biotopia – O Patrimón
- io Natural da Madeira” no Museu de História Natural do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/inauguracao-da-exposicao-interativa-biot
- opia-o-patrimonio-natural-da-madeira-no-museu-de-historia-natural-do-funch
- al/
-URL:https://lykeion.pt/e/inauguracao-da-exposicao-interativa-biotopia-o-pat
- rimonio-na-517dd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cafe-com-ciencia-recarregar-baterias-da-chavena-do-cafe-ao-c-f39c7-2027

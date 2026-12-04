@@ -6,16 +6,6 @@ X-WR-CALNAME:CFPSA (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:workshop-amendoas-de-chocolate-7b914-2026-12-05@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261205T050000
-SUMMARY:Workshop Amêndoas de chocolate
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/18166.html?order_by=-1
-URL:https://lykeion.pt/e/workshop-amendoas-de-chocolate-7b914.html
-END:VEVENT
-BEGIN:VEVENT
 UID:comer-com-sustentabilidade-b6088-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T120000
@@ -24,6 +14,16 @@ LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
  as
 DESCRIPTION:https://www.cfpsa.pt/courses/show/18512.html?order_by=-1
 URL:https://lykeion.pt/e/comer-com-sustentabilidade-b6088.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fritos-e-broinhas-de-natal-b2ade-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T070000
+SUMMARY:Fritos e broinhas de Natal
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18514.html?order_by=-1
+URL:https://lykeion.pt/e/fritos-e-broinhas-de-natal-b2ade.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-do-stress-do-profissional-98296-2026-12-09@lagenda.pt
@@ -47,5 +47,57 @@ LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
 DESCRIPTION:https://www.cfpsa.pt/courses/show/18311.html?order_by=-1
 URL:https://lykeion.pt/e/implementar-as-regras-de-cortesia-etiqueta-e-proto
  colo-no-at-f17dc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:introducao-aos-principios-da-gestao-e-controlo-de-custos-de78b-2026-12-
+ 09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T080000
+SUMMARY:Introdução aos princípios da gestão e controlo de custos
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17755.html?order_by=-1
+URL:https://lykeion.pt/e/introducao-aos-principios-da-gestao-e-controlo-de-
+ custos-de78b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-ceia-de-natal-914d6-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T040000
+SUMMARY:Workshop Ceia de Natal
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17539.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-ceia-de-natal-914d6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolachas-e-biscoitos-f3bb2-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolachas e biscoitos
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17805.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolachas-e-biscoitos-f3bb2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolo-rei-e-escangalhado-f178f-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolo rei e escangalhado
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/17906.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolo-rei-e-escangalhado-f178f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-bolos-sem-gluten-e-lactose-e0380-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T050000
+SUMMARY:Workshop Bolos sem glúten e lactose
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18164.html?order_by=-1
+URL:https://lykeion.pt/e/workshop-bolos-sem-gluten-e-lactose-e0380.html
 END:VEVENT
 END:VCALENDAR

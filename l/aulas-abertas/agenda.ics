@@ -6,6 +6,19 @@ X-WR-CALNAME:Aulas abertas e lições (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:aula-aberta-o-contrato-de-mutuo-do-regime-civil-ao-credito-a-0c968-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Aula Aberta | O Contrato de Mútuo: do Regime Civil ao Crédito à 
+ Habitação
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://unipb.pt/pt/eventos/aula-aberta-o-contrato-de-mutuo-do-
+ regime-civil-ao-credito-a-habitacao-338
+URL:https://lykeion.pt/e/aula-aberta-o-contrato-de-mutuo-do-regime-civil-ao
+ -credito-a-0c968.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aula-aberta-conectar-e-cuidar-novas-perspetivas-na-comunicac-31310-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -60,14 +73,40 @@ UID:04-12-26-da-assessoria-de-imprensa-as-estrategias-mediaticas-8b099-2026
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Da assessoria de imprensa às estratégias mediáticas: a indução
-  de conteúdos para os media como alavanca reputacional Aula aberta 04 dez
- embro Sala de Seminários de Inglês (piso 6\, FLUC)
+  de conteúdos para os media como alavanca reputacional (CANCELADO) Aula a
+ berta 04 dezembro Sala de Seminários de Inglês (piso 6
 LOCATION:Faculdade de Letras da Universidade de Coimbra\, Coimbra
 DESCRIPTION:https://www.uc.pt/fluc/agenda-fluc/da-assessoria-de-imprensa-as
  -estrategias-mediaticas-a-inducao-de-conteudos-para-os-media-como-alavanca
  -reputacional/
 URL:https://lykeion.pt/e/04-12-26-da-assessoria-de-imprensa-as-estrategias-
  mediaticas-8b099.html
+END:VEVENT
+BEGIN:VEVENT
+UID:licao-de-jubilacao-professor-rodrigo-martins-do-silicio-aos-54595-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T144500
+SUMMARY:Lição de Jubilação | Professor Rodrigo Martins | Do Silício ao
+ s Materiais Avançados: Uma Viagem Rumo ao Futuro
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/08/licao-de-jubilacao-
+ professor-rodrigo-martins-do-silicio-aos-materiais-avancados-uma-viagem-ru
+ mo-ao-f
+URL:https://lykeion.pt/e/licao-de-jubilacao-professor-rodrigo-martins-do-si
+ licio-aos-54595.html
+END:VEVENT
+BEGIN:VEVENT
+UID:04-12-2026-aula-aberta-habitar-o-instante-atravessar-o-abism-27854-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:[Aula Aberta] Habitar o instante\, atravessar o abismo: uma anatomi
+ a do tempo nos clássicos
+LOCATION:Centro de Estudos Clássicos e Humanísticos\, Coimbra
+DESCRIPTION:https://www.uc.pt/cech/agenda/sem-aberto-habitar-instante/
+URL:https://lykeion.pt/e/04-12-2026-aula-aberta-habitar-o-instante-atravess
+ ar-o-abism-27854.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-dap-com-andre-lepecki-b60d3-2026-12-07@lagenda.pt
@@ -93,17 +132,35 @@ URL:https://lykeion.pt/e/aula-aberta-em-busca-dos-livros-perdidos-de-d-pedr
  o-condesta-0039c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aula-aberta-3-saude-mental-e-bem-estar-no-servico-social-dr-824d7-2026-
- 12-07@lagenda.pt
+UID:aula-aberta-mapping-pixels-6bfa3-2026-12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T160000
+SUMMARY:Aula Aberta – Mapping Pixels
+LOCATION:Escola Superior de Artes e Design das Caldas da Rainha\, Caldas da
+  Rainha
+DESCRIPTION:https://www.ipleiria.pt/esadcr/2026/12/02/aula-aberta-mapping-p
+ ixels/
+URL:https://lykeion.pt/e/aula-aberta-mapping-pixels-6bfa3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-3-saude-mental-e-bem-estar-824d7-2026-12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261207
-SUMMARY:Aula aberta #3 — Saúde mental e bem-estar no Serviço Social / D
- r.a Pilar Sousa Lara. (2026-12-07
+SUMMARY:Aula aberta #3 — Saúde mental e bem-estar...
 LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-3-sa
  250de-mental-e-bem-estar-no-servi231o-social-dr170-pilar-sousa-lara
-URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-no-servico-
- social-dr-824d7.html
+URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-824d7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-da-uc-dissertacao-5e3f7-2026-12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T180000
+SUMMARY:Aula aberta da UC Dissertação
+LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
+ 6865
+URL:https://lykeion.pt/e/aula-aberta-da-uc-dissertacao-5e3f7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-dap-com-laura-san-segundo-7eb08-2026-12-09@lagenda.pt
@@ -125,6 +182,17 @@ LOCATION:Universidade Lusíada (Porto)\, Porto
 DESCRIPTION:https://www.por.ulusiada.pt/noticias/eventos.php
 URL:https://lykeion.pt/e/aula-aberta-perturbacao-do-desenvolvimento-intelec
  tual-13a4e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-nuno-bouca-3493a-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T143000
+SUMMARY:Aula Aberta – Nuno Bouça
+LOCATION:Escola Superior de Artes e Design das Caldas da Rainha\, Caldas da
+  Rainha
+DESCRIPTION:https://www.ipleiria.pt/esadcr/2026/12/02/aula-aberta-nuno-bouc
+ a/
+URL:https://lykeion.pt/e/aula-aberta-nuno-bouca-3493a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-ingresso-na-vida-profissional-em-marketing-f98c3-2026-12-09
@@ -152,15 +220,51 @@ URL:https://lykeion.pt/e/aula-aberta-intervencao-psicologica-na-doenca-cron
  ica-o-exem-3b938.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aula-aberta-perturbacao-do-desenvolvimento-intelectual-388f6-2026-12-10
- @lagenda.pt
+UID:aula-aberta-da-uc-sistemas-construtivos-tradicionais-fb829-2026-12-09@l
+ agenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T110000
-SUMMARY:Aula Aberta «perturbação do Desenvolvimento Intelectual»
-LOCATION:Universidade Lusíada\, Porto
-DESCRIPTION:https://www.por.ulusiada.pt/noticias/evento.php?cod=3487
-URL:https://lykeion.pt/e/aula-aberta-perturbacao-do-desenvolvimento-intelec
- tual-388f6.html
+DTSTART;TZID=Europe/Lisbon:20261209T143000
+SUMMARY:Aula aberta da UC Sistemas Construtivos Tradicionais
+LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
+ 6846
+URL:https://lykeion.pt/e/aula-aberta-da-uc-sistemas-construtivos-tradiciona
+ is-fb829.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-historia-e-desenvolvimento-b427d-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Aula aberta — História e desenvolvimento...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-hist
+ 243ria-e-desenvolvimento-do-servi231o-social-e-dos-servi231os-sociais-em-e
+ spanha-vis227o-de-futuro-e-proje231245es-no-contexto-ib233rico
+URL:https://lykeion.pt/e/aula-aberta-historia-e-desenvolvimento-b427d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-tiago-sami-pereira-015c3-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T213000
+SUMMARY:Aula Aberta – Tiago Sami Pereira
+LOCATION:Escola Superior de Artes e Design das Caldas da Rainha\, Caldas da
+  Rainha
+DESCRIPTION:https://www.ipleiria.pt/esadcr/2026/12/02/aula-aberta-tiago-sam
+ i-pereira/
+URL:https://lykeion.pt/e/aula-aberta-tiago-sami-pereira-015c3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-importancia-da-clausula-penal-e-controlo-de-comp-b81cc-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Aula Aberta “Importância da Cláusula Penal e Controlo de Compor
+ tamentos Abusivos
+LOCATION:Departamento de Ciência e Tecnologia\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/aula-aberta-importancia-da-clausula-p
+ enal-e-controlo-de-comportamentos-abusivos/
+URL:https://lykeion.pt/e/aula-aberta-importancia-da-clausula-penal-e-contro
+ lo-de-comp-b81cc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-datajuris-recursos-de-03221-2026-12-10@lagenda.pt
@@ -171,6 +275,18 @@ LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/evr/3/aula-abert
  a-datajuris-recursos-de-informa231227o-dr160nuno-brand227o
 URL:https://lykeion.pt/e/aula-aberta-datajuris-recursos-de-03221.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-instabilidade-nas-periferias-d75c3-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Aula aberta — Instabilidade nas Periferias...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-inst
+ abilidade-nas-periferias-estrat233gicas-da-europa-os-estreitos-da-pen237ns
+ ula-ar225bica
+URL:https://lykeion.pt/e/aula-aberta-instabilidade-nas-periferias-d75c3.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:homenagem-publica-de-jubilacao-e-ultima-licao-do-professor-p-0fc3d-2026
@@ -259,6 +375,18 @@ URL:https://lykeion.pt/e/aula-aberta-comunicacao-nao-violenta-no-local-de-t
  rabalho-d0822.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aula-aberta-stresse-minoritario-e-resiliencia-jovens-lgbtq-n-3e1d9-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T100000
+SUMMARY:Aula Aberta «stresse Minoritário e Resiliência: Jovens Lgbtq NAS
+  Escolas Portuguesas»
+LOCATION:Universidade Lusíada\, Porto
+DESCRIPTION:https://www.por.ulusiada.pt/noticias/evento.php?cod=3527
+URL:https://lykeion.pt/e/aula-aberta-stresse-minoritario-e-resiliencia-jove
+ ns-lgbtq-n-3e1d9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aula-aberta-a-crianca-como-sujeito-de-direitos-saude-bem-est-bf0ed-2026
  -12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -321,6 +449,18 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-a-terapeutica-da-
  dignidade-preservar-a-identidade-em-cuidados-paliativos/
 URL:https://lykeion.pt/e/aula-aberta-a-terapeutica-da-dignidade-preservar-a
  -identidad-17fbc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-design-thinking-da-criatividade-a-inovacao-de-pr-560ff-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T180000
+SUMMARY:Aula Aberta «design Thinking: da Criatividade À Inovação de Pro
+ blemas Organizacionais»
+LOCATION:Universidade Lusíada (Porto)\, Porto
+DESCRIPTION:https://www.por.ulusiada.pt/noticias/eventos.php
+URL:https://lykeion.pt/e/aula-aberta-design-thinking-da-criatividade-a-inov
+ acao-de-pr-560ff.html
 END:VEVENT
 BEGIN:VEVENT
 UID:david-bonneville-realizador-e-argumentista-em-aula-aberta-4af45-2026-12
@@ -402,6 +542,19 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-relacao-de-ajuda-
  dagem-de-casos-praticos/
 URL:https://lykeion.pt/e/aula-aberta-online-relacao-de-ajuda-e-plano-indivi
  dual-e-int-0b64d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-cuidados-paliativos-os-desafios-da-intervencao-n-351c5-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270113T133000
+SUMMARY:Aula Aberta “Cuidados Paliativos: Os Desafios da Intervenção no
+  Fim de Vida
+LOCATION:Universidade Portucalense\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/aula-aberta-cuidados-paliativos-os-de
+ safios-da-intervencao-no-fim-de-vida-2/
+URL:https://lykeion.pt/e/aula-aberta-cuidados-paliativos-os-desafios-da-int
+ ervencao-n-351c5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:spe-distinguished-lecture-the-exceptional-price-performance-0bf27-2027-
@@ -556,7 +709,7 @@ UID:aula-aberta-cultura-de-seguranca-nas-operacoes-logisticas-1da82-2027-04
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270409
 SUMMARY:Aula Aberta | Cultura de Segurança NAS Operações Logísticas
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+LOCATION:Departamento de Contabilidade e Finanças\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/aula-aberta-cultura-de-seguranca-
  nas-operacoes-logisticas/
 URL:https://lykeion.pt/e/aula-aberta-cultura-de-seguranca-nas-operacoes-log

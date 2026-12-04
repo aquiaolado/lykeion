@@ -6,16 +6,17 @@ X-WR-CALNAME:Provas públicas no Porto (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:defesa-publica-de-dissertacao-do-mestrado-em-medicina-legal-9deac-2026-
- 12-04@lagenda.pt
+UID:adiada-defesa-publica-de-dissertacao-do-mestrado-em-medicina-ba611-2026
+ -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T110000
-SUMMARY:Defesa Pública de Dissertação do Mestrado em Medicina Legal
+DTSTART;TZID=Europe/Lisbon:20261204T090000
+SUMMARY:ADIADA_Defesa Pública de Dissertação do Mestrado em Medicina Leg
+ al
 LOCATION:ICBAS – Instituto de Ciências Biomédicas Abel Salazar\, Porto
 DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
- 83873
-URL:https://lykeion.pt/e/defesa-publica-de-dissertacao-do-mestrado-em-medic
- ina-legal-9deac.html
+ 84353
+URL:https://lykeion.pt/e/adiada-defesa-publica-de-dissertacao-do-mestrado-e
+ m-medicina-ba611.html
 END:VEVENT
 BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-oncologia-37750-2026-12-04
@@ -369,6 +370,16 @@ DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
 URL:https://lykeion.pt/e/prova-de-mestrado-em-informatica-medica-0f439.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prova-de-mestrado-em-saude-publica-dd42c-2026-12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T153000
+SUMMARY:Prova de Mestrado em Saúde Pública
+LOCATION:Faculdade de Medicina da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
+ 19885
+URL:https://lykeion.pt/e/prova-de-mestrado-em-saude-publica-dd42c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-larissa-lima-rodrigues-de-oliveira-gar-7c10f-2026
  -12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -405,6 +416,28 @@ DESCRIPTION:https://sigarra.up.pt/fdup/pt/noticias_geral.ver_noticia?P_NR=5
  7574
 URL:https://lykeion.pt/e/provas-de-mestrado-em-direito-licenciado-david-sav
  ignon-cama-0b51d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-mariana-isabel-silva-neto-praticas-5daf8-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de doutoramento de Mariana Isabel Silva Neto — Práticas i
+ nformadas pelo Trauma e Competências Culturais: Um Estudo Qualitativo sob
+ re as Perceções e Experiências de Profissionais Humanitários
+LOCATION:Universidade da Maia\, Maia
+DESCRIPTION:https://www.umaia.pt/pt/ensino/provas-publicas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-mariana-isabel-silva-net
+ o-praticas-5daf8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-publica-de-mestrado-cc581-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Prova Pública de Mestrado
+LOCATION:Departamento de Ciência e Tecnologia\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/prova-publica-de-mestrado-487/
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-cc581.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-de-mestrado-em-cuidados-de-saude-primarios-b61b9-2026-12-09@lagen
@@ -613,6 +646,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-joao-alemao-navarr
  o-caracter-06b0c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-helder-filipe-oliveira-moreira-0e1f9-2026-12-09@l
+ agenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T110000
+SUMMARY:Provas de mestrado de Hélder Filipe Oliveira Moreira
+LOCATION:Universidade Portucalense\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-helder-filipe-oliveira-morei
+ ra-0e1f9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-oncologia-e5129-2026-12-10
  @lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -677,6 +721,20 @@ LOCATION:Faculdade de Medicina da Universidade do Porto\, Porto
 DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
  20343
 URL:https://lykeion.pt/e/prova-de-mestrado-em-saude-publica-ba7a0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-em-ciencias-da-educacao-cristina-fili-26582-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Provas de Doutoramento em Ciências da Educação - Cristina Filipa
+  Azevedo Alves Sousa Vale
+LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
+ de do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/prova-doutoramento-cristina-val
+ e
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-cri
+ stina-fili-26582.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-fisioterapia-ee369-2026-12-10@lagenda.pt
@@ -873,7 +931,8 @@ UID:provas-de-doutoramento-em-ciencias-do-desporto-85a85-2026-12-11@lagenda
  .pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
-SUMMARY:Provas de Doutoramento em Ciências do Desporto
+SUMMARY:Provas de Doutoramento em Ciências do Desporto: Anna Carolina Cort
+ ez Ribeiro
 LOCATION:Faculdade de Desporto da Universidade do Porto\, Porto
 DESCRIPTION:https://sigarra.up.pt/fadeup/pt/noticias_geral.ver_noticia?P_NR
  =47054
@@ -1056,6 +1115,20 @@ DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
  02091
 URL:https://lykeion.pt/e/provas-de-mestrado-de-eduardo-monteiro-moreira-opi
  niao-publi-736dc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-filipa-mota-viana-professora-podemos-t-7d780-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T163000
+SUMMARY:Provas de Mestrado de Filipa Mota Viana «Professora\, podemos ter 
+ aulas lá fora? Impacto do local de aprendizagem no sucesso escolar dos es
+ tudantes de Geografia do 7o ano do Ensino Básico»
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
+ 03471
+URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-mota-viana-professora
+ -podemos-t-7d780.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-joao-albuquerque-e-castro-pereir-38c53-2026
@@ -1424,6 +1497,18 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-claudia-raquel-oliveira-de-s
  ousa-psico-ce016.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-leonor-de-jesus-goncalves-correia-marq-06f8d-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de mestrado de Leonor de Jesus Gonçalves Correia Marques 
+ — Medicina Dentária
+LOCATION:Universidade Fernando Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-leonor-de-jesus-goncalves-co
+ rreia-marq-06f8d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-medicina-legal-9ce4f-2026-
  12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1446,6 +1531,19 @@ DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
  84873
 URL:https://lykeion.pt/e/defesa-publica-de-dissertacao-do-mestrado-em-oncol
  ogia-d6e8d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:miarq-provas-publicas-de-defesa-da-dissertacao-2025-2026-epo-14cfa-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T103000
+SUMMARY:MIArq | Provas públicas de defesa da Dissertação 2025.2026 | Ép
+ oca Especial
+LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/faup/noticias_geral.ver_noticia?p_nr=9684
+ 5
+URL:https://lykeion.pt/e/miarq-provas-publicas-de-defesa-da-dissertacao-202
+ 5-2026-epo-14cfa.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-de-mestrado-em-bioetica-6a261-2026-12-16@lagenda.pt
@@ -1521,6 +1619,20 @@ DESCRIPTION:https://sigarra.up.pt/feup/pt/noticias_geral.ver_noticia?P_NR=2
  02043
 URL:https://lykeion.pt/e/provas-de-doutoramento-advanced-computational-meth
  odologies-b65a8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-goncalo-vidinha-pacheco-from-wildfire-068a5-2026-
+ 12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:Provas de Mestrado de Gonçalo Vidinha Pacheco «From Wildfire Seve
+ rity to Ecological Restoration: An Integrated GIS Framework for Cabeceiras
+  de Basto»
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
+ 03431
+URL:https://lykeion.pt/e/provas-de-mestrado-de-goncalo-vidinha-pacheco-from
+ -wildfire-068a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-tatiana-de-aguiar-lousada-os-media-no-e8a6c-2026-
@@ -1624,6 +1736,18 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-contaminacao-e-toxicolog
  ia-ambient-76dd0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-leonie-marie-philippine-baron-medicina-45c2a-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Leonie Marie Philippine Baron — Medicina De
+ ntária
+LOCATION:Universidade Fernando Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-leonie-marie-philippine-baro
+ n-medicina-45c2a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prova-de-mestrado-em-psiquiatria-e-psicoterapia-psicodinamic-68cd8-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1717,6 +1841,19 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-aplicacao-do-conceito-nzeb-
  a-edificio-47e0d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-anna-urzedo-entre-o-rural-e-o-urbano-a-8af74-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T103000
+SUMMARY:Provas de Mestrado de Anna Urzedo «Entre o rural e o urbano: As mu
+ danças toponímicas e o 25 de abril em Campanhã - Porto»
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
+ 03451
+URL:https://lykeion.pt/e/provas-de-mestrado-de-anna-urzedo-entre-o-rural-e-
+ o-urbano-a-8af74.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-eduardo-carneiro-machado-da-silva-a-no-4b635-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1741,6 +1878,17 @@ DESCRIPTION:https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=2
  02831
 URL:https://lykeion.pt/e/provas-de-mestrado-de-goncalo-morais-de-sousa-evol
  ucao-termi-b1ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-edinilson-ferreira-da-silva-criminolog-6f7f6-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Provas de mestrado de Edinilson Ferreira da Silva — Criminologia
+LOCATION:Universidade Fernando Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-edinilson-ferreira-da-silva-
+ criminolog-6f7f6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-construcao-parametrica-industrializada-a-a3511-2026
@@ -1784,15 +1932,14 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-new-strategies-for-the-deve
  lopment-of-c78a6.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-87e4b-2026-12-31@lagenda.pt
+UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Provas Públicas de Mestrado
-LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
- Sistemas de Informação\, Felgueiras
+LOCATION:Escola Superior de Tecnologia e Gestão\, Felgueiras
 DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
  iqas-1
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-87e4b.html
+URL:https://lykeion.pt/e/provas-publicas-de-mestrado-e3dc2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-karliny-sales-pinto-uchoa-benicio-psic-6b0f4-2027

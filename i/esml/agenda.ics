@@ -6,13 +6,14 @@ X-WR-CALNAME:Escola Superior de Música de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:masterclass-de-trombone-com-justin-clark-79d84-2026-12-04@lagenda.pt
+UID:masterclass-de-trombone-com-justin-clark-56dd8-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
+DTSTART;TZID=Europe/Lisbon:20261204T170000
 SUMMARY:Masterclass de Trombone com Justin Clark
 LOCATION:Escola Superior de Música de Lisboa
-DESCRIPTION:https://www.esml.upl.pt/en/events
-URL:https://lykeion.pt/e/masterclass-de-trombone-com-justin-clark-79d84.htm
+DESCRIPTION:https://www.esml.upl.pt/programacao/masterclass-de-trombone-com
+ -justin-clark
+URL:https://lykeion.pt/e/masterclass-de-trombone-com-justin-clark-56dd8.htm
  l
 END:VEVENT
 END:VCALENDAR

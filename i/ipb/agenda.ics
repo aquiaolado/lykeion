@@ -6,6 +6,19 @@ X-WR-CALNAME:IPB (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:aula-aberta-o-contrato-de-mutuo-do-regime-civil-ao-credito-a-0c968-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Aula Aberta | O Contrato de Mútuo: do Regime Civil ao Crédito à 
+ Habitação
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://unipb.pt/pt/eventos/aula-aberta-o-contrato-de-mutuo-do-
+ regime-civil-ao-credito-a-habitacao-338
+URL:https://lykeion.pt/e/aula-aberta-o-contrato-de-mutuo-do-regime-civil-ao
+ -credito-a-0c968.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-dia-mundial-do-solo-2026-upb-associa-se-a-celebrac-83228-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -30,6 +43,31 @@ DESCRIPTION:https://unipb.pt/pt/eventos/in-2-co-p-2027-submissoes-de-resumo
  s-de-projetos-de-cocriacao-ate-18-de-dezembro-344
 URL:https://lykeion.pt/e/in2cop-2027-submissoes-de-resumos-de-projetos-de-c
  ocriacao-a-50cab.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-de-enfermagem-veterinaria-maneio-low-stress-casos-1e419-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Seminário de Enfermagem Veterinária: Maneio Low Stress – Casos 
+ Práticos
+LOCATION:Departamento Biologia e Biotecnologia\, Bragança
+DESCRIPTION:https://esa.unipb.pt/eventos/seminario-de-enfermagem-veterinari
+ a-maneio-low-stress-casos-praticos/
+URL:https://lykeion.pt/e/seminario-de-enfermagem-veterinaria-maneio-low-str
+ ess-casos-1e419.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-celebracao-nacional-dia-mundial-do-solo-55844-2026-12-04@lagend
+ a.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T140000
+SUMMARY:Webinar: Celebração nacional Dia Mundial do Solo
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://esa.unipb.pt/eventos/celebracao-nacional-dia-mundial-do
+ -solo/
+URL:https://lykeion.pt/e/webinar-celebracao-nacional-dia-mundial-do-solo-55
+ 844.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fenda-sadjo-risco-de-desnutricao-infan-9afc6-2026
@@ -57,19 +95,6 @@ DESCRIPTION:https://essa.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3%
  BAblicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-bruno-graciano-berenguer-pes
  tana-benef-c6929.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-hugo-goncalves-goes-de-oliveira-beer-p-11bb9-2026
- -12-09@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas de mestrado de Hugo Gonçalves Goes de Oliveira — Beer pro
- duction with Barbela wheat and Iberian rye: monitoring and evaluation usin
- g an electronic nose\, liquid chromatography and sensorial eval
-LOCATION:Instituto Politécnico de Bragança\, Bragança
-DESCRIPTION:https://esa.unipb.pt/provas-publicas/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-hugo-goncalves-goes-de-olive
- ira-beer-p-11bb9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-jose-pedro-pinto-da-silva-consulta-pre-26b33-2026
@@ -112,24 +137,34 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-rosa-branca-barrigao-cavalei
  ro-carvalh-ca76a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-salma-brikich-tillage-induced-soil-deg-44904-2026
+UID:semana-da-tecnologia-e-gestao-2026-213da-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Semana da Tecnologia e Gestão 2026
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://unipb.pt/pt/eventos/semana-da-tecnologia-e-gestao-2026-
+ 351
+URL:https://lykeion.pt/e/semana-da-tecnologia-e-gestao-2026-213da.html
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-inclusao-sem-barreiras-estrategias-para-a-participa-651ac-2026
  -12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas de mestrado de Salma Brikich — Tillage-Induced Soil Degrad
- ation in Trás-os-Montes Olive Groves (Portugal): Integrating RUSLE Modeli
- ng\, Sentinel-2 Images\, and UAV Data
+SUMMARY:Workshop “Inclusão sem Barreiras: Estratégias para a Participa
+ ção Plena de Pessoas com Deficiência
 LOCATION:Instituto Politécnico de Bragança\, Bragança
-DESCRIPTION:https://esa.unipb.pt/provas-publicas/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-salma-brikich-tillage-induce
- d-soil-deg-44904.html
+DESCRIPTION:https://unipb.pt/pt/eventos/workshop-inclusao-sem-barreiras-est
+ rategias-para-a-participacao-plena-de-pessoas-com-deficiencia-350
+URL:https://lykeion.pt/e/workshop-inclusao-sem-barreiras-estrategias-para-a
+ -participa-651ac.html
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-restauro-fluvial-2026-8171d-2026-12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Jornadas de Restauro Fluvial 2026
-LOCATION:Departamento Ambiente e Recursos Naturais\, Bragança
+LOCATION:Departamento Biologia e Biotecnologia\, Bragança
 DESCRIPTION:https://esa.unipb.pt/eventos/jornadas-de-restauro-fluvial-2026/
 URL:https://lykeion.pt/e/jornadas-de-restauro-fluvial-2026-8171d.html
 END:VEVENT
@@ -211,30 +246,30 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-francisco-alves-mendes-avali
  acao-da-ap-f023e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-daniel-filipe-casimiro-alves-literacia-85708-2026
- -12-15@lagenda.pt
+UID:provas-de-mestrado-de-maria-joao-alves-videira-distribuicao-1d950-2026-
+ 12-14@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T143000
-SUMMARY:Provas de mestrado de Daniel Filipe Casimiro Alves — Literacia de
-  dados nas PME portuguesas: diagnóstico e estratégias de capacitação
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de mestrado de Maria João Alves Videira — Distribuição 
+ e Armazenamento de Carbono em Diferentes Ecossistemas Florestais do Nordes
+ te de Portugal
 LOCATION:Instituto Politécnico de Bragança\, Bragança
-DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
- %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-daniel-filipe-casimiro-alves
- -literacia-85708.html
+DESCRIPTION:https://esa.unipb.pt/provas-publicas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-joao-alves-videira-dis
+ tribuicao-1d950.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-liliel-ivaneici-do-rosario-duarte-a-in-47e37-2026
- -12-15@lagenda.pt
+UID:provas-de-mestrado-de-ama-tijane-balde-a-inteligencia-artifi-1c895-2026
+ -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T143000
-SUMMARY:Provas de mestrado de Liliel Ivaneici do Rosário Duarte — A Infl
- uência do Marketing Digital no Comportamento do Consumidor
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Provas de mestrado de Ama Tijane Baldé — A inteligência artific
+ ial no controlo de gestão: Casos de microempreendedores na Guiné-Bissau
 LOCATION:Instituto Politécnico de Bragança\, Bragança
 DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
  %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-liliel-ivaneici-do-rosario-d
- uarte-a-in-47e37.html
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ama-tijane-balde-a-inteligen
+ cia-artifi-1c895.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-arlinda-suzete-monteiro-semedo-parceri-1f9ba-2026
@@ -251,18 +286,18 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-arlinda-suzete-monteiro-seme
  do-parceri-1f9ba.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-cao-thi-hong-nhung-integrando-metricas-fc030-2026
+UID:provas-de-mestrado-de-ines-maria-mendes-magalhaes-conectivid-9293b-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T143000
-SUMMARY:Provas de mestrado de Cao Thi Hong Nhung — Integrando Métricas d
- e Lean Startup e PMF num Quadro de Localização: um Estudo de Caso na Edu
- cação Parental Vietnamita
+SUMMARY:Provas de mestrado de Inês Maria Mendes Magalhães — Conectivida
+ de entre Informação Financeira e Informação de Sustentabilidade: Desaf
+ ios e Oportunidades da Implementação das Normas ESG
 LOCATION:Instituto Politécnico de Bragança\, Bragança
 DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
  %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-cao-thi-hong-nhung-integrand
- o-metricas-fc030.html
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-maria-mendes-magalhaes-
+ conectivid-9293b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-jamiu-olawale-tijani-o-impacto-do-esti-671b3-2026
@@ -279,7 +314,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-jamiu-olawale-tijani-o-impac
  to-do-esti-671b3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-julia-pires-sotomaior-altura-residual-85f3e-2026-
+UID:provas-de-mestrado-de-julia-pires-sotomaior-altura-residual-86f35-2026-
  12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -288,7 +323,21 @@ SUMMARY:Provas de mestrado de Júlia Pires Sotomaior — Altura residual no
 LOCATION:Instituto Politécnico de Bragança\, Bragança
 DESCRIPTION:https://esa.unipb.pt/provas-publicas/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-julia-pires-sotomaior-altura
- -residual-85f3e.html
+ -residual-86f35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-larissa-cibele-piedade-silva-o-potenci-f4fb3-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Provas de mestrado de Larissa Cibele Piedade Silva — O Potencial 
+ da Digitalização na Contabilidade de Gestão das PME: Um Estudo de Caso 
+ em Cabo Verde
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
+ %BAblicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-larissa-cibele-piedade-silva
+ -o-potenci-f4fb3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-vania-lidia-roque-do-cubo-pires-capaci-45ecc-2026
@@ -305,17 +354,17 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-vania-lidia-roque-do-cubo-pi
  res-capaci-45ecc.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-wilma-da-cruz-jesus-satisfacao-dos-est-eb9e1-2026
+UID:provas-de-mestrado-de-yeza-nayara-domingues-catrinck-comport-ad376-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T143000
-SUMMARY:Provas de mestrado de Wilma da Cruz Jesus — Satisfação dos estu
- dantes da Universidade de São Tomé e Príncipe
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Provas de mestrado de Yeza Nayara Domingues Catrinck — Comportame
+ nto vitícola e dinâmica da maturação de seis castas de Vitis vinifera 
+ L. no nordeste da região vitivinícola de Trás-os-Montes
 LOCATION:Instituto Politécnico de Bragança\, Bragança
-DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
- %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-wilma-da-cruz-jesus-satisfac
- ao-dos-est-eb9e1.html
+DESCRIPTION:https://esa.unipb.pt/provas-publicas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-yeza-nayara-domingues-catrin
+ ck-comport-ad376.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-beatriz-sobral-lameirinhas-avali-2a279-2026
@@ -330,6 +379,20 @@ DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
  %BAblicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-beatriz-sobral-lameiri
  nhas-avali-2a279.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-walter-ivandro-dos-santos-monteiro-imp-93588-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T143000
+SUMMARY:Provas de mestrado de Walter Ivandro dos Santos Monteiro — Impact
+ o da Inteligência Artificial e Automação na Contabilidade: Estudo de ca
+ so na empresa M Limits Prime (Grupo MSTN)
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
+ %BAblicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-walter-ivandro-dos-santos-mo
+ nteiro-imp-93588.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-filipa-virginia-afonso-de-sa-satisfaca-01de3-2026

@@ -6,6 +6,32 @@ X-WR-CALNAME:Provas públicas (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-biomedica-do-licenciado-sil-2b27b-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T083000
+SUMMARY:Provas de Mestrado em Engenharia Biomédica do Licenciado Sílvio J
+ osé da Cruz Cavaco
+LOCATION:Almada\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em
+ -engenharia-biomedica-do-licenciado-silvio-jose-da-cruz-cavaco
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-do-lice
+ nciado-sil-2b27b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:adiada-defesa-publica-de-dissertacao-do-mestrado-em-medicina-ba611-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T090000
+SUMMARY:ADIADA_Defesa Pública de Dissertação do Mestrado em Medicina Leg
+ al
+LOCATION:Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
+ 84353
+URL:https://lykeion.pt/e/adiada-defesa-publica-de-dissertacao-do-mestrado-e
+ m-medicina-ba611.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-tiago-jose-soares-ferreira-transicao-d-1502f-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -50,16 +76,56 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-neiva-dias-rever-para-ap
  render-dua-6c272.html
 END:VEVENT
 BEGIN:VEVENT
-UID:defesa-publica-de-dissertacao-do-mestrado-em-medicina-legal-9deac-2026-
+UID:provas-de-mestrado-em-engenharia-biomedica-do-licenciado-dav-9007a-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T100000
+SUMMARY:Provas de Mestrado em Engenharia Biomédica do Licenciado David Mig
+ uel Teodoro Moreno
+LOCATION:Almada\, Almada
+DESCRIPTION:Synchronous Brain Source Localization During Motor Tasks · htt
+ ps://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em-engenharia-bi
+ omedica-do-licenciado-david-miguel-teodoro-moreno
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-do-lice
+ nciado-dav-9007a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-alina-shalukhina-the-maximal-operator-5e290-2026-
  12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T110000
-SUMMARY:Defesa Pública de Dissertação do Mestrado em Medicina Legal
-LOCATION:Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
- 83873
-URL:https://lykeion.pt/e/defesa-publica-de-dissertacao-do-mestrado-em-medic
- ina-legal-9deac.html
+DTSTART;TZID=Europe/Lisbon:20261204T100000
+SUMMARY:Provas de mestrado de Alina Shalukhina — The Maximal Operator on 
+ Variable Lebesgue Spaces Over Spaces of Homogeneous Type
+LOCATION:Almada\, Almada
+DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-alina-shalukhina-the-maximal
+ -operator-5e290.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-mestrados-integrados-multi-layer-agent-4f101-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T100000
+SUMMARY:Provas de mestrado de Mestrados Integrados — “Multi-Layer Agent
+ -Based Distributed Control System Using IEC61499 and Fog Computing
+LOCATION:Almada\, Almada
+DESCRIPTION:Multi-Layer Agent-Based Distributed Control System Using IEC614
+ 99 and Fog Computing · https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-mestrados-integrados-multi-l
+ ayer-agent-4f101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-silvio-jose-da-cruz-cavaco-physics-inf-d8301-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T100000
+SUMMARY:Provas de mestrado de Sílvio José da Cruz Cavaco — “Physics-I
+ nformed Deep Learning for Human Locomotion Kinematics and Kinetics from We
+ arable Sensors
+LOCATION:Almada\, Almada
+DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-silvio-jose-da-cruz-cavaco-p
+ hysics-inf-d8301.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-de-mestrado-em-medicina-e-oncologia-moleculares-abd5a-2026-12-04@
@@ -107,6 +173,18 @@ DESCRIPTION:Ricardo Costa Dias · Documentar a Instalação Artística Cont
  ias_geral.ver_noticia?P_NR=201611
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ricardo-costa-dias-documenta
  r-a-instal-e4882.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-biotecnologia-de-bruna-filipa-rodrigue-4bd0c-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T110000
+SUMMARY:Provas de Mestrado em Biotecnologia de Bruna Filipa Rodrigues Ferre
+ ira — Bioimpressão de interfaces tecidulares com estruturas vivas em 3D
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100632
+URL:https://lykeion.pt/e/provas-de-mestrado-em-biotecnologia-de-bruna-filip
+ a-rodrigue-4bd0c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-rita-martins-titulo-do-trabalho-aq-4c893-2026
@@ -253,17 +331,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-sofia-fernandes-figo-let
  ra-avaliac-92468.html
 END:VEVENT
 BEGIN:VEVENT
-UID:prova-de-doutoramento-em-gestao-b1908-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T140000
-SUMMARY:Prova de Doutoramento em Gestão
-LOCATION:Lisboa
-DESCRIPTION:The effect of digital tecnologies on supply chain performance: 
- an empirical study for big data\, AI and IOT · https://www.iseg.ulisboa.p
- t/event/prova-de-doutoramento-em-gestao-50/
-URL:https://lykeion.pt/e/prova-de-doutoramento-em-gestao-b1908.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-deployable-spatial-augmented-reality-9353f-2026-
  12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -317,6 +384,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-herivelto-muctaro-vaz-da-con
  ceicao-vie-6a592.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-matematica-e-aplicacoes-de-ines-isabel-a6900-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T143000
+SUMMARY:Provas de Mestrado em Matemática e Aplicações de Inês Isabel Ol
+ iveira Rebelo — Integração da Inteligência Artificial e aula invertid
+ a no ensino do Teorema de Pitágoras
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100630
+URL:https://lykeion.pt/e/provas-de-mestrado-em-matematica-e-aplicacoes-de-i
+ nes-isabel-a6900.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-diogo-martins-pereira-relatorio-de-pra-07380-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -341,6 +421,17 @@ DESCRIPTION:(Deus)\, o Outro dos homens». A alteridade na construção da
  identidade em Adolphe Gesché · https://ft.ucp.pt/provas-publicas-3
 URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-julio-miranda-deus-o-o
  utro-dos-h-5b8de.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-de-doutoramento-em-gestao-b1908-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T150000
+SUMMARY:Prova de Doutoramento em Gestão
+LOCATION:Lisboa
+DESCRIPTION:The effect of digital tecnologies on supply chain performance: 
+ an empirical study for big data\, AI and IOT · https://www.iseg.ulisboa.p
+ t/event/prova-de-doutoramento-em-gestao-50/
+URL:https://lykeion.pt/e/prova-de-doutoramento-em-gestao-b1908.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-alban-aminou-zossou-reformes-et-di-93f24-2026
@@ -457,6 +548,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-rui-miguel-lima-colares-impa
  cto-da-res-868e8.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-guilherme-filipe-cardoso-piedade-anton-127cd-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T203000
+SUMMARY:Provas de mestrado de Guilherme Filipe Cardoso Piedade António —
+  Ai-powered Detection Of Abnormal Behaviour In Public Spaces
+LOCATION:Sala 6 do Instituto Superior de Engenharia - Campus da Penha\, Far
+ o
+DESCRIPTION:Powered Detection Of Abnormal Behaviour In Public Spaces · AI-
+ POWERED DETECTION OF ABNORMAL BEHAVIOUR IN PUBLIC SPACES · https://ise.ua
+ lg.pt/provas-de-mestrado-em-engenharia-eletrotecnica-e-de-computadores-35
+URL:https://lykeion.pt/e/provas-de-mestrado-de-guilherme-filipe-cardoso-pie
+ dade-anton-127cd.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prova-publica-de-mestrado-andreia-oliveira-provas-publicas-db00c-2026-1
  2-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -484,6 +590,98 @@ DESCRIPTION:Inês Torres Provas Públicas · A Diplomacia Pública na Uniã
  orres
 URL:https://lykeion.pt/e/prova-publica-de-mestrado-ines-torres-provas-publi
  cas-885c3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-integrado-em-ciencias-farmaceuticas-3f0ba-2026-12-04
+ @lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado Integrado em Ciências Farmacêuticas
+LOCATION:Faro\, Faro
+DESCRIPTION:Indicações Terapêuticas dos Canabinóides: Revisão da liter
+ atura e perspectivas futuras · https://www.ualg.pt/provas-de-mestrado-int
+ egrado-em-ciencias-farmaceuticas-274
+URL:https://lykeion.pt/e/provas-de-mestrado-integrado-em-ciencias-farmaceut
+ icas-3f0ba.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-integrado-em-engenharia-biomedica-do-lice-ba023-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado Integrado em Engenharia Biomédica do Licenciado
+  Ruben David de Matos Repolho
+LOCATION:Almada\, Almada
+DESCRIPTION:Matos Repolho · Exploring Super-Resolution in Multimodal Medic
+ al Image Fusion: Investigating the Downstream Impact of MRI Super-Resoluti
+ on on CT–MRI Image Fusion · https://www.df.fct.unl.pt/eventos/2026/12/p
+ rovas-de-mestrado-integrado-em-engenharia-biomedica-do-licenciado-ruben-da
+ vid-de-matos-repolho
+URL:https://lykeion.pt/e/provas-de-mestrado-integrado-em-engenharia-biomedi
+ ca-do-lice-ba023.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-aquacultura-e-pescas-ramo-aquacultura-6dfc8-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado em Aquacultura e Pescas - Ramo Aquacultura
+LOCATION:Faro\, Faro
+DESCRIPTION:Ramo Aquacultura · EFFECT OF EXTENDER SUPPLEMENTATION ON THE C
+ RYOPRESERVATION OF SPARUS AURATA SPERM · https://www.ualg.pt/provas-de-me
+ strado-em-aquacultura-e-pescas-ramo-aquacultura-54
+URL:https://lykeion.pt/e/provas-de-mestrado-em-aquacultura-e-pescas-ramo-aq
+ uacultura-6dfc8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-ciencias-biomedicas-mecanismos-de-doen-a1fa3-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado em Ciências Biomédicas - Mecanismos de Doença
+ s
+LOCATION:Faro\, Faro
+DESCRIPTION:Mecanismos de Doenças · Dissecting the neurobiology of 16p11.
+ 2 deletion syndrome through iPSC-derived models · https://www.ualg.pt/pro
+ vas-de-mestrado-em-ciencias-biomedicas-mecanismos-de-doencas-23
+URL:https://lykeion.pt/e/provas-de-mestrado-em-ciencias-biomedicas-mecanism
+ os-de-doen-a1fa3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-eletrotecnica-e-de-computad-0d491-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado em Engenharia Eletrotécnica e de Computadores
+LOCATION:Faro\, Faro
+DESCRIPTION:https://ise.ualg.pt/provas-de-mestrado-em-engenharia-eletrotecn
+ ica-e-de-computadores-34
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-eletrotecnica-e-d
+ e-computad-0d491.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-tecnologia-de-alimentos-36ffa-2026-12-04@lagenda.
+ pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de Mestrado em Tecnologia de Alimentos
+LOCATION:Faro\, Faro
+DESCRIPTION:https://ise.ualg.pt/provas-de-mestrado-em-tecnologia-de-aliment
+ os-78
+URL:https://lykeion.pt/e/provas-de-mestrado-em-tecnologia-de-alimentos-36ff
+ a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-agregacao-de-patricia-margarida-do-o-de-oliveira-b-42cd0-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de agregação de Patrícia Margarida do Ó de Oliveira Beld
+ ade — Base Genética da Variação Fenotípica
+LOCATION:Sala 6.2.56\, Ciências ULisboa / Videoconferência
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-agregacao-de-patricia-margarida-do-o-de-
+ oliveira-b-42cd0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-ruben-huttel-heleno-licao-seminario-a7001-2026-1
@@ -551,6 +749,18 @@ DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
  mail.com/public/basic.ics
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-ana-margarida-da-silva-d
  ias-branco-50b64.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-carla-maria-dias-goncalves-found-f-c2ca9-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de doutoramento de Carla Maria Dias Gonçalves — Found Foo
+ tage - Máquina do Tempo
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.8
+DESCRIPTION:Máquina do Tempo · https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-carla-maria-dias-goncalv
+ es-found-f-c2ca9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carlos-miguel-do-souto-paiva-gomes-5c577-2026
@@ -728,6 +938,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-carolina-da-felicia-teix
  eira-o-tit-b24fe.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-rita-marques-barreto-estudo-de-afe-31594-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Ana Rita Marques Barreto — Estudo de Aferi
+ ção do Método Analítico Utilizado na Determinação do Parâmetro Sulf
+ ureto
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-rita-marques-barreto-est
+ udo-de-afe-31594.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-andreia-alexandra-semedo-da-veiga-otim-6ca30-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -754,6 +978,34 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-andre-filipe-pedroso-rodrigu
  es-uma-que-6f7c7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-barbara-cristina-ribeiro-da-silva-form-5fa35-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Bárbara Cristina Ribeiro da Silva — Formul
+ ação e Avaliação da Qualidade de Filetes de Cavala (Scomber colias) Ma
+ rinados e Processados por Sous-Vide: Estudo Tecnológico e de Tempo
+LOCATION:Sala 6 do Instituto Superior de Engenharia - Campus da Penha\, Far
+ o
+DESCRIPTION:https://ise.ualg.pt/provas-de-mestrado-em-tecnologia-de-aliment
+ os-78
+URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-cristina-ribeiro-da-
+ silva-form-5fa35.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-catarina-alexandra-lopes-silvestre-rut-d3ac1-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Catarina Alexandra Lopes Silvestre — Ruthen
+ ium compounds that revert multidrug resistance in cancer therapy
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-catarina-alexandra-lopes-sil
+ vestre-rut-d3ac1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-claudia-joao-mourinho-henrique-barreir-66392-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -765,6 +1017,19 @@ LOCATION:Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-claudia-joao-mourinho-henriq
  ue-barreir-66392.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-claudia-ramos-ferreira-mortalidade-na-d3db2-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Cláudia Ramos Ferreira — Mortalidade Na Le
+ são Renal Aguda Em Cães E GATOS E Influência da Modalidade Terapêutica
+  E DA ETIOLOGIA: Revisão Sistemática E METANÁLISE
+LOCATION:Lisboa
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-claudia-ramos-ferreira-morta
+ lidade-na-d3db2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-daniela-sofia-cardoso-moreira-da-rocha-f0dab-2026
@@ -823,6 +1088,56 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-giovanni-luckmann-das-neves-
  evolucao-d-7ad95.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ines-filipa-amaro-antunes-adaptacao-e-2f5bb-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Inês Filipa Amaro Antunes — Adaptação e 
+ avaliação inicial do Tuning in to Kids® em Portugal
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.8
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-filipa-amaro-antunes-ad
+ aptacao-e-2f5bb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-joana-filipa-dos-reis-raimundo-fatores-c93c8-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Joana Filipa Dos Reis Raimundo — Fatores Ps
+ icossociais associados às expectativas profissionais futuras dos Estudant
+ es Universitários
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.8
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-filipa-dos-reis-raimun
+ do-fatores-c93c8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-joao-francisco-santos-silva-geometria-ae83d-2026-
+ 12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de João Francisco Santos Silva — Geometria Em
+ ergente em Modelos Físicos Baseados em Adjacência
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-francisco-santos-silva-
+ geometria-ae83d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-jessica-marques-elias-caracterizacao-d-0fd55-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Jéssica Marques Elias — Caracterização d
+ e bactérias ácido lácticas isoladas de queijos tradicionais Portugueses
+LOCATION:Videoconferência
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-jessica-marques-elias-caract
+ erizacao-d-0fd55.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-liliana-raquel-pombal-domingues-martin-18eed-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -834,6 +1149,18 @@ LOCATION:Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-liliana-raquel-pombal-doming
  ues-martin-18eed.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-luis-miguel-dos-santos-chambino-constr-50838-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Luis Miguel Dos Santos Chambino — Construç
+ ão Clandestina na Quinta do Conde\, um processo ainda em estudo
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.6 - VideoConferência
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-luis-miguel-dos-santos-chamb
+ ino-constr-50838.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-francisca-gouveia-freitas-silva-c086f-2026-
@@ -864,6 +1191,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-mateus-pinheiro-galvao-mende
  s-neto-o-i-39b6b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-miguel-de-sousa-arez-ruivo-moura-isola-c0055-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Miguel de Sousa Arez Ruivo Moura — Isolatio
+ n from environmental waters of Enterobacteriaceae bacteriophages for phage
+  therapy
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-miguel-de-sousa-arez-ruivo-m
+ oura-isola-c0055.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-nicole-marques-tavares-o-papel-mediado-ba0fb-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -877,6 +1218,45 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-nicole-marques-tavares-o-pap
  el-mediado-ba0fb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-pedro-afonso-machado-moreira-relatorio-5c4f8-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Pedro Afonso Machado Moreira — Relatório d
+ e estágio profissional em Educação Física realizado na Escola Básica 
+ do Castro
+LOCATION:Ulusofona Porto CUP Sala de Atos
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-afonso-machado-moreira
+ -relatorio-5c4f8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-raquel-alexandra-pereira-mugeiro-da-si-a1078-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Raquel Alexandra Pereira Mugeiro da Silva —
+  Statistical Methods for the Analysis of a Patient-Centric Molecular Scree
+ ning Program in Metastatic Breast Cancer
+LOCATION:Videoconferência
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-raquel-alexandra-pereira-mug
+ eiro-da-si-a1078.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-rebecca-silvestre-da-silva-potencial-f-91da9-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Rebecca Silvestre da Silva — Potencial fore
+ nse do SEM-EDS e do XRF na análise de lesões incisas em osso queimado
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-rebecca-silvestre-da-silva-p
+ otencial-f-91da9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-rita-marques-costa-telenfermagem-como-e2409-2026-
  12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -888,6 +1268,22 @@ LOCATION:Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-rita-marques-costa-telenferm
  agem-como-e2409.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-roberto-casaca-dos-santos-ai-powered-q-72650-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Roberto Casaca dos Santos — Ai-powered Queu
+ e Monitoring And Behavioural Analysis System For Enhanced Service Manageme
+ nt
+LOCATION:Sala 6 do Instituto Superior de Engenharia - Campus da Penha\, Far
+ o
+DESCRIPTION:And Behavioural Analysis System For Enhanced Service Management
+  · https://ise.ualg.pt/provas-de-mestrado-em-engenharia-eletrotecnica-e-d
+ e-computadores-34
+URL:https://lykeion.pt/e/provas-de-mestrado-de-roberto-casaca-dos-santos-ai
+ -powered-q-72650.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sandra-isabel-jardim-freitas-estudos-d-e9454-2026
@@ -915,6 +1311,19 @@ LOCATION:Lisboa
 DESCRIPTION:https://www.nms.unl.pt/pt-pt/ensino/provas-academicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-sara-margarida-almeida-mestr
  ado-em-inv-346c4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-sofia-burgatto-de-figueiredo-pinto-thi-b6f99-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Sofia Burgatto de Figueiredo Pinto — Thiolo
+ mic profiling reveals sex differences in nephrolithiasis
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-sofia-burgatto-de-figueiredo
+ -pinto-thi-b6f99.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sofia-monteiro-henriques-duarte-dias-p-45609-2026
@@ -953,6 +1362,18 @@ DESCRIPTION:cama” nos Hospitais Públicos em Portugal · https://www.isca
  c.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-sonia-freitas-correia-otimiz
  acao-da-ge-39fed.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-tomas-maio-de-paiva-de-melo-frias-a-pa-7c7d5-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Provas de mestrado de Tomás Maio De Paiva De Melo Frias — A Pais
+ agem sonora no documentário de vida selvagem: ética e autenticidade
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.8
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-tomas-maio-de-paiva-de-melo-
+ frias-a-pa-7c7d5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-rosario-martins-b14d9-2026-12-07@lagenda.pt
@@ -1097,19 +1518,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-rita-tavares-de-almeida-towa
  rd-the-dev-f6fe3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-estudos-editoriais-de-daniela-alves-th-5455b-2026
- -12-07@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261207T141500
-SUMMARY:Provas de Mestrado em Estudos Editoriais de Daniela Alves — The b
- ook compass - Uma agência de autoedição assistida
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:Uma agência de autoedição assistida · https://www.ua.pt/pt/
- noticias/10/100552
-URL:https://lykeion.pt/e/provas-de-mestrado-em-estudos-editoriais-de-daniel
- a-alves-th-5455b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:prova-de-mestrado-em-informatica-medica-0f439-2026-12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T153000
@@ -1126,6 +1534,16 @@ DESCRIPTION:Da perceção à melhoria: Avaliação da usabilidade e qualida
 URL:https://lykeion.pt/e/prova-de-mestrado-em-informatica-medica-0f439.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prova-de-mestrado-em-saude-publica-dd42c-2026-12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T153000
+SUMMARY:Prova de Mestrado em Saúde Pública
+LOCATION:Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
+ 19885
+URL:https://lykeion.pt/e/prova-de-mestrado-em-saude-publica-dd42c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-clicia-maria-roquetto-silva-a-dogmatic-b5c23-2026
  -12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1138,7 +1556,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-clicia-maria-roquetto-silva-
  a-dogmatic-b5c23.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-fatima-alexandra-da-silva-garcia-fale-5631c-2026-
+UID:provas-de-mestrado-de-fatima-alexandra-da-silva-garcia-fale-46f81-2026-
  12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T163000
@@ -1146,12 +1564,10 @@ SUMMARY:Provas de mestrado de Fátima Alexandra da Silva Garcia Falé — C
  onceções de professores de Português do 2.º Ciclo do Ensino Básico so
  bre o ensino da compreensão da leitura
 LOCATION:Sala: Sala de Atos\, Escola Superior de Educação de Lisboa
-DESCRIPTION:Eva Joana Moreira Nicolau Gaspar\, Alice Roma Basílio\, Marian
- a de Sousa e Santos Amorim\, Fátima Alexandra da Silva Garcia Falé · ht
- tps://www.eselx.upl.pt/eventos/provas-publicas-de-mestrados-nao-profission
- alizantes
+DESCRIPTION:https://www.eselx.upl.pt/eventos/provas-publicas-de-mestrados-n
+ ao-profissionalizantes
 URL:https://lykeion.pt/e/provas-de-mestrado-de-fatima-alexandra-da-silva-ga
- rcia-fale-5631c.html
+ rcia-fale-46f81.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-publica-de-mestrado-sergio-santos-provas-publicas-83675-2026-12-0
@@ -1180,6 +1596,19 @@ DESCRIPTION:https://www.uevora.pt/estudar/provas-publicas/provas-doutoramen
  to
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-do-rosario-silva-a
  lves-pitei-2091d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-mariana-isabel-silva-neto-praticas-5daf8-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de doutoramento de Mariana Isabel Silva Neto — Práticas i
+ nformadas pelo Trauma e Competências Culturais: Um Estudo Qualitativo sob
+ re as Perceções e Experiências de Profissionais Humanitários
+LOCATION:SR3\, Universidade da Maia\, Maia
+DESCRIPTION:https://www.umaia.pt/pt/ensino/provas-publicas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-mariana-isabel-silva-net
+ o-praticas-5daf8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-roberta-fernandes-de-faria-os-desa-e689d-2026
@@ -1225,6 +1654,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-catarina-oliveira-magalh
  aes-tempo-627c7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-isabel-dias-dos-santos-marques-e-m-4f76d-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de mestrado de Ana Isabel Dias Dos Santos Marques E Mendes 
+ — Do Lugar à Arte: (re)desenhar o Património. O processo criativo em E
+ ducação Visual.
+LOCATION:Ulusofona Lisboa CG-Edifício U U.0.8
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-isabel-dias-dos-santos-m
+ arques-e-m-4f76d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-bruno-miguel-rodrigues-pereira-ribeiro-d6f48-2026
  -12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1245,11 +1687,35 @@ DTSTART;VALUE=DATE:20261207
 SUMMARY:Provas de mestrado de Bruno Miguel da Silva Madeira — O Papel dos
   Recursos Humanos na Formação e Desenvolvimento de Colaboradores:Estági
  o na Zeone Consulting
-LOCATION:Sala a definir\, Instituto Superior de Contabilidade e Administra
- ção de Coimbra\, Coimbra
+LOCATION:sala de Atos 2.19\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-bruno-miguel-da-silva-madeir
  a-o-papel-620ef.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-barbara-martins-da-costa-processing-mo-08346-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de mestrado de Bárbara Martins da Costa — Processing\, Mo
+ delling and Interpretation of Marine Magnetic Anomaly Data Across Differen
+ t Geological Settings of the West Iberian Margin
+LOCATION:Sala 8.2.23\, Ciências ULisboa\, Faculdade de Ciências da Univer
+ sidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-martins-da-costa-pro
+ cessing-mo-08346.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-barbara-silva-58d38-2026-12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de mestrado de Bárbara Silva
+LOCATION:Lisboa
+DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/pr
+ ovas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-silva-58d38.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-henrique-viana-de-castro-estagio-na-em-df40a-2026
@@ -1293,6 +1759,18 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-lourenco-pereira-estrat
  egias-de-m-ce5c5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-joao-pedro-nunes-tavares-da-costa-meta-bd13d-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de mestrado de João Pedro Nunes Tavares Da Costa — Metamo
+ rphilia
+LOCATION:Lisboa
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-pedro-nunes-tavares-da-
+ costa-meta-bd13d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-leonia-esperanca-valente-a-influencia-e4a25-2026-
  12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1315,11 +1793,24 @@ DTSTART;VALUE=DATE:20261207
 SUMMARY:Provas de mestrado de Maria Ribeiro Margarido — Análise de Dados
   e Aprendizagem Automática na Identificação de Fatores Associados a Nã
  o Conformidades numa Linha de Produção Automóvel Multietapa
-LOCATION:Sala a definir\, Instituto Superior de Contabilidade e Administra
- ção de Coimbra\, Coimbra
+LOCATION:sala de aula 2.13\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-ribeiro-margarido-anal
  ise-de-dad-4cb70.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-mariana-oliveira-mendes-relatorio-de-e-1e862-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Provas de mestrado de Mariana Oliveira Mendes — Relatório de Est
+ ágio Profissional em Educação física na Escola Secundária 2o 3o Ciclo
+  Clara de Resende
+LOCATION:Ulusofona Porto Edificio Fontainhas - CUP C.0.4 - Atelier de Moda
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-oliveira-mendes-rela
+ torio-de-e-1e862.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nadia-carina-cavaleiro-fernandes-avali-6fabc-2026
@@ -1328,8 +1819,8 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261207
 SUMMARY:Provas de mestrado de Nádia Carina Cavaleiro Fernandes — Avalia
  ção da Eficácia da Formação na Planeta Plásticos\, S.A.
-LOCATION:Sala a definir\, Instituto Superior de Contabilidade e Administra
- ção de Coimbra\, Coimbra
+LOCATION:sala de Atos 2.19\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-nadia-carina-cavaleiro-ferna
  ndes-avali-6fabc.html
@@ -1342,8 +1833,8 @@ DTSTART;VALUE=DATE:20261207
 SUMMARY:Provas de mestrado de Ricardo Filipe Mendes Belo Vicente — ISCA-k
  : um método adaptativo de imputação por vizinhos mais próximos para da
  dos mistos
-LOCATION:Sala a definir\, Instituto Superior de Contabilidade e Administra
- ção de Coimbra\, Coimbra
+LOCATION:sala de aula 2.13\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ricardo-filipe-mendes-belo-v
  icente-isc-d2c00.html
@@ -1376,6 +1867,18 @@ DESCRIPTION:Joana Raquel Martins Gonçalves · A Terra de Vermoim na Idade
   https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=202812
 URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-raquel-martins-goncalv
  es-a-terra-990b2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-de-doutoramento-60180-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T091500
+SUMMARY:Prova de Doutoramento: Guerra em imagem uma etnografia da memória 
+ vernacular entre Portugal e Guiné Bissau
+LOCATION:Auditório A. Sedas Nunes\, Instituto de Ciências Sociais da Univ
+ ersidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/guerra-em-imagem-uma
+ -etnografia-da-memoria-vernacular-entre-portugal-e-guine-bissau
+URL:https://lykeion.pt/e/prova-de-doutoramento-60180.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-magda-barreiro-faria-o-impacto-da-covi-dff01-2026
@@ -1521,6 +2024,17 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-giovanna-bandeira-titulo-do-
  trabalho-m-9d491.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-helder-filipe-oliveira-moreira-0e1f9-2026-12-09@l
+ agenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T110000
+SUMMARY:Provas de mestrado de Hélder Filipe Oliveira Moreira
+LOCATION:Sala de Formação\, Universidade Portucalense\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-helder-filipe-oliveira-morei
+ ra-0e1f9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-carlos-filipe-reis-martins-o-castro-de-d0c9d-2026
  -12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1566,6 +2080,19 @@ DESCRIPTION:Perfil lipídico e fatores de risco para doenças cardiovascula
  as_geral.ver_noticia?P_NR=119225
 URL:https://lykeion.pt/e/prova-de-mestrado-em-cuidados-de-saude-primarios-b
  61b9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-historia-antiga-de-margarida-dias-silv-0e134-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T123000
+SUMMARY:Provas de mestrado em História Antiga de Margarida Dias Silvestre 
+ Fernandes — Óssio de Córdova: para uma biografia
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
+ istoria-antiga-6?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-margarida
+ -dias-silv-0e134.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-de-mestrado-em-neurobiologia-a2524-2026-12-09@lagenda.pt
@@ -1659,6 +2186,18 @@ LOCATION:Vila Real\, Vila Real
 DESCRIPTION:https://provas.utad.pt/Home/Detalhes/6129
 URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-de-fatima-pereira-de-a
  zevedo-a-c-4550b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:09-12-26-prova-de-doutoramento-09-dezembro-gratuito-faculdad-1b662-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T144500
+SUMMARY:Prova de Doutoramento 09 dezembro Gratuito Faculdade de Economia da
+  Universidade de Coimbra - Sala dos Atos
+LOCATION:Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/feuc/eventos/prova-de-doutoramento-165/
+URL:https://lykeion.pt/e/09-12-26-prova-de-doutoramento-09-dezembro-gratuit
+ o-faculdad-1b662.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-de-mestrado-em-educacao-para-a-saude-75a5f-2026-12-09@lagenda.pt
@@ -1781,6 +2320,29 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-da-silva-freitas-uma-ca
  sa-comum-d-3edfc.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prova-publica-de-mestrado-cc581-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Prova Pública de Mestrado
+LOCATION:Sala de Atos\, Departamento de Ciência e Tecnologia\, Porto
+DESCRIPTION:https://www.upt.pt/agenda/prova-publica-de-mestrado-487/
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-cc581.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-publica-de-mestrado-barbara-silva-provas-publicas-682c2-2026-12-0
+ 9@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Prova Pública de Mestrado - Bárbara Silva Provas Públicas
+LOCATION:Lisboa
+DESCRIPTION:Bárbara Silva Provas Públicas · A dimensão humana das alter
+ ações climáticas no sul do Brasil (2010-2025) · https://www.iscsp.ulis
+ boa.pt/pt/servicos/comunicacao/eventos/provas-publicas/prova-publica-de-me
+ strado-barbara-silva
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-barbara-silva-provas-pub
+ licas-682c2.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prova-publica-de-mestrado-em-servico-21239-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261209
@@ -1791,15 +2353,6 @@ DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
  agem-do-assistente-social-com-a-popula231227o-sem-abrigo-lic170-elisabete-
  da-rocha-primo
 URL:https://lykeion.pt/e/prova-publica-de-mestrado-em-servico-21239.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-7df57-2026-12-09@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas Públicas de Mestrado
-LOCATION:ESSL\, Parque das Nações
-DESCRIPTION:https://www.essl.upl.pt/eventos/provas-publicas-de-mestrado
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-7df57.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-e-de-agregacao-ea0b5-2026-12-09@lagenda.pt
@@ -1960,17 +2513,18 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-elisabete-da-rocha-primo-64d
  8e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-hugo-goncalves-goes-de-oliveira-beer-p-11bb9-2026
+UID:provas-de-mestrado-de-felipe-castelo-branco-teixeira-uniao-d-47a48-2026
  -12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas de mestrado de Hugo Gonçalves Goes de Oliveira — Beer pro
- duction with Barbela wheat and Iberian rye: monitoring and evaluation usin
- g an electronic nose\, liquid chromatography and sensorial eval
-LOCATION:Bragança\, Bragança
-DESCRIPTION:https://esa.unipb.pt/provas-publicas/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-hugo-goncalves-goes-de-olive
- ira-beer-p-11bb9.html
+SUMMARY:Provas de mestrado de Felipe Castelo Branco Teixeira — União dos
+  Mercados de Capitais: Avanços e Desafios do Projeto da União Europeia p
+ ara a Livre Circulação de Capitais
+LOCATION:Sala 20.40\, Faculdade de Direito da Universidade de Lisboa
+DESCRIPTION:https://www.fd.ulisboa.pt/wp-content/uploads/2026/12/Edital-da-
+ Prova-Felipe-Castelo-Branco-Teixeira.pdf
+URL:https://lykeion.pt/e/provas-de-mestrado-de-felipe-castelo-branco-teixei
+ ra-uniao-d-47a48.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-isabel-maria-ferreira-constancio-bente-ccae4-2026
@@ -2002,6 +2556,16 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-cristina-vieira-de-mel
  o-relatori-53147.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-joana-pereira-89fdd-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de mestrado de Joana Pereira
+LOCATION:Lisboa
+DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/pr
+ ovas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-pereira-89fdd.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-joao-goncalo-saldanha-ferreira-mestrad-cb3bb-2026
  -12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2029,19 +2593,6 @@ LOCATION:sala do cientifico Arménio Bernardes\, Instituto Superior de Cont
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-marcos-lopes-da-silva-de-lac
  erda-deter-09e46.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-salma-brikich-tillage-induced-soil-deg-44904-2026
- -12-09@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas de mestrado de Salma Brikich — Tillage-Induced Soil Degrad
- ation in Trás-os-Montes Olive Groves (Portugal): Integrating RUSLE Modeli
- ng\, Sentinel-2 Images\, and UAV Data
-LOCATION:Bragança\, Bragança
-DESCRIPTION:https://esa.unipb.pt/provas-publicas/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-salma-brikich-tillage-induce
- d-soil-deg-44904.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-soraia-isabel-ramos-candido-utilidade-cce5f-2026-
@@ -2106,6 +2657,18 @@ DESCRIPTION:José Augusto Santos Sendim Silva · O olhar dos viajantes ital
  icias_geral.ver_noticia?P_NR=201932
 URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-augusto-santos-sendim-s
  ilva-o-olh-bd486.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10-12-26-prova-de-doutoramento-10-dezembro-gratuito-faculdad-b8363-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T100000
+SUMMARY:Prova de Doutoramento 10 dezembro Gratuito Faculdade de Economia da
+  Universidade de Coimbra - Sala dos Atos
+LOCATION:Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/feuc/eventos/prova-de-doutoramento-166/
+URL:https://lykeion.pt/e/10-12-26-prova-de-doutoramento-10-dezembro-gratuit
+ o-faculdad-b8363.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-fisioterapia-ee369-2026-12-10@lagenda.pt
@@ -2176,19 +2739,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-sofia-alexandra-de-oliveira-
  moreira-ma-713d3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-engenharia-biomedica-de-marta-da-costa-83708-2026
- -12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T110000
-SUMMARY:Provas de Mestrado em Engenharia Biomédica de Marta da Costa Sousa
-  — Espumas de proteínas humanas como uma nova estratégia para melhorar
-  a regeneração de tecidos
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100551
-URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-de-mart
- a-da-costa-83708.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-adriana-ferreira-titulo-do-trabalho-br-19dbc-2026
  -12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2217,19 +2767,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-leonardo-mascarenhas-titulo-
  do-trabalh-214c8.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-engenharia-biomedica-de-sumeja-ferreir-4ae83-2026
- -12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T113000
-SUMMARY:Provas de Mestrado em Engenharia Biomédica de Sumeja Ferreira — 
- Avaliação eletroquímica de elétrodos à base de péptidos para bateria
- s biocompatíveis
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100553
-URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-de-sume
- ja-ferreir-4ae83.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-catarina-sofia-da-silva-solipa-cosmeto-7375e-2026
  -12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2245,15 +2782,28 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-catarina-sofia-da-silva-soli
  pa-cosmeto-7375e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-agregacao-de-diogo-gonzalez-casa-nova-b9c02-2026-12-10@lagend
+UID:provas-de-agregacao-de-diogo-gonzalez-casa-nova-b7d16-2026-12-10@lagend
  a.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T130000
 SUMMARY:Provas de agregação de Diogo Gonzalez Casa Nova
 LOCATION:Sala de Atos da Universidade Aberta\, em Lisboa
 DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
-URL:https://lykeion.pt/e/provas-de-agregacao-de-diogo-gonzalez-casa-nova-b9
- c02.html
+URL:https://lykeion.pt/e/provas-de-agregacao-de-diogo-gonzalez-casa-nova-b7
+ d16.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-valerio-da-felicidade-david-de-couto-a-2d5e9-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T130000
+SUMMARY:Provas de mestrado de Valério da Felicidade David — De Couto a R
+ ibeiro: a transcodificação semiótica do romance O último voo do flamin
+ go para o cinema – um estudo comparativo
+LOCATION:Lisboa
+DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-valerio-da-felicidade-david-
+ de-couto-a-2d5e9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-oncologia-e5129-2026-12-10
@@ -2361,8 +2911,13 @@ DTSTART;TZID=Europe/Lisbon:20261210T153000
 SUMMARY:Prova de Mestrado em Cuidados Paliativos
 LOCATION:Porto\, Porto
 DESCRIPTION:Patas de Conforto: Acolher o Luto com Serenidade através da Te
- rapia Assistida por Animais – Scoping Review · https://sigarra.up.pt/fm
- up/pt/noticias_geral.ver_noticia?P_NR=120183
+ rapia Assistida por Animais – Scoping Review · Júri: Rui Manuel Lopes 
+ Nunes – Faculdade de Medicina da Universidade do Porto  Vogais: Maria Ma
+ nuela Amorim Cerqueira (Argente) – Escola Superior de Saúde da Universi
+ dade Politécnica de Viana do Castelo Maria Francisca Melo Pojal da Silva 
+ Rego (Orientadora) – Faculdade de Medicina da Universidade do Porto Cart
+ az da Prova Edital · https://sigarra.up.pt/fmup/pt/noticias_geral.ver_not
+ icia?P_NR=120183
 URL:https://lykeion.pt/e/prova-de-mestrado-em-cuidados-paliativos-c5c72.htm
  l
 END:VEVENT
@@ -2378,19 +2933,6 @@ DESCRIPTION:Diana Cristina Magalhães Godinho · https://sigarra.up.pt/fdup
  /pt/noticias_geral.ver_noticia?P_NR=57694
 URL:https://lykeion.pt/e/provas-de-mestrado-em-direito-licenciada-diana-cri
  stina-maga-fa780.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-em-engenharia-biomedica-de-nicole-da-silv-45dfd-2026
- -12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T160000
-SUMMARY:Provas de Mestrado em Engenharia Biomédica de Nicole da Silva Teix
- eira — Aplicação de Sensores Óticos na Avaliação da Rigidez Arteria
- l Carotídea e Parâmetros Hemodinâmicos
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100554
-URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-de-nico
- le-da-silv-45dfd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sarah-giampiccolo-nefropatias-sindrome-a9333-2026
@@ -2466,6 +3008,35 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-celise-borges-a-fome-da-ause
  ncia-mulhe-dfd88.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prova-publica-de-mestrado-joana-pereira-provas-publicas-d7a21-2026-12-1
+ 0@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Prova Pública de Mestrado - Joana Pereira Provas Públicas
+LOCATION:Lisboa
+DESCRIPTION:Joana Pereira Provas Públicas · Entre Moçambique e Portugal:
+  Vínculos\, Práticas e Identidades · https://www.iscsp.ulisboa.pt/pt/se
+ rvicos/comunicacao/eventos/provas-publicas/prova-publica-de-mestrado-joana
+ -pereira
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-joana-pereira-provas-pub
+ licas-d7a21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-em-ciencias-da-educacao-cristina-fili-26582-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Provas de Doutoramento em Ciências da Educação - Cristina Filipa
+  Azevedo Alves Sousa Vale
+LOCATION:FPCEUP - Auditório 1\, Porto
+DESCRIPTION:Cristina Filipa Azevedo Alves Sousa Vale · Do Destino Traçado
+  ao Destino Construído: percursos de diplomados de cursos profissionais n
+ o ensino superior em Portugal · https://www.up.pt/eventos/event/prova-dou
+ toramento-cristina-vale
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-cri
+ stina-fili-26582.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-em-ciencias-do-desporto-ddc53-2026-12-10@lagenda
  .pt
 DTSTAMP:20261204T000000Z
@@ -2478,19 +3049,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-do-desporto-ddc
  53.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-saude-internacional-janet-dula-mar-5d9bc-2026
+UID:provas-de-doutoramento-em-saude-internacional-janet-dula-mar-948df-2026
  -12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Provas de Doutoramento em Saúde Internacional • Janet Dulá Mart
  ins
 LOCATION:Lisboa
-DESCRIPTION:Janet Dulá Martins · Qualidade das consultas pré-natais nos 
- cuidados primários de saúde de Moçambique em 2021-22 · https://www.ihm
- t.unl.pt/events/provas-de-doutoramento-em-saude-internacional-janet-dula-m
- artins/
+DESCRIPTION:Janet Dulá Martins · https://www.ihmt.unl.pt/events/provas-de
+ -doutoramento-em-saude-internacional-janet-dula-martins/
 URL:https://lykeion.pt/e/provas-de-doutoramento-em-saude-internacional-jane
- t-dula-mar-5d9bc.html
+ t-dula-mar-948df.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-rita-soares-mateus-valorizacao-49cec-2026
@@ -2547,6 +3116,16 @@ LOCATION:sala do cientifico Arménio Bernardes\, Instituto Superior de Cont
 DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-antonio-manuel-fonseca-perei
  ra-guimara-f7acc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-aua-embalo-fe4a5-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Provas de mestrado de Aua Embaló
+LOCATION:Lisboa
+DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/pr
+ ovas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-aua-embalo-fe4a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-diana-isabel-geraldes-domingues-implem-7246a-2026
@@ -2700,32 +3279,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-renato-figueiredo-martins-me
  canismo-de-35914.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-rui-joao-ramos-afonso-o-artico-e-as-ro-39223-2026
- -12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Provas de mestrado de Rui João Ramos Afonso — O Ártico e as rot
- as da Passagem do Nordeste: reconfiguração e representações geopolíti
- cas de um espaço periférico
-LOCATION:Lisboa
-DESCRIPTION:https://www.igot.ulisboa.pt/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-rui-joao-ramos-afonso-o-arti
- co-e-as-ro-39223.html
-END:VEVENT
-BEGIN:VEVENT
-UID:prova-de-mestrado-em-engenharia-geologica-de-catarina-isabel-acdee-2026
- -12-11@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261211T093000
-SUMMARY:Prova de Mestrado em Engenharia Geológica de Catarina Isabel Mende
- s Neves Reis — Caraterização laboratorial de misturas solo-cimento e s
- olo-cal
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100548
-URL:https://lykeion.pt/e/prova-de-mestrado-em-engenharia-geologica-de-catar
- ina-isabel-acdee.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-bruno-andre-da-rocha-moreira-criativid-e4d97-2026
  -12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2735,9 +3288,9 @@ SUMMARY:Provas de Mestrado de Bruno André da Rocha Moreira «Criatividade
  rseguição ao TEP - Teatro Experimental do Porto»
 LOCATION:Porto\, Porto
 DESCRIPTION:Bruno André da Rocha Moreira · Criatividade amordaçada no pe
- ríodo marcelista (1968-1974) O estudo da censura e da perseguição ao TE
- P - Teatro Experimental do Porto · https://sigarra.up.pt/flup/pt/noticias
- _geral.ver_noticia?P_NR=202051
+ ríodo marcelista (1968–1974) O estudo da censura e da perseguição ao 
+ TEP – Teatro Experimental do Porto · https://sigarra.up.pt/flup/pt/noti
+ cias_geral.ver_noticia?P_NR=202051
 URL:https://lykeion.pt/e/provas-de-mestrado-de-bruno-andre-da-rocha-moreira
  -criativid-e4d97.html
 END:VEVENT
@@ -2747,7 +3300,14 @@ DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Prova de Mestrado em Informática Médica
 LOCATION:Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
+DESCRIPTION:The Efficacy of Digital Health Interventions in Promoting Color
+ ectal Cancer Screening Adherence: A Systematic Review · Júri: Tiago Ant
+ ónio Queirós Jacinto – Faculdade de Medicina da Universidade do Porto 
+  Vogais: Alexandra da Luz Rosa (Arguente) – Instituto Português de Onco
+ logia de Lisboa Francisco Gentil Renato Ivo Ferreira da Silva (Arguente) 
+ – Faculdade de Medicina da Universidade do Porto Matilde Filipa Monteiro
+  Soares (Coorientadora) – Escola Superior de Saúde da Cruz Vermelha Por
+ tuguesa · https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
  20426
 URL:https://lykeion.pt/e/prova-de-mestrado-em-informatica-medica-39a9f.html
 END:VEVENT
@@ -2756,10 +3316,11 @@ UID:provas-de-doutoramento-em-ciencias-do-desporto-85a85-2026-12-11@lagenda
  .pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
-SUMMARY:Provas de Doutoramento em Ciências do Desporto
+SUMMARY:Provas de Doutoramento em Ciências do Desporto: Anna Carolina Cort
+ ez Ribeiro
 LOCATION:Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/fadeup/pt/noticias_geral.ver_noticia?P_NR
- =47054
+DESCRIPTION:Anna Carolina Cortez Ribeiro · https://sigarra.up.pt/fadeup/pt
+ /noticias_geral.ver_noticia?P_NR=47054
 URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-do-desporto-85a
  85.html
 END:VEVENT
@@ -2776,6 +3337,19 @@ DESCRIPTION:Cristina dos Santos Oliveira · Multiculturalismo: o ensino de
  flup/pt/noticias_geral.ver_noticia?P_NR=202552
 URL:https://lykeion.pt/e/provas-de-mestrado-de-cristina-dos-santos-oliveira
  -multicult-cdfc2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-quimica-de-goncalo-jorge-se-8644f-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T100000
+SUMMARY:Provas de Mestrado em Engenharia Química de Gonçalo Jorge Serra S
+ antos — Implementação e validação de métodos analíticos para carat
+ erização da formalina
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100623
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-quimica-de-goncal
+ o-jorge-se-8644f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-toxicologia-e-c-ed7f7-2026
@@ -2813,8 +3387,14 @@ SUMMARY:Provas de Mestrado de Bárbara dos Reis Viegas «Second language de
  velopment in adults: The role of multimedia exposure in beginner levels»
 LOCATION:Porto\, Porto
 DESCRIPTION:Bárbara dos Reis Viegas · Second language development in adul
- ts: The role of multimedia exposure in beginner levels · https://sigarra.
- up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=202891
+ ts: The role of multimedia exposure in beginner levels · Júri: President
+ e : Doutora Maria de Fátima Henriques da Silva\, Professora Associada da 
+ Faculdade de Letras da Universidade do Porto Vogais : Cristina Maria Morei
+ ra Flores\, Professora Catedrática do Departamento de Estudos Germanísti
+ cos e Eslavos da Escola de Letras\, Artes e Ciências Humanas da Universid
+ ade do Minho (arguente) Doutora Juliana Novo Gomes\, Professora Auxiliar d
+ a Faculdade de Letras da Universidade do Porto (orientador) · https://sig
+ arra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=202891
 URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-dos-reis-viegas-seco
  nd-languag-1f22e.html
 END:VEVENT
@@ -2953,8 +3533,8 @@ SUMMARY:Provas de Mestrado de Maria João Albuquerque E Castro Pereira dos
  rk»
 LOCATION:Porto\, Porto
 DESCRIPTION:Castro Pereira dos Santos · Fact and Fiction Themes of Love an
- d Death in Elizabeth Smart's Work · https://sigarra.up.pt/flup/pt/noticia
- s_geral.ver_noticia?P_NR=202171
+ d Death in Elizabeth Smart’s Work · https://sigarra.up.pt/flup/pt/notic
+ ias_geral.ver_noticia?P_NR=202171
 URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-joao-albuquerque-e-cas
  tro-pereir-38c53.html
 END:VEVENT
@@ -2965,8 +3545,12 @@ DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
 SUMMARY:Prova de Mestrado em Metabolismo - Biopatologia e Experimentação
 LOCATION:Porto\, Porto
-DESCRIPTION:Biopatologia e Experimentação · https://sigarra.up.pt/fmup/p
- t/noticias_geral.ver_noticia?P_NR=120424
+DESCRIPTION:Biopatologia e Experimentação · Characterisation of gut micr
+ obiota in a population with thyroid disease · Júri: João Sérgio de Lim
+ a Soares Neves – Faculdade de Medicina da Universidade do Porto  Vogais:
+  Rúben Miguel Pereira Fernandes (Arguente) – Universidade Fernando Pess
+ oa Ana Rita Oliveira Fernandes (Orientadora) – RISE-Health · https://si
+ garra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=120424
 URL:https://lykeion.pt/e/prova-de-mestrado-em-metabolismo-biopatologia-e-ex
  perimentac-36481.html
 END:VEVENT
@@ -3026,8 +3610,8 @@ SUMMARY:Provas de Mestrado de Bárbara Figueiredo Luzia Santos «Vestindo o
  sil (2010-2020)»
 LOCATION:Porto\, Porto
 DESCRIPTION:Bárbara Figueiredo Luzia Santos · Vestindo o Antropoceno: mod
- a\, crise climática e narrativas de consumo na Vogue Brasil (2010-2020) 
- · https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=203231
+ a\, crise climática e narrativas de consumo na Vogue Brasil (2010–2020)
+  · https://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=203231
 URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-figueiredo-luzia-san
  tos-vestin-a2b20.html
 END:VEVENT
@@ -3076,6 +3660,32 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-direito-licenciada-juliana-b
  oldeke-fol-58f87.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-quimica-de-jose-luis-alves-94638-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T140000
+SUMMARY:Provas de Mestrado em Engenharia Química de José Luís Alves Brit
+ es — Valorização de Correntes Residuais de Álcoois e Água por Desidr
+ atação Catalítica
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100625
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-quimica-de-jose-l
+ uis-alves-94638.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-quimica-de-mafalda-mendonca-ac666-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T140000
+SUMMARY:Provas de Mestrado em Engenharia Química de Mafalda Mendonça Reis
+  — Desenvolvimento de novos sistemas aglutinantes mais sustentáveis par
+ a a produção de abrasivos flexíveis
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100624
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-quimica-de-mafald
+ a-mendonca-ac666.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-vitor-pellissari-zardo-ergative-agreem-5dd49-2026
  -12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -3088,6 +3698,47 @@ DESCRIPTION:Vitor Pellissari Zardo · Ergative Agreement or Multiple Event:
  ticias_geral.ver_noticia?P_NR=202911
 URL:https://lykeion.pt/e/provas-de-mestrado-de-vitor-pellissari-zardo-ergat
  ive-agreem-5dd49.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-bruno-filipe-da-cunha-lourenco-estudo-07ab3-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T143000
+SUMMARY:Provas de mestrado de Bruno Filipe da Cunha Lourenço — Estudo de
+  diagnóstico sobre a comunicação B2B entre a Bluepharma Genéricos e os
+  armazenistas em situações críticas do dia a dia
+LOCATION:ESEC\, Oliveira do Hospital
+DESCRIPTION:https://www.estgoh.ipc.pt/estudantes/servicos-academicos/provas
+ -publicas/ano-civil-2026/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-bruno-filipe-da-cunha-louren
+ co-estudo-07ab3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-jose-pedro-ribeiro-verissimo-rotina-es-8c3b7-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T143000
+SUMMARY:Provas de mestrado de José Pedro Ribeiro Veríssimo — Rotina Esc
+ olar\, Competência Motora e Composição Corporal em Crianças do 1o Cicl
+ o do Ensino Básico
+LOCATION:Escola Superior de Educação - sala de Reuniões\, Castelo Branco
+DESCRIPTION:https://ipcb.pt/escolas/educacao/provas-publicas-mestrados/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-pedro-ribeiro-verissimo
+ -rotina-es-8c3b7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-matheus-thompson-silva-de-matos-consci-f35a4-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T143000
+SUMMARY:Provas de mestrado de Matheus Thompson Silva de Matos — Consciên
+ cia ambiental e utilização de inteligência artificial: A percepção do
+ s consumidores referente a utilização de terras raras
+LOCATION:ESEC\, Oliveira do Hospital
+DESCRIPTION:https://www.estgoh.ipc.pt/estudantes/servicos-academicos/provas
+ -publicas/ano-civil-2026/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-matheus-thompson-silva-de-ma
+ tos-consci-f35a4.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-monica-valente-couto-relatorio-de-prat-24e0a-2026
@@ -3158,6 +3809,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-tiago-joao-marques-monteiro-
  acesso-ao-ae3f3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-quimica-de-beatriz-gomes-pe-3f400-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T160000
+SUMMARY:Provas de Mestrado em Engenharia Química de Beatriz Gomes Pereira 
+ — Influência das características superficiais da rolha de cortiça na 
+ qualidade da marcação a tinta UV LED
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100627
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-quimica-de-beatri
+ z-gomes-pe-3f400.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-lara-figueiredo-penso-towards-deeper-u-0e507-2026
  -12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -3184,6 +3848,22 @@ LOCATION:Vila Real\, Vila Real
 DESCRIPTION:https://provas.utad.pt/Home/Detalhes/6179
 URL:https://lykeion.pt/e/provas-de-mestrado-de-tiago-jose-lopes-pereira-apl
  icacao-do-ed260.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-filipa-mota-viana-professora-podemos-t-7d780-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T163000
+SUMMARY:Provas de Mestrado de Filipa Mota Viana «Professora\, podemos ter 
+ aulas lá fora? Impacto do local de aprendizagem no sucesso escolar dos es
+ tudantes de Geografia do 7o ano do Ensino Básico»
+LOCATION:Porto\, Porto
+DESCRIPTION:Filipa Mota Viana · Professora\, podemos ter aulas lá fora? I
+ mpacto do local de aprendizagem no sucesso escolar dos estudantes de Geogr
+ afia do 7o ano do Ensino Básico · https://sigarra.up.pt/flup/pt/noticias
+ _geral.ver_noticia?P_NR=203471
+URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-mota-viana-professora
+ -podemos-t-7d780.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-aida-maria-nogueira-beula-do-nasciment-018e6-2026
@@ -3224,13 +3904,43 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-miguel-alexandre-rocha-silve
  stre-respo-3a165.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-b33b5-2026-12-11@lagenda.pt
+UID:provas-de-mestrado-em-engenharia-quimica-de-martim-strecht-d-5f9f0-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T173000
+SUMMARY:Provas de Mestrado em Engenharia Química de Martim Strecht de Agui
+ ar Cabeleira — Controlo e otimização do teor de humidade de rolhas nat
+ urais no processo Super Rosa
+LOCATION:Aveiro\, Aveiro
+DESCRIPTION:Super Rosa · https://www.ua.pt/pt/noticias/10/100629
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-quimica-de-martim
+ -strecht-d-5f9f0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-publica-de-mestrado-aua-embalo-provas-publicas-aa966-2026-12-11@l
+ agenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
-SUMMARY:Provas Públicas de Mestrado
-LOCATION:ESSL\, Parque das Nações
-DESCRIPTION:https://www.essl.upl.pt/eventos/provas-publicas-de-mestrado
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-b33b5.html
+SUMMARY:Prova Pública de Mestrado - Aua Embaló Provas Públicas
+LOCATION:Lisboa
+DESCRIPTION:Aua Embaló Provas Públicas · Relações entre Avós e Netos:
+  Uma Perspetiva de Avós Guineenses Residentes em Portugal · https://www.
+ iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/provas-publicas/prova-pub
+ lica-de-mestrado-aua-embalo
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-aua-embalo-provas-public
+ as-aa966.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-cognicao-social-moral-flexibility-dd266-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de doutoramento de Cognição Social — Moral Flexibility: 
+ Metacognitive Processes of Social Influence on Moral Judgement
+LOCATION:Sala 7\, Centro de Investigação em Ciência Psicológica
+DESCRIPTION:https://www.psicologia.ulisboa.pt/ensino/provas-academicas/
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-cognicao-social-moral-fl
+ exibility-dd266.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-diogo-antonio-da-cruz-figueiredo-p-768aa-2026
@@ -3334,6 +4044,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-barbara-filipa-pedroso-gonca
  lves-neces-2e112.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-camila-santos-matias-relatorio-de-esta-46883-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Camila Santos Matias — Relatório de Estág
+ io no Departamento de Planeamento\, Qualidade e Auditoria Interna no Insti
+ tuto Politécnico de Coimbra
+LOCATION:sala de aula 2.13\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
+DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-camila-santos-matias-relator
+ io-de-esta-46883.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-claudia-da-conceicao-marques-da-silva-f0352-2026-
  12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -3361,6 +4085,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-diogo-nascimento-santos-a-gl
  aciacao-do-75379.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-francisco-pedro-silva-ferreira-relator-130c5-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Francisco Pedro Silva Ferreira — Relatório
+  de Estágio Curricular de Auditoria Interna no Instituto Politécnico de 
+ Coimbra
+LOCATION:sala de aula 2.13\, Instituto Superior de Contabilidade e Administ
+ ração de Coimbra\, Coimbra
+DESCRIPTION:https://www.iscac.pt/aluno-a/provas-publicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-francisco-pedro-silva-ferrei
+ ra-relator-130c5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-gilberto-alexandre-carvalho-ferreira-a-6895a-2026
  -12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -3373,6 +4111,19 @@ DESCRIPTION:https://www.essl.upl.pt/viver/ser-estudante/informacoes-academi
  cas/provas-publicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-gilberto-alexandre-carvalho-
  ferreira-a-6895a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ingrid-dos-santos-lima-erario-regio-e-709fc-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Ingrid dos Santos Lima — Erário Régio e a
+  Reformulação Financeira do Reino
+LOCATION:Anfiteatro 5\, Faculdade de Direito da Universidade de Lisboa
+DESCRIPTION:https://www.fd.ulisboa.pt/wp-content/uploads/2026/12/Edital-da-
+ Prova-Ingrid-dos-Santos-Lima.pdf
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ingrid-dos-santos-lima-erari
+ o-regio-e-709fc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ines-filipa-bernardino-melo-otimizacao-2164c-2026
@@ -3400,6 +4151,21 @@ DESCRIPTION:https://www.essl.upl.pt/viver/ser-estudante/informacoes-academi
  cas/provas-publicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-isabel-pombeiro-vicente
  -prevalenc-cdc57.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-maria-mireie-pestana-gouveia-a-importa-5e2ac-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Maria Mireie Pestana Gouveia — A importânc
+ ia de Maximiliano Eugénio de Azevedo\, enquanto dramaturgo e crítico tea
+ tral.
+LOCATION:Sala 0.57 (piso 0) - Campus Universitário da Penteada - Universid
+ ade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-mireie-pestana-gouveia
+ -a-importa-5e2ac.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nina-delfino-matos-desenvolvimento-de-d095b-2026-
@@ -3465,6 +4231,20 @@ LOCATION:Lisboa
 DESCRIPTION:https://www.igot.ulisboa.pt/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
  no-supervi-0d11c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ruben-filipe-freitas-pereira-mestrado-8def2-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Rúben Filipe Freitas Pereira — Mestrado - 
+ Mestrado em Estudos Regionais e Locais
+LOCATION:Sala de reuniões 0.57 (piso 0) - Campus Universitário da Pentead
+ a - Universidade da Madeira\, Funchal
+DESCRIPTION:Mestrado em Estudos Regionais e Locais · https://www.uma.pt/so
+ bre/servicos-administrativos/unidade-de-assuntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ruben-filipe-freitas-pereira
+ -mestrado-8def2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-simao-pedro-goncalves-bernardino-conce-37b6d-2026
@@ -3611,7 +4391,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-teresa-elidia-diaz-gomes-sma
  rt-cosmeto-1c172.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-agregacao-de-joselia-maria-dos-santos-jose-neves-85ba1-2026-1
+UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-d2670-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T120000
+SUMMARY:Provas de mestrado em Português como Língua Estrangeira/Língua S
+ egunda de Xiao Mou — Certificação de proficiência em língua portugue
+ sa dos estudantes internacionais de mestrado / 2.º ciclo – A situaçã
+LOCATION:Em linha
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-p
+ ortugues-como-lingua-estrangeira-lingua-segunda-59?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-portugues-como-lingua-estran
+ geira-ling-d2670.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-agregacao-de-joselia-maria-dos-santos-jose-neves-6bb60-2026-1
  2-14@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T130000
@@ -3619,7 +4413,20 @@ SUMMARY:Provas de agregação de Josélia Maria dos Santos José Neves
 LOCATION:Lisboa
 DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
 URL:https://lykeion.pt/e/provas-de-agregacao-de-joselia-maria-dos-santos-jo
- se-neves-85ba1.html
+ se-neves-6bb60.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-sofia-lopes-nunes-supervisao-pedagogic-2cde0-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T130000
+SUMMARY:Provas de mestrado de Sofia Lopes Nunes — Supervisão pedagógica
+  e inclusão: um estudo de caso numa creche e jardim de infância na Alema
+ nha
+LOCATION:Lisboa
+DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-sofia-lopes-nunes-supervisao
+ -pedagogic-2cde0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-ciencias-do-desporto-mestre-kesske-20191-2026
@@ -3978,6 +4785,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-henrique-de-oliveira-santos-
  producao-e-17d2a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-maria-joao-alves-videira-distribuicao-1d950-2026-
+ 12-14@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de mestrado de Maria João Alves Videira — Distribuição 
+ e Armazenamento de Carbono em Diferentes Ecossistemas Florestais do Nordes
+ te de Portugal
+LOCATION:Bragança\, Bragança
+DESCRIPTION:https://esa.unipb.pt/provas-publicas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-joao-alves-videira-dis
+ tribuicao-1d950.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-mariana-marques-ferreira-indicadores-d-e76ba-2026
  -12-14@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4147,6 +4967,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-filipa-matos-monteiro-t
  itulo-do-t-98975.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-cultura-e-comunicacao-de-stanislav-ale-941ca-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T120000
+SUMMARY:Provas de mestrado em Cultura e Comunicação de Stanislav Alekseev
+  — Estratégias discursivas da direita populista na Europa contemporâne
+ a: uma análise comparativa dos casos do Chega em Portugal e da AU
+LOCATION:Faculdade de Letras da Universidade de Lisboa\, Campo Grande
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-c
+ ultura-e-comunicacao-121?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-cultura-e-comunicacao-de-sta
+ nislav-ale-941ca.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-huizi-xu-uso-de-memes-para-estimular-a-f05bd-2026
  -12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4206,36 +5040,6 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-viviane-maia-da-costa-an
  alise-de-a-7ee96.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-daniel-filipe-casimiro-alves-literacia-85708-2026
- -12-15@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T143000
-SUMMARY:Provas de mestrado de Daniel Filipe Casimiro Alves — Literacia de
-  dados nas PME portuguesas: diagnóstico e estratégias de capacitação
-LOCATION:Sala de Atos e Reuniões - n.º 2\, Escola Superior de Tecnologia 
- e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
- ança
-DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
- %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-daniel-filipe-casimiro-alves
- -literacia-85708.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-liliel-ivaneici-do-rosario-duarte-a-in-47e37-2026
- -12-15@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T143000
-SUMMARY:Provas de mestrado de Liliel Ivaneici do Rosário Duarte — A Infl
- uência do Marketing Digital no Comportamento do Consumidor
-LOCATION:Sala de Atos e Reuniões - n.º 2\, Escola Superior de Tecnologia 
- e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
- ança
-DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
- %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-liliel-ivaneici-do-rosario-d
- uarte-a-in-47e37.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-mariana-fernandes-carvalho-loivos-apli-9140f-2026
  -12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4282,29 +5086,17 @@ DESCRIPTION:https://sigarra.up.pt/fmup/pt/noticias_geral.ver_noticia?P_NR=1
 URL:https://lykeion.pt/e/prova-de-mestrado-em-bioetica-993d4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-david-alexandre-assuncao-da-paz-be-ef345-2026
- -12-15@lagenda.pt
+UID:provas-de-mestrado-de-outros-eventos-participar-https-teams-68eb8-2026-
+ 12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T180000
-SUMMARY:Provas de doutoramento de David Alexandre Assunção da Paz Beirant
- e
+DTSTART;TZID=Europe/Lisbon:20261215T163000
+SUMMARY:Provas de mestrado de Outros Eventos — Participar: https://teams.
+ microsoft.com/meet/3226224761032082?p=YAkFv6ozfjlVGz5TvD
 LOCATION:Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-doutoramento-em-educacao-de-david-beirante
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-david-alexandre-assuncao
- -da-paz-be-ef345.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-doutoramento-de-diana-marisa-mendes-fernandes-23a73-2026-12-1
- 5@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T193000
-SUMMARY:Provas de doutoramento de Diana Marisa Mendes Fernandes
-LOCATION:Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-diana-fernandes
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-diana-marisa-mendes-fern
- andes-23a73.html
+DESCRIPTION:https://www.eselx.upl.pt/eventos/provas-publicas-de-mestrados-n
+ ao-profissionalizantes
+URL:https://lykeion.pt/e/provas-de-mestrado-de-outros-eventos-participar-ht
+ tps-teams-68eb8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-annika-steinmetz-projeto-de-tese-d-78b9c-2026
@@ -4360,6 +5152,20 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-yuxuan-zhang-projeto-de-
  tese-de-do-19d14.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-doutoramento-em-bioengenharia-e-biociencias-de-raf-9677a-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de doutoramento em Bioengenharia e Biociências de Rafaela R
+ odrigues Rosa — Microfluidic biochips for rapid point-of-impact diagnost
+ ic of pathogens
+LOCATION:Anfiteatro PA-3 (Piso -1 do Pavilhão de Matemática) do IST
+DESCRIPTION:https://posgraduacao.tecnico.ulisboa.pt/calendario-de-provas-ac
+ ademicas/
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-bioengenharia-e-biocienc
+ ias-de-raf-9677a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-naval-e-oceanica-de-gui-786ac-2026
  -12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4386,6 +5192,21 @@ LOCATION:A2.07\, Escola Superior de Saúde da Universidade Politécnica de
 DESCRIPTION:https://ess.unips.pt/estudar/provas-publicas/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-afonso-emanuel-patricio-morg
  ado-adapta-dac98.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-alexandra-maria-ascenso-fernandes-fina-68803-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de mestrado de Alexandra Maria Ascenso Fernandes — Financi
+ ng Models for Supporting Circular Economy Practices: The Case of the Auton
+ omous Region of Madeira
+LOCATION:Sala 0.57 (piso 0) - Campus Universitário da Penteada - Universid
+ ade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-alexandra-maria-ascenso-fern
+ andes-fina-68803.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-carolina-ferreira-leitao-psicologi-0bc62-2026
@@ -4472,6 +5293,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-diogo-miguel-de-sousa-cd3ba.
  html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-en-pt-o-contributo-da-tecnologia-para-7a244-2026-
+ 12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de mestrado de EN PT — O Contributo da Tecnologia para a R
+ edução do Desperdício e o Reforço da Sustentabilidade nas Cadeias de A
+ bastecimento Alimentar
+LOCATION:Sala 0.57 (piso 0) - Campus Universitário da Penteada - Universid
+ ade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-en-pt-o-contributo-da-tecnol
+ ogia-para-7a244.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-filipa-isabel-santos-martins-adaptacao-b52b0-2026
  -12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4508,6 +5344,19 @@ LOCATION:Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-isadora-vasques-rosa-pereira
  -rusga-tei-24cd0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-leonor-de-jesus-goncalves-correia-marq-06f8d-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de mestrado de Leonor de Jesus Gonçalves Correia Marques 
+ — Medicina Dentária
+LOCATION:Sala 3.D da Faculdade de Ciências da Saúde\, Universidade Fernan
+ do Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-leonor-de-jesus-goncalves-co
+ rreia-marq-06f8d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-carmo-franco-ribeiro-o-processo-68ea1-2026-
@@ -4667,28 +5516,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-helena-maria-saraiva-bar
  ros-3592d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-manuela-conceicao-farinha-3d28f-2026-12-16@la
- genda.pt
+UID:provas-de-mestrado-de-diogo-zahir-ferreira-trindade-chikhi-m-98210-2026
+ -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T100000
-SUMMARY:Provas de doutoramento de Manuela Conceição Farinha
-LOCATION:Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-doutoramento-em-educacao-de-manuela-farinha
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-manuela-conceicao-farinh
- a-3d28f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-maria-teresa-moreira-franca-35eb6-2026-12-16@lage
- nda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T100000
-SUMMARY:Provas de mestrado de Maria Teresa Moreira França
-LOCATION:Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
- educacao-e-formacao-de-maria-teresa-franca
-URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-teresa-moreira-franca-
- 35eb6.html
+SUMMARY:Provas de mestrado de Diogo Zahir Ferreira Trindade Chikhi — Mest
+ rado Integrado em Engenharia Física do LICENCIADO: Diogo Zahir Ferreira T
+ rindade Chikhi\, com a Dissertação Intitulada " Prever a Formaç
+LOCATION:Almada\, Almada
+DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-diogo-zahir-ferreira-trindad
+ e-chikhi-m-98210.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-rita-matos-leal-reverse-engineering-in-a1de3-2026
@@ -4719,6 +5557,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-vania-lidia-roque-do-cubo-pi
  res-capaci-45ecc.html
 END:VEVENT
 BEGIN:VEVENT
+UID:miarq-provas-publicas-de-defesa-da-dissertacao-2025-2026-epo-14cfa-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T103000
+SUMMARY:MIArq | Provas públicas de defesa da Dissertação 2025.2026 | Ép
+ oca Especial
+LOCATION:Porto\, Porto
+DESCRIPTION:Época Especial · https://sigarra.up.pt/faup/noticias_geral.ve
+ r_noticia?p_nr=96845
+URL:https://lykeion.pt/e/miarq-provas-publicas-de-defesa-da-dissertacao-202
+ 5-2026-epo-14cfa.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-direito-licenciada-leticia-gusmao-dos-47a08-2026-
  12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4742,6 +5593,21 @@ DESCRIPTION:https://sigarra.up.pt/icbas/pt/noticias_geral.ver_noticia?P_NR=
  84873
 URL:https://lykeion.pt/e/defesa-publica-de-dissertacao-do-mestrado-em-oncol
  ogia-d6e8d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-goncalo-vidinha-pacheco-from-wildfire-068a5-2026-
+ 12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:Provas de Mestrado de Gonçalo Vidinha Pacheco «From Wildfire Seve
+ rity to Ecological Restoration: An Integrated GIS Framework for Cabeceiras
+  de Basto»
+LOCATION:Porto\, Porto
+DESCRIPTION:Gonçalo Vidinha Pacheco · From Wildfire Severity to Ecologica
+ l Restoration: An Integrated GIS Framework for Cabeceiras de Basto · http
+ s://sigarra.up.pt/flup/pt/noticias_geral.ver_noticia?P_NR=203431
+URL:https://lykeion.pt/e/provas-de-mestrado-de-goncalo-vidinha-pacheco-from
+ -wildfire-068a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-manuela-fernandes-lopes-cf28e-2026-12-1
@@ -4859,6 +5725,19 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-aurelia-rosalia-da
  -costa-val-46bd3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-vitor-manuel-rita-sovela-medir-a-trans-41fb0-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T130000
+SUMMARY:Provas de mestrado de Vitor Manuel Rita Sovela — Medir a Transfor
+ mação Digital: da teoria à prática através de um Agente Inteligente d
+ e Avaliação da Maturidade Digital
+LOCATION:Lisboa
+DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-vitor-manuel-rita-sovela-med
+ ir-a-trans-41fb0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-manuel-alte-da-veiga-desenvolvimento-d-f3d56-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4937,6 +5816,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-contaminacao-e-toxicolog
  ia-ambient-689b5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prova-de-mestrado-210ec-2026-12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Prova de Mestrado: Relicários de opressão e resistência mulheres
+  negras fumageiras do recôncavo baiano
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/relicarios-de-opress
+ ao-e-resistencia-mulheres-negras-fumageiras-do-reconcavo-baiano
+URL:https://lykeion.pt/e/prova-de-mestrado-210ec.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-f6653-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4948,6 +5838,21 @@ DESCRIPTION:Enfermagem de Saúde Infantil e Pediátrica · https://politecn
  iatrica/
 URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
  pediatrica-f6653.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ama-tijane-balde-a-inteligencia-artifi-1c895-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Provas de mestrado de Ama Tijane Baldé — A inteligência artific
+ ial no controlo de gestão: Casos de microempreendedores na Guiné-Bissau
+LOCATION:Sala de Atos e Reuniões - n.º 1\, Escola Superior de Tecnologia 
+ e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
+ ança
+DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
+ %BAblicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ama-tijane-balde-a-inteligen
+ cia-artifi-1c895.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-arlinda-suzete-monteiro-semedo-parceri-1f9ba-2026
@@ -4966,20 +5871,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-arlinda-suzete-monteiro-seme
  do-parceri-1f9ba.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-cao-thi-hong-nhung-integrando-metricas-fc030-2026
+UID:provas-de-mestrado-de-ines-maria-mendes-magalhaes-conectivid-9293b-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T143000
-SUMMARY:Provas de mestrado de Cao Thi Hong Nhung — Integrando Métricas d
- e Lean Startup e PMF num Quadro de Localização: um Estudo de Caso na Edu
- cação Parental Vietnamita
-LOCATION:Sala de Atos e Reuniões - n.º 2\, Escola Superior de Tecnologia 
+SUMMARY:Provas de mestrado de Inês Maria Mendes Magalhães — Conectivida
+ de entre Informação Financeira e Informação de Sustentabilidade: Desaf
+ ios e Oportunidades da Implementação das Normas ESG
+LOCATION:Sala de Atos e Reuniões - n.º 1\, Escola Superior de Tecnologia 
  e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
  ança
 DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
  %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-cao-thi-hong-nhung-integrand
- o-metricas-fc030.html
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-maria-mendes-magalhaes-
+ conectivid-9293b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-jamiu-olawale-tijani-o-impacto-do-esti-671b3-2026
@@ -4998,6 +5903,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-jamiu-olawale-tijani-o-impac
  to-do-esti-671b3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-larissa-cibele-piedade-silva-o-potenci-f4fb3-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Provas de mestrado de Larissa Cibele Piedade Silva — O Potencial 
+ da Digitalização na Contabilidade de Gestão das PME: Um Estudo de Caso 
+ em Cabo Verde
+LOCATION:Sala de Atos e Reuniões - n.º 1\, Escola Superior de Tecnologia 
+ e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
+ ança
+DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
+ %BAblicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-larissa-cibele-piedade-silva
+ -o-potenci-f4fb3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-ricardo-amaro-marques-dos-santos-obesi-f8b46-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5009,21 +5930,6 @@ LOCATION:Vila Real\, Vila Real
 DESCRIPTION:https://provas.utad.pt/Home/Detalhes/6186
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ricardo-amaro-marques-dos-sa
  ntos-obesi-f8b46.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-wilma-da-cruz-jesus-satisfacao-dos-est-eb9e1-2026
- -12-16@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T143000
-SUMMARY:Provas de mestrado de Wilma da Cruz Jesus — Satisfação dos estu
- dantes da Universidade de São Tomé e Príncipe
-LOCATION:Sala de Reuniões da Direção\, Escola Superior de Tecnologia e d
- e Gestão de Bragança da Universidade Politécnica de Bragança\, Bragan
- ça
-DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
- %BAblicas-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-wilma-da-cruz-jesus-satisfac
- ao-dos-est-eb9e1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:defesa-publica-de-dissertacao-do-mestrado-em-medicina-legal-9ce4f-2026-
@@ -5111,17 +6017,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-psicologia-izabela-maria
  -de-olivei-cdf15.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-sistemas-energeticos-sustentaveis-de-r-ba3fb-2026
+UID:provas-de-mestrado-integrado-em-engenharia-biomedica-do-lice-5a49b-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261216
-SUMMARY:Provas de Mestrado em Sistemas Energéticos Sustentáveis de Rafael
-  Lemos Cristóvão — Modelação Numérica de um Sistema Baseado numa Bo
- mba de Calor Assistida por Energia Solar para Produção de AQS
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100541
-URL:https://lykeion.pt/e/provas-de-mestrado-em-sistemas-energeticos-sustent
- aveis-de-r-ba3fb.html
+SUMMARY:Provas de Mestrado Integrado em Engenharia Biomédica do Licenciado
+  Ruben David de Matos Repolho
+LOCATION:Almada\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-in
+ tegrado-em-engenharia-biomedica-do-licenciado-ruben-david-de-matos-repolho
+URL:https://lykeion.pt/e/provas-de-mestrado-integrado-em-engenharia-biomedi
+ ca-do-lice-5a49b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-vanessa-costa-rodrigues-da-sil-d7c33-2026
@@ -5221,20 +6127,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-guilherme-miguel-rocha-gonca
  lves-terri-67dea.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-joao-delgado-vicente-analise-e-modelac-3a6c5-2026
- -12-16@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Provas de mestrado de João Delgado Vicente — Análise e Modelaç
- ão da Utilização do Potencial Eólico nas Regiões Montanhosas de Portu
- gal Continental
-LOCATION:Lisboa
-DESCRIPTION:https://www.igot.ulisboa.pt/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-delgado-vicente-analise
- -e-modelac-3a6c5.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-julia-pires-sotomaior-altura-residual-85f3e-2026-
+UID:provas-de-mestrado-de-julia-pires-sotomaior-altura-residual-86f35-2026-
  12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -5243,7 +6136,7 @@ SUMMARY:Provas de mestrado de Júlia Pires Sotomaior — Altura residual no
 LOCATION:Bragança\, Bragança
 DESCRIPTION:https://esa.unipb.pt/provas-publicas/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-julia-pires-sotomaior-altura
- -residual-85f3e.html
+ -residual-86f35.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marcos-roberto-ponte-mota-determinante-d477c-2026
@@ -5353,6 +6246,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-sofia-rua-leitao-rodrigues-d
  os-santos-8e00f.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-yeza-nayara-domingues-catrinck-comport-ad376-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Provas de mestrado de Yeza Nayara Domingues Catrinck — Comportame
+ nto vitícola e dinâmica da maturação de seis castas de Vitis vinifera 
+ L. no nordeste da região vitivinícola de Trás-os-Montes
+LOCATION:Bragança\, Bragança
+DESCRIPTION:https://esa.unipb.pt/provas-publicas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-yeza-nayara-domingues-catrin
+ ck-comport-ad376.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-marketing-e-comunicacao-especializacao-6f098-2026
  -12-17@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5390,6 +6296,19 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-contaminacao-e-toxicolog
  ia-ambient-76dd0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-jose-duarte-gomes-a-religiao-na-era-da-6d2f0-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T100000
+SUMMARY:Provas de mestrado de José Duarte Gomes — A Religião na Era da 
+ Autenticidade
+LOCATION:Sala 1.2\, Faculdade de Filosofia e Ciências Sociais da Universid
+ ade Católica Portuguesa\, Braga
+DESCRIPTION:https://ffcs.braga.ucp.pt/pt-pt/mestrados/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-duarte-gomes-a-religiao
+ -na-era-da-6d2f0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-joao-pedro-mira-cadima-97a95-2026-12-17@lagen
  da.pt
 DTSTAMP:20261204T000000Z
@@ -5422,6 +6341,33 @@ SUMMARY:Provas de Mestrado – dezembro
 LOCATION:Lisboa
 DESCRIPTION:https://www.ensp.unl.pt/evento/provas-de-mestrado-dezembro-3/
 URL:https://lykeion.pt/e/provas-de-mestrado-dezembro-404bf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-historia-antiga-de-joao-maria-rodrigue-048ab-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T120000
+SUMMARY:Provas de mestrado em História Antiga de João Maria Rodrigues Lou
+ reiro Goes de Melo — Relações hetero e homoafetivas nos Poemas Homéri
+ cos: uma leitura histórico-cultural
+LOCATION:Em linha
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
+ istoria-antiga-4?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-joao-mari
+ a-rodrigue-048ab.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-samuel-filipe-dias-lopes-avaliacao-do-bd970-2026-
+ 12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T134500
+SUMMARY:Provas de mestrado de Samuel Filipe Dias Lopes — Avaliação do v
+ alor F0 na esterilização de azeitona preta embalada
+LOCATION:ESAC – Sala B1.38\, Coimbra
+DESCRIPTION:https://www.esac.pt/index.php/estudar/estudantes/provas-publica
+ s-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-samuel-filipe-dias-lopes-ava
+ liacao-do-bd970.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-preciosa-fontoura-ribeiro-interven-49a65-2026
@@ -5465,7 +6411,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-beatriz-sobral-lameiri
  nhas-avali-2a279.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-educacao-pre-escolar-e-ensino-do-1-o-c-35732-2026
+UID:provas-de-mestrado-de-walter-ivandro-dos-santos-monteiro-imp-93588-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T143000
+SUMMARY:Provas de mestrado de Walter Ivandro dos Santos Monteiro — Impact
+ o da Inteligência Artificial e Automação na Contabilidade: Estudo de ca
+ so na empresa M Limits Prime (Grupo MSTN)
+LOCATION:Sala de Atos e Reuniões - n.º 1\, Escola Superior de Tecnologia 
+ e de Gestão de Bragança da Universidade Politécnica de Bragança\, Brag
+ ança
+DESCRIPTION:https://estig.unipb.pt/estudar/informa%C3%A7%C3%A3o/provas-p%C3
+ %BAblicas-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-walter-ivandro-dos-santos-mo
+ nteiro-imp-93588.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-educacao-pre-escolar-e-ensino-do-1-o-c-5a938-2026
  -12-17@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T150000
@@ -5475,7 +6437,30 @@ LOCATION:Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-em-educ
  acao-pre-escolar-e-ensino-do-1-o-ciclo-do-ensino-basico-4/
 URL:https://lykeion.pt/e/provas-de-mestrado-em-educacao-pre-escolar-e-ensin
- o-do-1-o-c-35732.html
+ o-do-1-o-c-5a938.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-publica-de-mestrado-em-direito-7a6ba-2026-12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Prova pública de mestrado em Direito:...
+LOCATION:Lisboa
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
+ de-mestrado-em-direito-responsabilidade-civil-pelo-tratamento-dos-dados-pe
+ ssoais-lic-matias-tchissoka-tim243teo
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-em-direito-7a6ba.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-publica-de-mestrado-em-psicologia-6414f-2026-12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Prova pública de mestrado em Psicologia...
+LOCATION:Lisboa
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
+ de-mestrado-em-psicologia-cl237nica-fatores-associados-224-pr225tica-de-ex
+ erc237cio-f237sico-regula231227o-emocional-suporte-familiar-bem-estar-e-an
+ siedade-lic170-alice-dos-santos-periquito
+URL:https://lykeion.pt/e/prova-publica-de-mestrado-em-psicologia-6414f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-isabel-cristina-dordio-dimas-gestao-d-98f34-2026
@@ -5506,6 +6491,33 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-mariana-hoyer-moreira-me
  tallo-hydr-c7d88.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-alice-dos-santos-periquito-8710a-2026-12-17@lagen
+ da.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Alice dos Santos Periquito
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
+ de-mestrado-em-psicologia-cl237nica-fatores-associados-224-pr225tica-de-ex
+ erc237cio-f237sico-regula231227o-emocional-suporte-familiar-bem-estar-e-an
+ siedade-lic170-alice-dos-santos-periquito
+URL:https://lykeion.pt/e/provas-de-mestrado-de-alice-dos-santos-periquito-8
+ 710a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-rita-onofre-matos-2aef7-2026-12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Ana Rita Onofre Matos
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
+ de-mestrado-em-psicologia-cl237nica-coping-ansiedade-burnout-e-suporte-fam
+ iliar-um-estudo-com-atletas-de-alta-competi231227o-lic170-ana-rita-onofre-
+ matos
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-rita-onofre-matos-2aef7.
+ html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-carlos-miguel-sousa-milho-mestrado-mes-15e64-2026
  -12-17@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5530,6 +6542,31 @@ DESCRIPTION:https://www.iscal.upl.pt/provas-publicas-de-discussao-de-disser
  tacao
 URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-alexandra-de-jesus-se
  rrano-0d2e1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-leonie-marie-philippine-baron-medicina-45c2a-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Leonie Marie Philippine Baron — Medicina De
+ ntária
+LOCATION:Sala EC 1.5 da Escola Superior de Saúde Fernando Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-leonie-marie-philippine-baro
+ n-medicina-45c2a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-matias-tchissoka-timoteo-ac48f-2026-12-17@lagenda
+ .pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Matias Tchissoka Timóteo
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
+ de-mestrado-em-direito-responsabilidade-civil-pelo-tratamento-dos-dados-pe
+ ssoais-lic-matias-tchissoka-tim243teo
+URL:https://lykeion.pt/e/provas-de-mestrado-de-matias-tchissoka-timoteo-ac4
+ 8f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-raquel-lopes-cabral-a04bf-2026-12-17@lagenda.pt
@@ -5570,6 +6607,20 @@ DESCRIPTION:https://www.ff.ulisboa.pt/ensino/ensino-estudar-na-fful/provas-
  o-enzima-fagica-de-interesse-para-helicobacter-pylori/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-eloisa-costa-wagner-neto-ana
  lise-funci-0c4cf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-anna-urzedo-entre-o-rural-e-o-urbano-a-8af74-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T103000
+SUMMARY:Provas de Mestrado de Anna Urzedo «Entre o rural e o urbano: As mu
+ danças toponímicas e o 25 de abril em Campanhã - Porto»
+LOCATION:Porto\, Porto
+DESCRIPTION:Anna Urzedo · Entre o rural e o urbano: As mudanças toponími
+ cas e o 25 de abril em Campanhã - Porto · https://sigarra.up.pt/flup/pt/
+ noticias_geral.ver_noticia?P_NR=203451
+URL:https://lykeion.pt/e/provas-de-mestrado-de-anna-urzedo-entre-o-rural-e-
+ o-urbano-a-8af74.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-ciencias-aplicadas-a-saude-3dbca-2026-12-18@lagenda.
@@ -5718,6 +6769,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-marta-isabel-dos-santos-carv
  alho-influ-e37d9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-historia-antiga-de-henrique-miguel-rod-fbfc8-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T123000
+SUMMARY:Provas de mestrado em História Antiga de Henrique Miguel Rodrigues
+  Cruz — Elogiar Constantino: os Panegyrici Latini e o panegírico de Eus
+ ébio de Cesareia
+LOCATION:Em linha
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
+ istoria-antiga-5?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-henrique-
+ miguel-rod-fbfc8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-teresa-brito-chedas-de-sampa-87298-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5731,21 +6796,21 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-teresa-brito-cheda
  s-de-sampa-87298.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-samuel-filipe-dias-lopes-controlo-de-a-f1d6e-2026
+UID:provas-de-mestrado-de-mariana-dos-santos-machado-controlo-de-d9292-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T134500
-SUMMARY:Provas de mestrado de Samuel Filipe Dias Lopes — Controlo de acá
- cia-mimosa ( Acacia dealbata ) na AIGP Aljão: avaliação e análise cust
- o-eficácia de metodologias de controlo
+SUMMARY:Provas de mestrado de Mariana dos Santos Machado — Controlo de ac
+ ácia-mimosa ( Acacia dealbata ) na AIGP Aljão: avaliação e análise cu
+ sto-eficácia de metodologias de controlo
 LOCATION:ESAC – Sala B1.38\, Coimbra
 DESCRIPTION:https://www.esac.pt/index.php/estudar/estudantes/provas-publica
  s-de-mestrado/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-samuel-filipe-dias-lopes-con
- trolo-de-a-f1d6e.html
+URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-dos-santos-machado-c
+ ontrolo-de-d9292.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-tecnologias-em-agricultura-de-precisao-3a0cc-2026
+UID:provas-de-mestrado-em-tecnologias-em-agricultura-de-precisao-136eb-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T140000
@@ -5754,7 +6819,19 @@ LOCATION:Almada\, Almada
 DESCRIPTION:https://www.fct.unl.pt/provas-academicas/2026/11/provas-de-mest
  rado-em-tecnologias-em-agricultura-de-precisao-0
 URL:https://lykeion.pt/e/provas-de-mestrado-em-tecnologias-em-agricultura-d
- e-precisao-3a0cc.html
+ e-precisao-136eb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-de-doutoramento-8f1e9-2026-12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T143000
+SUMMARY:Prova de Doutoramento: Participação cidadã na regeneração urba
+ na para cidades inteligentes uma análise
+LOCATION:Auditório A. Sedas Nunes\, Instituto de Ciências Sociais da Univ
+ ersidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/participacao-cidada-
+ na-regeneracao-urbana-para-cidades-inteligentes-uma-analise
+URL:https://lykeion.pt/e/prova-de-doutoramento-8f1e9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-claudia-filipa-gaspar-garradas-dom-ec1a5-2026
@@ -5883,6 +6960,18 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-aplicacao-do-conceito-nzeb-
  a-edificio-47e0d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-catarina-teixeira-rodrigues-4247b-2026-12-18@lage
+ nda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T160000
+SUMMARY:Provas de mestrado de Catarina Teixeira Rodrigues
+LOCATION:Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-catarina-rodrigues
+URL:https://lykeion.pt/e/provas-de-mestrado-de-catarina-teixeira-rodrigues-
+ 4247b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-song-hongze-a-imanencia-e-a-transc-e17f8-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5919,19 +7008,6 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-ric
  helme-da-s-1f526.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-48641-2026
- -12-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
- e Supervisão Pedagógica
-LOCATION:Braga\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69705
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-esp
- ecialidade-48641.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-civil-c8ade-2026-12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -5955,17 +7031,29 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-psicologia-raul-pedro-ne
  ves-da-sil-66c1b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-engenharia-do-ambiente-de-dionisio-jos-e2639-2026
+UID:provas-de-mestrado-em-traducao-especializada-de-ana-filipa-l-c169d-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261218
-SUMMARY:Provas de Mestrado em Engenharia do Ambiente de Dionísio José Gom
- es — Emissões indiretas de gases com efeito de estufa no Porto de Aveir
- o: Contributo para a sua avaliação
+SUMMARY:Provas de Mestrado em Tradução Especializada de Ana Filipa Lopes 
+ Simões — Relatório de estágio no bersetzungsbüro Filipek
 LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100542
-URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-do-ambiente-de-di
- onisio-jos-e2639.html
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100628
+URL:https://lykeion.pt/e/provas-de-mestrado-em-traducao-especializada-de-an
+ a-filipa-l-c169d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-60675-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
+LOCATION:Guarda\, Guarda
+DESCRIPTION:Enfermagem de Saúde Infantil e Pediátrica · https://politecn
+ icoguarda.pt/eventos/provas-de-mestrado-enfermagem-de-saude-infantil-e-ped
+ iatrica-4/
+URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
+ pediatrica-60675.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-bibiana-garcez-da-silva-genero-e-j-96382-2026
@@ -6067,6 +7155,17 @@ LOCATION:Lisboa
 DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-carolina-da-luz-brito-gomes-
  transicao-f188e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-edinilson-ferreira-da-silva-criminolog-6f7f6-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Provas de mestrado de Edinilson Ferreira da Silva — Criminologia
+LOCATION:Sala Fernando Pessoa\, Universidade Fernando Pessoa\, Porto
+DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-edinilson-ferreira-da-silva-
+ criminolog-6f7f6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-elsa-cristina-gregorio-bernardo-higien-11e3f-2026
@@ -6230,7 +7329,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-susana-maria-alves-faria-est
  abelecimen-eb396.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-linguistica-de-paulo-javela-francisco-273bb-2026-
+UID:provas-de-mestrado-em-linguistica-de-paulo-javela-francisco-3b266-2026-
  12-21@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261221T103000
@@ -6240,7 +7339,7 @@ LOCATION:Na sala C138.B\, no Edifício Central da FLUL
 DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
  inguistica-100?Itemid=0
 URL:https://lykeion.pt/e/provas-de-mestrado-em-linguistica-de-paulo-javela-
- francisco-273bb.html
+ francisco-3b266.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-construcao-parametrica-industrializada-a-a3511-2026
@@ -6352,30 +7451,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-avaliacao-geomatematica-da-
  degradacao-78202.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-743a1-2026
+UID:provas-de-agregacao-de-maria-de-fatima-martins-lorena-de-oli-711fe-2026
  -12-21@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261221
-SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
- e Desenvolvimento Curricular
-LOCATION:Braga\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69706
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-esp
- ecialidade-743a1.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-em-sistemas-energeticos-sustentaveis-de-j-35e61-2026
- -12-21@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Provas de Mestrado em Sistemas Energéticos Sustentáveis de Joana 
- Marques do Casal — Avaliação do impacto do armazenamento de energia no
- s custos e na flexibilidade de sistemas energéticos
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100543
-URL:https://lykeion.pt/e/provas-de-mestrado-em-sistemas-energeticos-sustent
- aveis-de-j-35e61.html
+SUMMARY:Provas de agregação de Maria de Fátima Martins Lorena de Oliveir
+ a — Provas de Agregação em Ciências e Tecnologias da...
+LOCATION:Sala dos Docentes - Colégio do Espírito Santo\, Universidade de 
+ Évora\, Évora
+DESCRIPTION:https://www.uevora.pt/estudar/provas-publicas/provas-agregacao
+URL:https://lykeion.pt/e/provas-de-agregacao-de-maria-de-fatima-martins-lor
+ ena-de-oli-711fe.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-luis-arnaldo-pinteus-duarte-the-ro-d61d7-2026
@@ -6487,7 +7573,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-francisco-rodrigues-miranda-
  tornar-se-e96e2.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-heverson-luiz-de-souza-a-migracao-de-r-1c6df-2026
+UID:provas-de-mestrado-de-heverson-luiz-de-souza-a-migracao-de-r-eacfd-2026
  -12-21@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -6496,7 +7582,7 @@ SUMMARY:Provas de mestrado de Heverson Luiz de Souza — A Migração de Re
 LOCATION:Lisboa
 DESCRIPTION:https://www.igot.ulisboa.pt/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-heverson-luiz-de-souza-a-mig
- racao-de-r-1c6df.html
+ racao-de-r-eacfd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joana-isabel-santos-carvalho-trabalho-6799d-2026-
@@ -6510,6 +7596,19 @@ LOCATION:Lisboa
 DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-isabel-santos-carvalho
  -trabalho-6799d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-joao-delgado-vicente-analise-e-modelac-d061e-2026
+ -12-21@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de mestrado de João Delgado Vicente — Análise e Modelaç
+ ão da Utilização do Potencial Eólico nas Regiões Montanhosas de Portu
+ gal Continental
+LOCATION:Lisboa
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-delgado-vicente-analise
+ -e-modelac-d061e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-lucas-miguel-salgado-caveiro-barrigo-i-f1009-2026
@@ -6536,6 +7635,18 @@ DESCRIPTION:https://esd.ipca.pt/oferta-educativa/cursos-de-mestrado/provas-
  publicas/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-manuela-monteiro-faria
  -29973.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-fernando-manuel-da-costa-ventura-da-si-cc7f5-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T103000
+SUMMARY:Provas de mestrado de Fernando Manuel da Costa Ventura da Silva
+LOCATION:Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-fernando-da-silva
+URL:https://lykeion.pt/e/provas-de-mestrado-de-fernando-manuel-da-costa-ven
+ tura-da-si-cc7f5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-traducao-de-paulo-renato-castro-pereir-d527d-2026
@@ -6579,6 +7690,43 @@ DESCRIPTION:New strategies for the development of sustainable wood-based pa
  22
 URL:https://lykeion.pt/e/provas-de-doutoramento-new-strategies-for-the-deve
  lopment-of-c78a6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ines-angelina-esequiel-de-melo-antunes-289b9-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T140000
+SUMMARY:Provas de mestrado de Inês Angelina Esequiel de Melo Antunes
+LOCATION:Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-ines-antunes
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-angelina-esequiel-de-me
+ lo-antunes-289b9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-carolina-de-moura-tavares-a4bf1-2026-12-22@lagend
+ a.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T160000
+SUMMARY:Provas de mestrado de Carolina de Moura Tavares
+LOCATION:Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-carolina-tavares
+URL:https://lykeion.pt/e/provas-de-mestrado-de-carolina-de-moura-tavares-a4
+ bf1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-andre-joel-de-jesus-alves-geografi-12d69-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Provas de doutoramento de André Joel de Jesus Alves — Geografia 
+ da energia solar fotovoltaica em Portugal Continental: determinantes\, con
+ flitos e cenários futuros de uso do solo
+LOCATION:Lisboa
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-andre-joel-de-jesus-alve
+ s-geografi-12d69.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-claudia-beatriz-almeida-rodrigues-8a914-2026-
@@ -6635,7 +7783,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-igor-emanuel-da-silva-whistl
  eblowing-d-3fdea.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-849fa-2026
+UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-4cea4-2026
  -12-23@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261223
@@ -6646,10 +7794,10 @@ LOCATION:Na sala C138.B\, no Edifício Central da FLUL
 DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-p
  ortugues-como-lingua-estrangeira-lingua-segunda-57?Itemid=0
 URL:https://lykeion.pt/e/provas-de-mestrado-em-portugues-como-lingua-estran
- geira-ling-849fa.html
+ geira-ling-4cea4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-historia-da-arte-e-patrimonio-de-catar-15a4c-2026
+UID:provas-de-mestrado-em-historia-da-arte-e-patrimonio-de-catar-9325d-2026
  -12-28@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261228T160000
@@ -6660,17 +7808,17 @@ LOCATION:Na sala C138.B\, no Edifício Central da FLUL
 DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
  istoria-da-arte-e-patrimonio-81?Itemid=0
 URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-da-arte-e-patrimoni
- o-de-catar-15a4c.html
+ o-de-catar-9325d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-87e4b-2026-12-31@lagenda.pt
+UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Provas Públicas de Mestrado
 LOCATION:Felgueiras\, Felgueiras
 DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
  iqas-1
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-87e4b.html
+URL:https://lykeion.pt/e/provas-publicas-de-mestrado-e3dc2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-patrocinia-ferreira-sobrinho-4edaa-2027
@@ -6753,6 +7901,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-anelise-wollinger-koerich-ef
  iciencia-d-20562.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-15e85-2027
+ -01-05@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
+LOCATION:Guarda\, Guarda
+DESCRIPTION:Enfermagem de Saúde Infantil e Pediátrica · https://politecn
+ icoguarda.pt/eventos/provas-de-mestrado-enfermagem-de-saude-infantil-e-ped
+ iatrica-3/
+URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
+ pediatrica-15e85.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-dos-reis-castilho-o-papel-08f23-2027-
  01-05@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -6804,6 +7965,33 @@ LOCATION:Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-margarida-dias-cruz-est
  ratificaca-faf9a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-99b9d-2027-
+ 01-06@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T160000
+SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de Ol
+ iwia Zofia Bik — A geographical mishmash: Exploring the influence of Ear
+ ly Modern journeying plays on notions of contemporaneous Engli
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
+ iteraturas-artes-e-culturas-modernas-18?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-literaturas-artes-e-culturas
+ -modernas-99b9d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-gestao-especializacao-em-administracao-pu-bb2a7-2027
+ -01-06@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Provas de Mestrado – Gestão – Especialização em Administraç
+ ão Pública
+LOCATION:Guarda\, Guarda
+DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-gestao-
+ especializacao-em-administracao-publica-2/
+URL:https://lykeion.pt/e/provas-de-mestrado-gestao-especializacao-em-admini
+ stracao-pu-bb2a7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sergio-salatiel-huo-percecao-do-ri-e6280-2027
@@ -6907,19 +8095,6 @@ URL:https://lykeion.pt/e/doctoral-thesis-defense-rita-alexandra-brilha-ribe
  iro-cea10.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-31333-2027
- -01-07@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270107
-SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
-  Educação Especial
-LOCATION:Braga\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69623
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-da-crianca-na-es
- pecialidad-31333.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-miguel-cabral-da-silva-amado-da-mu-d0cbb-2027
  -01-07@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -6946,6 +8121,61 @@ LOCATION:Videoconf
 DESCRIPTION:https://ft.ucp.pt/provas-publicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-ludemira-fernandes-vieira-da
  -silveira-5520b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-isabel-correia-dos-santos-a-percec-08d4f-2027
+ -01-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T100000
+SUMMARY:Provas de mestrado de Ana Isabel Correia dos Santos — A perceçã
+ o das sequelas dos enfermeiros sujeitos a episódios de violência no serv
+ iço de urgência e a qualidade dos cuidados
+LOCATION:Vila Real\, Vila Real
+DESCRIPTION:https://provas.utad.pt/Home/Detalhes/6210
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-isabel-correia-dos-santo
+ s-a-percec-08d4f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-beatriz-de-araujo-barroso-relacoes-ent-affbc-2027
+ -01-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T100000
+SUMMARY:Provas de mestrado de Beatriz de Araújo Barroso — Relações ent
+ re Crenças sobre a Violência Conjugal\, o Consumo de Álcool e a Qualida
+ de dos Relacionamentos Amorosos
+LOCATION:Sala 1.2\, Faculdade de Filosofia e Ciências Sociais da Universid
+ ade Católica Portuguesa\, Braga
+DESCRIPTION:https://ffcs.braga.ucp.pt/pt-pt/mestrados/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-beatriz-de-araujo-barroso-re
+ lacoes-ent-affbc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-lara-alexandra-da-costa-carvalho-relac-a9052-2027
+ -01-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T100000
+SUMMARY:Provas de mestrado de Lara Alexandra da Costa Carvalho — Relaçã
+ o entre Traços de Personalidade\, Consumo de Substâncias Psicoativas e V
+ iolência nas Relações de Intimidade
+LOCATION:Sala 1.2\, Faculdade de Filosofia e Ciências Sociais da Universid
+ ade Católica Portuguesa\, Braga
+DESCRIPTION:https://ffcs.braga.ucp.pt/pt-pt/mestrados/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-lara-alexandra-da-costa-carv
+ alho-relac-a9052.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-cultura-e-comunicacao-de-ana-isabel-me-73cb8-2027
+ -01-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T120000
+SUMMARY:Provas de mestrado em Cultura e Comunicação de Ana Isabel Mendon
+ ça Pereira — The Aesthetics of in-betweenness: Identity negotiation in 
+ Ângelo da Fonseca's Indian Christian Art
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-c
+ ultura-e-comunicacao-120?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-cultura-e-comunicacao-de-ana
+ -isabel-me-73cb8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-patricia-da-silva-fernandes-de96e-2027-01-08@
@@ -7029,6 +8259,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-aline-ellem-de-oliveira-sale
  s-14e05.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-historia-contemporanea-de-tiago-seixas-c3203-2027
+ -01-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270111T113000
+SUMMARY:Provas de mestrado em História Contemporânea de Tiago Seixas dos 
+ Santos — Narrativas historiográficas internacionais sobre o império po
+ rtuguês em África (1890-1975)
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
+ istoria-contemporanea?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-contemporanea-de-ti
+ ago-seixas-c3203.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sandra-de-freitas-moreira-da-silva-54236-2027
  -01-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -7080,6 +8324,34 @@ LOCATION:Salão Nobre\, Universidade Fernando Pessoa\, Porto
 DESCRIPTION:https://www.ufp.pt/defesas-de-dissertacao-de-mestrado/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-karliny-sales-pinto-uchoa-be
  nicio-psic-6b0f4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-marta-sofia-coelho-gomes-relacao-entre-09fbc-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T100000
+SUMMARY:Provas de mestrado de Marta Sofia Coelho Gomes — Relação entre 
+ Partner Phubbing\, Safisfação na Relação Amorosa e Atos Românticos nu
+ ma Amostra de Adultos Portugueses
+LOCATION:Sala 1.2\, Faculdade de Filosofia e Ciências Sociais da Universid
+ ade Católica Portuguesa\, Braga
+DESCRIPTION:https://ffcs.braga.ucp.pt/pt-pt/mestrados/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-marta-sofia-coelho-gomes-rel
+ acao-entre-09fbc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-sara-filipa-gomes-de-sousa-crencas-mat-34f60-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T100000
+SUMMARY:Provas de mestrado de Sara Filipa Gomes de Sousa — Crenças mater
+ nas e o sono de bebé: o papel preditor das práticas parentais na hora de
+  adormecer entre os quatro e os doze meses de idade
+LOCATION:Sala 1.2\, Faculdade de Filosofia e Ciências Sociais da Universid
+ ade Católica Portuguesa\, Braga
+DESCRIPTION:https://ffcs.braga.ucp.pt/pt-pt/mestrados/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-sara-filipa-gomes-de-sousa-c
+ rencas-mat-34f60.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-alexandre-santos-de-souza-fa29f-2027-01-12@lagend
@@ -7165,6 +8437,19 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-traducao-de-duarte-bento-lei
  tao-bandei-d0a81.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-catarina-costa-alvares-baptista-ge-f8a8d-2027
+ -01-14@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270114T173000
+SUMMARY:Provas de mestrado de  Ana Catarina Costa Álvares Baptista Germ
+ ano — O Agente Infiltrado Digital
+LOCATION:Universidade Autónoma de Lisboa\, Santo António
+DESCRIPTION:https://autonoma.pt/prova-publica/ana-catarina-costa-alvares-ba
+ ptista-germano/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-catarina-costa-alvares-b
+ aptista-ge-f8a8d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-joao-luis-serras-de-sousa-conhecim-54f56-2027
  -01-14@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -7193,19 +8478,17 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-tiago-antonio-principe-f
  erreira-da-16ad8.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-09cbb-2027-
- 01-14@lagenda.pt
+UID:provas-de-mestrado-de-laura-fechas-rodrigues-portela-barbosa-fe718-2027
+ -01-14@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270114
-SUMMARY:Provas de mestrado de Rogério Augusto Fernandes Domingues — O pa
- pel da equipa de apoio e ligação à unidade de cuidados intensivos na tr
- ansição da pessoa em situação crítica para os serviços de interna
-LOCATION:Auditório da ESE\, Edifício 4\, Piso 0\, Campus de Gualtar\, Bra
- ga\, Braga
-DESCRIPTION:https://www.ese.uminho.pt/pt/posgraduacao/provasacademicas/Pagi
- nas/default.aspx
-URL:https://lykeion.pt/e/provas-de-mestrado-de-rogerio-augusto-fernandes-do
- mingues-o-09cbb.html
+SUMMARY:Provas de mestrado de Laura Fechas Rodrigues Portela Barbosa — A 
+ Unidade Letiva “A Pessoa Humana” no programa de EMRC: contributos da p
+ rática pedagógica para a promoção da identidade pessoal e do dese
+LOCATION:Videoconf
+DESCRIPTION:A Pessoa Humana · https://ft.ucp.pt/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-laura-fechas-rodrigues-porte
+ la-barbosa-fe718.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-linguistica-especialidade-em-lingu-9a553-2027
@@ -7238,19 +8521,6 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-portugueses-e-ro
  manicos-de-f7543.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-60a6e-2027
- -01-15@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
-  Saúde Infantil e Educação Física
-LOCATION:Braga\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69624
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-da-crianca-na-es
- pecialidad-60a6e.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-keynesmenio-sousa-afonso-neto-patr-5ff4c-2027
  -01-15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -7263,6 +8533,20 @@ DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
  mail.com/public/basic.ics
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-keynesmenio-sousa-afonso
  -neto-patr-5ff4c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-em-quimica-de-ismayil-garazade-coordi-11631-2027
+ -01-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Provas de doutoramento em Química de Ismayil Garazade — Coordina
+ tion Catalysts for Sustainable Chemical Transformations: Catalyst Synthesi
+ s\, CO2 Valorization\, Selective Alkane Oxidation\, and Mechanist
+LOCATION:Anfiteatro PA-3 (Piso -1 do Pavilhão de Matemática) do IST
+DESCRIPTION:https://posgraduacao.tecnico.ulisboa.pt/calendario-de-provas-ac
+ ademicas/
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-quimica-de-ismayil-garaz
+ ade-coordi-11631.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-luis-alexandre-de-fonseca-tinoca-78258-2027-01-1
@@ -7306,6 +8590,34 @@ DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
  mail.com/public/basic.ics
 URL:https://lykeion.pt/e/provas-de-agregacao-de-catarina-helena-branco-simo
  es-da-silv-0aaa5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-arqueologia-de-liliana-felismino-teles-bb6af-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270120T120000
+SUMMARY:Provas de mestrado em Arqueologia de Liliana Felismino Teles — Pr
+ oblemáticas na Salvaguarda do Património Cultural em Dois Casos de Estud
+ o: Intervenções em Coruche e em Santarém
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-a
+ rqueologia-79?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-arqueologia-de-liliana-felis
+ mino-teles-bb6af.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-arqueologia-de-mariana-nogueira-pinto-a19c2-2027-
+ 01-20@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270120T160000
+SUMMARY:Provas de mestrado em Arqueologia de Mariana Nogueira Pinto — Ant
+ ropomorfos Pós-Paleolíticos pintados no Norte e Centro de Portugal: comp
+ ondo o género na paisagem
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-a
+ rqueologia-80?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-arqueologia-de-mariana-nogue
+ ira-pinto-a19c2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-publica-de-doutoramento-em-de2d8-2027-01-20@lagenda.pt
@@ -7361,44 +8673,54 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-teresa-lopes-nunes-de-
  brito-cuid-270a9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-agregacao-de-claudia-maria-cruz-santos-licao-semin-b6dd2-2027
+UID:provas-de-mestrado-em-arqueologia-de-carla-alexandra-peixoto-2409f-2027
  -01-21@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270121
-SUMMARY:Provas de agregação de Cláudia Maria Cruz Santos — Lição/Sem
- inário
-LOCATION:Grande Auditório do Colégio da Trindade\, Faculdade de Direito\,
-  Universidade de Coimbra\, Coimbra
-DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
- mail.com/public/basic.ics
-URL:https://lykeion.pt/e/provas-de-agregacao-de-claudia-maria-cruz-santos-l
- icao-semin-b6dd2.html
+DTSTART;TZID=Europe/Lisbon:20270121T120000
+SUMMARY:Provas de mestrado em Arqueologia de Carla Alexandra Peixoto de Oli
+ veira Quirino — De colherim numa mão e câmara na outra». A ferramenta
+  vídeo para registo de memória e divulgação arqueológica: narrat
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-a
+ rqueologia-78?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-arqueologia-de-carla-alexand
+ ra-peixoto-2409f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-agregacao-de-claudia-maria-cruz-santos-provas-de-a-46c5e-2027
- -01-21@lagenda.pt
+UID:provas-de-agregacao-fc6be-2027-01-21@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270121
-SUMMARY:Provas de agregação de Cláudia Maria Cruz Santos — Provas de A
- gregação em Ciências Jurídico-Criminais
+SUMMARY:Provas de Agregação
 LOCATION:Coimbra\, Coimbra
 DESCRIPTION:https://www.uc.pt/fduc/provas-academicas/
-URL:https://lykeion.pt/e/provas-de-agregacao-de-claudia-maria-cruz-santos-p
- rovas-de-a-46c5e.html
+URL:https://lykeion.pt/e/provas-de-agregacao-fc6be.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-agregacao-de-claudia-maria-cruz-santos-licao-semin-2cd77-2027
- -01-22@lagenda.pt
+UID:provas-de-doutoramento-de-jaqueline-moraes-de-almeida-nao-se-32ad5-2027
+ -01-21@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270122
-SUMMARY:Provas de agregação de Cláudia Maria Cruz Santos — Lição/Sem
- inário
-LOCATION:Grande Auditório do Colégio da Trindade\, Faculdade de Direito\,
-  Universidade de Coimbra\, Coimbra
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Provas de doutoramento de Jaqueline Moraes de Almeida — Não sere
+ i eu feminista? As disputas em torno da posição sujeito feminista\, Bras
+ il e Portugal\, 1889-1930
+LOCATION:Sala 2.3\, Edifício da Matemática\, Faculdade de Ciências e Tec
+ nologia\, Polo I\, Universidade de Coimbra\, Coimbra
 DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
  mail.com/public/basic.ics
-URL:https://lykeion.pt/e/provas-de-agregacao-de-claudia-maria-cruz-santos-l
- icao-semin-2cd77.html
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-jaqueline-moraes-de-alme
+ ida-nao-se-32ad5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-pedro-miguel-almeida-penedo-applicatio-928f3-2027
+ -01-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T130000
+SUMMARY:Provas de mestrado de Pedro Miguel Almeida Penedo — Application o
+ f Weakly Supervised Deep Learning Segmentation Methods in Medical Imaging
+LOCATION:Lisboa
+DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-miguel-almeida-penedo-
+ applicatio-928f3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-davide-varagnolo-ontology-based-na-47766-2027
@@ -7495,6 +8817,20 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-jose-luiz-guimaraes-juni
  or-estado-77941.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-b6210-2027-
+ 01-28@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270128T113000
+SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de In
+ ês Fabiana Rodrigues Tomé — Wealth Disparities and Social Control: Exa
+ mining Political Capitalism in The Hunger Games series by Suzann
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
+ iteraturas-artes-e-culturas-modernas-17?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-literaturas-artes-e-culturas
+ -modernas-b6210.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-jose-costa-andrade-silva-xarez-imp-2f37b-2027
  -01-29@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -7508,6 +8844,19 @@ DESCRIPTION:José Costa Andrade Silva Xarez · Impacto do ceticismo quanto
  a.up.pt/flup/noticias_geral.ver_noticia?p_nr=202871
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-jose-costa-andrade-silva
  -xarez-imp-2f37b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-historia-antiga-de-rute-ferreira-o-esc-e143e-2027
+ -01-29@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T120000
+SUMMARY:Provas de mestrado em História Antiga de Rute Ferreira — O Escra
+ vo nos Poemas Homéricos
+LOCATION:Na sala C138.B\, no Edifício Central da FLUL
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
+ istoria-antiga-3?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-rute-ferr
+ eira-o-esc-e143e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ricardo-coelho-guerreiro-da-silva-4bff7-2027-

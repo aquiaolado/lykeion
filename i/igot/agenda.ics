@@ -6,6 +6,17 @@ X-WR-CALNAME:Instituto de Geografia e Ordenamento do Território (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:encontros-sobre-experiencias-migratorias-c394b-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T143000
+SUMMARY:Encontros sobre experiências Migratórias
+LOCATION:Centro de Estudos Geográficos\, Arroios
+DESCRIPTION:https://ceg.igot.ulisboa.pt/eventos/encontros-sobre-experiencia
+ s-migratorias
+URL:https://lykeion.pt/e/encontros-sobre-experiencias-migratorias-c394b.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:mesa-redonda-1eb1c-2026-12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T103000
@@ -15,17 +26,17 @@ DESCRIPTION:https://ceg.igot.ulisboa.pt/eventos/mesa-redonda-re-place
 URL:https://lykeion.pt/e/mesa-redonda-1eb1c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-rui-joao-ramos-afonso-o-artico-e-as-ro-39223-2026
- -12-10@lagenda.pt
+UID:lancamento-do-livro-a-crise-de-habitacao-em-portugal-uma-ant-5d4f1-2026
+ -12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Provas de mestrado de Rui João Ramos Afonso — O Ártico e as rot
- as da Passagem do Nordeste: reconfiguração e representações geopolíti
- cas de um espaço periférico
-LOCATION:Instituto de Geografia e Ordenamento do Território
-DESCRIPTION:https://www.igot.ulisboa.pt/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-rui-joao-ramos-afonso-o-arti
- co-e-as-ro-39223.html
+DTSTART;TZID=Europe/Lisbon:20261211T183000
+SUMMARY:Lançamento do livro «A crise de habitação em Portugal: uma anto
+ logia crítica»
+LOCATION:Centro de Estudos Geográficos
+DESCRIPTION:https://ceg.igot.ulisboa.pt/eventos/lancamento-do-livro-crise-d
+ e-habitacao-em-portugal-uma-antologia-critica
+URL:https://lykeion.pt/e/lancamento-do-livro-a-crise-de-habitacao-em-portug
+ al-uma-ant-5d4f1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-diogo-nascimento-santos-a-glaciacao-do-75379-2026
@@ -158,19 +169,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-guilherme-miguel-rocha-gonca
  lves-terri-67dea.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-joao-delgado-vicente-analise-e-modelac-3a6c5-2026
- -12-16@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Provas de mestrado de João Delgado Vicente — Análise e Modelaç
- ão da Utilização do Potencial Eólico nas Regiões Montanhosas de Portu
- gal Continental
-LOCATION:Instituto de Geografia e Ordenamento do Território
-DESCRIPTION:https://www.igot.ulisboa.pt/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-delgado-vicente-analise
- -e-modelac-3a6c5.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-relatorio-de-pratica-de-ensino-supervi-bb557-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -245,7 +243,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
  no-supervi-1d2a3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-heverson-luiz-de-souza-a-migracao-de-r-1c6df-2026
+UID:provas-de-mestrado-de-heverson-luiz-de-souza-a-migracao-de-r-eacfd-2026
  -12-21@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -254,7 +252,33 @@ SUMMARY:Provas de mestrado de Heverson Luiz de Souza — A Migração de Re
 LOCATION:Instituto de Geografia e Ordenamento do Território
 DESCRIPTION:https://www.igot.ulisboa.pt/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-heverson-luiz-de-souza-a-mig
- racao-de-r-1c6df.html
+ racao-de-r-eacfd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-joao-delgado-vicente-analise-e-modelac-d061e-2026
+ -12-21@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de mestrado de João Delgado Vicente — Análise e Modelaç
+ ão da Utilização do Potencial Eólico nas Regiões Montanhosas de Portu
+ gal Continental
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-delgado-vicente-analise
+ -e-modelac-d061e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-andre-joel-de-jesus-alves-geografi-12d69-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Provas de doutoramento de André Joel de Jesus Alves — Geografia 
+ da energia solar fotovoltaica em Portugal Continental: determinantes\, con
+ flitos e cenários futuros de uso do solo
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-andre-joel-de-jesus-alve
+ s-geografi-12d69.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sergio-salatiel-huo-percecao-do-ri-e6280-2027

@@ -6,6 +6,19 @@ X-WR-CALNAME:Conferências e seminários em Braga (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
+ as
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69336
+URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
+ e-conferen-9d57d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:arqueologia-urbana-e-preservacao-do-patrimonio-artistico-e-c-11161-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -29,6 +42,17 @@ DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
  o.aspx?Codigo=68370
 URL:https://lykeion.pt/e/ciclo-de-conferencias-o-que-diz-o-direito-civil-97
  4d7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ciclo-de-encontros-praticas-de-aproximacao-04285-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Ciclo de encontros «Práticas de Aproximação»
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69570
+URL:https://lykeion.pt/e/ciclo-de-encontros-praticas-de-aproximacao-04285.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-internacional-nos-30-anos-da-classificacao-do-ce-5e7fd-2026
@@ -59,16 +83,18 @@ URL:https://lykeion.pt/e/encontros-de-historia-local-2026-continuam-investi
  gacao-sobr-73636.html
 END:VEVENT
 BEGIN:VEVENT
-UID:international-policy-forum-on-global-water-bankruptcy-scienc-5bb27-2026
+UID:international-policy-forum-on-global-water-bankruptcy-scienc-80392-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T190000
+DTSTART;TZID=Europe/Lisbon:20261204T160000
 SUMMARY:International Policy Forum on Global Water Bankruptcy: Science\, Le
  adership\, Diplomacy and Action in Asia and Beyond
-LOCATION:United Nations University\, Guimarães
-DESCRIPTION:https://unu.edu/events
+LOCATION:United Nations University Operating Unit on Policy-Driven Electron
+ ic Governance\, Guimarães
+DESCRIPTION:https://unu.edu/event/international-policy-forum-global-water-b
+ ankruptcy-science-leadership-diplomacy-and-action
 URL:https://lykeion.pt/e/international-policy-forum-on-global-water-bankrup
- tcy-scienc-5bb27.html
+ tcy-scienc-80392.html
 END:VEVENT
 BEGIN:VEVENT
 UID:noticia-olhar-a-veiga-pensar-no-futuro-exposicao-e-tertulia-9e372-2026-
@@ -109,9 +135,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-3f95d-2026-12-12@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261212T190000
+DTSTART;TZID=Europe/Lisbon:20261212T090000
 SUMMARY:Winter School
-LOCATION:United Nations University\, Guimarães
+LOCATION:United Nations University Operating Unit on Policy-Driven Electron
+ ic Governance\, Guimarães
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/winter-school-3f95d.html
 END:VEVENT
@@ -123,18 +150,6 @@ SUMMARY:Aula aberta #4 — Garantir o bem-estar no...
 LOCATION:CLISSIS\, Vila Nova de Famalicão
 DESCRIPTION:https://clissis.ulusiada.pt/category/eventos
 URL:https://lykeion.pt/e/aula-aberta-4-garantir-o-bem-estar-no-667bf.html
-END:VEVENT
-BEGIN:VEVENT
-UID:centre-of-biological-engineering-annual-meeting-2026-strateg-1716b-2026
- -12-14@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T100000
-SUMMARY:Centre of Biological Engineering Annual Meeting 2026 – Strategic 
- Reflection\, Community and Science
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ceb.uminho.pt/Events/Details/9446
-URL:https://lykeion.pt/e/centre-of-biological-engineering-annual-meeting-20
- 26-strateg-1716b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-museu-eaad-be94e-2026-
@@ -205,6 +220,18 @@ DESCRIPTION:https://cied.uminho.pt/evento-conferencia/a-educacao-ambiental-
  critica-em-livros-didaticos-de-ciencias/
 URL:https://lykeion.pt/e/a-educacao-ambiental-critica-em-livros-didaticos-d
  e-ciencias-21427.html
+END:VEVENT
+BEGIN:VEVENT
+UID:i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677a5-2027-01-22@lagenda
+ .pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T073000
+SUMMARY:I Jornadas da Urgência Médico-Cirúrgica e VMER
+LOCATION:Unidade Hospitalar de Famalicão\, Vila Nova de Famalicão
+DESCRIPTION:https://www.ulsmave.min-saude.pt/eventos/i-jornadas-da-urgencia
+ -medico-cirurgica-e-vmer/
+URL:https://lykeion.pt/e/i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677
+ a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:discriminacao-social-e-estigmas-em-escolas-publicas-aproxima-4e1d1-2027
@@ -281,6 +308,16 @@ DESCRIPTION:https://cied.uminho.pt/evento-cientifico/5a-edicao-dialogos-em-
  rede-gestao-eficaz-do-tempo-durante-o-doutoramento/
 URL:https://lykeion.pt/e/v-coloquio-internacional-de-ciencias-sociais-da-ed
  ucacao-99e5d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bailar-fora-de-casa-006e5-2027-02-03@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270203
+SUMMARY:Bailar Fora de Casa
+LOCATION:Centro Cultural Vila Flor\, Guimarães
+DESCRIPTION:https://www.ccvf.pt/detail-eventos/20270203-guidance-2027-baila
+ r-fora-de-casa/
+URL:https://lykeion.pt/e/bailar-fora-de-casa-006e5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:academic-success-in-higher-education-2025-d0c53-2027-02-06@lagenda.pt
@@ -366,6 +403,19 @@ DESCRIPTION:https://cied.uminho.pt/evento-cientifico/seminario-do-observato
  ativa/
 URL:https://lykeion.pt/e/seminario-do-observatorio-de-autoavaliacao-de-esco
  las-auto-a-5d18f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-surpresa-co-6cf5d-2027
+ -03-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:RoboParty 2026: de 25 a 27 de março. Há uma enorme surpresa com r
+ obôs humanoides
+LOCATION:Centro ALGORITMI\, Guimarães
+DESCRIPTION:https://algoritmi.uminho.pt/news/roboparty-2026-de-25-a-27-de-m
+ arco-ha-uma-enorme-surpresa-com-robos-humanoides/
+URL:https://lykeion.pt/e/roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-s
+ urpresa-co-6cf5d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:simposio-internacional-de-educacao-de-adultos-educar-para-a-db93e-2027-

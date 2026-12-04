@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:prova-de-doutoramento-em-gestao-b1908-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T140000
+DTSTART;TZID=Europe/Lisbon:20261204T150000
 SUMMARY:Prova de Doutoramento em Gestão
 LOCATION:Biblioteca Francisco Pereira de Moura
 DESCRIPTION:https://www.iseg.ulisboa.pt/event/prova-de-doutoramento-em-gest
@@ -27,5 +27,15 @@ DESCRIPTION:https://www.iseg.ulisboa.pt/event/research-seminars-in-mathemat
  ics-applied-to-economics-and-management-tolga-bektas/
 URL:https://lykeion.pt/e/research-seminars-in-mathematics-applied-to-econom
  ics-and-ma-0bd01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:apresentacao-do-livro-38def-2026-12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Apresentação do Livro
+LOCATION:Biblioteca Francisco Pereira de Moura
+DESCRIPTION:https://www.iseg.ulisboa.pt/event/apresentacao-do-livro-gestao-
+ semantica-platitudes/
+URL:https://lykeion.pt/e/apresentacao-do-livro-38def.html
 END:VEVENT
 END:VCALENDAR

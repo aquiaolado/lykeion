@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ISTEC (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:istec-porto-acolhe-apresentacao-do-livro-ia-e-chatbots-um-gu-8b629-2027
+ -02-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270211T180000
+SUMMARY:ISTEC Porto acolhe apresentação do livro “IA e Chatbots – Um 
+ guia prático ao alcance de todos
+LOCATION:ISTEC – Instituto Superior de Tecnologias Avançadas\, Porto
+DESCRIPTION:https://istec-porto.pt/noticias-eventos/ia_e_chatbots/
+URL:https://lykeion.pt/e/istec-porto-acolhe-apresentacao-do-livro-ia-e-chat
+ bots-um-gu-8b629.html
+END:VEVENT
+END:VCALENDAR

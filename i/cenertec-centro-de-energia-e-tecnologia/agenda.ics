@@ -6,25 +6,6 @@ X-WR-CALNAME:CENERTEC Centro de Energia e Tecnologia (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:gestao-de-stocks-e-armazens-bd796-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-SUMMARY:Gestão de Stocks e Armazéns
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/gestao-de-stocks-e-armazens/
-URL:https://lykeion.pt/e/gestao-de-stocks-e-armazens-bd796.html
-END:VEVENT
-BEGIN:VEVENT
-UID:manutencao-de-grupos-geradores-e-upss-3a029-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T080000
-SUMMARY:Manutenção de Grupos Geradores e UPSs
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/manutencao-de-grupos-geradores-e
- -upss/
-URL:https://lykeion.pt/e/manutencao-de-grupos-geradores-e-upss-3a029.html
-END:VEVENT
-BEGIN:VEVENT
 UID:corrosao-fundamentos-e-prevencao-f2ea0-2026-12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T080000
@@ -160,19 +141,6 @@ DESCRIPTION:https://www.cenertec.pt/cursos/lideranca-motivacao-e-gestao-de-
 URL:https://lykeion.pt/e/lideranca-motivacao-e-gestao-de-equipas-472a5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:novo-regulamento-das-embalagens-e-residuos-de-embalagens-obr-10a8a-2026
- -12-21@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Novo Regulamento das Embalagens e Resíduos de Embalagens: Obrigaç
- ões a Cumprir e sua Calendarização
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/novo-regulamento-das-embalagens-
- e-residuos-de-embalagens-obrigacoes-a-cumprir-e-sua-calendarizacao/
-URL:https://lykeion.pt/e/novo-regulamento-das-embalagens-e-residuos-de-emba
- lagens-obr-10a8a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:5s-e-kaizen-na-pratica-organizacao-eficiencia-e-melhoria-con-58e24-2026
  -12-28@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -242,6 +210,19 @@ DESCRIPTION:https://www.cenertec.pt/cursos/introducao-pratica-a-ia-na-gesta
  o-ambiental/
 URL:https://lykeion.pt/e/introducao-pratica-a-ia-na-gestao-ambiental-29125.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:novo-regulamento-das-embalagens-e-residuos-de-embalagens-obr-10a8a-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Novo Regulamento das Embalagens e Resíduos de Embalagens: Obrigaç
+ ões a Cumprir e sua Calendarização
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/novo-regulamento-das-embalagens-
+ e-residuos-de-embalagens-obrigacoes-a-cumprir-e-sua-calendarizacao/
+URL:https://lykeion.pt/e/novo-regulamento-das-embalagens-e-residuos-de-emba
+ lagens-obr-10a8a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-e-validacao-de-certificados-de-calibracao-analise-de-2cacc-2027-
@@ -383,6 +364,19 @@ DESCRIPTION:https://www.cenertec.pt/cursos/compatibilidade-eletromagnetica-
  requisitos-boas-praticas-e-resolucao-de-interferencias/
 URL:https://lykeion.pt/e/compatibilidade-eletromagnetica-requisitos-boas-pr
  aticas-e-r-bb56d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gestao-de-obras-para-nao-construtores-contratar-acompanhar-e-d8962-2027
+ -01-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270125T080000
+SUMMARY:Gestão de Obras para Não Construtores – Contratar\, Acompanhar 
+ e Receber Obras
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/gestao-de-obras-para-nao-constru
+ tores-contratar-acompanhar-e-receber-obras/
+URL:https://lykeion.pt/e/gestao-de-obras-para-nao-construtores-contratar-ac
+ ompanhar-e-d8962.html
 END:VEVENT
 BEGIN:VEVENT
 UID:investigacao-de-acidentes-e-incidentes-foco-na-analise-de-ca-871df-2027
@@ -774,6 +768,18 @@ SUMMARY:VSM – Value Stream Mapping
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
 DESCRIPTION:https://www.cenertec.pt/cursos/vsm-value-stream-mapping/
 URL:https://lykeion.pt/e/vsm-value-stream-mapping-8e1c3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feedback-conversas-dificeis-e-avaliacao-de-desempenho-efaf1-2027-03-30@
+ lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270330T060000
+SUMMARY:Feedback\, Conversas Difíceis e Avaliação de Desempenho
+LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
+DESCRIPTION:https://www.cenertec.pt/cursos/feedback-conversas-dificeis-e-av
+ aliacao-de-desempenho/
+URL:https://lykeion.pt/e/feedback-conversas-dificeis-e-avaliacao-de-desempe
+ nho-efaf1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-fornecedores-e-compras-industriais-b7c95-2027-03-30@lagenda.p

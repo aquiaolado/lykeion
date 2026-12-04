@@ -6,6 +6,19 @@ X-WR-CALNAME:Universidade do Minho (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
+ as
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69336
+URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
+ e-conferen-9d57d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:arqueologia-urbana-e-preservacao-do-patrimonio-artistico-e-c-11161-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -29,6 +42,17 @@ DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
  o.aspx?Codigo=68370
 URL:https://lykeion.pt/e/ciclo-de-conferencias-o-que-diz-o-direito-civil-97
  4d7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ciclo-de-encontros-praticas-de-aproximacao-04285-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Ciclo de encontros «Práticas de Aproximação»
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69570
+URL:https://lykeion.pt/e/ciclo-de-encontros-praticas-de-aproximacao-04285.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-internacional-nos-30-anos-da-classificacao-do-ce-5e7fd-2026
@@ -99,18 +123,6 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-cristina-vieira-de-mel
  o-relatori-53147.html
 END:VEVENT
 BEGIN:VEVENT
-UID:centre-of-biological-engineering-annual-meeting-2026-strateg-1716b-2026
- -12-14@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T100000
-SUMMARY:Centre of Biological Engineering Annual Meeting 2026 – Strategic 
- Reflection\, Community and Science
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ceb.uminho.pt/Events/Details/9446
-URL:https://lykeion.pt/e/centre-of-biological-engineering-annual-meeting-20
- 26-strateg-1716b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-giuliano-guidi-braga-european-parl-a9159-2026
  -12-14@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -174,19 +186,6 @@ DESCRIPTION:https://lab2pt.net/exhibitions/exposicao-ensaios-de-tectonica-d
 URL:https://lykeion.pt/e/exposicao-be94e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-48641-2026
- -12-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
- e Supervisão Pedagógica
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69705
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-esp
- ecialidade-48641.html
-END:VEVENT
-BEGIN:VEVENT
 UID:i-am-dissatisfied-with-my-energy-supply-contract-can-i-switc-979a9-2026
  -12-19@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -201,19 +200,6 @@ URL:https://lykeion.pt/e/i-am-dissatisfied-with-my-energy-supply-contract-c
  an-i-switc-979a9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-ciencias-da-educacao-especialidade-743a1-2026
- -12-21@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Provas de Doutoramento em Ciências da Educação\, especialidade d
- e Desenvolvimento Curricular
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69706
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-ciencias-da-educacao-esp
- ecialidade-743a1.html
-END:VEVENT
-BEGIN:VEVENT
 UID:chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b-2026-12-31@lagenda.p
  t
 DTSTAMP:20261204T000000Z
@@ -226,44 +212,17 @@ URL:https://lykeion.pt/e/chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b
  .html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-31333-2027
- -01-07@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270107
-SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
-  Educação Especial
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69623
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-da-crianca-na-es
- pecialidad-31333.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-09cbb-2027-
+UID:vii-conferencia-rumos-da-sociologia-do-conhecimento-ciencia-ddf60-2027-
  01-14@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270114
-SUMMARY:Provas de mestrado de Rogério Augusto Fernandes Domingues — O pa
- pel da equipa de apoio e ligação à unidade de cuidados intensivos na tr
- ansição da pessoa em situação crítica para os serviços de interna
-LOCATION:Centro de Investigação em Enfermagem\, Braga
-DESCRIPTION:https://www.ese.uminho.pt/pt/posgraduacao/provasacademicas/Pagi
- nas/default.aspx
-URL:https://lykeion.pt/e/provas-de-mestrado-de-rogerio-augusto-fernandes-do
- mingues-o-09cbb.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-60a6e-2027
- -01-15@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
-  Saúde Infantil e Educação Física
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.ie.uminho.pt/pt/Eventos/_layouts/15/UMinho.PortaisU
- OEI.UI/Pages/EventsDetail.aspx?id=69624
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-estudos-da-crianca-na-es
- pecialidad-60a6e.html
+SUMMARY:VII Conferência Rumos da Sociologia do Conhecimento\, Ciência e T
+ ecnologia
+LOCATION:Universidade do Minho
+DESCRIPTION:https://aps.pt/event/vii-conferencia-rumos-da-sociologia-do-con
+ hecimento-ciencia-e-tecnologia/
+URL:https://lykeion.pt/e/vii-conferencia-rumos-da-sociologia-do-conheciment
+ o-ciencia-ddf60.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ars-em-salas-de-aula-b778c-2027-01-24@lagenda.pt
@@ -420,5 +379,18 @@ DESCRIPTION:https://www.ese.uminho.pt/pt/estudar/cconselhopedagogico/Pagina
  s/Provasacademicas.aspx
 URL:https://lykeion.pt/e/provas-de-mestrado-de-sara-manuela-santos-ribeiro-
  relatorio-69932.html
+END:VEVENT
+BEGIN:VEVENT
+UID:roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-surpresa-co-6cf5d-2027
+ -03-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:RoboParty 2026: de 25 a 27 de março. Há uma enorme surpresa com r
+ obôs humanoides
+LOCATION:Centro ALGORITMI\, Guimarães
+DESCRIPTION:https://algoritmi.uminho.pt/news/roboparty-2026-de-25-a-27-de-m
+ arco-ha-uma-enorme-surpresa-com-robos-humanoides/
+URL:https://lykeion.pt/e/roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-s
+ urpresa-co-6cf5d.html
 END:VEVENT
 END:VCALENDAR

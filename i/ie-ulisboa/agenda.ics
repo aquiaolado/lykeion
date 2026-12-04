@@ -6,31 +6,6 @@ X-WR-CALNAME:Instituto de Educação da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-david-alexandre-assuncao-da-paz-be-ef345-2026
- -12-15@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T180000
-SUMMARY:Provas de doutoramento de David Alexandre Assunção da Paz Beirant
- e
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-doutoramento-em-educacao-de-david-beirante
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-david-alexandre-assuncao
- -da-paz-be-ef345.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-doutoramento-de-diana-marisa-mendes-fernandes-23a73-2026-12-1
- 5@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T193000
-SUMMARY:Provas de doutoramento de Diana Marisa Mendes Fernandes
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-diana-fernandes
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-diana-marisa-mendes-fern
- andes-23a73.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-catia-manuela-guerra-sacadura-9ea88-2026-12-1
  6@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -67,18 +42,6 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-ines-gomes-esteves-b17c8
  .html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-manuela-conceicao-farinha-3d28f-2026-12-16@la
- genda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T100000
-SUMMARY:Provas de doutoramento de Manuela Conceição Farinha
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
- ese-de-doutoramento-em-educacao-de-manuela-farinha
-URL:https://lykeion.pt/e/provas-de-doutoramento-de-manuela-conceicao-farinh
- a-3d28f.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-aurelia-rosalia-da-costa-val-46bd3-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -102,18 +65,6 @@ DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-projeto-de-t
  ese-de-maria-manuela-lopes
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-manuela-fernandes-
  lopes-cf28e.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-maria-teresa-moreira-franca-35eb6-2026-12-16@lage
- nda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T100000
-SUMMARY:Provas de mestrado de Maria Teresa Moreira França
-LOCATION:Instituto de Educação da Universidade de Lisboa
-DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
- educacao-e-formacao-de-maria-teresa-franca
-URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-teresa-moreira-franca-
- 35eb6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nadia-raquel-tome-paiva-318a4-2026-12-16@lagenda.
@@ -161,6 +112,18 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-simone-cristina-cavalcan
  te-7eb72.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-catarina-teixeira-rodrigues-4247b-2026-12-18@lage
+ nda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T160000
+SUMMARY:Provas de mestrado de Catarina Teixeira Rodrigues
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-catarina-rodrigues
+URL:https://lykeion.pt/e/provas-de-mestrado-de-catarina-teixeira-rodrigues-
+ 4247b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-sofia-alexandra-curvelo-oliveira-da-co-8b261-2026
  -12-18@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -183,6 +146,42 @@ DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
  educacao-e-formacao-de-diana-da-silva
 URL:https://lykeion.pt/e/provas-de-mestrado-de-diana-alexandra-ignac-da-sil
  va-77d07.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-carolina-de-moura-tavares-a4bf1-2026-12-22@lagend
+ a.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T160000
+SUMMARY:Provas de mestrado de Carolina de Moura Tavares
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-carolina-tavares
+URL:https://lykeion.pt/e/provas-de-mestrado-de-carolina-de-moura-tavares-a4
+ bf1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-fernando-manuel-da-costa-ventura-da-si-cc7f5-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T103000
+SUMMARY:Provas de mestrado de Fernando Manuel da Costa Ventura da Silva
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-fernando-da-silva
+URL:https://lykeion.pt/e/provas-de-mestrado-de-fernando-manuel-da-costa-ven
+ tura-da-si-cc7f5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-ines-angelina-esequiel-de-melo-antunes-289b9-2026
+ -12-22@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T140000
+SUMMARY:Provas de mestrado de Inês Angelina Esequiel de Melo Antunes
+LOCATION:Instituto de Educação da Universidade de Lisboa
+DESCRIPTION:https://www.ie.ulisboa.pt/prova-academica/prova-de-mestrado-em-
+ educacao-e-formacao-de-ines-antunes
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-angelina-esequiel-de-me
+ lo-antunes-289b9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-goreti-maria-felix-sousa-4ffd9-2027-01-07@lagenda
@@ -269,27 +268,5 @@ DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
  umanizadora
 URL:https://lykeion.pt/e/para-uma-educacao-humanizadora-investigacao-sobre-
  praticas-e-1dbd0.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270210T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-12@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270212T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
 END:VEVENT
 END:VCALENDAR

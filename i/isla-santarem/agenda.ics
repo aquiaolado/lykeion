@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ISLA (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:workshop-como-escrever-um-artigo-cientifico-0ca53-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Workshop: Como escrever um artigo científico
+LOCATION:ISLA Santarém\, Santarém
+DESCRIPTION:https://www.islasantarem.pt/pt/isla-media/eventos/workshop-como
+ -escrever-um-artigo-cientifico
+URL:https://lykeion.pt/e/workshop-como-escrever-um-artigo-cientifico-0ca53.
+ html
+END:VEVENT
+END:VCALENDAR

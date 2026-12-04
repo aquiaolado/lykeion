@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ITQB NOVA (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:itqb-microscopy-symposium-2027-ecr-edition-6c7ed-2027-02-26@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:ITQB Microscopy Symposium 2027 – ECR Edition
+LOCATION:ITQB NOVA\, Oeiras
+DESCRIPTION:https://www.itqb.unl.pt/events/itqb-microscopy-symposium-2027-e
+ cr-edition/
+URL:https://lykeion.pt/e/itqb-microscopy-symposium-2027-ecr-edition-6c7ed.h
+ tml
+END:VEVENT
+END:VCALENDAR

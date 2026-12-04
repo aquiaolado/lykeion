@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Unidade Hospitalar de Famalicão (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677a5-2027-01-22@lagenda
+ .pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T073000
+SUMMARY:I Jornadas da Urgência Médico-Cirúrgica e VMER
+LOCATION:Unidade Hospitalar de Famalicão\, Vila Nova de Famalicão
+DESCRIPTION:https://www.ulsmave.min-saude.pt/eventos/i-jornadas-da-urgencia
+ -medico-cirurgica-e-vmer/
+URL:https://lykeion.pt/e/i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677
+ a5.html
+END:VEVENT
+END:VCALENDAR

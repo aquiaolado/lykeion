@@ -6,6 +6,19 @@ X-WR-CALNAME:IPDJ (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:nao-fiques-a-porta-proximo-webinar-do-canal-aberto-foca-incl-17cb9-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T170000
+SUMMARY:«Não fiques à porta!»: próximo webinar do Canal Aberto foca in
+ clusão e prática desportiva
+LOCATION:Instituto Português do Desporto e Juventude IP\, Olivais
+DESCRIPTION:https://ipdj.gov.pt/-/webinar-canal-aberto-debate-inclusao-e-pr
+ atica-desportiva
+URL:https://lykeion.pt/e/nao-fiques-a-porta-proximo-webinar-do-canal-aberto
+ -foca-incl-17cb9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:sao-silvestre-de-vila-do-conde-35927-2026-12-20@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261220T180000
@@ -13,6 +26,30 @@ SUMMARY:São Silvestre de Vila do Conde
 LOCATION:Instituto Português do Desporto e Juventude IP
 DESCRIPTION:https://ipdj.gov.pt/-/sao-silvestre-de-vila-do-conde
 URL:https://lykeion.pt/e/sao-silvestre-de-vila-do-conde-35927.html
+END:VEVENT
+BEGIN:VEVENT
+UID:proposta-de-agenda-nacional-da-juventude-em-consulta-publica-981db-2026
+ -12-31@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Proposta de Agenda Nacional da Juventude em consulta pública até
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/consulta-publica-agenda-nacional-juventud
+ e
+URL:https://lykeion.pt/e/proposta-de-agenda-nacional-da-juventude-em-consul
+ ta-publica-981db.html
+END:VEVENT
+BEGIN:VEVENT
+UID:entra-em-campo-como-voluntario-a-na-final-four-allianz-cup-2-7ae84-2027
+ -01-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Entra em campo como voluntário/a na Final Four Allianz Cup 2026/27
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/entra-em-campo-como-voluntario-a-na-final
+ -four-allianz-cup-2026-27
+URL:https://lykeion.pt/e/entra-em-campo-como-voluntario-a-na-final-four-all
+ ianz-cup-2-7ae84.html
 END:VEVENT
 BEGIN:VEVENT
 UID:alteracao-da-autenticacao-integrada-das-plataformas-do-ipdj-dbd19-2027-

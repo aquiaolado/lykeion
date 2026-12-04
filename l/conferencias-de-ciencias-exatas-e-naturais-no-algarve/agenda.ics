@@ -7,16 +7,6 @@ X-WR-CALNAME:Conferências e seminários de ciências exatas e naturais no
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:clube-da-ciencia-75173-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T100000
-SUMMARY:Clube da Ciência
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16162-clube-da-ciênc
- ia_16162
-URL:https://lykeion.pt/e/clube-da-ciencia-75173.html
-END:VEVENT
-BEGIN:VEVENT
 UID:atlas-do-imaginario-093f1-2026-12-05@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261205T103000
@@ -25,6 +15,16 @@ LOCATION:Centro Ciência Viva do Algarve\, Faro
 DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
  cia/manhas-de-ciencia
 URL:https://lykeion.pt/e/atlas-do-imaginario-093f1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:clube-de-ciencia-0d849-2026-12-05@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261205T100000
+SUMMARY:Clube de Ciência
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://lagos.cienciaviva.pt/17997/clube-de-ciencia-|-5-de-deze
+ mbro
+URL:https://lykeion.pt/e/clube-de-ciencia-0d849.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-a2f18-2026-12-09@lagenda.pt
@@ -45,18 +45,5 @@ LOCATION:Centro de Ciências do Mar do Algarve\, Faro
 DESCRIPTION:https://ccmar.ualg.pt/activity/little-fish-sao-tome-learning-lo
  cal-communities
 URL:https://lykeion.pt/e/seminario-ace0d.html
-END:VEVENT
-BEGIN:VEVENT
-UID:astronomia-no-centro-ciencia-viva-de-lagos-18-dezembro-19h00-3ca98-2026
- -12-18@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261218T190000
-SUMMARY:Astronomia No Centro Ciência Viva de Lagos 18 dezembro 19h00 Centr
- o Ciência Viva de Lagos
-LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16345-astronomia-no-c
- entro-ciência-viva-de-lagos_16345
-URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
- mbro-19h00-3ca98.html
 END:VEVENT
 END:VCALENDAR

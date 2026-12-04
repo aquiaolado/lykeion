@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:IPCB (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-jose-pedro-ribeiro-verissimo-rotina-es-8c3b7-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T143000
+SUMMARY:Provas de mestrado de José Pedro Ribeiro Veríssimo — Rotina Esc
+ olar\, Competência Motora e Composição Corporal em Crianças do 1o Cicl
+ o do Ensino Básico
+LOCATION:Instituto Politécnico de Castelo Branco\, Castelo Branco
+DESCRIPTION:https://ipcb.pt/escolas/educacao/provas-publicas-mestrados/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-pedro-ribeiro-verissimo
+ -rotina-es-8c3b7.html
+END:VEVENT
+END:VCALENDAR

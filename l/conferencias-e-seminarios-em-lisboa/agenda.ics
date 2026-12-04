@@ -6,18 +6,6 @@ X-WR-CALNAME:Conferências e seminários em Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:26-ciclo-de-conferencias-sobre-condicoes-de-trabalho-9ad21-2026-12-04@l
- agenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-SUMMARY:26 Ciclo De Conferências Sobre Condições De Trabalho
-LOCATION:Centro Interdisciplinar de Ciências Sociais
-DESCRIPTION:https://www.cics.nova.fcsh.unl.pt/evento/ciclo-de-conferencias-
- sobre-condicoes-de-trabalho-3/
-URL:https://lykeion.pt/e/26-ciclo-de-conferencias-sobre-condicoes-de-trabal
- ho-9ad21.html
-END:VEVENT
-BEGIN:VEVENT
 UID:26-17-dez-26-exposicao-etnografias-da-pastoricia-a35a7-2026-12-04@lagen
  da.pt
 DTSTAMP:20261204T000000Z
@@ -53,6 +41,19 @@ DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
  s-sobre-doencas-infeciosas-dr-germano-do-carmo/
 URL:https://lykeion.pt/e/47-o-ciclo-de-conferencias-sobre-doencas-infeciosa
  s-8776c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:47o-ciclo-de-conferencias-sobre-doencas-infeciosas-dr-german-8776c-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T110000
+SUMMARY:47o Ciclo de Conferências sobre Doenças Infeciosas Dr. Germano do
+  Carmo
+LOCATION:Faculdade de Medicina da Universidade de Lisboa
+DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
+ s-sobre-doencas-infeciosas-dr-germano-do-carmo/
+URL:https://lykeion.pt/e/47o-ciclo-de-conferencias-sobre-doencas-infeciosas
+ -dr-german-8776c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:50-anos-de-constitucionalismo-democratico-memorias-principio-e8be6-2026
@@ -179,26 +180,24 @@ URL:https://lykeion.pt/e/campanha-de-natal-solidaria-recolha-de-bens-no-atr
  io-da-facu-c79f2.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciclo-de-conferencias-disputas-de-memoria-fb0f3-2026-12-04@lagenda.pt
+UID:ciclo-de-conferencias-fb0f3-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T180000
-SUMMARY:Ciclo de Conferências | Disputas de Memória
+SUMMARY:Ciclo de Conferências
 LOCATION:Universidade de Lisboa\, Campo Grande
 DESCRIPTION:https://chul.letras.ulisboa.pt/evento/ciclo-de-conferencias-dis
  putas-de-memoria/
-URL:https://lykeion.pt/e/ciclo-de-conferencias-disputas-de-memoria-fb0f3.ht
- ml
+URL:https://lykeion.pt/e/ciclo-de-conferencias-fb0f3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciclo-de-seminarios-9d5f8-2026-12-04@lagenda.pt
+UID:coloquio-rotari-il-legislatore-29df7-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T100000
-SUMMARY:Ciclo de Seminários
-LOCATION:Biblioteca Nacional de Portugal\, Alvalade
-DESCRIPTION:https://www.bnportugal.gov.pt/index.php?option=com_content&view
- =article&id=2183%3Aciclo-de-seminarios-as-ciencias-sociais-e-os-seus-conce
- itos&catid=178%3A2026&Itemid=2168&lang=pt
-URL:https://lykeion.pt/e/ciclo-de-seminarios-9d5f8.html
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Colóquio\, Rotari il legislatore
+LOCATION:Lisboa
+DESCRIPTION:https://us.list-manage.com/nqr28jkkj5n?e=9a6f4ee3c7&c2id=66ffcf
+ 7a508715907323fa39dbb3f565
+URL:https://lykeion.pt/e/coloquio-rotari-il-legislatore-29df7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-direito-contraordenacional-055e9-2026-12-04@lagenda.pt
@@ -313,27 +312,16 @@ DESCRIPTION:https://www.fcsh.unl.pt/eventos/nas-margens-do-possivel/
 URL:https://lykeion.pt/e/encontro-nas-margens-do-possivel-d26f2.html
 END:VEVENT
 BEGIN:VEVENT
-UID:encontros-great-artists-on-campus-2-porto-7ddb7-2026-12-04@lagenda.pt
+UID:estudos-sobre-o-potencial-energetico-offshore-f6d1f-2026-12-04@lagenda.
+ pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
-SUMMARY:Encontros: Great Artists on Campus #2 | Porto
-LOCATION:Universidade Lusófona
-DESCRIPTION:https://www.ulusofona.pt/eventos/great-artists-on-campus-2-port
- o
-URL:https://lykeion.pt/e/encontros-great-artists-on-campus-2-porto-7ddb7.ht
- ml
-END:VEVENT
-BEGIN:VEVENT
-UID:18-00-exposicao-exposicao-uma-aventura-em-lisboa-aa119-2026-12-04@lagen
- da.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T180000
-SUMMARY:Exposição Exposição «Uma aventura em Lisboa»
-LOCATION:Faculdade de Ciências da Universidade de Lisboa
-DESCRIPTION:https://ciencias.ulisboa.pt/eventos/exposicao-uma-aventura-em-l
- isboa
-URL:https://lykeion.pt/e/18-00-exposicao-exposicao-uma-aventura-em-lisboa-a
- a119.html
+SUMMARY:Estudos sobre o Potencial Energético Offshore
+LOCATION:Instituto Português do Mar e da Atmosfera
+DESCRIPTION:https://www.ipma.pt/pt/media/noticias/news.detail.jsp?y=2026&f=
+ PRR_Eolicas_evento.html
+URL:https://lykeion.pt/e/estudos-sobre-o-potencial-energetico-offshore-f6d1
+ f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-painel-vicente-78be9-2026-12-04@lagenda.pt
@@ -390,6 +378,16 @@ DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-mundo-visivel-fotogra
  fia-de-joao-fazenda-16-nov-17-jan-2027
 URL:https://lykeion.pt/e/exposicao-mundo-visivel-fotografia-de-joao-fazenda
  -38586.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-uma-aventura-em-lisboa-4f9d4-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T180000
+SUMMARY:Exposição «Uma Aventura em Lisboa»
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/exposicao-uma-aventura-
+ em-lisboa
+URL:https://lykeion.pt/e/exposicao-uma-aventura-em-lisboa-4f9d4.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-haizhuan-a-escrita-do-mar-entre-a-china-e-portugal-a5afb-2026
@@ -473,6 +471,27 @@ URL:https://lykeion.pt/e/historia-da-ciencia-da-tecnologia-e-do-ambiente-bc
  430.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ifs-talks-the-podcast-on-internal-family-systems-ff321-2026-12-04@lagen
+ da.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:IFS Talks - The Podcast on Internal Family Systems
+LOCATION:Sociedade Portuguesa de Psicoterapias Construtivistas
+DESCRIPTION:https://construtivistas.pt/especializacao/ifs-talks-podcast-int
+ ernal-family-systems
+URL:https://lykeion.pt/e/ifs-talks-the-podcast-on-internal-family-systems-f
+ f321.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ii-hygieia-conference-0eb34-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:II Hygieia Conference
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/ii-hygieia-conference
+URL:https://lykeion.pt/e/ii-hygieia-conference-0eb34.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iv-forum-da-biodiversidade-do-pnsc-os-desafios-para-o-restau-7fde7-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -495,19 +514,6 @@ DESCRIPTION:https://www.medicina.ulisboa.pt/events/10a-conferencia-anual-da
  -redesaude/
 URL:https://lykeion.pt/e/info-10-a-conferencia-anual-da-redesaude-47e8a.htm
  l
-END:VEVENT
-BEGIN:VEVENT
-UID:info-47o-ciclo-de-conferencias-sobre-doencas-infeciosas-dr-g-8776c-2026
- -12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T110000
-SUMMARY:Info — 47o Ciclo de Conferências sobre Doenças Infeciosas Dr. G
- ermano do Carmo
-LOCATION:Faculdade de Medicina da Universidade de Lisboa
-DESCRIPTION:https://www.medicina.ulisboa.pt/events/47o-ciclo-de-conferencia
- s-sobre-doencas-infeciosas-dr-germano-do-carmo/
-URL:https://lykeion.pt/e/info-47o-ciclo-de-conferencias-sobre-doencas-infec
- iosas-dr-g-8776c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:introduction-to-biostatistical-analysis-practical-course-8e3e8-2026-12-
@@ -608,6 +614,47 @@ URL:https://lykeion.pt/e/migracoes-em-debate-desafios-e-futuros-em-construc
  ao-4f39d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:nova-deli-cochim-e-mumbai-periplo-de-miguel-manso-pela-india-51e99-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Nova Deli\, Cochim e Mumbai: Périplo de Miguel Manso pela Índia
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/nova-deli-cochim-e-mumbai-periplo-de-miguel-manso-pela-i
+ ndia
+URL:https://lykeion.pt/e/nova-deli-cochim-e-mumbai-periplo-de-miguel-manso-
+ pela-india-51e99.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-deli-exposicao-fotografica-still-goa-a-place-in-its-peo-51e99-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Nova Deli: Exposição fotográfica «STILL/GOA – A Place in its 
+ People»\, de Inês Gonçalves
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/nova-deli-exposicao-fotografica-still-goa-a-place-in-its
+ -people-de-ines-goncalves
+URL:https://lykeion.pt/e/nova-deli-exposicao-fotografica-still-goa-a-place-
+ in-its-peo-51e99.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nova-deli-paineis-india-portugal-architecture-finding-the-pa-51e99-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Nova Deli: Painéis «India – Portugal Architecture: Finding the 
+ parallels»
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/nova-deli-paineis-india-portugal-architecture-finding-th
+ e-parallels
+URL:https://lykeion.pt/e/nova-deli-paineis-india-portugal-architecture-find
+ ing-the-pa-51e99.html
+END:VEVENT
+BEGIN:VEVENT
 UID:programa-e-inscricao-https-r-routage2-arenametrix-fr-mk-cl-f-2b9de-2026
  -12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -690,6 +737,18 @@ URL:https://lykeion.pt/e/seminario-comemorativo-dos-25-anos-da-igs-portugal
  -484fd.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminario-perspectivas-do-direito-na-historia-047d6-2026-12-04@lagenda.
+ pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T120000
+SUMMARY:Seminário Perspectivas do Direito na História
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/27-de-outubro-ate-19-de-ja
+ neiro-seminario-perspectivas-do-direito-na-historia
+URL:https://lykeion.pt/e/seminario-perspectivas-do-direito-na-historia-047d
+ 6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:seminario-de-historia-europeia-do-direito-e-justica-3d598-2026-12-04@la
  genda.pt
 DTSTAMP:20261204T000000Z
@@ -700,19 +759,6 @@ DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/27-de-outubro-ate-16-de-de
  zembro-seminario-de-historia-europeia-do-direito-e-justica
 URL:https://lykeion.pt/e/seminario-de-historia-europeia-do-direito-e-justic
  a-3d598.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminario-de-logica-matematica-friedman-s-wd-is-not-paramete-9cb55-2026
- -12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T150000
-SUMMARY:Seminário de Lógica Matemática «Friedman's WD is not parameter-
- free sequential»
-LOCATION:Faculdade de Ciências da Universidade de Lisboa
-DESCRIPTION:https://ciencias.ulisboa.pt/eventos/seminario-de-logica-matemat
- ica-friedmans-wd-is-not-parameter-free-sequential
-URL:https://lykeion.pt/e/seminario-de-logica-matematica-friedman-s-wd-is-no
- t-paramete-9cb55.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-politica-energetica-em-portugal-gerir-a-inovacao-c-06896-2026
@@ -762,6 +808,20 @@ DESCRIPTION:https://www.ispa.pt/agenda/eventos/seminarios-clinicos-clinica-
 URL:https://lykeion.pt/e/seminarios-clinicos-clinica-e-migracao-0fd68.html
 END:VEVENT
 BEGIN:VEVENT
+UID:sao-tome-programa-comemorativo-do-centenario-da-morte-de-cam-ec164-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:São Tomé: Programa Comemorativo do Centenário da morte de Camilo
+  Pessanha em São Tomé e Príncipe
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/sao-tome-programa-comemorativo-do-centenario-da-morte-de
+ -camilo-pessanha-em-sao-tome-e-principe
+URL:https://lykeion.pt/e/sao-tome-programa-comemorativo-do-centenario-da-mo
+ rte-de-cam-ec164.html
+END:VEVENT
+BEGIN:VEVENT
 UID:teoria-e-filosofia-do-direito-e4452-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
@@ -793,6 +853,32 @@ DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
  portuguesa/agenda/toquio-exposicao-paku-paku-de-ema-gaspar
 URL:https://lykeion.pt/e/toquio-exposicao-paku-paku-de-ema-gaspar-dc37f.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:value-at-machine-speed-11th-isaca-lisbon-annual-conference-e2407-2026-1
+ 2-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T083000
+SUMMARY:Value At Machine Speed | 11th ISACA Lisbon Annual Conference
+LOCATION:Universidade Europeia
+DESCRIPTION:https://www.eventbrite.pt/e/value-at-machine-speed-11th-isaca-l
+ isbon-annual-conference-tickets-1999663342888
+URL:https://lykeion.pt/e/value-at-machine-speed-11th-isaca-lisbon-annual-co
+ nference-e2407.html
+END:VEVENT
+BEGIN:VEVENT
+UID:varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-vaz-de-40406-2026
+ -12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T180000
+SUMMARY:Varsóvia: Exposição «As plantas na obra poética de Luís Vaz d
+ e Camões»
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-va
+ z-de-camoes
+URL:https://lykeion.pt/e/varsovia-exposicao-as-plantas-na-obra-poetica-de-l
+ uis-vaz-de-40406.html
 END:VEVENT
 BEGIN:VEVENT
 UID:videojogos-2026-ee63e-2026-12-04@lagenda.pt
@@ -838,6 +924,16 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-introducao-ao-
  zotero-via-zoom-meeting-3/
 URL:https://lykeion.pt/e/webinar-introducao-ao-zotero-via-zoom-meeting-770e
  6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:xxi-jornadas-de-santa-barbara-2dee6-2026-12-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261204T093000
+SUMMARY:XXI Jornadas de Santa Bárbara
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/xxi-jornadas-de-santa-bar
+ bara/
+URL:https://lykeion.pt/e/xxi-jornadas-de-santa-barbara-2dee6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:xangai-participacao-portuguesa-na-exposicao-between-elsewher-4b65b-2026
@@ -1016,17 +1112,14 @@ URL:https://lykeion.pt/e/aula-aberta-em-busca-dos-livros-perdidos-de-d-pedr
  o-condesta-0039c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aula-aberta-3-saude-mental-e-bem-estar-no-servico-social-dr-824d7-2026-
- 12-07@lagenda.pt
+UID:aula-aberta-3-saude-mental-e-bem-estar-824d7-2026-12-07@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261207
-SUMMARY:Aula aberta #3 — Saúde mental e bem-estar no Serviço Social / D
- r.a Pilar Sousa Lara. (2026-12-07
+SUMMARY:Aula aberta #3 — Saúde mental e bem-estar...
 LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-3-sa
  250de-mental-e-bem-estar-no-servi231o-social-dr170-pilar-sousa-lara
-URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-no-servico-
- social-dr-824d7.html
+URL:https://lykeion.pt/e/aula-aberta-3-saude-mental-e-bem-estar-824d7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bonsai-developer-conference-2026-7408a-2026-12-07@lagenda.pt
@@ -1037,6 +1130,19 @@ LOCATION:Centro Champalimaud
 DESCRIPTION:https://www.fchampalimaud.org/events/bonsai-developer-conferenc
  e-2026
 URL:https://lykeion.pt/e/bonsai-developer-conference-2026-7408a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:debate-e-apresentacao-do-guia-sobre-direitos-dos-jovens-no-t-2dd1a-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Debate e apresentação do Guia sobre Direitos dos Jovens no Trabal
+ ho
+LOCATION:Iscte – Instituto Universitário de Lisboa
+DESCRIPTION:https://www.iscte-iul.pt/evento/apresentacao-guia-sobre-direito
+ s-jovens-no-trabalho
+URL:https://lykeion.pt/e/debate-e-apresentacao-do-guia-sobre-direitos-dos-j
+ ovens-no-t-2dd1a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:icst2026-19th-international-conference-on-sensing-technology-21438-2026
@@ -1087,6 +1193,20 @@ URL:https://lykeion.pt/e/reframing-linguistic-deficit-lessons-from-the-new-
  scots-rest-f0acf.html
 END:VEVENT
 BEGIN:VEVENT
+UID:sophia-marx-2026-12-08-16-00-00-00-16h-from-simplicial-sets-6668f-2026-
+ 12-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:Sophia Marx\, 2026-12-08/16:00:00+00\, 16h\, From simplicial sets t
+ o pseudomonoids (and beyond!): Producing associative algebras and Span-val
+ ued TQFT's from 2-Segal sets
+LOCATION:Centro de Análise Matemática Geometria e Sistemas Dinâmicos
+DESCRIPTION:https://math.tecnico.ulisboa.pthttps://tqft.math.tecnico.ulisbo
+ a.pt/seminars?action=show&amp\,id=7885
+URL:https://lykeion.pt/e/sophia-marx-2026-12-08-16-00-00-00-16h-from-simpli
+ cial-sets-6668f.html
+END:VEVENT
+BEGIN:VEVENT
 UID:8-a-reuniao-internacional-da-racs-acb83-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261209
@@ -1095,6 +1215,30 @@ LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
 DESCRIPTION:https://www.essl.upl.pt/eventos/8a-reuniao-internacional-da-rac
  s
 URL:https://lykeion.pt/e/8-a-reuniao-internacional-da-racs-acb83.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-guerra-em-imagem-uma-etnografia-da-memoria-vernacular-entr-94d88-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T091500
+SUMMARY:A Guerra em Imagem: Uma etnografia da memória vernacular entre Por
+ tugal e a Guiné-Bissau
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/guerra-em-imagem-uma
+ -etnografia-da-memoria-vernacular-entre-portugal-e-guine-bissau
+URL:https://lykeion.pt/e/a-guerra-em-imagem-uma-etnografia-da-memoria-verna
+ cular-entr-94d88.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-historia-e-desenvolvimento-b427d-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Aula aberta — História e desenvolvimento...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-hist
+ 243ria-e-desenvolvimento-do-servi231o-social-e-dos-servi231os-sociais-em-e
+ spanha-vis227o-de-futuro-e-proje231245es-no-contexto-ib233rico
+URL:https://lykeion.pt/e/aula-aberta-historia-e-desenvolvimento-b427d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cesem-annual-meeting-7eddd-2026-12-09@lagenda.pt
@@ -1114,6 +1258,16 @@ LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
 DESCRIPTION:https://www.ics.ulisboa.pt/evento/hannah-arendt-present-reimagi
  ning-political-life-ecology-worldlessness-and-political
 URL:https://lykeion.pt/e/ciclos-e-seminarios-tematicos-eba96.html
+END:VEVENT
+BEGIN:VEVENT
+UID:14-00-coloquio-coloquio-de-matematica-32e47-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T140000
+SUMMARY:Colóquio Colóquio de Matemática
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/coloquio-de-matematica-math
+ euristic
+URL:https://lykeion.pt/e/14-00-coloquio-coloquio-de-matematica-32e47.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ehc26-20th-european-headache-congress-82ab2-2026-12-09@lagenda.pt
@@ -1147,6 +1301,17 @@ URL:https://lykeion.pt/e/encontros-sobre-experiencias-migratoria-ukrainians
  -in-portug-633ed.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontros-sobre-experiencias-migratorias-c394b-2026-12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T143000
+SUMMARY:Encontros sobre experiências Migratórias
+LOCATION:Centro de Estudos Geográficos\, Arroios
+DESCRIPTION:https://ceg.igot.ulisboa.pt/eventos/encontros-sobre-experiencia
+ s-migratorias
+URL:https://lykeion.pt/e/encontros-sobre-experiencias-migratorias-c394b.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:encontros-nas-margens-do-possivel-um-grupo-de-discussao-de-f-1f07a-2026
  -12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1161,6 +1326,32 @@ URL:https://lykeion.pt/e/encontros-nas-margens-do-possivel-um-grupo-de-disc
  ussao-de-f-1f07a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:new-date-eremoceno-becoming-more-than-human-seminar-with-fou-9101b-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T023000
+SUMMARY:Eremoceno: Becoming More-than-Human – Seminar with four guest spe
+ akers on 09 December
+LOCATION:Centro de Estudos sobre a Mudança Socioeconómica e o Território
+ \, Belém
+DESCRIPTION:https://dinamiacet.iscte-iul.pt/post/eremoceno-becoming-more-th
+ an-human-seminar-with-four-guest-speakers-on-11-november
+URL:https://lykeion.pt/e/new-date-eremoceno-becoming-more-than-human-semina
+ r-with-fou-9101b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10-30-eventos-10-a-edicao-do-dia-internacional-em-ciencias-50fc7-2026-1
+ 2-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T103000
+SUMMARY:Eventos 10.ª edição do Dia Internacional em CIÊNCIAS
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/dia-internacional-em-cienci
+ as-10-edicao
+URL:https://lykeion.pt/e/10-30-eventos-10-a-edicao-do-dia-internacional-em-
+ ciencias-50fc7.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-erasmusdays2026-eea52-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T140000
@@ -1170,11 +1361,23 @@ DESCRIPTION:https://www.escs.upl.pt/eventos/exposicao-erasmusdays2026
 URL:https://lykeion.pt/e/exposicao-erasmusdays2026-eea52.html
 END:VEVENT
 BEGIN:VEVENT
+UID:fighting-discrimination-contrasting-violence-empowering-peop-3132e-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T050000
+SUMMARY:Fighting Discrimination\, Contrasting Violence\, Empowering People
+LOCATION:Instituto de História Contemporânea
+DESCRIPTION:https://ihc.fcsh.unl.pt/events/fighting-contrasting-empowering-
+ 2026/
+URL:https://lykeion.pt/e/fighting-discrimination-contrasting-violence-empow
+ ering-peop-3132e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iii-conferencia-in-solvens-a54e2-2026-12-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T120000
 SUMMARY:III Conferência IN_SOLVENS
-LOCATION:NOVA School of Law
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
 DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/iii-conferencia-in_solvens
 URL:https://lykeion.pt/e/iii-conferencia-in-solvens-a54e2.html
 END:VEVENT
@@ -1198,6 +1401,18 @@ DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/lan231amento-de-
  de-1826-e-os-50-anos-da-aprova231227o-da-constitui231227o-da-rep250blica-p
  ortuguesa-de-1976
 URL:https://lykeion.pt/e/lancamento-de-revista-polis-n-o-13-e96c8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-do-livro-migracoes-e-sociedade-portuguesa-1d15c-2026-12-09@l
+ agenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T183000
+SUMMARY:Lançamento do livro «Migrações e Sociedade Portuguesa»
+LOCATION:Universidade Católica Portuguesa\, Misericórdia
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/lancamento-do-livro-migracoes-
+ e-sociedade-portuguesa
+URL:https://lykeion.pt/e/lancamento-do-livro-migracoes-e-sociedade-portugue
+ sa-1d15c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:lancamento-do-volume-28-da-colecao-estudos-memorias-uniarq-e-84247-2026
@@ -1249,6 +1464,19 @@ DESCRIPTION:https://www.ics.ulisboa.pt/evento/participacao-civica-e-espaco-
 URL:https://lykeion.pt/e/seminarios-e-workshops-a5838.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reading-music-12-edward-said-fidelio-s-difficulties-with-the-dc17b-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Reading Music 12 | Edward Said: «Fidelio's Difficulties with the P
+ ast»
+LOCATION:Centro de Estudos de Comunicação e Cultura
+DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/en/events/reading-music-12-edwar
+ d-said-fidelios-difficulties-past
+URL:https://lykeion.pt/e/reading-music-12-edward-said-fidelio-s-difficultie
+ s-with-the-dc17b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:sdlab-research-series-conversations-with-researchers-d0b7c-2026-12-09@l
  agenda.pt
 DTSTAMP:20261204T000000Z
@@ -1271,6 +1499,17 @@ DESCRIPTION:https://chul.letras.ulisboa.pt/evento/seminario-historia-local-
  percurso-e-roteiros-de-investigacao/
 URL:https://lykeion.pt/e/seminario-historia-local-percurso-e-roteiros-de-in
  vestigacao-310d8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminar-toni-negri-between-operaismo-and-global-marxism-da16a-2026-12-0
+ 9@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Seminar: Toni Negri between Operaismo and Global Marxism
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/workerism/
+URL:https://lykeion.pt/e/seminar-toni-negri-between-operaismo-and-global-ma
+ rxism-da16a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-floresta-e-agricultura-perante-o-eudr-desafios-em-cae5e-2026-
@@ -1299,6 +1538,21 @@ URL:https://lykeion.pt/e/soberania-digital-2026-da-dependencia-tecnologica-
  a-autonomi-f9184.html
 END:VEVENT
 BEGIN:VEVENT
+UID:talks-gaips-is-our-research-accessible-case-studies-of-conse-0ec43-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T110000
+SUMMARY:Talks @ GAIPS: Is Our research Accessible? Case Studies of Consent\
+ , Co-Design and Evidence in Research with Diverse Audiences
+LOCATION:Instituto de Engenharia de Sistemas e Computadores Investigação 
+ e Desenvolvimento
+DESCRIPTION:https://www.inesc-id.pt/event/talks-gaips-is-our-research-acces
+ sible-case-studies-of-consent-co-design-and-evidence-in-research-with-dive
+ rse-audiences/
+URL:https://lykeion.pt/e/talks-gaips-is-our-research-accessible-case-studie
+ s-of-conse-0ec43.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainians-in-portugal-policy-labour-and-gender-meeting-d1bc7-2026-12-0
  9@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1308,6 +1562,18 @@ LOCATION:Centre for Research and Studies in Sociology\, Arroios
 DESCRIPTION:https://www.cies.iscte-iul.pt/np4EN/5058.html
 URL:https://lykeion.pt/e/ukrainians-in-portugal-policy-labour-and-gender-me
  eting-d1bc7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:viii-congresso-internacional-do-seminario-paeninsulae-af1ef-2026-12-09@
+ lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:VIII Congresso Internacional do Seminário Paeninsulae
+LOCATION:Faculdade de Direito da Universidade de Lisboa
+DESCRIPTION:https://www.fd.ulisboa.pt/events/viii-congresso-internacional-d
+ o-seminario-paeninsulae/
+URL:https://lykeion.pt/e/viii-congresso-internacional-do-seminario-paeninsu
+ lae-af1ef.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-esclarecimento-de-duvidas-competencia-farmaceutica-e-92015-2026
@@ -1359,6 +1625,19 @@ URL:https://lykeion.pt/e/webinars-financial-support-at-forward-college-20-j
  an-58bd1.html
 END:VEVENT
 BEGIN:VEVENT
+UID:nao-fiques-a-porta-proximo-webinar-do-canal-aberto-foca-incl-17cb9-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T170000
+SUMMARY:«Não fiques à porta!»: próximo webinar do Canal Aberto foca in
+ clusão e prática desportiva
+LOCATION:Instituto Português do Desporto e Juventude IP\, Olivais
+DESCRIPTION:https://ipdj.gov.pt/-/webinar-canal-aberto-debate-inclusao-e-pr
+ atica-desportiva
+URL:https://lykeion.pt/e/nao-fiques-a-porta-proximo-webinar-do-canal-aberto
+ -foca-incl-17cb9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:10-o-encontro-do-grupo-de-debates-em-jornalismo-literario-do-6ec5d-2026
  -12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1373,16 +1652,16 @@ URL:https://lykeion.pt/e/10-o-encontro-do-grupo-de-debates-em-jornalismo-li
  terario-do-6ec5d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:25-a-sessao-genero-em-debate-genero-e-discursos-de-odio-9ecbf-2026-12-1
- 0@lagenda.pt
+UID:25a-sessao-do-genero-em-debate-genero-e-discursos-de-odio-70d07-2026-12
+ -10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T180000
-SUMMARY:25.ª sessão Género em Debate “Género e Discursos de Ódio
-LOCATION:Instituto Superior de Ciências Sociais e Políticas
-DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/25
- -sessao-genero-em-debate-genero-e-discursos-de-odio
-URL:https://lykeion.pt/e/25-a-sessao-genero-em-debate-genero-e-discursos-de
- -odio-9ecbf.html
+SUMMARY:25a Sessão do Género em Debate: “Género e Discursos de Ódio
+LOCATION:Associacao Portuguesa de Sociologia
+DESCRIPTION:https://aps.pt/event/25a-sessao-do-genero-em-debate-genero-e-di
+ scursos-de-odio/
+URL:https://lykeion.pt/e/25a-sessao-do-genero-em-debate-genero-e-discursos-
+ de-odio-70d07.html
 END:VEVENT
 BEGIN:VEVENT
 UID:70-anos-da-declaracao-universal-dos-direitos-humanos-4885c-2026-12-10@l
@@ -1418,6 +1697,18 @@ DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/evr/3/aula-abert
 URL:https://lykeion.pt/e/aula-aberta-datajuris-recursos-de-03221.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aula-aberta-instabilidade-nas-periferias-d75c3-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Aula aberta — Instabilidade nas Periferias...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/aula-aberta-inst
+ abilidade-nas-periferias-estrat233gicas-da-europa-os-estreitos-da-pen237ns
+ ula-ar225bica
+URL:https://lykeion.pt/e/aula-aberta-instabilidade-nas-periferias-d75c3.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:berlim-projeto-lets-get-loud-apresenta-in-depth-de-higino-an-6fb40-2026
  -12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1430,6 +1721,18 @@ DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
  o-andrade
 URL:https://lykeion.pt/e/berlim-projeto-lets-get-loud-apresenta-in-depth-de
  -higino-an-6fb40.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cef-talks-o-tempo-das-florestas-e-das-paisagens-510fb-2026-12-10@lagend
+ a.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:CEF Talks – «O tempo das florestas e das paisagens»
+LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
+DESCRIPTION:https://www.isa.ulisboa.pt/evento/cef-talks-o-tempo-das-florest
+ as-e-das-paisagens
+URL:https://lykeion.pt/e/cef-talks-o-tempo-das-florestas-e-das-paisagens-51
+ 0fb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-navigating-emotional-waters-to-support-learning-42939-2026-
@@ -1491,6 +1794,18 @@ DESCRIPTION:https://cria.org.pt/pt/visita-guiada-encontro-os-rebanhos-tambe
 URL:https://lykeion.pt/e/ciencia-e-sociedade-9ecb0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:conferencia-final-do-projeto-prisma-16c5b-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T170000
+SUMMARY:Conferência Final do Projeto PRISMA perfis e retratos da deficiên
+ cia em Portugal implicações para as políticas públicas
+LOCATION:Instituto Superior de Ciências Sociais e Políticas
+DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/co
+ nferencias/conferencia-final-do-projeto-prisma-perfis-e-retratos-da-defici
+ encia-em-portugal-implicacoes-para-as-politicas-publicas
+URL:https://lykeion.pt/e/conferencia-final-do-projeto-prisma-16c5b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conferencia-internacional-o-futuro-da-democracia-e2a0b-2026-12-10@lagen
  da.pt
 DTSTAMP:20261204T000000Z
@@ -1542,17 +1857,14 @@ URL:https://lykeion.pt/e/conferencia-archives-of-conflitct-photography-betw
  een-vernac-b274d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:conferencia-a-linguagem-da-arquitetura-metamoderna-arqt-paul-d174b-2026
- -12-10@lagenda.pt
+UID:conferencia-a-linguagem-da-arquitetura-d174b-2026-12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261210
-SUMMARY:Conferência — A linguagem da arquitetura metamoderna / Arqt. Pau
- lo Martins Barata. (2026-12-10 12:00 - 13:30)
+SUMMARY:Conferência — A linguagem da arquitetura...
 LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/confer234ncia-a-
  linguagem-da-arquitetura-metamoderna-arqt-paulo-martins-barata
-URL:https://lykeion.pt/e/conferencia-a-linguagem-da-arquitetura-metamoderna
- -arqt-paul-d174b.html
+URL:https://lykeion.pt/e/conferencia-a-linguagem-da-arquitetura-d174b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-immigration-portugaise-en-france-100-ans-de-pres-c0201-2026
@@ -1612,14 +1924,17 @@ URL:https://lykeion.pt/e/gip-talks-imunodeficincias-101-o-que-um-pediatra-p
  recisa-de-e5e60.html
 END:VEVENT
 BEGIN:VEVENT
-UID:hphil-seminar-december-10-2026-a4695-2026-12-10@lagenda.pt
+UID:6-00-pm-7-00-pm-historias-resistentes-lancamento-do-livro-6-be418-2026-
+ 12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T160000
-SUMMARY:HPhil Seminar: December 10\, 2026
-LOCATION:Centro de Filosofia
-DESCRIPTION:https://cful.letras.ulisboa.pt/events/hphil-seminar-december-10
- -2026/
-URL:https://lykeion.pt/e/hphil-seminar-december-10-2026-a4695.html
+DTSTART;TZID=Europe/Lisbon:20261210T060000
+SUMMARY:Histórias Resistentes Lançamento do livro 6:00 pm - 7:00 pm Museu
+  do Aljube \, Rua Augusto Rosa\, 42 — 1100-091 Lisboa Tipologia do Event
+ o: Lançamento
+LOCATION:Instituto de História Contemporânea
+DESCRIPTION:https://ihc.fcsh.unl.pt/events/historias-resistentes-lx/
+URL:https://lykeion.pt/e/6-00-pm-7-00-pm-historias-resistentes-lancamento-d
+ o-livro-6-be418.html
 END:VEVENT
 BEGIN:VEVENT
 UID:homenagem-publica-de-jubilacao-e-ultima-licao-do-professor-p-0fc3d-2026
@@ -1680,6 +1995,19 @@ DESCRIPTION:https://www.ulusofona.pt/eventos/o-trabalho-enquanto-direito-fu
 URL:https://lykeion.pt/e/o-trabalho-enquanto-direito-fundamental-31070.html
 END:VEVENT
 BEGIN:VEVENT
+UID:philosophy-against-fascism-session-11-with-luhuna-carvalho-a-74852-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Philosophy Against Fascism: Session 11\, with Luhuna Carvalho and M
+ arcela Uchôa
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/philosophy-against-fascis
+ m-s11/
+URL:https://lykeion.pt/e/philosophy-against-fascism-session-11-with-luhuna-
+ carvalho-a-74852.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ship-snd-lhc-group-meeting-01ce2-2026-12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T150000
@@ -1700,19 +2028,6 @@ DESCRIPTION:https://cead.ulusofona.pt/pt/eventos/seminario-acesso-a-justica
  -e-sociedade-digital
 URL:https://lykeion.pt/e/seminario-acesso-a-justica-e-sociedade-digital-7b1
  20.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminario-internacional-98913-2026-12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T090000
-SUMMARY:Seminário internacional fazenda VIII mercados e fluxos comerciais 
- em tempos de globalização produtos culturas agentes e estruturas sociopo
- líticas
-LOCATION:Faculdade de Letras da Universidade de Lisboa
-DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/seminario-internacional
- -fazenda-viii-mercados-e-fluxos-comerciais-em-tempos-de-globalizacao-produ
- tos-culturas-agentes-e-estruturas-sociopoliticas
-URL:https://lykeion.pt/e/seminario-internacional-98913.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-a-vida-como-materia-1226d-2026-12-10@lagenda.pt
@@ -1755,6 +2070,16 @@ DESCRIPTION:https://www.fcsh.unl.pt/eventos/vinho-velho-em-barris-novos/
 URL:https://lykeion.pt/e/seminario-vinho-velho-em-barris-novos-bef1f.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminarios-gi-56004-2026-12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T143000
+SUMMARY:Seminários GI
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/evento/living-proof-western-expat-in
+ fluencers-and-everyday-legitimation-russia
+URL:https://lykeion.pt/e/seminarios-gi-56004.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-este-natal-em-seguranca-52793-2026-12-10@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T110000
@@ -1774,6 +2099,15 @@ DESCRIPTION:https://novalaw.unl.pt/conferencia-in_solvens-per-e-peap-passad
  o-presente-e-futuro
 URL:https://lykeion.pt/e/in-solvens-per-e-peap-passado-presente-e-futuro-b1
  316.html
+END:VEVENT
+BEGIN:VEVENT
+UID:algebra-and-topology-d9b5a-2026-12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T100000
+SUMMARY:Algebra and Topology
+LOCATION:Centro de Análise Matemática Geometria e Sistemas Dinâmicos
+DESCRIPTION:https://math.tecnico.ulisboa.pt/seminars/algebra
+URL:https://lykeion.pt/e/algebra-and-topology-d9b5a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:arglab-coloquio-11-12-2026-arglab-research-colloquium-fabriz-d135a-2026
@@ -1884,6 +2218,17 @@ URL:https://lykeion.pt/e/dialogos-luso-brasileiros-sobre-processo-civil-ban
  ners-thumb-09ea5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontros-great-artists-on-campus-2-porto-1629a-2026-12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Encontros: Great Artists on Campus #2 | Porto
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/great-artists-on-campus-2-port
+ o
+URL:https://lykeion.pt/e/encontros-great-artists-on-campus-2-porto-1629a.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
 UID:especialista-em-tecnologia-exascale-a-conversa-no-iscte-iul-8d8c9-2026-
  12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1930,6 +2275,19 @@ URL:https://lykeion.pt/e/identite-portugaise-et-rapport-a-l-autre-22eb3.htm
  l
 END:VEVENT
 BEGIN:VEVENT
+UID:lancamento-do-livro-a-crise-de-habitacao-em-portugal-uma-ant-5d4f1-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T183000
+SUMMARY:Lançamento do livro «A crise de habitação em Portugal: uma anto
+ logia crítica»
+LOCATION:Centro de Estudos Geográficos
+DESCRIPTION:https://ceg.igot.ulisboa.pt/eventos/lancamento-do-livro-crise-d
+ e-habitacao-em-portugal-uma-antologia-critica
+URL:https://lykeion.pt/e/lancamento-do-livro-a-crise-de-habitacao-em-portug
+ al-uma-ant-5d4f1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lisbon-wade-webinar-in-analysis-and-differential-equations-79a8a-2026-1
  2-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -1967,12 +2325,24 @@ UID:second-international-congress-of-the-613d3-2026-12-11@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Second International Congress of the Center for research in economi
- cs and Comparative development ciedec
+ cs and comparative development ciedec
 LOCATION:Universidade Lusíada
 DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/evr/1/second-int
  ernational-congress-of-the-center-for-research-in-economics-and-comparativ
  e-development-ciedec
 URL:https://lykeion.pt/e/second-international-congress-of-the-613d3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminar-series-in-analytic-philosophy-2026-27-session-11-9f52e-2026-12-
+ 11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T160000
+SUMMARY:Seminar Series in Analytic Philosophy 2026-27: Session 11
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/seminar-series-in-analyti
+ c-philosophy-2026-27-session-11/
+URL:https://lykeion.pt/e/seminar-series-in-analytic-philosophy-2026-27-sess
+ ion-11-9f52e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminars-sessao-de-apresentacao-relatorio-da-negociacao-cole-16001-2026
@@ -2013,6 +2383,16 @@ DESCRIPTION:https://www.inetmd.pt/eventos/energias-sonoras-o-impacto-das-tr
  ia/
 URL:https://lykeion.pt/e/seminario-energias-sonoras-o-impacto-das-transicoe
  s-energeti-35018.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminarios-gi-46e0f-2026-12-11@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T110000
+SUMMARY:Seminários GI
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/evento/how-do-citizens-frame-moralit
+ y-parliament-focus-group-study-ethical-concerns-trust-and
+URL:https://lykeion.pt/e/seminarios-gi-46e0f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:11-a-12-de-dezembro-v-congresso-do-direito-de-lingua-portugu-5b184-2026
@@ -2127,6 +2507,18 @@ LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
 DESCRIPTION:https://www.inetmd.pt/eventos/parece-impossivel/
 URL:https://lykeion.pt/e/parece-impossivel-12-dez-2026-exposicao-lancamento
  -livro-dis-7d3a3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:second-international-congress-of-the-3a796-2026-12-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Second International Congress of the Center for research in economi
+ cs and comparative development ciedec
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/evr/2/second-int
+ ernational-congress-of-the-center-for-research-in-economics-and-comparativ
+ e-development-ciedec
+URL:https://lykeion.pt/e/second-international-congress-of-the-3a796.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-english-speed-other-people-s-voices-convicts-in-in-28dc1-2026
@@ -2356,6 +2748,31 @@ URL:https://lykeion.pt/e/sessao-do-seminario-de-historia-religiosa-ubi-est-
  caritas-vi-7381d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:a-sorte-fica-a-porta-venha-dar-voltas-ao-miolo-1d339-2026-12-15@lagenda
+ .pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:A sorte fica à porta! Venha dar voltas ao miolo.
+LOCATION:Centro Interdisciplinar de Estudos Educacionais
+DESCRIPTION:https://www.eselx.upl.pt/eventos/sorte-fica-porta-venha-dar-vol
+ tas-ao-miolo
+URL:https://lykeion.pt/e/a-sorte-fica-a-porta-venha-dar-voltas-ao-miolo-1d3
+ 39.html
+END:VEVENT
+BEGIN:VEVENT
+UID:apresentacao-do-livro-25-de-abril-desenvolvimento-e-direitos-ab4f8-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Apresentação do livro: 25 de Abril: Desenvolvimento e Direitos So
+ ciais
+LOCATION:Centro de Estudos de História Religiosa
+DESCRIPTION:https://cehr.ucp.pt/events/apresentacao-do-livro-25-de-abril-de
+ senvolvimento-e-direitos-sociais-0
+URL:https://lykeion.pt/e/apresentacao-do-livro-25-de-abril-desenvolvimento-
+ e-direitos-ab4f8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aula-aberta-4-inteligencia-artificial-8d71a-2026-12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -2381,14 +2798,13 @@ URL:https://lykeion.pt/e/book-launch-estudos-memorias-collection-28-uniarq-
  exploring-d5b8f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:catolica-talks-filosofia-do-direito-839aa-2026-12-15@lagenda.pt
+UID:catolica-talks-d27e9-2026-12-15@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Católica Talks | Filosofia do Direito
-LOCATION:Centro de Estudos e Investigação em Direito
-DESCRIPTION:https://ceid.fd.ucp.pt/events/catolica-talks-filosofia-do-direi
- to
-URL:https://lykeion.pt/e/catolica-talks-filosofia-do-direito-839aa.html
+DTSTART;TZID=Europe/Lisbon:20261215T124500
+SUMMARY:Católica Talks
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-talks-laws-empire
+URL:https://lykeion.pt/e/catolica-talks-d27e9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:15-e-16-de-dezembro-coloquio-internacional-tradicoes-juridic-98a3d-2026
@@ -2403,6 +2819,18 @@ DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/15-e-16-de-dezembro-coloqu
  iii-e-xix
 URL:https://lykeion.pt/e/15-e-16-de-dezembro-coloquio-internacional-tradico
  es-juridic-98a3d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencia-la-rote-romaine-une-meilleure-justice-83833-2026-12-15@lage
+ nda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Conferência «La Rote romaine\, une meilleure justice?»
+LOCATION:Centro de Estudos de História Religiosa
+DESCRIPTION:https://cehr.ucp.pt/events/conferencia-la-rote-romaine-une-meil
+ leure-justice
+URL:https://lykeion.pt/e/conferencia-la-rote-romaine-une-meilleure-justice-
+ 83833.html
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-sintonizar-se-em-casa-e-na-sala-de-aula-os-progr-6b630-2026
@@ -2464,6 +2892,19 @@ DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/jantar-debate-ant
 URL:https://lykeion.pt/e/jantar-debate-antonio-costa-silva-936ad.html
 END:VEVENT
 BEGIN:VEVENT
+UID:mobilidades-militares-e-politica-regia-entre-portugal-e-ingl-d2fc0-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T160000
+SUMMARY:Mobilidades militares e política régia entre Portugal e Inglaterr
+ a (1389–1453)
+LOCATION:Instituto de Estudos Medievais
+DESCRIPTION:https://iem.fcsh.unl.pt/evento/seminario-de-estudos-medievais-t
+ iago-viula-faria/
+URL:https://lykeion.pt/e/mobilidades-militares-e-politica-regia-entre-portu
+ gal-e-ingl-d2fc0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:spsp-participa-na-2-a-conferencia-repo-sudoe-em-a-corunha-15a92-2026-12
  -15@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2486,6 +2927,17 @@ DESCRIPTION:https://iem.fcsh.unl.pt/evento/seminario-de-estudos-medievais-t
  iago-viula-faria/
 URL:https://lykeion.pt/e/seminario-de-estudos-medievais-tiago-viula-faria-d
  2fc0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-a-comunidade-e-os-problemas-com-a-17f29-2026-12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T103000
+SUMMARY:Seminário: A Comunidade e os Problemas com a...
+LOCATION:Instituto de Filosofia da Nova
+DESCRIPTION:http://ifilnova.pt/eventos/a-comunidade-e-os-problemas-com-a-ab
+ undancia/
+URL:https://lykeion.pt/e/seminario-a-comunidade-e-os-problemas-com-a-17f29.
+ html
 END:VEVENT
 BEGIN:VEVENT
 UID:sessoes-envelhecer-bem-8a7cf-2026-12-15@lagenda.pt
@@ -2557,6 +3009,16 @@ URL:https://lykeion.pt/e/2-seminario-sobre-investigacao-em-comunicacao-e-me
  dia-do-lia-36be7.html
 END:VEVENT
 BEGIN:VEVENT
+UID:apresentacao-do-livro-38def-2026-12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Apresentação do Livro
+LOCATION:Biblioteca Francisco Pereira de Moura
+DESCRIPTION:https://www.iseg.ulisboa.pt/event/apresentacao-do-livro-gestao-
+ semantica-platitudes/
+URL:https://lykeion.pt/e/apresentacao-do-livro-38def.html
+END:VEVENT
+BEGIN:VEVENT
 UID:clarin-cafe-ssh-research-with-clarin-k-centres-expertise-for-bf762-2026
  -12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2572,13 +3034,15 @@ URL:https://lykeion.pt/e/clarin-cafe-ssh-research-with-clarin-k-centres-exp
  ertise-for-bf762.html
 END:VEVENT
 BEGIN:VEVENT
-UID:catolica-talks-e1377-2026-12-16@lagenda.pt
+UID:conferencia-cidades-fragmentadas-arquiteturas-da-reparacao-d36a6-2026-1
+ 2-16@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T124500
-SUMMARY:Católica Talks
-LOCATION:Universidade Católica Portuguesa
-DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-talks-laws-empire
-URL:https://lykeion.pt/e/catolica-talks-e1377.html
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Conferência: Cidades Fragmentadas — Arquiteturas da Reparação
+LOCATION:Trienal de Arquitectura de Lisboa
+DESCRIPTION:https://www.trienaldelisboa.com/agenda-pt
+URL:https://lykeion.pt/e/conferencia-cidades-fragmentadas-arquiteturas-da-r
+ eparacao-d36a6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-cafe-com-afasia-088eb-2026-12-16@lagenda.pt
@@ -2649,6 +3113,50 @@ DESCRIPTION:http://ifilnova.pt/eventos/nova-winter-school-in-epistemology/
 URL:https://lykeion.pt/e/nova-winter-school-in-epistemology-fc8a6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:relicarios-de-opressao-e-resistencia-mulheres-negras-fumagei-2dfed-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Relicários de Opressão e Resistência: Mulheres Negras Fumageiras
+  do Recôncavo Baiano (1890-1960)
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/relicarios-de-opress
+ ao-e-resistencia-mulheres-negras-fumageiras-do-reconcavo-baiano
+URL:https://lykeion.pt/e/relicarios-de-opressao-e-resistencia-mulheres-negr
+ as-fumagei-2dfed.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-orcamento-do-estado-para-2027-df5c5-2026-12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Seminário — Orçamento do Estado para 2027:...
+LOCATION:Universidade Lusíada
+DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/semin225rio-or23
+ 1amento-do-estado-para-2027-an225lise-e-perspetivas-dr170-cl225udia-braz
+URL:https://lykeion.pt/e/seminario-orcamento-do-estado-para-2027-df5c5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:the-film-phil-lisbon-seminars-ira-a-goryainova-acf43-2026-12-16@lagenda
+ .pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T160000
+SUMMARY:The Film-Phil Lisbon Seminars: Ira A. Goryainova
+LOCATION:Instituto de Filosofia da Nova
+DESCRIPTION:http://ifilnova.pt/eventos/the-film-phil-lisbon-seminars-ira-a-
+ goryainova/
+URL:https://lykeion.pt/e/the-film-phil-lisbon-seminars-ira-a-goryainova-acf
+ 43.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-atlantico-4-16-de-dezembro-df25b-2026-12-16@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T103000
+SUMMARY:Webinar Atlântico 4 | 16 de dezembro
+LOCATION:Sociedade Portuguesa de Investigação em Educação Matemática
+DESCRIPTION:https://spiem.pt/webinar-atlantico-4-16-de-dezembro/
+URL:https://lykeion.pt/e/webinar-atlantico-4-16-de-dezembro-df25b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-atlantico-4-2026-3e117-2026-12-16@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T163000
@@ -2704,6 +3212,16 @@ URL:https://lykeion.pt/e/conferencia-a-nova-lei-das-financas-locais-desafio
  s-desempen-72cf5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontro-nacional-crescer-em-portugal-2f40e-2026-12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Encontro Nacional Crescer em Portugal
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/encontro-nacional-crescer-em-p
+ ortugal
+URL:https://lykeion.pt/e/encontro-nacional-crescer-em-portugal-2f40e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-such-a-trip-thru-time-e1251-2026-12-17@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T180000
@@ -2739,6 +3257,30 @@ URL:https://lykeion.pt/e/jantar-encontro-dos-engenheiros-da-regiao-de-caste
  lo-branco-d6f54.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminario-cegist-closing-the-loop-by-law-textile-epr-in-euro-99b5a-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Seminário CEGIST “Closing the Loop by Law? Textile EPR in Europe
+  as a Research Opportunity
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/seminario-cegist-closing-
+ the-loop-by-law-textile-epr-in-europe-as-a-research-opportunity/
+URL:https://lykeion.pt/e/seminario-cegist-closing-the-loop-by-law-textile-e
+ pr-in-euro-99b5a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-1015e-2026-12-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T170000
+SUMMARY:Seminário história e literatura enunciados e tensões uma abordag
+ em
+LOCATION:Universidade de Lisboa
+DESCRIPTION:https://chul.letras.ulisboa.pt/evento/seminario-historia-e-lite
+ ratura-enunciados-e-tensoes-uma-abordagem/
+URL:https://lykeion.pt/e/seminario-1015e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:substack-para-jornalistas-a34fb-2026-12-17@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261217
@@ -2746,6 +3288,20 @@ SUMMARY:Substack para Jornalistas
 LOCATION:Centro Protocolar de Formação Profissional para Jornalistas
 DESCRIPTION:https://www.cenjor.pt
 URL:https://lykeion.pt/e/substack-para-jornalistas-a34fb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a-participacao-cidada-na-regeneracao-urbana-para-cidades-int-38ac2-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T143000
+SUMMARY:A participação cidadã na regeneração urbana para cidades intel
+ igentes: uma análise crítica do discurso em Rio Grande (BR) e Lisboa (PT
+ )
+LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
+DESCRIPTION:https://www.ics.ulisboa.pt/prova-academica/participacao-cidada-
+ na-regeneracao-urbana-para-cidades-inteligentes-uma-analise
+URL:https://lykeion.pt/e/a-participacao-cidada-na-regeneracao-urbana-para-c
+ idades-int-38ac2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aulas-abertas-do-pgl-4cdec-2026-12-18@lagenda.pt
@@ -2818,6 +3374,18 @@ URL:https://lykeion.pt/e/seminario-estes-sao-os-votos-da-equipa-do-cedis-e6
  fcd.html
 END:VEVENT
 BEGIN:VEVENT
+UID:as-propostas-de-comunicacao-com-a-duracao-de-20-minutos-deve-b7b4d-2026
+ -12-31@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:As propostas de comunicação\, com a duração de 20 minutos\, dev
+ erão ser submetidas até 31 de dezembro de 2026.
+LOCATION:Instituto de Estudos Medievais
+DESCRIPTION:https://courtstudies.org/events/conferences/
+URL:https://lykeion.pt/e/as-propostas-de-comunicacao-com-a-duracao-de-20-mi
+ nutos-deve-b7b4d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:deadline-para-envio-de-propostas-31-dezembro-de-2026-7e3b6-2026-12-31@l
  agenda.pt
 DTSTAMP:20261204T000000Z
@@ -2832,6 +3400,40 @@ URL:https://lykeion.pt/e/deadline-para-envio-de-propostas-31-dezembro-de-20
  26-7e3b6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:proposta-de-agenda-nacional-da-juventude-em-consulta-publica-981db-2026
+ -12-31@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Proposta de Agenda Nacional da Juventude em consulta pública até
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/consulta-publica-agenda-nacional-juventud
+ e
+URL:https://lykeion.pt/e/proposta-de-agenda-nacional-da-juventude-em-consul
+ ta-publica-981db.html
+END:VEVENT
+BEGIN:VEVENT
+UID:no-dia-1-de-janeiro-para-comecarmos-bem-o-ano-teremos-o-lanc-19905-2027
+ -01-01@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:No dia 1 de Janeiro\, para começarmos bem o ano\, teremos o lança
+ mento do número 41 da Medievalista (https://prelo.fcsh.unl.pt/journal/med
+ ievalista-2/) \, como sempre\, pontualmente na data prevista.
+LOCATION:Instituto de Estudos Medievais
+DESCRIPTION:https://prelo.fcsh.unl.pt/journal/medievalista-2/
+URL:https://lykeion.pt/e/no-dia-1-de-janeiro-para-comecarmos-bem-o-ano-tere
+ mos-o-lanc-19905.html
+END:VEVENT
+BEGIN:VEVENT
+UID:save-the-date-01152-2027-01-01@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Save the Date
+LOCATION:Instituto de Estudos Medievais
+DESCRIPTION:https://iem.fcsh.unl.pt/section.aspx?kind=termos
+URL:https://lykeion.pt/e/save-the-date-01152.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aplicar-a-regulamentacao-das-edificacoes-urbanas-e-acessibil-16a93-2027
  -01-04@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -2843,6 +3445,18 @@ LOCATION:Centro De Formação Profissional Da Indústria Da Construção Ci
 DESCRIPTION:https://www.cenfic.pt/academialx/detalhe.php?id=7384
 URL:https://lykeion.pt/e/aplicar-a-regulamentacao-das-edificacoes-urbanas-e
  -acessibil-16a93.html
+END:VEVENT
+BEGIN:VEVENT
+UID:entra-em-campo-como-voluntario-a-na-final-four-allianz-cup-2-7ae84-2027
+ -01-04@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Entra em campo como voluntário/a na Final Four Allianz Cup 2026/27
+LOCATION:Instituto Português do Desporto e Juventude IP
+DESCRIPTION:https://ipdj.gov.pt/-/entra-em-campo-como-voluntario-a-na-final
+ -four-allianz-cup-2026-27
+URL:https://lykeion.pt/e/entra-em-campo-como-voluntario-a-na-final-four-all
+ ianz-cup-2-7ae84.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gerir-a-interoperabilidade-entre-os-sistemas-de-modelacao-f30d2-2027-01
@@ -3034,6 +3648,15 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/sessao-cienciavitae-18
 URL:https://lykeion.pt/e/sessao-cienciavitae-a15ac.html
 END:VEVENT
 BEGIN:VEVENT
+UID:workflow-fotografico-na-era-da-ia-be5e4-2027-01-08@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Workflow Fotográfico na era da IA
+LOCATION:Centro Protocolar de Formação Profissional para Jornalistas
+DESCRIPTION:https://www.cenjor.pt
+URL:https://lykeion.pt/e/workflow-fotografico-na-era-da-ia-be5e4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciclo-de-conferencias-habitacao-critica-6d1e7-2027-01-09@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270109T183000
@@ -3106,17 +3729,17 @@ URL:https://lykeion.pt/e/motoniveladora-espalhamento-e-nivelamento-de-terra
  s-3c2ca.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-45937-2027
+UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-59627-2027
  -01-12@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:7th Lisbon Winter School for the Study of Communication: Media and 
  Dignity
 LOCATION:Centro de Estudos de Comunicação e Cultura
-DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/en/events/7th-lisbon-winter-scho
- ol-study-communication-media-and-dignity
+DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/index%2Ephp/en/events/7th-lisbon
+ -winter-school-study-communication-media-and-dignity
 URL:https://lykeion.pt/e/7th-lisbon-winter-school-for-the-study-of-communic
- ation-medi-45937.html
+ ation-medi-59627.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sobre-os-outros-936c7-2027-01-12@lagenda.pt
@@ -3227,7 +3850,7 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:VII Conferência Rumos da Sociologia do Conhecimento\, Ciência e T
  ecnologia
-LOCATION:Associacao Portuguesa de Sociologia
+LOCATION:Universidade do Minho
 DESCRIPTION:https://aps.pt/event/vii-conferencia-rumos-da-sociologia-do-con
  hecimento-ciencia-e-tecnologia/
 URL:https://lykeion.pt/e/vii-conferencia-rumos-da-sociologia-do-conheciment
@@ -3334,6 +3957,18 @@ LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
 DESCRIPTION:https://cemapre.iseg.ulisboa.pt/events/event.php?id=184
 URL:https://lykeion.pt/e/international-trends-in-data-driven-education-poli
  cy-scienti-60e70.html
+END:VEVENT
+BEGIN:VEVENT
+UID:implementar-e-monitorizar-sistemas-de-gestao-da-qualidade-4ca6d-2027-01
+ -18@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Implementar e monitorizar sistemas de gestão da qualidade
+LOCATION:Centro De Formação Profissional Da Indústria Da Construção Ci
+ vil E Obras Públicas Do Sul\, Loures
+DESCRIPTION:https://www.cenfic.pt/academialx/detalhe.php?id=7416
+URL:https://lykeion.pt/e/implementar-e-monitorizar-sistemas-de-gestao-da-qu
+ alidade-4ca6d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-for-the-award-of-grant-in-the-scope-of-r-d-projects-a-1ed2f-2027
@@ -3462,6 +4097,19 @@ DESCRIPTION:https://eurocid.mne.gov.pt/eventos/conferencia-sobre-o-futuro-d
  a-europa-3a-sessao-plenaria
 URL:https://lykeion.pt/e/conferencia-sobre-o-futuro-da-europa-3-a-sessao-pl
  enaria-51a21.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conversas-com-a-academia-participacao-interculturalidade-e-m-b3656-2027
+ -01-21@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Conversas com a Academia: Participação\, Interculturalidade e Mud
+ ança Social
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/conversas-com-a-academia-parti
+ cipacao-interculturalidade-e-mudanca-social
+URL:https://lykeion.pt/e/conversas-com-a-academia-participacao-intercultura
+ lidade-e-m-b3656.html
 END:VEVENT
 BEGIN:VEVENT
 UID:properties-of-inference-in-dynamic-panel-data-models-34591-2027-01-21@l
@@ -3813,6 +4461,17 @@ DESCRIPTION:https://www.ccb.pt/evento/beethoven-antes-e-agora/
 URL:https://lykeion.pt/e/beethoven-antes-e-agora-60ce6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:tecnico-innovation-summit-2027-tis-2027-5da28-2027-02-03@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270203
+SUMMARY:Técnico Innovation Summit 2027 (TIS 2027)
+LOCATION:Instituto de Engenharia de Sistemas e Computadores Investigação 
+ e Desenvolvimento
+DESCRIPTION:https://www.inesc-id.pt/event/tecnico-innovation-summit-2027-ti
+ s-2027/
+URL:https://lykeion.pt/e/tecnico-innovation-summit-2027-tis-2027-5da28.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-recommendations-for-publishing-in-international-jour-37b83-2027
  -02-03@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -3988,17 +4647,6 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-oficina-do-can
 URL:https://lykeion.pt/e/webinar-53ff7.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-10@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270210T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
-END:VEVENT
-BEGIN:VEVENT
 UID:conferencia-sobre-o-futuro-da-europa-3-a-sessao-do-4-o-paine-51a21-2027
  -02-11@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4022,6 +4670,19 @@ DESCRIPTION:https://apmveac.pt/evento/osteoartrite-felina/
 URL:https://lykeion.pt/e/webinar-osteoartrite-felina-7319d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reuniao-cientifica-promovido-pelo-grupo-de-trabalho-temporar-fc5f5-2027
+ -02-12@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Reunião Científica promovido pelo Grupo de Trabalho Temporário d
+ e Enfermagem Cardiovascular
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-cientifica-promovido-pelo-grupo-d
+ e-trabalho-temporario-de-enfermagem-cardiovascular/
+URL:https://lykeion.pt/e/reuniao-cientifica-promovido-pelo-grupo-de-trabalh
+ o-temporar-fc5f5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-aceder-ao-conhecimento-a-biblioteca-do-tecnico-ajuda-84af5-2027
  -02-12@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4032,17 +4693,6 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-aceder-ao-conh
  ecimento-a-biblioteca-do-tecnico-ajuda/
 URL:https://lykeion.pt/e/webinar-aceder-ao-conhecimento-a-biblioteca-do-tec
  nico-ajuda-84af5.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-12@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20270212T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:https-www-cetaps-com-events-dickens-150-1bdb5-2027-02-14@lagenda.pt
@@ -4118,6 +4768,18 @@ DESCRIPTION:https://www.ics.ulisboa.pt/evento/advanced-studies-seminar-conf
 URL:https://lykeion.pt/e/seminarios-e-workshops-179e1.html
 END:VEVENT
 BEGIN:VEVENT
+UID:fields-of-dissent-extractivism-authoritarianism-and-rural-mo-834d2-2027
+ -02-17@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270217T040000
+SUMMARY:Fields of Dissent: Extractivism\, Authoritarianism and Rural Moveme
+ nts Seminar
+LOCATION:Centre for Research and Studies in Sociology
+DESCRIPTION:https://www.cies.iscte-iul.pt/np4EN/5063.html
+URL:https://lykeion.pt/e/fields-of-dissent-extractivism-authoritarianism-an
+ d-rural-mo-834d2.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-8bb2b-2027-02-17@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270217T100000
@@ -4184,6 +4846,17 @@ DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/sessao-de-apresentacao-do-
  centro-de-conhecimento-nova-financial-markets
 URL:https://lykeion.pt/e/seminario-sessao-de-apresentacao-do-nova-financial
  -markets-0457b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aprender-a-paz-conversas-para-quem-educa-00c0a-2027-02-20@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270220T100000
+SUMMARY:Aprender a Paz — Conversas para quem educa
+LOCATION:Centro Cultural de Belém\, Belém
+DESCRIPTION:https://www.ccb.pt/evento/aprender-a-paz-conversas-para-quem-ed
+ uca/
+URL:https://lykeion.pt/e/aprender-a-paz-conversas-para-quem-educa-00c0a.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-18h30-speed-consumer-lab-nova-direito-2c08d-2027-02-20@lagend
@@ -4282,7 +4955,7 @@ UID:aula-aberta-escassez-agua-portugal-site-thumbnail-85cfd-2027-02-23@lage
  nda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T150000
-SUMMARY:Escassez de água em Portugal e o Direito
+SUMMARY:Escassez de água em Portugal e o direito
 LOCATION:NOVA School of Law
 DESCRIPTION:https://novalaw.unl.pt/escassez-de-agua-em-portugal-e-o-direito
  /
@@ -4353,19 +5026,6 @@ URL:https://lykeion.pt/e/new-perspectives-on-soft-power-and-cultural-diplom
  acy-5379e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
- -02-24@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270224
-SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
- ricárdio
-LOCATION:Sociedade Portuguesa de Cardiologia
-DESCRIPTION:https://spc.pt/evento/reuniao-anual-do-grupo-de-estudo-de-doenc
- as-do-miocardio-e-do-pericardio-2/
-URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
- cardio-e-d-2ed89.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-0e2fc-2027-02-24@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270224T100000
@@ -4413,6 +5073,19 @@ URL:https://lykeion.pt/e/obras-e-autores-censurados-em-portugal-ciclo-jose-
  cardoso-pi-f3b29.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
+ -02-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
+ ricárdio
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-anual-do-grupo-de-estudo-de-doenc
+ as-do-miocardio-e-do-pericardio-2/
+URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
+ cardio-e-d-2ed89.html
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-livrobrancodiscrimin-multipla-interseccional-thumbnail-d2171-2027-
  02-26@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -4423,6 +5096,17 @@ DESCRIPTION:https://novalaw.unl.pt/conferencia-final-do-projeto-multiversid
  ade/
 URL:https://lykeion.pt/e/conf-livrobrancodiscrimin-multipla-interseccional-
  thumbnail-d2171.html
+END:VEVENT
+BEGIN:VEVENT
+UID:itqb-microscopy-symposium-2027-ecr-edition-6c7ed-2027-02-26@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:ITQB Microscopy Symposium 2027 – ECR Edition
+LOCATION:ITQB NOVA\, Oeiras
+DESCRIPTION:https://www.itqb.unl.pt/events/itqb-microscopy-symposium-2027-e
+ cr-edition/
+URL:https://lykeion.pt/e/itqb-microscopy-symposium-2027-ecr-edition-6c7ed.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-scholar-desvendando-o-labirinto-guia-para-o-deposito-181f7-2027
@@ -4703,6 +5387,19 @@ DESCRIPTION:https://www.ics.ulisboa.pt/evento/advanced-studies-seminar-conf
 URL:https://lykeion.pt/e/seminarios-e-workshops-021a4.html
 END:VEVENT
 BEGIN:VEVENT
+UID:clarin-cafe-introducing-computational-literary-studies-3abb1-2027-03-09
+ @lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270309T100000
+SUMMARY:CLARIN Café | Introducing Computational Literary Studies
+LOCATION:Infraestrutura de Investigação para a Ciência e Tecnologia da L
+ inguagem
+DESCRIPTION:https://www.clarin.eu/event/2027/clarin-cafe-introducing-comput
+ ational-literary-studies
+URL:https://lykeion.pt/e/clarin-cafe-introducing-computational-literary-stu
+ dies-3abb1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:fred-talks-conferences-in-psychological-science-baddc-2027-03-09@lagend
  a.pt
 DTSTAMP:20261204T000000Z
@@ -4975,7 +5672,8 @@ DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270317
 SUMMARY:Ciclo de Seminários “Património industrial. Património partilh
  ado” 17 e 24 de março…
-LOCATION:Iscte – Instituto Universitário de Lisboa
+LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
+ e Arquitetura
 DESCRIPTION:https://istar.iscte-iul.pt/news-posts/ciclo-de-seminarios-patri
  monio-industrial-patrimonio-partilhado-17-e-24-de-marco-e-30-de-abril-entr
  e-as-10h-e-as-12h30/
@@ -5297,20 +5995,6 @@ URL:https://lykeion.pt/e/turismo-educacao-cultura-juventude-e-desporto-6f2a
  e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:estreia-de-obra-de-carlos-lopes-pelo-cologne-guitar-quartet-42d56-2027-
- 03-26@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270326
-SUMMARY:Estreia de obra de Carlos Lopes pelo Cologne Guitar Quartet no âmb
- ito do diGIT Project
-LOCATION:Centro de Investigação e Informação da Música Portuguesa\, Oe
- iras
-DESCRIPTION:https://mic.pt/dispatcher?where=0&what=2&show=0&pessoa_id=5460&
- lang=PT
-URL:https://lykeion.pt/e/estreia-de-obra-de-carlos-lopes-pelo-cologne-guita
- r-quartet-42d56.html
-END:VEVENT
-BEGIN:VEVENT
 UID:public-notice-for-award-of-grant-under-r-d-projects-and-inst-c8c6b-2027
  -03-26@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -5445,7 +6129,7 @@ BEGIN:VEVENT
 UID:seminarios-e-workshops-d4b7c-2027-03-30@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270330T103000
-SUMMARY:Advanced studies seminar conference series exclusion risks social S
+SUMMARY:Advanced studies seminar conference series exclusion risks social s
  cience research
 LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
 DESCRIPTION:https://www.ics.ulisboa.pt/evento/advanced-studies-seminar-conf
@@ -6031,20 +6715,6 @@ URL:https://lykeion.pt/e/seminario-speed-o-jihadismo-e-o-mito-do-al-andalus
  -000fa.html
 END:VEVENT
 BEGIN:VEVENT
-UID:vanguarda-na-aldeia-sintese-gmc-estreia-de-obra-de-rafael-nu-71087-2027
- -04-19@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270419
-SUMMARY:Vanguarda na Aldeia — Síntese – GMC — estreia de obra de Raf
- ael Nunes
-LOCATION:Centro de Investigação e Informação da Música Portuguesa\, Oe
- iras
-DESCRIPTION:https://mic.pt/dispatcher?where=1&what=2&show=0&interprete_id=3
- 15&lang=PT
-URL:https://lykeion.pt/e/vanguarda-na-aldeia-sintese-gmc-estreia-de-obra-de
- -rafael-nu-71087.html
-END:VEVENT
-BEGIN:VEVENT
 UID:seminarios-e-workshops-faf8c-2027-04-20@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270420T103000
@@ -6067,6 +6737,18 @@ DESCRIPTION:https://citer.ucp.pt/events/apresentacao-do-livro-desporto-soci
  abilidades-e-comunidades-e-evocacao-da-memoria-de-manuel
 URL:https://lykeion.pt/e/apresentacao-do-livro-desporto-sociabilidades-e-co
  munidades-d84b3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencias-democraticas-do-posto-de-comando-8dab2-2027-04-20@lagenda.
+ pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270420
+SUMMARY:Conferências Democráticas do Posto de Comando
+LOCATION:Odivelas\, Odivelas
+DESCRIPTION:https://www.jf-pontinhafamoes.pt/Detalhe.aspx?IDContent=10619&c
+ anal=Conferências Democráticas do Posto de Comando
+URL:https://lykeion.pt/e/conferencias-democraticas-do-posto-de-comando-8dab
+ 2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-de-olhos-postos-na-oftalmologia-felina-7d51d-2027-04-20@lagenda
@@ -6180,17 +6862,6 @@ URL:https://lykeion.pt/e/bridge-talks-tecnologia-ia-e-direito-inovar-com-et
  ica-decidi-659dd.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jose-carlos-sousa-fefc8-2027-04-22@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270422
-SUMMARY:José Carlos Sousa
-LOCATION:Centro de Investigação e Informação da Música Portuguesa\, Oe
- iras
-DESCRIPTION:https://mic.pt/dispatcher?where=0&what=2&show=0&pessoa_id=201&l
- ang=PT
-URL:https://lykeion.pt/e/jose-carlos-sousa-fefc8.html
-END:VEVENT
-BEGIN:VEVENT
 UID:open-day-of-iscte-on-22nd-april-2025-22090-2027-04-22@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270422
@@ -6199,18 +6870,6 @@ LOCATION:Iscte – Instituto Universitário de Lisboa
 DESCRIPTION:https://istar.iscte-iul.pt/news-posts/open-day-of-iscte-on-22nd
  -april-2025/
 URL:https://lykeion.pt/e/open-day-of-iscte-on-22nd-april-2025-22090.html
-END:VEVENT
-BEGIN:VEVENT
-UID:save-the-date-22-a-24-de-abril-de-2027-cc57d-2027-04-22@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270422
-SUMMARY:Save the date: 22 a 24 de abril de 2027
-LOCATION:Unidade de Ensino e Investigação em Saúde Pública Global
-DESCRIPTION:https://www.ihmt.unl.pt/events/7-o-congresso-de-medicina-tropic
- al-do-ihmt-nova-one-health-doencas-transmitidas-por-vetores-https-www-ihmt
- -unl-pt-events-7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-
- doencas-transmitid/
-URL:https://lykeion.pt/e/save-the-date-22-a-24-de-abril-de-2027-cc57d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pertencas-objetos-e-migracoes-etnografias-sobre-o-brasil-con-a4154-2027
@@ -6453,7 +7112,8 @@ DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20270430T100000
 SUMMARY:Ciclo de Seminários “Património industrial. Património partilh
  ado
-LOCATION:Iscte – Instituto Universitário de Lisboa
+LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
+ e Arquitetura
 DESCRIPTION:https://istar.iscte-iul.pt/news-posts/ciclo-de-seminarios-patri
  monio-industrial-patrimonio-partilhado-30-de-abril-das-10h-12h30/
 URL:https://lykeion.pt/e/ciclo-de-seminarios-patrimonio-industrial-patrimon
@@ -6503,6 +7163,99 @@ DESCRIPTION:https://www.spq.pt
 URL:https://lykeion.pt/e/10th-portuguese-young-chemists-meeting-853bd.html
 END:VEVENT
 BEGIN:VEVENT
+UID:formacao-mendeley-revisitado-descubra-o-novo-mendeley-refere-0a611-2027
+ -05-02@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270502T100000
+SUMMARY:Formação – Mendeley revisitado: descubra o novo Mendeley Refere
+ nce Manager – via Zoom meeting
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/formacao-mendeley-revi
+ sitado-descubra-o-novo-mendeley-reference-manager-via-zoom-meeting/
+URL:https://lykeion.pt/e/formacao-mendeley-revisitado-descubra-o-novo-mende
+ ley-refere-0a611.html
+END:VEVENT
+BEGIN:VEVENT
+UID:public-seminar-is-there-a-global-human-rights-legitimacy-cri-865dd-2027
+ -05-02@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270502T120000
+SUMMARY:Public Seminar «Is There a Global Human Rights Legitimacy Crisis?
+ »
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/2-de-maio-public-seminar-i
+ s-there-a-global-human-rights-legitimacy-crisis
+URL:https://lykeion.pt/e/public-seminar-is-there-a-global-human-rights-legi
+ timacy-cri-865dd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-english-speed-international-organizations-immunity-40eb5-2027
+ -05-02@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270502T120000
+SUMMARY:Seminário: English SPEED 'International organizations\, immunity f
+ rom suit and the growing impact on the right of access to justice for indi
+ viduals'
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/2-de-maio-english-speed-in
+ ternational-organizations-immunity-from-suit-and-the-growing-impact-on-the
+ -right-of-access-to-justice-for-individuals
+URL:https://lykeion.pt/e/seminario-english-speed-international-organization
+ s-immunity-40eb5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-speed-a-nova-lei-das-secretas-a-imperatividade-con-3e013-2027
+ -05-02@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270502T120000
+SUMMARY:Seminário: SPEED 'A nova lei das secretas: a imperatividade consti
+ tucional como dilema às novas ameaças num contexto global de defesa e se
+ gurança'
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/2-de-maio-speed-a-nova-lei
+ -das-secretas-a-imperatividade-constitucional-como-dilema-as-novas-ameacas
+ -num-contexto-global-de-defesa-e-seguranca
+URL:https://lykeion.pt/e/seminario-speed-a-nova-lei-das-secretas-a-imperati
+ vidade-con-3e013.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2027-05-02@lagenda.
+ pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-introducao-ao-
+ zotero-via-zoom-meeting-2/
+URL:https://lykeion.pt/e/webinar-introducao-ao-zotero-via-zoom-meeting-770e
+ 6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-english-speed-critical-security-studies-a-fields-s-c8578-2027
+ -05-03@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270503T120000
+SUMMARY:Seminário: English SPEED «Critical security studies: A field’s 
+ survey»
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/3-de-maio-english-speed-cr
+ itical-security-studies-a-fields-survey
+URL:https://lykeion.pt/e/seminario-english-speed-critical-security-studies-
+ a-fields-s-c8578.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-speed-segredo-de-estado-em-mocambique-57a58-2027-05-03@lagend
+ a.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20270503T120000
+SUMMARY:Seminário: SPEED «Segredo de Estado em Moçambique»
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/3-de-maio-speed-segredo-de
+ -estado-em-mocambique
+URL:https://lykeion.pt/e/seminario-speed-segredo-de-estado-em-mocambique-57
+ a58.html
+END:VEVENT
+BEGIN:VEVENT
 UID:nova-contemporary-music-meeting-2027-displaced-sounds-music-9bbc1-2027-
  05-05@lagenda.pt
 DTSTAMP:20261204T000000Z
@@ -6527,6 +7280,19 @@ DESCRIPTION:https://sper.pt/blog/2026/11/04/cer2027-abertas-as-submissoes-p
  ara-o-xi-congresso-de-estudos-rurais/
 URL:https://lykeion.pt/e/cer2027-abertas-as-submissoes-para-o-xi-congresso-
  de-estudos-61811.html
+END:VEVENT
+BEGIN:VEVENT
+UID:primeira-cimeira-europeia-de-bem-estar-mental-na-medicina-ve-28d5b-2027
+ -05-06@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270506
+SUMMARY:Primeira Cimeira Europeia de Bem-estar Mental na Medicina Veteriná
+ ria - Faro\, 06 e 07 de maio de 2027
+LOCATION:Ordem dos Médicos Veterinários
+DESCRIPTION:https://www.omv.pt/publicacoes/agenda/primeira-cimeira-europeia
+ -de-bem-estar-mental-na-medicina-veterinaria-faro-06-e-07-de-maio-de-2027
+URL:https://lykeion.pt/e/primeira-cimeira-europeia-de-bem-estar-mental-na-m
+ edicina-ve-28d5b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminarios-e-workshops-981a9-2027-05-11@lagenda.pt

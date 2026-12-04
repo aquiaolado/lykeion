@@ -6,16 +6,6 @@ X-WR-CALNAME:Faculdade de Belas Artes da Universidade do Porto (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:a-memoria-do-angelo-obra-em-exposicao-a69d7-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T155800
-SUMMARY:'À memória do Ângelo': obra em exposição
-LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
-DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
- 49968
-URL:https://lykeion.pt/e/a-memoria-do-angelo-obra-em-exposicao-a69d7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pure-print-archeology-2nd-research-meeting-c95bf-2026-12-04@lagenda.pt
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Lisbon:20261204T074400
@@ -35,6 +25,18 @@ LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
 DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
  49628
 URL:https://lykeion.pt/e/aula-aberta-dap-com-andre-lepecki-b60d3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-a-imersao-como-mediacao-com-luis-agrellos-7876b-2026-12-07@lag
+ enda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261207T143000
+SUMMARY:Palestra | A imersão como mediação\, com Luís Agrellos
+LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
+ 50188
+URL:https://lykeion.pt/e/palestra-a-imersao-como-mediacao-com-luis-agrellos
+ -7876b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-dap-com-laura-san-segundo-7eb08-2026-12-09@lagenda.pt

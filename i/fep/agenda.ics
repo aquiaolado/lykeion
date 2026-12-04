@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faculdade de Economia da Universidade do Porto (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:seminarios-fep-estrategia-corporativa-e-gestao-de-investimen-47797-2026
+ -12-07@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Seminários FEP | Estratégia Corporativa e Gestão de Investimento
+ s
+LOCATION:Faculdade de Economia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/FEP/
+URL:https://lykeion.pt/e/seminarios-fep-estrategia-corporativa-e-gestao-de-
+ investimen-47797.html
+END:VEVENT
+BEGIN:VEVENT
+UID:masterclass-a-estrategia-de-retalho-de-marcas-globais-o-caso-bfbd3-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T183000
+SUMMARY:Masterclass | A estratégia de retalho de marcas globais: o caso Te
+ zenis e Intimissimi
+LOCATION:Faculdade de Economia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/masterclass-a-estrategia-de-ret
+ alho-de-marcas
+URL:https://lykeion.pt/e/masterclass-a-estrategia-de-retalho-de-marcas-glob
+ ais-o-caso-bfbd3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fep-open-day-mestrados-2026-0edf1-2026-12-15@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T133000
+SUMMARY:FEP Open Day Mestrados 2026
+LOCATION:Faculdade de Economia da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/FEP-Open-Day-Mestrados-2026
+URL:https://lykeion.pt/e/fep-open-day-mestrados-2026-0edf1.html
+END:VEVENT
+END:VCALENDAR

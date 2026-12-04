@@ -6,10 +6,23 @@ X-WR-CALNAME:SPC (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
- -02-24@lagenda.pt
+UID:reuniao-cientifica-promovido-pelo-grupo-de-trabalho-temporar-fc5f5-2027
+ -02-12@lagenda.pt
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270224
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Reunião Científica promovido pelo Grupo de Trabalho Temporário d
+ e Enfermagem Cardiovascular
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-cientifica-promovido-pelo-grupo-d
+ e-trabalho-temporario-de-enfermagem-cardiovascular/
+URL:https://lykeion.pt/e/reuniao-cientifica-promovido-pelo-grupo-de-trabalh
+ o-temporar-fc5f5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
+ -02-25@lagenda.pt
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270225
 SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
  ricárdio
 LOCATION:Sociedade Portuguesa de Cardiologia
