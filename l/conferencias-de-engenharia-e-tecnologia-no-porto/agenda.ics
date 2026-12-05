@@ -7,43 +7,10 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia no Port
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:2nd-mobilise-symposium-in-molecular-bioengineering-3a930-2026-12-04@lag
- enda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-SUMMARY:2nd MOBILIsE Symposium in Molecular Bioengineering
-LOCATION:Molecular Microbiology\, Porto
-DESCRIPTION:https://www.i3s.up.pt/event.php?v=425
-URL:https://lykeion.pt/e/2nd-mobilise-symposium-in-molecular-bioengineering
- -3a930.html
-END:VEVENT
-BEGIN:VEVENT
-UID:academia-da-robotica-20262027-4e764-2026-12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T020000
-SUMMARY:Academia da Robótica 2026–2027
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
-URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
-END:VEVENT
-BEGIN:VEVENT
-UID:exploring-physical-and-chemical-foaming-routes-for-sustainab-9b992-2026
- -12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-SUMMARY:Exploring physical and chemical foaming routes for sustainable pack
- aging
-LOCATION:Centro de Biotecnologia e Química Fina\, Porto
-DESCRIPTION:https://cbqf.esb.ucp.pt/events/exploring-physical-and-chemical-
- foaming-routes-sustainable-packaging
-URL:https://lykeion.pt/e/exploring-physical-and-chemical-foaming-routes-for
- -sustainab-9b992.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -12-04@lagenda.pt
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Lisbon:20261204T083000
+ -12-05@lagenda.pt
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Lisbon:20261205T083000
 SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
  9 de novembro a 31 de dezembro
 LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
@@ -55,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-a-imersao-como-mediacao-com-luis-agrellos-7876b-2026-12-07@lag
  enda.pt
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Lisbon:20261207T143000
 SUMMARY:Palestra | A imersão como mediação\, com Luís Agrellos
 LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
@@ -67,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-a-ordem-internacional-crise-desafios-e-respostas-o-b8200-2026-
  12-10@lagenda.pt
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T143000
 SUMMARY:Colóquio “A ordem internacional: crise\, desafios e respostas 
  – o uso da força\, justiça internacional e sustentabilidade
@@ -81,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:moderacao-do-seminario-biometano-perspetivas-para-portugal-2924f-2027-0
  3-20@lagenda.pt
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Moderação do Seminário «Biometano: Perspetivas para Portugal»
 LOCATION:CoLAB BIOREF\, Porto
@@ -92,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-internacional-em-pobreza-eficiencia-energetica-e-96a18-2027
  -04-04@lagenda.pt
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:Conferência Internacional em Pobreza & Eficiência Energética e D
  escarbonização
