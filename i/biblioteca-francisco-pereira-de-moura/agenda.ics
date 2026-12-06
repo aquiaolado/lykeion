@@ -7,8 +7,8 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:apresentacao-do-livro-38def-2026-12-16@lagenda.pt
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261216
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T180000
 SUMMARY:Apresentação do Livro
 LOCATION:Biblioteca Francisco Pereira de Moura
 DESCRIPTION:https://www.iseg.ulisboa.pt/event/apresentacao-do-livro-gestao-
