@@ -6,9 +6,19 @@ X-WR-CALNAME:SPGH (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:4-a-conferencia-rna-horizons-2027-em-praga-a7ad3-2026-12-07@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:4.ª Conferência RNA Horizons 2027\, em Praga
+LOCATION:Sociedade Portuguesa de Genética Humana\, Coimbra
+DESCRIPTION:https://spgh.net/conferencia-rna-horizons-2027-praga/
+URL:https://lykeion.pt/e/4-a-conferencia-rna-horizons-2027-em-praga-a7ad3.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:oncofem-2027-congresso-luso-brasileiro-de-oncologia-feminina-182b4-2027
  -03-12@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:OncoFem 2027 – Congresso Luso-Brasileiro de Oncologia Feminina
 LOCATION:Sociedade Portuguesa de Genética Humana\, Coimbra

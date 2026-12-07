@@ -6,13 +6,29 @@ X-WR-CALNAME:Centro Ciência Viva de Lagos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:historias-vivas-eceaa-2026-12-13@lagenda.pt
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Histórias vivas | aqui estamos nos |
+UID:historias-vivas-aqui-estamos-nos-de-oliver-jeffers-13-dezemb-9e2a2-2026
+ -12-13@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261213T103000
+SUMMARY:Histórias Vivas | Aqui Estamos Nós\, de Oliver Jeffers 13 dezembr
+ o 10h30 Centro Ciência Viva de Lagos
 LOCATION:Centro Ciência Viva de Lagos\, Lagos
-DESCRIPTION:https://lagos.cienciaviva.pt/13112/historias-vivas-|-aqui-estam
- os-nos-|-13-de-dezembro
-URL:https://lykeion.pt/e/historias-vivas-eceaa.html
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16339-histórias-viva
+ s-aqui-estamos-nós\,-de-oliver-jeffers
+URL:https://lykeion.pt/e/historias-vivas-aqui-estamos-nos-de-oliver-jeffers
+ -13-dezemb-9e2a2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:astronomia-no-centro-ciencia-viva-de-lagos-18-dezembro-19h00-3ca98-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T190000
+SUMMARY:Astronomia No Centro Ciência Viva de Lagos 18 dezembro 19h00 Centr
+ o Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16345-astronomia-no-c
+ entro-ciência-viva-de-lagos_16345
+URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
+ mbro-19h00-3ca98.html
 END:VEVENT
 END:VCALENDAR

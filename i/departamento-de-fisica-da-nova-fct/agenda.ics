@@ -6,9 +6,49 @@ X-WR-CALNAME:Departamento de Física da NOVA FCT (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-mestrado-integrado-em-engenharia-biomedica-do-lice-5a49b-2026
+UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-mar-46ca5-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T103000
+SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Mariana M
+ artinho Pereira
+LOCATION:Departamento de Física da NOVA FCT\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em
+ -engenharia-biomedica-da-licenciada-mariana-martinho-pereira
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-da-lice
+ nciada-mar-46ca5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-engenharia-biomedica-do-licenciado-raf-458c1-2026
+ -12-10@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T100000
+SUMMARY:Provas de Mestrado em Engenharia Biomédica do Licenciado Rafael Ti
+ ago Morais Simões
+LOCATION:Departamento de Física da NOVA FCT\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em
+ -engenharia-biomedica-do-licenciado-rafael-tiago-morais-simoes
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-do-lice
+ nciado-raf-458c1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-mestrado-integrado-em-engenharia-biomedic-e889e-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T140000
+SUMMARY:Provas de Mestrado Mestrado Integrado em Engenharia Biomédica da L
+ icenciada Diana Filipa Magnabosco Alves
+LOCATION:Departamento de Física da NOVA FCT\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-me
+ strado-integrado-em-engenharia-biomedica-da-licenciada-diana-filipa-magnab
+ osco
+URL:https://lykeion.pt/e/provas-de-mestrado-mestrado-integrado-em-engenhari
+ a-biomedic-e889e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-integrado-em-engenharia-biomedica-do-lice-f2882-2026
  -12-16@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T170000
 SUMMARY:Provas de Mestrado Integrado em Engenharia Biomédica do Licenciado
   Ruben David de Matos Repolho
@@ -16,6 +56,6 @@ LOCATION:Departamento de Física da NOVA FCT\, Almada
 DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-in
  tegrado-em-engenharia-biomedica-do-licenciado-ruben-david-de-matos-repolho
 URL:https://lykeion.pt/e/provas-de-mestrado-integrado-em-engenharia-biomedi
- ca-do-lice-5a49b.html
+ ca-do-lice-f2882.html
 END:VEVENT
 END:VCALENDAR

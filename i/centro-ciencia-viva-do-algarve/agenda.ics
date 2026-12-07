@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:mais-do-que-jogos-de-tabuleiro-e1384-2026-12-12@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:Mais do que jogos de tabuleiro
 LOCATION:Centro Ciência Viva do Algarve\, Faro
@@ -16,8 +16,18 @@ DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/desafios-gratuitos/mais-do-que
 URL:https://lykeion.pt/e/mais-do-que-jogos-de-tabuleiro-e1384.html
 END:VEVENT
 BEGIN:VEVENT
+UID:quem-passou-por-aqui-093f1-2026-12-12@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T103000
+SUMMARY:Quem passou por aqui?
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/manhas-de-ciencia
+URL:https://lykeion.pt/e/quem-passou-por-aqui-093f1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:laboratorio-de-engenhocarias-b1383-2026-12-20@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Lisbon:20261220T103000
 SUMMARY:Laboratório de Engenhocarias
 LOCATION:Centro Ciência Viva do Algarve\, Faro
@@ -27,7 +37,7 @@ URL:https://lykeion.pt/e/laboratorio-de-engenhocarias-b1383.html
 END:VEVENT
 BEGIN:VEVENT
 UID:coisas-de-nanocientista-0918d-2026-12-22@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Lisbon:20261222T130000
 SUMMARY:Coisas de nanocientista
 LOCATION:Centro Ciência Viva do Algarve\, Faro

@@ -6,9 +6,22 @@ X-WR-CALNAME:IPCB (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-jose-pedro-ribeiro-verissimo-rotina-es-8c3b7-2026
+UID:provas-de-mestrado-de-beatriz-teodosio-vicente-a-avaliacao-f-6dbb4-2026
  -12-11@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T143000
+SUMMARY:Provas de mestrado de Beatriz Teodósio Vicente — A Avaliação f
+ ormativa e a gamificação: impacto da utilização do recurso digital Whe
+ el Decide na Prática de Ensino Supervisionada no 1o Ciclo do Ensino
+LOCATION:Instituto Politécnico de Castelo Branco\, Castelo Branco
+DESCRIPTION:https://ipcb.pt/escolas/educacao/provas-publicas-mestrados/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-beatriz-teodosio-vicente-a-a
+ valiacao-f-6dbb4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-jose-pedro-ribeiro-verissimo-rotina-es-8f1bb-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T143000
 SUMMARY:Provas de mestrado de José Pedro Ribeiro Veríssimo — Rotina Esc
  olar\, Competência Motora e Composição Corporal em Crianças do 1o Cicl
@@ -16,6 +29,6 @@ SUMMARY:Provas de mestrado de José Pedro Ribeiro Veríssimo — Rotina Esc
 LOCATION:Instituto Politécnico de Castelo Branco\, Castelo Branco
 DESCRIPTION:https://ipcb.pt/escolas/educacao/provas-publicas-mestrados/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-pedro-ribeiro-verissimo
- -rotina-es-8c3b7.html
+ -rotina-es-8f1bb.html
 END:VEVENT
 END:VCALENDAR

@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:encontro-a-relacao-escola-familia-3413e-2026-12-15@lagenda.pt
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T160000
 SUMMARY:Encontro: A Relação Escola Família
 LOCATION:Escola Superior de Ciências da Administração do Instituto Polit
@@ -15,5 +15,31 @@ LOCATION:Escola Superior de Ciências da Administração do Instituto Polit
 DESCRIPTION:https://www.ipluso.pt/pt/agenda-de-eventos/a-relacao-escola-fam
  ilia
 URL:https://lykeion.pt/e/encontro-a-relacao-escola-familia-3413e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pequenas-arvores-grandes-descobertas-um-seminario-dinamizado-3e5d1-2027
+ -01-04@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20270104T093000
+SUMMARY:Pequenas «Árvores»\, Grandes Descobertas: Um seminário dinamiza
+ do por estudantes
+LOCATION:Escola Superior de Ciências da Administração do Instituto Polit
+ écnico da Lusofonia
+DESCRIPTION:https://www.ipluso.pt/pt/agenda-de-eventos/pequenas-arvores-gra
+ ndes-descobertas-um-seminario-dinamizado-por-estudantes
+URL:https://lykeion.pt/e/pequenas-arvores-grandes-descobertas-um-seminario-
+ dinamizado-3e5d1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:small-trees-big-discoveries-student-led-seminar-a42a1-2027-01-04@lagend
+ a.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20270104T093000
+SUMMARY:Small «Trees»\, Big Discoveries: Student-Led Seminar
+LOCATION:Instituto Politécnico da Lusofonia
+DESCRIPTION:https://www.ipluso.pt/en/events/small-trees-big-discoveries-stu
+ dent-led-seminar
+URL:https://lykeion.pt/e/small-trees-big-discoveries-student-led-seminar-a4
+ 2a1.html
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Fábrica - Centro Ciência Viva de Aveiro (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:workshop-doing-um-pinheiro-feito-por-mim-d3924-2026-12-13@lagenda.pt
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Lisbon:20261213T100000
+SUMMARY:Workshop Dóing - «Um pinheiro feito por mim!»
+LOCATION:Fábrica - Centro Ciência Viva de Aveiro\, Aveiro
+DESCRIPTION:
+URL:https://lykeion.pt/e/workshop-doing-um-pinheiro-feito-por-mim-d3924.htm
+ l
+END:VEVENT
+END:VCALENDAR
