@@ -6,40 +6,24 @@ X-WR-CALNAME:Universidade Católica Portuguesa (Porto) (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:10-a-edicao-do-industrial-marketing-management-imm-summit-856f4-2027-01
- -12@lagenda.pt
-DTSTAMP:20261208T000000Z
+UID:o-que-nos-une-e-o-que-partilhamos-1ae32-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T040000
+SUMMARY:O que nos une é o que partilhamos
+LOCATION:Centro de Enfermagem da Católica\, Porto
+DESCRIPTION:https://enfermagem.porto.ucp.pt/pt-pt
+URL:https://lykeion.pt/e/o-que-nos-une-e-o-que-partilhamos-1ae32.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10th-edition-industrial-marketing-management-imm-summit-9fef9-2027-01-1
+ 2@lagenda.pt
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270112
-SUMMARY:10.ª edição do Industrial Marketing Management (IMM) Summit
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/eventos/10a-edicao-do-industrial-marketing
- -management-imm-summit
-URL:https://lykeion.pt/e/10-a-edicao-do-industrial-marketing-management-imm
- -summit-856f4.html
-END:VEVENT
-BEGIN:VEVENT
-UID:catolica-porto-school-of-business-and-economics-36e7f-2027-05-17@lagend
- a.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20270517
-SUMMARY:Católica Porto School of Business and Economics
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/events?f%5B0%5D=ucp_events_visible_categor
- ies%3A1201
-URL:https://lykeion.pt/e/catolica-porto-school-of-business-and-economics-36
- e7f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ssc2027-servitization-in-a-changing-global-economy-connectin-85801-2027
- -05-19@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20270519T090000
-SUMMARY:SSC2027 | Servitization in a Changing Global Economy: Connecting Ca
- pabilities\, Ecosystems and Markets
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/eventos/ssc2027-servitization-changing-glo
- bal-economy-connecting-capabilities-ecosystems-and
-URL:https://lykeion.pt/e/ssc2027-servitization-in-a-changing-global-economy
- -connectin-85801.html
+SUMMARY:10th edition - Industrial Marketing Management (IMM) Summit
+LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto
+DESCRIPTION:https://cege.cpsbe.porto.ucp.pt/events/10th-edition-industrial-
+ marketing-management-imm-summit
+URL:https://lykeion.pt/e/10th-edition-industrial-marketing-management-imm-s
+ ummit-9fef9.html
 END:VEVENT
 END:VCALENDAR

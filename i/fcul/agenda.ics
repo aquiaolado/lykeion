@@ -6,31 +6,54 @@ X-WR-CALNAME:Faculdade de Ciências da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:14-00-coloquio-coloquio-de-matematica-32e47-2026-12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-09@lag
+ enda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:23.º Congresso da Sociedade Portuguesa de Etologia
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/23-congresso-da-sociedade-p
+ ortuguesa-de-etologia
+URL:https://lykeion.pt/e/23-o-congresso-da-sociedade-portuguesa-de-etologia
+ -116bb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-de-matematica-32e47-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T140000
-SUMMARY:Colóquio Colóquio de Matemática
+SUMMARY:Colóquio de Matemática
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
 DESCRIPTION:https://ciencias.ulisboa.pt/eventos/coloquio-de-matematica-math
  euristic
-URL:https://lykeion.pt/e/14-00-coloquio-coloquio-de-matematica-32e47.html
+URL:https://lykeion.pt/e/coloquio-de-matematica-32e47.html
 END:VEVENT
 BEGIN:VEVENT
-UID:10-30-eventos-10-a-edicao-do-dia-internacional-em-ciencias-50fc7-2026-1
- 2-09@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T103000
-SUMMARY:Eventos 10.ª edição do Dia Internacional em CIÊNCIAS
+UID:earth-systems-seminars-0b101-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T130000
+SUMMARY:Earth Systems Seminars
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
-DESCRIPTION:https://ciencias.ulisboa.pt/eventos/dia-internacional-em-cienci
- as-10-edicao
-URL:https://lykeion.pt/e/10-30-eventos-10-a-edicao-do-dia-internacional-em-
- ciencias-50fc7.html
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/earth-systems-seminars-land
+ -cooling
+URL:https://lykeion.pt/e/earth-systems-seminars-0b101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-giulia-sent-a-satellite-perspectiv-5adea-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de doutoramento de Giulia Sent — A satellite perspective o
+ n estuarine dynamics: A framework for water quality and ecological monitor
+ ing
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-giulia-sent-a-satellite-
+ perspectiv-5adea.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-alexandre-sabio-dos-santos-pereira-pol-cd209-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Alexandre Sábio dos Santos Pereira — Polim
  orfismo em compostos farmacêuticos: ácido fumárico\, ácido sucínico\,
@@ -41,9 +64,47 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-alexandre-sabio-dos-santos-p
  ereira-pol-cd209.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-catarina-mendes-fernandes-beta-diversi-91894-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de mestrado de Catarina Mendes Fernandes — Beta diversity 
+ of macroinvertebrates across pool refuges in Mediterranean intermittent st
+ reams
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-catarina-mendes-fernandes-be
+ ta-diversi-91894.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-daniel-medeiros-garcia-evaluation-of-r-57259-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de mestrado de Daniel Medeiros Garcia — Evaluation of Reco
+ mbination Processes in open f-shell Elements for Astrophysical Plasmas
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-daniel-medeiros-garcia-evalu
+ ation-of-r-57259.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-david-daniel-ferreira-goncalves-guerre-ff4b5-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de mestrado de David Daniel Ferreira Gonçalves Guerreiro Ma
+ rtins — HIDRA Data Quality - Monitorização Contínua da Qualidade dos 
+ Dados de Segurança
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-david-daniel-ferreira-goncal
+ ves-guerre-ff4b5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-duarte-daniel-da-mata-almeida-carolino-66ab1-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Duarte Daniel da Mata Almeida Carolino — An
  álise da diversidade e das relações filogenéticas dos Crocodyliformes 
@@ -54,9 +115,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-duarte-daniel-da-mata-almeid
  a-carolino-66ab1.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-henrique-gomes-da-cruz-martins-farinha-2fd07-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Provas de mestrado de Henrique Gomes da Cruz Martins Farinha — Co
+ mputation of Multi-Particle Phase-Space Integrals and Their Applications i
+ n High-Energy Physics
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-henrique-gomes-da-cruz-marti
+ ns-farinha-2fd07.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-leonor-relvas-bezerra-genomic-ar-99131-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Maria Leonor Relvas Bezerra — Genomic archi
  tecture of shell colour polymorphism in Littorina marine snails: the role 
@@ -69,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-mariana-amaral-da-silva-de-almeida-cos-4ba78-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Mariana Amaral da Silva de Almeida Costa — 
  Adaptive Orchestration of Massively Parallel Distributed Physics Simulatio
@@ -82,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-vasco-miguel-ramos-tome-miranda-video-2cf25-2026-
  12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Provas de mestrado de Vasco Miguel Ramos Tome Miranda — Video Gam
  e Adaptation Based on Player Behaviour and Emotional State
@@ -94,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:homenagem-publica-de-jubilacao-e-ultima-licao-do-professor-p-0fc3d-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T093000
 SUMMARY:Homenagem pública de jubilação e última lição do Professor Pe
  dro Miranda
@@ -105,16 +179,26 @@ URL:https://lykeion.pt/e/homenagem-publica-de-jubilacao-e-ultima-licao-do-p
  rofessor-p-0fc3d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:09-30-seminario-seminario-a-vida-como-materia-bioarte-morfol-0ee5d-2026
- -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T093000
-SUMMARY:Seminário Seminário «A vida como matéria – Bioarte\, Morfolog
- ia e os Limites da Bioética»
+UID:conferencia-de-natal-de-ciencias-cbd3e-2026-12-11@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T140000
+SUMMARY:Conferência de Natal de CIÊNCIAS
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
-DESCRIPTION:https://ciencias.ulisboa.pt/eventos/a-vida-como-materia-bioarte
- -morfologia-e-os-limites-da-bioetica
-URL:https://lykeion.pt/e/09-30-seminario-seminario-a-vida-como-materia-bioa
- rte-morfol-0ee5d.html
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/conferencia-de-natal-de-cie
+ ncias-2026
+URL:https://lykeion.pt/e/conferencia-de-natal-de-ciencias-cbd3e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unite-winter-school-sustainable-buildings-and-energy-efficie-589c4-2027
+ -01-26@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:Unite! Winter School Sustainable Buildings and Energy-Efficient Sys
+ tems
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/eventos/unite-winter-school-sustain
+ able-buildings-and-energy-efficient-systems
+URL:https://lykeion.pt/e/unite-winter-school-sustainable-buildings-and-ener
+ gy-efficie-589c4.html
 END:VEVENT
 END:VCALENDAR

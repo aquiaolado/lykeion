@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:seminario-energias-sonoras-o-impacto-das-transicoes-energeti-35018-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
 SUMMARY:Seminário: Energias Sonoras. O impacto das transições energétic
  as nos instrumentos tradicionais de sopro do Sul de Itália
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:parece-impossivel-12-dez-2026-exposicao-lancamento-livro-dis-7d3a3-2026
  -12-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:Parece Impossível 12 Dez\, 2026 Exposição Lançamento livro/disc
  o ED
@@ -36,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xii-forum-inet-md-em-desassossego-nos-movemos-20660-2026-12-12@lagenda.
  pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:XII Fórum INET-md – Em Desassossego nos Movemos
 LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
@@ -44,5 +44,19 @@ LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
 DESCRIPTION:https://www.inetmd.pt/eventos/xii-forum-inet-md/
 URL:https://lykeion.pt/e/xii-forum-inet-md-em-desassossego-nos-movemos-2066
  0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10-a-conferencia-de-lisboa-musica-e-instrumentos-musicais-ch-57371-2027
+ -05-04@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270504
+SUMMARY:10.ª Conferência de Lisboa: Música e Instrumentos Musicais Chine
+ ses
+LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
+ ça
+DESCRIPTION:https://www.inetmd.pt/eventos/10-a-conferencia-de-lisboa-musica
+ -e-instrumentos-musicais-chineses/
+URL:https://lykeion.pt/e/10-a-conferencia-de-lisboa-musica-e-instrumentos-m
+ usicais-ch-57371.html
 END:VEVENT
 END:VCALENDAR

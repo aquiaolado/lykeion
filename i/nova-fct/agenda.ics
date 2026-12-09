@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ciencia-entre-paginas-livros-para-questionar-e-compreender-a-f60de-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Ciência entre páginas. Livros para questionar e compreender a ci
  ência
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -21,9 +21,33 @@ URL:https://lykeion.pt/e/ciencia-entre-paginas-livros-para-questionar-e-com
  preender-a-f60de.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261208T170000
+UID:dcm-de-portas-abertas-para-58-alunos-do-ensino-secundario-4893e-2026-12
+ -09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:DCM de portas abertas para 58 alunos do Ensino Secundário
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/11/dcm-de-portas-abert
+ as-para-58-alunos-do-ensino-secundario
+URL:https://lykeion.pt/e/dcm-de-portas-abertas-para-58-alunos-do-ensino-sec
+ undario-4893e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dados-fair-e-uso-de-inteligencia-artificial-e2f63-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T120000
+SUMMARY:Dados FAIR e uso de inteligência artificial
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/dados-fair-e-uso
+ -de-inteligencia-artificial
+URL:https://lykeion.pt/e/dados-fair-e-uso-de-inteligencia-artificial-e2f63.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T170000
 SUMMARY:Exposição de Fotografia | Mundo Visível
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -33,9 +57,9 @@ URL:https://lykeion.pt/e/exposicao-de-fotografia-mundo-visivel-9c352.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-pintura-entre-ordem-e-variacao-simetria-progres-247e2-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Exposição de Pintura | Entre ordem e variação: simetria\, progr
  essões e gradientes
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -46,9 +70,36 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-entre-ordem-e-variacao-simetr
  ia-progres-247e2.html
 END:VEVENT
 BEGIN:VEVENT
-UID:neste-natal-entre-em-jogo-com-a-nova-366d2-2026-12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261208T093000
+UID:licao-de-jubilacao-professor-rodrigo-martins-do-silicio-aos-54595-2026-
+ 12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T144500
+SUMMARY:Lição de Jubilação | Professor Rodrigo Martins | Do Silício ao
+ s Materiais Avançados: Uma Viagem Rumo ao Futuro
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/08/licao-de-jubilacao-
+ professor-rodrigo-martins-do-silicio-aos-materiais-avancados-uma-viagem-ru
+ mo-ao-f
+URL:https://lykeion.pt/e/licao-de-jubilacao-professor-rodrigo-martins-do-si
+ licio-aos-54595.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nanoemulsion-as-a-potential-drug-encapsulation-agent-af2ca-2026-12-09@l
+ agenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T140000
+SUMMARY:Nanoemulsion as a potential drug encapsulation agent
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/nanoemulsion-pot
+ ential-drug-encapsulation-agent
+URL:https://lykeion.pt/e/nanoemulsion-as-a-potential-drug-encapsulation-age
+ nt-af2ca.html
+END:VEVENT
+BEGIN:VEVENT
+UID:neste-natal-entre-em-jogo-com-a-nova-366d2-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T093000
 SUMMARY:Neste Natal\, entre em jogo com a NOVA
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -57,24 +108,88 @@ DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/neste-natal-entr
 URL:https://lykeion.pt/e/neste-natal-entre-em-jogo-com-a-nova-366d2.html
 END:VEVENT
 BEGIN:VEVENT
-UID:scopus-and-sciencedirect-advanced-searching-analysis-and-res-4b0b9-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-SUMMARY:Scopus and ScienceDirect : Advanced searching\, analysis and result
- s management (Part 2)
+UID:o-exilado-da-criacao-a-conservacao-d3fbe-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:O Exilado: da Criação à Conservação
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/scopus-and-scien
- cedirect-advanced-searching-analysis-and-results-management-part-2
-URL:https://lykeion.pt/e/scopus-and-sciencedirect-advanced-searching-analys
- is-and-res-4b0b9.html
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/04/o-exilado-da-cri
+ acao-conservacao
+URL:https://lykeion.pt/e/o-exilado-da-criacao-a-conservacao-d3fbe.html
 END:VEVENT
 BEGIN:VEVENT
-UID:sessao-comemorativa-dos-50-anos-do-departamento-e56e1-2026-12-08@lagend
+UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-mar-46ca5-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T103000
+SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Mariana M
+ artinho Pereira
+LOCATION:Departamento de Física da NOVA FCT\, Almada
+DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em
+ -engenharia-biomedica-da-licenciada-mariana-martinho-pereira
+URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-da-lice
+ nciada-mar-46ca5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-huseyin-ersoy-application-of-construct-44ed7-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T100000
+SUMMARY:Provas de mestrado de Hüseyin Ersoy — Application Of Constructiv
+ e Sustainability Assessment Framework To An Emerging Energy Storage Techno
+ logy: A Case Study Of Primary Aluminum–Air Batteries.
+LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
+DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-huseyin-ersoy-application-of
+ -construct-44ed7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-lic-joao-pedro-dos-reis-antunes-design-49c09-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T100000
+SUMMARY:Provas de mestrado de Lic João Pedro dos Reis Antunes — “Desig
+ n And Implementation of CMOS Low-Power Digital Baseband Chain - Nova Trex1
+  Transceiver
+LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
+DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-lic-joao-pedro-dos-reis-antu
+ nes-design-49c09.html
+END:VEVENT
+BEGIN:VEVENT
+UID:rede-14-torne-se-anfitria-o-abra-a-porta-a-um-estudante-da-n-72633-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Rede 1⁄4 - Torne-se anfitriã/o. Abra a porta a um estudante da N
+ OVA
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/04/rede-torne-se-an
+ fitriao-abra-porta-um-estudante-da-nova
+URL:https://lykeion.pt/e/rede-14-torne-se-anfitria-o-abra-a-porta-a-um-estu
+ dante-da-n-72633.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-lignin-multiphase-plastics-fundamentals-and-proces-9d4a1-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T113000
+SUMMARY:Seminário | «Lignin Multiphase Plastics: Fundamentals and Process
+ ing by Extrusion-based 3D Printing» | Prof. Marie-Pierre Laborie
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/09/seminario-lignin-mu
+ ltiphase-plastics-fundamentals-and-processing-extrusion-based-3d-printing-
+ prof-ma
+URL:https://lykeion.pt/e/seminario-lignin-multiphase-plastics-fundamentals-
+ and-proces-9d4a1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sessao-comemorativa-dos-50-anos-do-departamento-e56e1-2026-12-09@lagend
  a.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261208T090000
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T090000
 SUMMARY:Sessão comemorativa dos 50 anos do Departamento
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -84,9 +199,9 @@ URL:https://lykeion.pt/e/sessao-comemorativa-dos-50-anos-do-departamento-e5
  6e1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:todas-as-mulheres-tem-nome-0addf-2026-12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+UID:todas-as-mulheres-tem-nome-0addf-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Todas as mulheres têm nome
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -96,9 +211,9 @@ URL:https://lykeion.pt/e/todas-as-mulheres-tem-nome-0addf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:toolkit-sobre-questoes-juridicas-protecao-de-dados-e-licenca-0b09f-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Toolkit sobre questões jurídicas\, proteção de dados e licença
  s
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -110,9 +225,9 @@ URL:https://lykeion.pt/e/toolkit-sobre-questoes-juridicas-protecao-de-dados
 END:VEVENT
 BEGIN:VEVENT
 UID:trial-elsevier-knovel-e-engineering-village-patents-plus-11943-2026-12-
- 08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+ 09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Trial Elsevier: Knovel e Engineering Village + Patents Plus
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -122,47 +237,9 @@ URL:https://lykeion.pt/e/trial-elsevier-knovel-e-engineering-village-patent
  s-plus-11943.html
 END:VEVENT
 BEGIN:VEVENT
-UID:hitech-2027-information-session-at-nova-fct-da11e-2026-12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T143000
-SUMMARY:HiTech 2027 Information Session at NOVA FCT
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/hitech-2027-info
- rmation-session-nova-fct
-URL:https://lykeion.pt/e/hitech-2027-information-session-at-nova-fct-da11e.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-em-engenharia-biomedica-da-licenciada-mar-46ca5-2026
- -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T103000
-SUMMARY:Provas de Mestrado em Engenharia Biomédica da Licenciada Mariana M
- artinho Pereira
-LOCATION:Departamento de Física da NOVA FCT\, Almada
-DESCRIPTION:https://www.df.fct.unl.pt/eventos/2026/12/provas-de-mestrado-em
- -engenharia-biomedica-da-licenciada-mariana-martinho-pereira
-URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-da-lice
- nciada-mar-46ca5.html
-END:VEVENT
-BEGIN:VEVENT
-UID:sessao-comemorativa-dos-50-anos-do-departamento-e56e1-2026-12-09@lagend
- a.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T090000
-SUMMARY:Sessão comemorativa dos 50 anos do Departamento
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/sessao-comemorat
- iva-dos-50-anos-do-departamento
-URL:https://lykeion.pt/e/sessao-comemorativa-dos-50-anos-do-departamento-e5
- 6e1.html
-END:VEVENT
-BEGIN:VEVENT
 UID:european-roundtable-for-sustainable-consumption-and-producti-b73cd-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:European Roundtable for Sustainable Consumption and Production (ERS
  CP’2027)
@@ -175,7 +252,7 @@ URL:https://lykeion.pt/e/european-roundtable-for-sustainable-consumption-an
 END:VEVENT
 BEGIN:VEVENT
 UID:hitech-2027-information-session-at-nova-fct-da11e-2026-12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T143000
 SUMMARY:HiTech 2027 Information Session at NOVA FCT
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -188,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nova-na-cozinha-viver-com-diabetes-da-mesa-ao-desporto-fcd6e-2026-12-10
  @lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T150000
 SUMMARY:NOVA na Cozinha: Viver com Diabetes: Da Mesa ao Desporto
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -199,8 +276,21 @@ URL:https://lykeion.pt/e/nova-na-cozinha-viver-com-diabetes-da-mesa-ao-desp
  orto-fcd6e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:nanoemulsion-as-a-potential-drug-encapsulation-agent-af2ca-2026-12-10@l
+ agenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T140000
+SUMMARY:Nanoemulsion as a potential drug encapsulation agent
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/nanoemulsion-pot
+ ential-drug-encapsulation-agent
+URL:https://lykeion.pt/e/nanoemulsion-as-a-potential-drug-encapsulation-age
+ nt-af2ca.html
+END:VEVENT
+BEGIN:VEVENT
 UID:os-direitos-humanos-o-nosso-dever-f0772-2026-12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:Os direitos humanos - o nosso dever!
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -212,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-engenharia-biomedica-do-licenciado-raf-458c1-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T100000
 SUMMARY:Provas de Mestrado em Engenharia Biomédica do Licenciado Rafael Ti
  ago Morais Simões
@@ -223,22 +313,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-engenharia-biomedica-do-lice
  nciado-raf-458c1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-diogo-bernardo-dos-santos-antunes-borg-95c71-2026
- -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T100000
-SUMMARY:Provas de mestrado de Diogo Bernardo dos Santos Antunes Borges Sous
- a — Upsludge — Upcycling Of Water Treatment Sludge A Low-Cost Adsorben
- t Barrier For The Removal Of Pollutants Of Emerging Concern In
-LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
-DESCRIPTION:https://www.fct.unl.pt/noticias/provas-academicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-diogo-bernardo-dos-santos-an
- tunes-borg-95c71.html
-END:VEVENT
-BEGIN:VEVENT
 UID:xiv-encontro-de-instituicoes-e-unidades-de-elearning-do-ensi-0df71-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:XIV Encontro de Instituições e Unidades de eLearning do Ensino Su
  perior
@@ -251,7 +328,7 @@ URL:https://lykeion.pt/e/xiv-encontro-de-instituicoes-e-unidades-de-elearni
 END:VEVENT
 BEGIN:VEVENT
 UID:agrifood-open-day-10c94-2026-12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Agrifood Open Day
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -263,7 +340,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:distinguished-lectures-natures-in-transition-extinction-clim-4a5ce-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T150000
 SUMMARY:Distinguished Lectures – Natures in Transition: Extinction\, Clim
  ate and Landscape
@@ -276,7 +353,7 @@ URL:https://lykeion.pt/e/distinguished-lectures-natures-in-transition-extin
 END:VEVENT
 BEGIN:VEVENT
 UID:portugal-crypto-day-2026-06324-2026-12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Portugal Crypto Day 2026
 LOCATION:Laboratório para a Ciência da Computação e Informática\, Alma
@@ -288,7 +365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-mestrado-integrado-em-engenharia-biomedic-e889e-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T140000
 SUMMARY:Provas de Mestrado Mestrado Integrado em Engenharia Biomédica da L
  icenciada Diana Filipa Magnabosco Alves
@@ -302,7 +379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xiv-encontro-de-instituicoes-e-unidades-de-elearning-do-ensi-0df71-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:XIV Encontro de Instituições e Unidades de eLearning do Ensino Su
  perior
@@ -316,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:acting-on-pfas-science-innovation-and-policy-for-a-safer-env-a6f0f-2026
  -12-13@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261213T090000
 SUMMARY:Acting on PFAS: Science\, Innovation and Policy for a Safer Environ
  ment
@@ -330,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:acting-on-pfas-science-innovation-and-policy-for-a-safer-env-a6f0f-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T090000
 SUMMARY:Acting on PFAS: Science\, Innovation and Policy for a Safer Environ
  ment
@@ -344,7 +421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:capitulo-portugues-da-internet-society-regulacao-da-internet-4b3ed-2026
  -12-16@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T170000
 SUMMARY:Capítulo Português da Internet Society: “Regulação da Interne
  t: Balanço e Desafios
@@ -356,9 +433,24 @@ URL:https://lykeion.pt/e/capitulo-portugues-da-internet-society-regulacao-d
  a-internet-4b3ed.html
 END:VEVENT
 BEGIN:VEVENT
+UID:caracterizacao-historico-tecnica-do-teto-do-refeitorio-do-mo-de996-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T140000
+SUMMARY:Caracterização Histórico-técnica do Teto do Refeitório do Most
+ eiro de SÃO Dinis e SÃO Bernardo em Odivelas. o Painel Custódia Como Po
+ nto de Partida
+LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
+DESCRIPTION:https://www.fct.unl.pt/provas-academicas/2026/12/caracterizacao
+ -historico-tecnica-do-teto-do-refeitorio-do-mosteiro-de-sao-dinis-e-sao-be
+ rnardo-em-o
+URL:https://lykeion.pt/e/caracterizacao-historico-tecnica-do-teto-do-refeit
+ orio-do-mo-de996.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-integrado-em-engenharia-biomedica-do-lice-f2882-2026
  -12-16@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T170000
 SUMMARY:Provas de Mestrado Integrado em Engenharia Biomédica do Licenciado
   Ruben David de Matos Repolho
@@ -371,7 +463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-diogo-zahir-ferreira-trindade-chikhi-m-98210-2026
  -12-16@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T100000
 SUMMARY:Provas de mestrado de Diogo Zahir Ferreira Trindade Chikhi — Mest
  rado Integrado em Engenharia Física do LICENCIADO: Diogo Zahir Ferreira T
@@ -384,7 +476,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-tecnologias-em-agricultura-de-precisao-136eb-2026
  -12-18@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T140000
 SUMMARY:Provas de Mestrado em Tecnologias em Agricultura de Precisão
 LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
@@ -395,7 +487,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-tecnologias-em-agricultura-d
 END:VEVENT
 BEGIN:VEVENT
 UID:open-data-academy-challenge-0727e-2026-12-31@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Open Data Academy Challenge
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al

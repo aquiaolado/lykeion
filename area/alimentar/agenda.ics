@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-rita-soares-mateus-valorizacao-49cec-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Provas de doutoramento de Ana Rita Soares Mateus — Valorização 
  de subprodutos da indústria alimentar da bacia do Mediterrâneo: desenvol
@@ -22,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-helena-cristina-almeida-da-cruz-previs-5cfa0-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:Provas de mestrado de Helena Cristina Almeida da Cruz — Previsão
   de Parâmetros Antropométricos com Base em Dados de Ingestão Alimentar\
@@ -36,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-mulheres-rurais-sistemas-alimentares-e-agroecologia-fac66-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Encontro: Mulheres Rurais\, Sistemas Alimentares e Agroecologia
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -48,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-sobre-paleoincendios-com-paleontologo-pedro-correia-6b1a6-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Palestra sobre Paleoincêndios com paleontólogo Pedro Correia
 LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
@@ -57,9 +57,21 @@ URL:https://lykeion.pt/e/palestra-sobre-paleoincendios-com-paleontologo-ped
  ro-correia-6b1a6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-willa-fernandes-barbosa-cogumelos-como-aea46-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Provas de mestrado de Willa Fernandes Barbosa — Cogumelos como fo
+ nte de proteínas e fibras para o desenvolvimento de um produto alimentar
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://esa.unipb.pt/provas-publicas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-willa-fernandes-barbosa-cogu
+ melos-como-aea46.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-consultar-documentacao-edital-o-contri-57b6a-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de mestrado de Consultar Documentação Edital — O Contrib
  uto da Tecnologia para a Redução do Desperdício e o Reforço da Sustent
@@ -69,5 +81,30 @@ DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
  suntos-academicos-uaa/provas/
 URL:https://lykeion.pt/e/provas-de-mestrado-de-consultar-documentacao-edita
  l-o-contri-57b6a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-bioquimica-de-vania-isabel-figueiredo-da607-2026-
+ 12-17@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de Mestrado em Bioquímica de Vânia Isabel Figueiredo Marqu
+ es — Prospeção de componentes das folhas de Vitis vinifera: à procura
+  de futuras aplicações alimentares
+LOCATION:Universidade de Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100700
+URL:https://lykeion.pt/e/provas-de-mestrado-em-bioquimica-de-vania-isabel-f
+ igueiredo-da607.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aplicar-principios-de-microbiologia-alimentar-6e79f-2027-01-11@lagenda.
+ pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Aplicar princípios de microbiologia alimentar
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18195.html?order_by=-1
+URL:https://lykeion.pt/e/aplicar-principios-de-microbiologia-alimentar-6e79
+ f.html
 END:VEVENT
 END:VCALENDAR

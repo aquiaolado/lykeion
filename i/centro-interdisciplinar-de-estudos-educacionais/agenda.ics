@@ -6,10 +6,10 @@ X-WR-CALNAME:CIED (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrados-profissionalizantes-21c61-2026-12-08@lagen
+UID:provas-publicas-de-mestrados-profissionalizantes-21c61-2026-12-09@lagen
  da.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261208T153000
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T153000
 SUMMARY:Provas Públicas de Mestrados Profissionalizantes: Ana Beatriz Cana
  da Silva
 LOCATION:Centro Interdisciplinar de Estudos Educacionais
@@ -19,9 +19,21 @@ URL:https://lykeion.pt/e/provas-publicas-de-mestrados-profissionalizantes-2
  1c61.html
 END:VEVENT
 BEGIN:VEVENT
+UID:a-sorte-fica-a-porta-venha-dar-voltas-ao-miolo-1d339-2026-12-10@lagenda
+ .pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:A sorte fica à porta! Venha dar voltas ao miolo.
+LOCATION:Centro Interdisciplinar de Estudos Educacionais
+DESCRIPTION:https://www.eselx.upl.pt/eventos/sorte-fica-porta-venha-dar-vol
+ tas-ao-miolo
+URL:https://lykeion.pt/e/a-sorte-fica-a-porta-venha-dar-voltas-ao-miolo-1d3
+ 39.html
+END:VEVENT
+BEGIN:VEVENT
 UID:a-sorte-fica-a-porta-venha-dar-voltas-ao-miolo-1d339-2026-12-15@lagenda
  .pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:A sorte fica à porta! Venha dar voltas ao miolo.
 LOCATION:Centro Interdisciplinar de Estudos Educacionais

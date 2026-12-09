@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faculdade de Medicina Veterinária da Universidade de Lisboa (
+ Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:workshop-equivet-ai-9a953-2026-12-12@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T143000
+SUMMARY:Workshop EquiVet.AI
+LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
+DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/faculdade/workshop-equiv
+ et-ai
+URL:https://lykeion.pt/e/workshop-equivet-ai-9a953.html
+END:VEVENT
+BEGIN:VEVENT
+UID:viii-jornadas-do-gtie-a6c40-2026-12-13@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:VIII Jornadas do GTIE
+LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
+DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/faculdade/viii-jornadas-
+ do-gtie
+URL:https://lykeion.pt/e/viii-jornadas-do-gtie-a6c40.html
+END:VEVENT
+BEGIN:VEVENT
+UID:o-ciisa-convida-ciclo-de-seminarios-cientificos-sara-silva-p-f9f15-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:O CIISA conVIDA - Ciclo de Seminários Científicos - Sara Silva Pe
+ reira
+LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
+DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/faculdade/o-ciisa-convid
+ a-ciclo-de-seminarios-cientificos-sara-silva-pereira
+URL:https://lykeion.pt/e/o-ciisa-convida-ciclo-de-seminarios-cientificos-sa
+ ra-silva-p-f9f15.html
+END:VEVENT
+BEGIN:VEVENT
+UID:open-day-dia-aberto-fmv-2026-0ef06-2027-05-06@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20270506T140000
+SUMMARY:Open DAY / DIA Aberto FMV 2026
+LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
+DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/atividades/open-day-dia-
+ aberto-fmv-2026
+URL:https://lykeion.pt/e/open-day-dia-aberto-fmv-2026-0ef06.html
+END:VEVENT
+END:VCALENDAR

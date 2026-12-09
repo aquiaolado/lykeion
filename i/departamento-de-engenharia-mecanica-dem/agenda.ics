@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Engenharia Mecânica (DEM) (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:seminarios-dem-van-than-tran-idmec-43d2d-2026-12-18@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T150000
+SUMMARY:Seminários@DEM - Van-Than Tran (IDMEC)
+LOCATION:Departamento de Engenharia Mecânica (DEM)
+DESCRIPTION:https://dem.tecnico.ulisboa.pt/eventos/palestras/seminariosdem-
+ van-than-tran-idmec
+URL:https://lykeion.pt/e/seminarios-dem-van-than-tran-idmec-43d2d.html
+END:VEVENT
+END:VCALENDAR

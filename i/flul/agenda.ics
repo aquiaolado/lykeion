@@ -6,9 +6,30 @@ X-WR-CALNAME:Faculdade de Letras da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:artis-workshops-de-historia-da-arte-e-patrimonio-1db2b-2026-12-09@lagen
+ da.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T110000
+SUMMARY:Artis + [workshops de História da Arte e Património
+LOCATION:Faculdade de Letras da Universidade de Lisboa\, Santo António
+DESCRIPTION:http://www.artis.letras.ulisboa.pt/eventos\,9\,2454\,detalhe.as
+ px
+URL:https://lykeion.pt/e/artis-workshops-de-historia-da-arte-e-patrimonio-1
+ db2b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jardim-botanico-da-ajuda-estufa-24ec2-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Jardim Botânico da Ajuda (estufa)
+LOCATION:Centro de Filosofia\, Ajuda
+DESCRIPTION:https://www.ulisboa.pt/patrimonio/jardim-botanico-da-ajuda
+URL:https://lykeion.pt/e/jardim-botanico-da-ajuda-estufa-24ec2.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lancamento-do-volume-28-da-colecao-estudos-memorias-uniarq-e-84247-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T173000
 SUMMARY:Lançamento do volume 28 da Coleção Estudos & Memórias (UNIARQ) 
  "Exploring Textile Transitions in the Long Second Millennium BCE (2200-800
@@ -22,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-antiga-de-margarida-dias-silv-0e134-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261209T123000
 SUMMARY:Provas de mestrado em História Antiga de Margarida Dias Silvestre 
  Fernandes — Óssio de Córdova: para uma biografia
@@ -33,20 +54,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-margarida
  -dias-silv-0e134.html
 END:VEVENT
 BEGIN:VEVENT
-UID:seminar-toni-negri-between-operaismo-and-global-marxism-da16a-2026-12-0
- 9@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Seminar: Toni Negri between Operaismo and Global Marxism
-LOCATION:Centro de Filosofia
-DESCRIPTION:https://cful.letras.ulisboa.pt/events/workerism/
-URL:https://lykeion.pt/e/seminar-toni-negri-between-operaismo-and-global-ma
- rxism-da16a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:conferencia-blades-on-the-move-resultados-do-projecto-moblad-f2836-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T173000
 SUMMARY:CONFERÊNCIA «Blades On the Move» - Resultados do projecto “MOB
  lades: Proveniência da matéria-prima das lâminas como indicador da mobi
@@ -59,8 +69,8 @@ URL:https://lykeion.pt/e/conferencia-blades-on-the-move-resultados-do-proje
 END:VEVENT
 BEGIN:VEVENT
 UID:hphil-seminar-december-10-2026-a4695-2026-12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:HPhil Seminar: December 10\, 2026
 LOCATION:Centro de Filosofia
 DESCRIPTION:https://cful.letras.ulisboa.pt/events/hphil-seminar-december-10
@@ -68,22 +78,9 @@ DESCRIPTION:https://cful.letras.ulisboa.pt/events/hphil-seminar-december-10
 URL:https://lykeion.pt/e/hphil-seminar-december-10-2026-a4695.html
 END:VEVENT
 BEGIN:VEVENT
-UID:philosophy-against-fascism-session-11-with-luhuna-carvalho-a-74852-2026
- -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Philosophy Against Fascism: Session 11\, with Luhuna Carvalho and M
- arcela Uchôa
-LOCATION:Centro de Filosofia
-DESCRIPTION:https://cful.letras.ulisboa.pt/events/philosophy-against-fascis
- m-s11/
-URL:https://lykeion.pt/e/philosophy-against-fascism-session-11-with-luhuna-
- carvalho-a-74852.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-em-estudos-classicos-de-maria-nunes-osori-5939d-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:Provas de mestrado em Estudos Clássicos de Maria Nunes Osório Fre
  ire de Carvalho — A teia poética de António Osório: Penélope e Andr
@@ -97,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-conferencia-ceramica-comum-romana-na-provincia-d-b52f0-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Aula Aberta/Conferência "Cerâmica comum romana na Província de A
  licante (Espanha)
@@ -110,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-conferencia-o-vicus-oleiro-de-puente-melchior-no-ef373-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T110000
 SUMMARY:Aula Aberta/Conferência «O vicus oleiro de Puente Melchior no qua
  dro do ciclo haliêutico: Análise historiográfica e estado da questão»
@@ -123,7 +120,7 @@ URL:https://lykeion.pt/e/aula-aberta-conferencia-o-vicus-oleiro-de-puente-m
 END:VEVENT
 BEGIN:VEVENT
 UID:curso-livre-b99d8-2026-12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T180000
 SUMMARY:Curso livre matérias primas da indústria litica reconhecer invent
  ariar interpretar
@@ -135,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-literatura-portuguesa-de-yun-liu-d-0c562-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T123000
 SUMMARY:Provas de doutoramento em Literatura Portuguesa de Yun Liu — Dou-
  lhe um som para que ela fale por dentro”: leitura e escrita da interiori
@@ -147,21 +144,34 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-literatura-portuguesa-de
  -yun-liu-d-0c562.html
 END:VEVENT
 BEGIN:VEVENT
-UID:seminar-series-in-analytic-philosophy-2026-27-session-11-9f52e-2026-12-
+UID:seminar-series-in-analytic-philosophy-2026-27-session-11-12dda-2026-12-
  11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T160000
 SUMMARY:Seminar Series in Analytic Philosophy 2026-27: Session 11
 LOCATION:Centro de Filosofia
-DESCRIPTION:https://cful.letras.ulisboa.pt/events/seminar-series-in-analyti
- c-philosophy-2026-27-session-11/
+DESCRIPTION:https://cful.letras.ulisboa.pt/seminar-series-in-analytic-philo
+ sophy-2026-27-session-11/
 URL:https://lykeion.pt/e/seminar-series-in-analytic-philosophy-2026-27-sess
- ion-11-9f52e.html
+ ion-11-12dda.html
+END:VEVENT
+BEGIN:VEVENT
+UID:flashmov-flipping-the-script-translating-lost-letters-of-por-1ee02-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T163000
+SUMMARY:FlashMOV | Flipping the Script: Translating Lost Letters of Portuga
+ l and Morocco
+LOCATION:Centro de Estudos Comparatistas
+DESCRIPTION:http://cecomp.letras.ulisboa.pt/atividades/eventos/flash-mov-de
+ z-2026/
+URL:https://lykeion.pt/e/flashmov-flipping-the-script-translating-lost-lett
+ ers-of-por-1ee02.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-d2670-2026
  -12-14@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T120000
 SUMMARY:Provas de mestrado em Português como Língua Estrangeira/Língua S
  egunda de Xiao Mou — Certificação de proficiência em língua portugue
@@ -173,9 +183,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-portugues-como-lingua-estran
  geira-ling-d2670.html
 END:VEVENT
 BEGIN:VEVENT
+UID:a-medida-da-vida-pode-a-vida-ser-objeto-de-escolha-2a7ab-2026-12-15@lag
+ enda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T183000
+SUMMARY:A Medida da Vida: Pode a vida ser objeto de escolha?
+LOCATION:Centro de Estudos Clássicos
+DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/a-medida-da-vid
+ a-pode-a-vida-ser-objeto-de-escolha/
+URL:https://lykeion.pt/e/a-medida-da-vida-pode-a-vida-ser-objeto-de-escolha
+ -2a7ab.html
+END:VEVENT
+BEGIN:VEVENT
 UID:book-launch-estudos-memorias-collection-28-uniarq-exploring-d5b8f-2026-
  12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T173000
 SUMMARY:Book Launch - Estudos & Memórias Collection - #28 (UNIARQ) "Explor
  ing Textile Transitions in the Long Second Millennium BCE (2200-800 BCE): 
@@ -187,9 +209,21 @@ URL:https://lykeion.pt/e/book-launch-estudos-memorias-collection-28-uniarq-
  exploring-d5b8f.html
 END:VEVENT
 BEGIN:VEVENT
+UID:praxis-seminar-series-2026-2027-session-11-irene-borges-duar-0dd7e-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T160000
+SUMMARY:Praxis Seminar Series 2026-2027: Session 11 [Irene Borges Duarte
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/praxis-seminar-2026-27-s1
+ 1/
+URL:https://lykeion.pt/e/praxis-seminar-series-2026-2027-session-11-irene-b
+ orges-duar-0dd7e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-cultura-e-comunicacao-de-stanislav-ale-941ca-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T120000
 SUMMARY:Provas de mestrado em Cultura e Comunicação de Stanislav Alekseev
   — Estratégias discursivas da direita populista na Europa contemporâne
@@ -202,7 +236,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-cultura-e-comunicacao-de-sta
 END:VEVENT
 BEGIN:VEVENT
 UID:workshop-de-filosofia-e-literatura-d8dde-2026-12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T183000
 SUMMARY:Workshop de Filosofia e Literatura
 LOCATION:Faculdade de Letras da Universidade de Lisboa\, Campo Grande
@@ -211,9 +245,30 @@ DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/workshop-de-filosofia-e
 URL:https://lykeion.pt/e/workshop-de-filosofia-e-literatura-d8dde.html
 END:VEVENT
 BEGIN:VEVENT
+UID:de-cordova-a-marraquexe-o-mundo-de-averrois-45d78-2026-12-17@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:De Córdova a Marraquexe: O mundo de Averróis
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/de-cordova-a-marraquexe-o
+ -mundo-de-averrois/
+URL:https://lykeion.pt/e/de-cordova-a-marraquexe-o-mundo-de-averrois-45d78.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:hphil-seminar-december-10-2026-854fc-2026-12-17@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T160000
+SUMMARY:HPhil Seminar: December 10\, 2026
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/hphil-seminar-december-10
+ -2026/
+URL:https://lykeion.pt/e/hphil-seminar-december-10-2026-854fc.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-antiga-de-joao-maria-rodrigue-048ab-2026
  -12-17@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T120000
 SUMMARY:Provas de mestrado em História Antiga de João Maria Rodrigues Lou
  reiro Goes de Melo — Relações hetero e homoafetivas nos Poemas Homéri
@@ -225,9 +280,33 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-antiga-de-joao-mari
  a-rodrigue-048ab.html
 END:VEVENT
 BEGIN:VEVENT
+UID:politics-digital-communication-and-the-loss-of-discursive-au-baa44-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T140000
+SUMMARY:Politics\, Digital Communication and the Loss of Discursive Autonom
+ y [Invited Lecture by Bernardo Ferro
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/ctip-bernardo-ferro/
+URL:https://lykeion.pt/e/politics-digital-communication-and-the-loss-of-dis
+ cursive-au-baa44.html
+END:VEVENT
+BEGIN:VEVENT
+UID:praxis-seminar-series-2026-2027-session-11-irene-borges-duar-19689-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T160000
+SUMMARY:Praxis Seminar Series 2026-2027: Session 11 [Irene Borges Duarte
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/praxis-seminar-2026-27-s1
+ 1/
+URL:https://lykeion.pt/e/praxis-seminar-series-2026-2027-session-11-irene-b
+ orges-duar-19689.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-antiga-de-henrique-miguel-rod-fbfc8-2026
  -12-18@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T123000
 SUMMARY:Provas de mestrado em História Antiga de Henrique Miguel Rodrigues
   Cruz — Elogiar Constantino: os Panegyrici Latini e o panegírico de Eus
@@ -241,8 +320,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-linguistica-de-paulo-javela-francisco-3b266-2026-
  12-21@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261221T103000
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T120000
 SUMMARY:Provas de mestrado em Linguística de Paulo Javela Francisco — Co
  nstruções interrogativas-wh em umbundu (r11)
 LOCATION:Faculdade de Letras da Universidade de Lisboa
@@ -254,8 +333,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-traducao-de-paulo-renato-castro-pereir-d527d-2026
  -12-22@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261222T103000
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T120000
 SUMMARY:Provas de mestrado em Tradução de Paulo Renato Castro Pereira —
   Relatório de estágio na Sintagma: Tradução para Legendagem e a import
  ância da Acessibilidade
@@ -268,8 +347,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-4cea4-2026
  -12-23@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261223
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261223T153000
 SUMMARY:Provas de mestrado em Português como Língua Estrangeira/Língua S
  egunda de Yangduo Zhu — Materiais Suplementares com Conteúdos Multicult
  urais no Ensino de Oralidade de PLE no Nível B1: Uma Análise Comp
@@ -282,7 +361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-da-arte-e-patrimonio-de-catar-9325d-2026
  -12-28@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261228T160000
 SUMMARY:Provas de mestrado em História da Arte e Património de Catarina S
  antos Coelho — A tradição manuscrita do memorial da infanta santa joan
@@ -296,8 +375,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-historia-moderna-e-da-expansa-b2778-2027
  -01-05@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20270105T103000
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20270105T120000
 SUMMARY:Provas de mestrado em História / História Moderna e da Expansão 
  Europeia de Íris Alves Bernardo — Ao serviço de el’rei”: a casa de
   d. sebastião (1557 - 1578)
@@ -308,9 +387,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-historia-moderna-e-
  da-expansa-b2778.html
 END:VEVENT
 BEGIN:VEVENT
+UID:curso-livre-da-ideia-a-publicacao-investigacao-em-humanidade-a97d9-2027
+ -01-06@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T140000
+SUMMARY:Curso livre - Da Ideia à publicação: Investigação em Humanidad
+ es
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/curso-livre-da-ideia-a-
+ publicacao-investigacao-em-humanidades-3
+URL:https://lykeion.pt/e/curso-livre-da-ideia-a-publicacao-investigacao-em-
+ humanidade-a97d9.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-99b9d-2027-
  01-06@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T160000
 SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de Ol
  iwia Zofia Bik — A geographical mishmash: Exploring the influence of Ear
@@ -324,7 +416,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-e-cultura-das-religioes-tesub-dc843-2027
  -01-07@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T153000
 SUMMARY:Provas de mestrado em História e Cultura das Religiões — Tešub
   e baal estudo comparado de duas divindades da ásia ocidental antiga
@@ -337,7 +429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-cultura-e-comunicacao-de-ana-isabel-me-73cb8-2027
  -01-08@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T120000
 SUMMARY:Provas de mestrado em Cultura e Comunicação de Ana Isabel Mendon
  ça Pereira — The Aesthetics of in-betweenness: Identity negotiation in 
@@ -351,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-contemporanea-de-tiago-seixas-c3203-2027
  -01-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T113000
 SUMMARY:Provas de mestrado em História Contemporânea de Tiago Seixas dos 
  Santos — Narrativas historiográficas internacionais sobre o império po
@@ -365,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-historia-maritima-de-paulo-jose-gu-1d26c-2027
  -01-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T163000
 SUMMARY:Provas de doutoramento em História Marítima de Paulo José Guerre
  iro da Silva Costa — O Senhor Capitão – a vida e os tempos de Antóni
@@ -379,7 +471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-traducao-de-duarte-bento-leitao-bandei-d0a81-2027
  -01-14@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T153000
 SUMMARY:Provas de mestrado em Tradução de Duarte Bento Leitão Bandeira 
  — A Sensibilidade Crítica do Tradutor Literário: A importância da an
@@ -394,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-estudos-portugueses-e-romanicos-de-dc29e-2027
  -01-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T163000
 SUMMARY:Provas de doutoramento em Estudos Portugueses e Românicos de Andre
  sa Alexandra Fresta Marques — Mulher e Sociedade no Portugal dos século
@@ -408,7 +500,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-linguistica-especialidade-em-lingu-9a553-2027
  -01-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T123000
 SUMMARY:Provas de doutoramento em Linguística / Especialidade em Linguíst
  ica Clínica de Patrícia Alexandra Vieira de Oliveira — Contributos par
@@ -422,7 +514,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-historia-da-arte-especialidade-em-d4a6f-2027-
  01-19@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T170000
 SUMMARY:Provas de doutoramento em História da Arte / Especialidade em Hist
  ória da Arte de Maria da Luz Quintão de Jesus Pinheiro — Do Estudo da 
@@ -436,7 +528,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-arqueologia-de-liliana-felismino-teles-bb6af-2027
  -01-20@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T120000
 SUMMARY:Provas de mestrado em Arqueologia de Liliana Felismino Teles — Pr
  oblemáticas na Salvaguarda do Património Cultural em Dois Casos de Estud
@@ -450,7 +542,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-arqueologia-de-mariana-nogueira-pinto-a19c2-2027-
  01-20@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T160000
 SUMMARY:Provas de mestrado em Arqueologia de Mariana Nogueira Pinto — Ant
  ropomorfos Pós-Paleolíticos pintados no Norte e Centro de Portugal: comp
@@ -464,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-arqueologia-de-carla-alexandra-peixoto-2409f-2027
  -01-21@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T120000
 SUMMARY:Provas de mestrado em Arqueologia de Carla Alexandra Peixoto de Oli
  veira Quirino — De colherim numa mão e câmara na outra». A ferramenta
@@ -478,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-b6210-2027-
  01-28@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T113000
 SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de In
  ês Fabiana Rodrigues Tomé — Wealth Disparities and Social Control: Exa
@@ -492,7 +584,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-historia-antiga-de-rute-ferreira-o-esc-e143e-2027
  -01-29@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T120000
 SUMMARY:Provas de mestrado em História Antiga de Rute Ferreira — O Escra
  vo nos Poemas Homéricos
@@ -505,7 +597,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obras-e-autores-censurados-em-portugal-ciclo-jose-cardoso-pi-f3b29-2027
  -02-25@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Obras e Autores censurados em Portugal: Ciclo José Cardoso Pires
 LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
@@ -516,7 +608,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:classics-in-the-public-sphere-education-outreach-and-engagem-6b1b8-2027
  -04-03@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:Classics in the Public Sphere: Education\, Outreach and Engagement 
  CFP
@@ -525,5 +617,49 @@ DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/classics-in-the
  -public-sphere-education-outreach-and-engagement-cfp/
 URL:https://lykeion.pt/e/classics-in-the-public-sphere-education-outreach-a
  nd-engagem-6b1b8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-de-homenagem-a-vanda-anastacio-65f99-2027-04-07@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270407
+SUMMARY:Colóquio de Homenagem a Vanda Anastácio
+LOCATION:Centro de Estudos Clássicos
+DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/coloquio-de-hom
+ enagem-a-vanda-anastacio/
+URL:https://lykeion.pt/e/coloquio-de-homenagem-a-vanda-anastacio-65f99.html
+END:VEVENT
+BEGIN:VEVENT
+UID:centenario-luiz-pacheco-exposicao-nem-surrealista-ou-neo-abj-f19d8-2027
+ -05-07@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:Centenário Luiz Pacheco: Exposição (Nem) Surrealista ou (Neo) Ab
+ jeccionista
+LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
+DESCRIPTION:https://clepul.letras.ulisboa.pt/agenda-detalhe.php?p=99
+URL:https://lykeion.pt/e/centenario-luiz-pacheco-exposicao-nem-surrealista-
+ ou-neo-abj-f19d8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:centenario-luiz-pacheco-exposicao-arquivo-e-sonho-7782c-2027-05-07@lage
+ nda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:Centenário Luiz Pacheco: Exposição Arquivo e Sonho
+LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
+DESCRIPTION:https://clepul.letras.ulisboa.pt/agenda-detalhe.php?p=120
+URL:https://lykeion.pt/e/centenario-luiz-pacheco-exposicao-arquivo-e-sonho-
+ 7782c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:de-cordova-a-marraquexe-o-mundo-de-averrois-45d78-2027-06-02@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270602
+SUMMARY:De Córdova a Marraquexe: O mundo de Averróis
+LOCATION:Centro de Filosofia
+DESCRIPTION:https://cful.letras.ulisboa.pt/events/de-cordova-a-marraquexe-o
+ -mundo-de-averrois/
+URL:https://lykeion.pt/e/de-cordova-a-marraquexe-o-mundo-de-averrois-45d78.
+ html
 END:VEVENT
 END:VCALENDAR

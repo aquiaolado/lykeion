@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UNU-EGOV (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:financing-sustainable-futures-in-an-age-of-uncertainty-f5da9-2026-12-10
+ @lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T183000
+SUMMARY:Financing Sustainable Futures in an Age of Uncertainty
+LOCATION:United Nations University Operating Unit on Policy-Driven Electron
+ ic Governance\, Guimarães
+DESCRIPTION:https://unu.edu/conversation-series/financing-sustainable-futur
+ es-age-uncertainty
+URL:https://lykeion.pt/e/financing-sustainable-futures-in-an-age-of-uncerta
+ inty-f5da9.html
+END:VEVENT
+END:VCALENDAR

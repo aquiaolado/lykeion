@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:acao-de-capacitacao-bim-nivel-introdutorio-a9865-2027-03-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270309T080000
 SUMMARY:Ação de Capacitação BIM - Nível Introdutório
 LOCATION:BUILT CoLAB\, Porto
@@ -18,13 +18,24 @@ URL:https://lykeion.pt/e/acao-de-capacitacao-bim-nivel-introdutorio-a9865.h
 END:VEVENT
 BEGIN:VEVENT
 UID:acao-de-capacitacao-acv-nivel-introdutorio-0a25c-2027-03-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270310T080000
 SUMMARY:Ação de Capacitação ACV - Nível Introdutório
 LOCATION:BUILT CoLAB\, Porto
 DESCRIPTION:https://builtcolab.pt/eventos/acao-capacitacao-acv-introdutorio
  -nov-2025-2/
 URL:https://lykeion.pt/e/acao-de-capacitacao-acv-nivel-introdutorio-0a25c.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:acao-de-capacitacao-acv-nivel-introdutorio-cb3ca-2027-05-06@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20270506T080000
+SUMMARY:Ação de Capacitação ACV - Nível Introdutório
+LOCATION:BUILT CoLAB\, Porto
+DESCRIPTION:https://builtcolab.pt/eventos/acao-capacitacao-acv-introdutorio
+ /
+URL:https://lykeion.pt/e/acao-de-capacitacao-acv-nivel-introdutorio-cb3ca.h
  tml
 END:VEVENT
 END:VCALENDAR

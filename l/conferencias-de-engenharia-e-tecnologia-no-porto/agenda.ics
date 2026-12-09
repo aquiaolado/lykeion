@@ -7,10 +7,19 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia no Port
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:academia-da-robotica-20262027-4e764-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T020000
+SUMMARY:Academia da Robótica 2026–2027
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
+URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20261208T083000
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T083000
 SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
  9 de novembro a 31 de dezembro
 LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
@@ -22,7 +31,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-a-ordem-internacional-crise-desafios-e-respostas-o-b8200-2026-
  12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T143000
 SUMMARY:Colóquio “A ordem internacional: crise\, desafios e respostas 
  – o uso da força\, justiça internacional e sustentabilidade
@@ -36,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-biotech-transfer-day-2027-from-health-innovati-3b48f-2027
  -02-17@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:Save The Date: Biotech Transfer Day 2027: From Health Innovation to
   Impact—Building a Sustainable Future
@@ -49,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:moderacao-do-seminario-biometano-perspetivas-para-portugal-2924f-2027-0
  3-20@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Moderação do Seminário «Biometano: Perspetivas para Portugal»
 LOCATION:CoLAB BIOREF\, Porto
@@ -60,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-internacional-em-pobreza-eficiencia-energetica-e-96a18-2027
  -04-04@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:Conferência Internacional em Pobreza & Eficiência Energética e D
  escarbonização

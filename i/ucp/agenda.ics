@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:50-anos-de-constitucionalismo-democratico-memorias-principio-e8be6-2026
- -12-08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:50 Anos de Constitucionalismo Democrático: Memórias\, Princípios
   e Desafios
 LOCATION:Centro de Estudos e Investigação em Direito
@@ -19,21 +19,42 @@ URL:https://lykeion.pt/e/50-anos-de-constitucionalismo-democratico-memorias
  -principio-e8be6.html
 END:VEVENT
 BEGIN:VEVENT
-UID:encontro-apresentacao-de-um-atlas-da-religiao-em-portugal-9033d-2026-12
- -08@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
+UID:encontro-apresentacao-de-um-atlas-da-religiao-em-portugal-bc64c-2026-12
+ -09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
 SUMMARY:Encontro: Apresentação de «Um Atlas da Religião em Portugal»
 LOCATION:Centro de Investigação em Teologia e Estudos da Religião
-DESCRIPTION:https://citer.ucp.pt/index%2ephp/events/apresentacao-de-um-atla
- s-da-religiao-em-portugal
+DESCRIPTION:https://citer.ucp.pt/events/apresentacao-de-um-atlas-da-religia
+ o-em-portugal
 URL:https://lykeion.pt/e/encontro-apresentacao-de-um-atlas-da-religiao-em-p
- ortugal-9033d.html
+ ortugal-bc64c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-do-livro-migracoes-e-sociedade-portuguesa-1d15c-2026-12-09@l
+ agenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T183000
+SUMMARY:Lançamento do livro «Migrações e Sociedade Portuguesa»
+LOCATION:Universidade Católica Portuguesa\, Misericórdia
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/lancamento-do-livro-migracoes-
+ e-sociedade-portuguesa
+URL:https://lykeion.pt/e/lancamento-do-livro-migracoes-e-sociedade-portugue
+ sa-1d15c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:o-que-nos-une-e-o-que-partilhamos-1ae32-2026-12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261209T040000
+SUMMARY:O que nos une é o que partilhamos
+LOCATION:Centro de Enfermagem da Católica\, Porto
+DESCRIPTION:https://enfermagem.porto.ucp.pt/pt-pt
+URL:https://lykeion.pt/e/o-que-nos-une-e-o-que-partilhamos-1ae32.html
 END:VEVENT
 BEGIN:VEVENT
 UID:reading-music-12-edward-said-fidelio-s-difficulties-with-the-dc17b-2026
  -12-09@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:Reading Music 12 | Edward Said: «Fidelio's Difficulties with the P
  ast»
@@ -44,31 +65,55 @@ URL:https://lykeion.pt/e/reading-music-12-edward-said-fidelio-s-difficultie
  s-with-the-dc17b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:catolica-talks-direito-comercial-0c940-2026-12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Católica Talks | Direito Comercial
-LOCATION:Centro de Estudos e Investigação em Direito
-DESCRIPTION:https://ceid.fd.ucp.pt/events/catolica-talks-direito-comercial
-URL:https://lykeion.pt/e/catolica-talks-direito-comercial-0c940.html
+UID:seminario-de-investigacao-o-humor-empatico-e-a-ironia-pos-mo-afd2f-2026
+ -12-09@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Seminário de investigação “O humor empático e a ironia pós-m
+ oderna nos nossos dias. Sossegar a alma vs. aperfeiçoar a nossa retórica
+LOCATION:Centro de Investigação em Teologia e Estudos da Religião
+DESCRIPTION:https://citer.ucp.pt/events/seminario-de-investigacao-o-humor-e
+ mpatico-e-ironia-pos-moderna-nos-nossos-dias-sossegar
+URL:https://lykeion.pt/e/seminario-de-investigacao-o-humor-empatico-e-a-iro
+ nia-pos-mo-afd2f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ciclo-internacional-de-conferencias-cidade-e-mito-do-passado-9519e-2026
+UID:catolica-talks-21239-2026-12-10@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T124500
+SUMMARY:Católica Talks
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-talks-direito-comerci
+ al
+URL:https://lykeion.pt/e/catolica-talks-21239.html
+END:VEVENT
+BEGIN:VEVENT
+UID:catolica-lisbon-sbe-finance-forum-b6f73-2026-12-10@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T173000
+SUMMARY:Católica-Lisbon SBE Finance Forum
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-lisbon-sbe-finance-fo
+ rum-1a-edicao
+URL:https://lykeion.pt/e/catolica-lisbon-sbe-finance-forum-b6f73.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ciclo-internacional-de-conferencias-cidade-e-mito-do-passado-f8d55-2026
  -12-10@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261210T090000
 SUMMARY:Ciclo Internacional de Conferências “Cidade e Mito: do passado a
- o presente” – 2a sessão
-LOCATION:Centro de Estudos de História Religiosa
-DESCRIPTION:https://cehr.ucp.pt/events/ciclo-internacional-de-conferencias-
- cidade-e-mito-do-passado-ao-presente-2a-sessao
+ o presente
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/ciclo-internacional-de-confere
+ ncias-cidade-e-mito-do-passado-ao-presente-0
 URL:https://lykeion.pt/e/ciclo-internacional-de-conferencias-cidade-e-mito-
- do-passado-9519e.html
+ do-passado-f8d55.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminars-sessao-de-apresentacao-relatorio-da-negociacao-cole-16001-2026
  -12-11@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Seminars: Sessão de Apresentação | Relatório da Negociação Co
  letiva de 2025
@@ -81,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-do-livro-25-de-abril-desenvolvimento-e-direitos-ab4f8-2026
  -12-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T150000
 SUMMARY:Apresentação do livro: 25 de Abril: Desenvolvimento e Direitos So
  ciais
@@ -94,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-do-livro-25-de-abril-desenvolvimento-e-direitos-ab4f8-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T150000
 SUMMARY:Apresentação do livro: 25 de Abril: Desenvolvimento e Direitos So
  ciais
@@ -105,19 +150,18 @@ URL:https://lykeion.pt/e/apresentacao-do-livro-25-de-abril-desenvolvimento-
  e-direitos-ab4f8.html
 END:VEVENT
 BEGIN:VEVENT
-UID:catolica-talks-filosofia-do-direito-839aa-2026-12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Católica Talks | Filosofia do Direito
-LOCATION:Centro de Estudos e Investigação em Direito
-DESCRIPTION:https://ceid.fd.ucp.pt/events/catolica-talks-filosofia-do-direi
- to
-URL:https://lykeion.pt/e/catolica-talks-filosofia-do-direito-839aa.html
+UID:catolica-talks-d27e9-2026-12-15@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T124500
+SUMMARY:Católica Talks
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-talks-laws-empire
+URL:https://lykeion.pt/e/catolica-talks-d27e9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-la-rote-romaine-une-meilleure-justice-83833-2026-12-15@lage
  nda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Conferência «La Rote romaine\, une meilleure justice?»
 LOCATION:Centro de Estudos de História Religiosa
@@ -127,22 +171,35 @@ URL:https://lykeion.pt/e/conferencia-la-rote-romaine-une-meilleure-justice-
  83833.html
 END:VEVENT
 BEGIN:VEVENT
-UID:open-day-transformar-conhecimento-formacao-cuidado-futuro-d3b53-2026-12
+UID:encontro-researching-at-the-frontiers-theology-and-political-b88c7-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Encontro: Researching at the frontiers: theology and political scie
+ nce in dialogue
+LOCATION:Centro de Investigação do Instituto de Estudos Políticos
+DESCRIPTION:https://ciep.iep.lisboa.ucp.pt/events/researching-frontiers-the
+ ology-and-political-science-dialogue
+URL:https://lykeion.pt/e/encontro-researching-at-the-frontiers-theology-and
+ -political-b88c7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:open-day-transformar-conhecimento-formacao-cuidado-futuro-9d47e-2026-12
  -15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T103000
 SUMMARY:Open Day “TRANSFORMAR: Conhecimento · Formação · Cuidado · F
  uturo
-LOCATION:Universidade Católica Portuguesa (Viseu)\, Viseu
-DESCRIPTION:https://viseu.ucp.pt/eventos/open-day-transformar-conhecimento-
- formacao-cuidado-futuro
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/open-day-transformar-conhecime
+ nto-formacao-cuidado-futuro
 URL:https://lykeion.pt/e/open-day-transformar-conhecimento-formacao-cuidado
- -futuro-d3b53.html
+ -futuro-9d47e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-patricia-alexandra-ribeiro-ferreira-da-ff914-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de mestrado de Patrícia Alexandra Ribeiro Ferreira da Silva
   — A pedagogia do amor cristão em Educação Moral e Religiosa Católic
@@ -155,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-pedro-miguel-pinto-rangel-yhwh-deu-e-y-30032-2026
  -12-15@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T143000
 SUMMARY:Provas de mestrado de Pedro Miguel Pinto Rangel — «YHWH deu e YH
  WH tomou» (Jb 1\, 21). A possibilidade de uma resposta ao sofrimento
@@ -167,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fabiano-sacanumba-sacalungo-maria-ou-c-b1e3f-2026
  -12-16@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T143000
 SUMMARY:Provas de mestrado de Fabiano Sacanumba Sacalungo — «Maria ou Cr
  isto?!» Maria\, mãe de Cristo e mãe da Igreja. Uma reflexão bíblica\,
@@ -180,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-jose-duarte-gomes-a-religiao-na-era-da-6d2f0-2026
  -12-17@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T100000
 SUMMARY:Provas de mestrado de José Duarte Gomes — A Religião na Era da 
  Autenticidade
@@ -192,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-vilarino-calisto-o-valor-da-figura-do-03f58-2026-
  12-17@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T143000
 SUMMARY:Provas de mestrado de Vilarino Calisto — O valor da figura do anc
  ião na iniciação dos jovens: Reflexão para uma pastoral juvenil (na Ig
@@ -205,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nelson-cesar-pinto-silva-entre-geracoe-aad53-2027
  -01-04@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Provas de mestrado de Nelson César Pinto Silva — Entre Geraçõe
  s: o contributo dos avós e das pessoas mais velhas para a formação inte
@@ -218,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ludemira-fernandes-vieira-da-silveira-5520b-2027-
  01-07@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Provas de mestrado de Ludemira Fernandes Vieira da Silveira — A a
  rte de falar de Jesus à luz da Exortação Apostólica Pós-Sinodal Chris
@@ -231,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-beatriz-de-araujo-barroso-relacoes-ent-affbc-2027
  -01-08@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T100000
 SUMMARY:Provas de mestrado de Beatriz de Araújo Barroso — Relações ent
  re Crenças sobre a Violência Conjugal\, o Consumo de Álcool e a Qualida
@@ -244,7 +301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-lara-alexandra-da-costa-carvalho-relac-a9052-2027
  -01-08@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T100000
 SUMMARY:Provas de mestrado de Lara Alexandra da Costa Carvalho — Relaçã
  o entre Traços de Personalidade\, Consumo de Substâncias Psicoativas e V
@@ -255,34 +312,46 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-lara-alexandra-da-costa-carv
  alho-relac-a9052.html
 END:VEVENT
 BEGIN:VEVENT
-UID:10-a-edicao-do-industrial-marketing-management-imm-summit-856f4-2027-01
+UID:10-a-edicao-do-industrial-marketing-management-imm-summit-92cba-2027-01
  -12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:10.ª edição do Industrial Marketing Management (IMM) Summit
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/eventos/10a-edicao-do-industrial-marketing
- -management-imm-summit
+LOCATION:Universidade Católica Portuguesa
+DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/10a-edicao-do-industrial-marke
+ ting-management-imm-summit
 URL:https://lykeion.pt/e/10-a-edicao-do-industrial-marketing-management-imm
- -summit-856f4.html
+ -summit-92cba.html
 END:VEVENT
 BEGIN:VEVENT
-UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-45937-2027
+UID:10th-edition-industrial-marketing-management-imm-summit-9fef9-2027-01-1
+ 2@lagenda.pt
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:10th edition - Industrial Marketing Management (IMM) Summit
+LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto
+DESCRIPTION:https://cege.cpsbe.porto.ucp.pt/events/10th-edition-industrial-
+ marketing-management-imm-summit
+URL:https://lykeion.pt/e/10th-edition-industrial-marketing-management-imm-s
+ ummit-9fef9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-59627-2027
  -01-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:7th Lisbon Winter School for the Study of Communication: Media and 
  Dignity
 LOCATION:Centro de Estudos de Comunicação e Cultura
-DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/en/events/7th-lisbon-winter-scho
- ol-study-communication-media-and-dignity
+DESCRIPTION:https://cecc.fch.lisboa.ucp.pt/index%2ephp/en/events/7th-lisbon
+ -winter-school-study-communication-media-and-dignity
 URL:https://lykeion.pt/e/7th-lisbon-winter-school-for-the-study-of-communic
- ation-medi-45937.html
+ ation-medi-59627.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marta-sofia-coelho-gomes-relacao-entre-09fbc-2027
  -01-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 SUMMARY:Provas de mestrado de Marta Sofia Coelho Gomes — Relação entre 
  Partner Phubbing\, Safisfação na Relação Amorosa e Atos Românticos nu
@@ -295,7 +364,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sara-filipa-gomes-de-sousa-crencas-mat-34f60-2027
  -01-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 SUMMARY:Provas de mestrado de Sara Filipa Gomes de Sousa — Crenças mater
  nas e o sono de bebé: o papel preditor das práticas parentais na hora de
@@ -308,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-laura-fechas-rodrigues-portela-barbosa-fe718-2027
  -01-14@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Laura Fechas Rodrigues Portela Barbosa — A 
  Unidade Letiva “A Pessoa Humana” no programa de EMRC: contributos da p
@@ -321,7 +390,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-teresa-lopes-nunes-de-brito-cuid-270a9-2027
  -01-20@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Provas de mestrado de Maria Teresa Lopes Nunes de Brito — Cuidar 
  da casa comum\, cuidar do outro: A categoria «cuidado» na Unidade Letiva
@@ -333,7 +402,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-teresa-lopes-nunes-de-
 END:VEVENT
 BEGIN:VEVENT
 UID:cedh-learning-coffee-with-viviane-borges-511ea-2027-02-12@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:CEDH Learning Coffee with Viviane Borges
 LOCATION:Centre for Studies in Human Development\, Porto
@@ -345,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-biotech-transfer-day-2027-from-health-innovati-3b48f-2027
  -02-17@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:Save The Date: Biotech Transfer Day 2027: From Health Innovation to
   Impact—Building a Sustainable Future
@@ -358,7 +427,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1a-sessao-do-ciclo-internacional-de-conferencias-cidade-e-mi-ab695-2027
  -03-10@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:1a sessão do Ciclo Internacional de Conferências “Cidade e Mito
  : do passado ao presente
@@ -370,7 +439,7 @@ URL:https://lykeion.pt/e/1a-sessao-do-ciclo-internacional-de-conferencias-c
 END:VEVENT
 BEGIN:VEVENT
 UID:fep-ucp-international-week-2026-c5871-2027-03-16@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270316
 SUMMARY:FEP-UCP International Week 2026
 LOCATION:Centre for Studies in Human Development\, Porto
@@ -381,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-do-livro-desporto-sociabilidades-e-comunidades-d84b3-2027-
  04-20@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:Apresentação do livro\, “Desporto\, Sociabilidades e Comunidade
  s” e evocação da memória de Manuel Sérgio
@@ -393,36 +462,11 @@ URL:https://lykeion.pt/e/apresentacao-do-livro-desporto-sociabilidades-e-co
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-03e2f-2027-04-24@lagenda.pt
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Lisbon:20270424T083000
 SUMMARY:Open Day · Universidade Católica Portuguesa
 LOCATION:Universidade Católica Portuguesa\, Sintra
 DESCRIPTION:https://fm.ucp.pt/pt-pt/eventos/open-day-2027-24-de-abril-14411
 URL:https://lykeion.pt/e/open-day-03e2f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:catolica-porto-school-of-business-and-economics-36e7f-2027-05-17@lagend
- a.pt
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20270517
-SUMMARY:Católica Porto School of Business and Economics
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/events?f%5B0%5D=ucp_events_visible_categor
- ies%3A1201
-URL:https://lykeion.pt/e/catolica-porto-school-of-business-and-economics-36
- e7f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ssc2027-servitization-in-a-changing-global-economy-connectin-85801-2027
- -05-19@lagenda.pt
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Lisbon:20270519T090000
-SUMMARY:SSC2027 | Servitization in a Changing Global Economy: Connecting Ca
- pabilities\, Ecosystems and Markets
-LOCATION:Universidade Católica Portuguesa (Porto)\, Porto
-DESCRIPTION:https://porto.ucp.pt/eventos/ssc2027-servitization-changing-glo
- bal-economy-connecting-capabilities-ecosystems-and
-URL:https://lykeion.pt/e/ssc2027-servitization-in-a-changing-global-economy
- -connectin-85801.html
 END:VEVENT
 END:VCALENDAR
