@@ -6,10 +6,10 @@ X-WR-CALNAME:Agricultura e Floresta (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-09@lag
+UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-10@lag
  enda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
 SUMMARY:23.º Congresso da Sociedade Portuguesa de Etologia
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
 DESCRIPTION:https://ciencias.ulisboa.pt/eventos/23-congresso-da-sociedade-p
@@ -18,58 +18,9 @@ URL:https://lykeion.pt/e/23-o-congresso-da-sociedade-portuguesa-de-etologia
  -116bb.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-viagens-com-ciencia-o-olhar-dos-investigadores-8501f-2026-12-
- 09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Exposição “Viagens com Ciência: O Olhar dos Investigadores
-LOCATION:Laboratório Associado TERRA
-DESCRIPTION:https://labterra.pt/agenda/exposicao-viagens-com-ciencia-o-olha
- r-dos-investigadores/
-URL:https://lykeion.pt/e/exposicao-viagens-com-ciencia-o-olhar-dos-investig
- adores-8501f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Floresta: Uma Experiência de Raiz
-LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
- ões
-DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
- e-raiz/
-URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-janaina-de-jesus-freitas-avaliacao-de-442f0-2026-
- 12-09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Provas de mestrado de Janaína de Jesus Freitas — Avaliação de 
- Tecnologias de Remediação Em Solos Contaminados Por Mercúrio Na Região
-  do Parque Industrial de Estarreja
-LOCATION:Universidade de Évora\, Évora
-DESCRIPTION:https://www.uevora.pt/estudar/provas-publicas/provas-mestrado
-URL:https://lykeion.pt/e/provas-de-mestrado-de-janaina-de-jesus-freitas-ava
- liacao-de-442f0.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminario-floresta-e-agricultura-perante-o-eudr-desafios-em-cae5e-2026-
- 12-09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T090000
-SUMMARY:Seminário | Floresta e agricultura perante o EUDR: desafios em deb
- ate
-LOCATION:Ordem dos Engenheiros
-DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/seminario-florest
- a-e-agricultura-perante-o-eudr-desafios-em-debate/
-URL:https://lykeion.pt/e/seminario-floresta-e-agricultura-perante-o-eudr-de
- safios-em-cae5e.html
-END:VEVENT
-BEGIN:VEVENT
 UID:cef-talks-o-tempo-das-florestas-e-das-paisagens-510fb-2026-12-10@lagend
  a.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:CEF Talks – «O tempo das florestas e das paisagens»
 LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
@@ -81,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:entrega-das-medalhas-de-socio-honorario-da-academia-de-cienc-f9970-2026
  -12-10@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T150000
 SUMMARY:Entrega das Medalhas de Sócio Honorário da Academia de Ciências 
  de Lisboa
@@ -92,23 +43,32 @@ URL:https://lykeion.pt/e/entrega-das-medalhas-de-socio-honorario-da-academi
  a-de-cienc-f9970.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1st-international-meeting-of-ecology-25th-national-ecology-m-f31a6-2026
- -12-11@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261211
-SUMMARY:1st International Meeting of Ecology & 25th National Ecology Meetin
- g
-LOCATION:Centro de Investigação e de Tecnologias Agro-Ambientais e Biolog
- icas\, Vila Real
-DESCRIPTION:https://www.citab.utad.pt/events/1st-international-meeting-of-e
- cology-25th-national-ecology-meeting
-URL:https://lykeion.pt/e/1st-international-meeting-of-ecology-25th-national
- -ecology-m-f31a6.html
+UID:exposicao-viagens-com-ciencia-o-olhar-dos-investigadores-8501f-2026-12-
+ 10@lagenda.pt
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Exposição “Viagens com Ciência: O Olhar dos Investigadores
+LOCATION:Laboratório Associado TERRA
+DESCRIPTION:https://labterra.pt/agenda/exposicao-viagens-com-ciencia-o-olha
+ r-dos-investigadores/
+URL:https://lykeion.pt/e/exposicao-viagens-com-ciencia-o-olhar-dos-investig
+ adores-8501f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-10@lagenda.pt
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Floresta: Uma Experiência de Raiz
+LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
+ ões
+DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
+ e-raiz/
+URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
 END:VEVENT
 BEGIN:VEVENT
 UID:herbs-and-spices-from-traditional-knowledge-to-innovative-ap-35387-2026
  -12-11@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Herbs and Spices – From Traditional Knowledge to Innovative Appli
  cations
@@ -121,7 +81,7 @@ URL:https://lykeion.pt/e/herbs-and-spices-from-traditional-knowledge-to-inn
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-do-instituto-superior-de-agronomia-c826b-2026-12-14@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T140000
 SUMMARY:Dia do Instituto Superior de Agronomia
 LOCATION:Instituto Superior de Agronomia
@@ -132,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-diogo-manuel-xavier-matias-vaz-angelic-d3c3f-2026
  -12-14@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Provas de mestrado de Diogo Manuel Xavier Matias Vaz Angélico — 
  Interações entre artrópodes e solo em bosques do Parque Natural de Mont
@@ -145,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-joao-alves-videira-distribuicao-1d950-2026-
  12-14@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Provas de mestrado de Maria João Alves Videira — Distribuição 
  e Armazenamento de Carbono em Diferentes Ecossistemas Florestais do Nordes
@@ -158,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-isabel-maria-melo-mendes-passos-o-e44a3-2026-
  12-15@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de doutoramento de Isabel Maria Melo Mendes Passos — O imp
  acte das alterações climáticas nas florestas submediterrâneas de carva
@@ -172,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:escola-superior-agraria-de-coimbra-campus-de-bencanta-iii-es-de4ca-2026
  -12-16@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T093000
 SUMMARY:Escola Superior Agrária de Coimbra Campus de Bencanta III Escola d
  e Inverno da Agrária de Coimbra – Projeto Farm4Future
@@ -185,7 +145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marisa-isabel-cruz-nogueira-restauro-f-4a0da-2026
  -12-16@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T134500
 SUMMARY:Provas de mestrado de Marisa Isabel Cruz Nogueira — Restauro Flor
  estal e Corte de Matos como Alternativas na Prevenção de Incêndios Flor
@@ -199,7 +159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-yeza-nayara-domingues-catrinck-comport-ad376-2026
  -12-16@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Provas de mestrado de Yeza Nayara Domingues Catrinck — Comportame
  nto vitícola e dinâmica da maturação de seis castas de Vitis vinifera 
@@ -212,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sustainable-agrifood-production-seminars-26-10-seminar-final-0c946-2026
  -12-16@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T140000
 SUMMARY:Sustainable Agrifood Production Seminars '26 - #10 Seminar | Finale
   & Awards Ceremony
@@ -226,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sustainable-agrifood-production-seminars-26-final-entrega-de-f46f2-2026
  -12-16@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T140000
 SUMMARY:Sustainable Agrifood Production Seminars '26 | Final & Entrega de P
  rémios
@@ -239,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-bioquimica-de-mariana-faria-nobrega-ef-0f18c-2026
  -12-18@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Provas de Mestrado em Bioquímica de Mariana Faria Nóbrega — Efe
  ito de um processo físico nas propriedades de uma macroalga vermelha
@@ -251,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-tecnologias-em-agricultura-de-precisao-136eb-2026
  -12-18@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T140000
 SUMMARY:Provas de Mestrado em Tecnologias em Agricultura de Precisão
 LOCATION:NOVA FCT – Faculdade de Ciências e Tecnologia\, Almada
@@ -263,7 +223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:distribuicao-gratuita-de-pinheiros-de-natal-provenientes-de-6d0da-2026-
  12-21@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261221T090000
 SUMMARY:Distribuição gratuita de pinheiros de Natal (provenientes de desb
  astes)
@@ -276,7 +236,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-andre-joel-de-jesus-alves-geografi-12d69-2026
  -12-22@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:Provas de doutoramento de André Joel de Jesus Alves — Geografia 
  da energia solar fotovoltaica em Portugal Continental: determinantes\, con
@@ -289,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:horizon-europe-info-dayscluster-6-food-bioeconomy-natural-re-ed404-2027
  -01-13@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Horizon Europe info days—Cluster 6 Food\, Bioeconomy\, Natural Re
  sources\, Agriculture and Environment
@@ -302,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esac-auditorio-principal-bloco-e-seminario-tecnico-de-viticu-3f3e5-2027
  -01-21@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T090000
 SUMMARY:ESAC\, Auditório principal (Bloco E) Seminário Técnico de Viticu
  ltura: Sanidade na Vinha – Vetores\, Vírus\, Nemátodes e Doenças do L
@@ -316,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:inovacao-na-floresta-1a-acao-de-demonstracao-replant-66a79-2027-03-23@l
  agenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270323
 SUMMARY:Inovação na Floresta: 1a Ação de Demonstração rePLANT
 LOCATION:CoLAB ForestWISE\, Vila Real
@@ -328,7 +288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xx-international-conference-on-overarching-issues-on-the-eur-11f6f-2027
  -06-04@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270604
 SUMMARY:XX International Conference on Overarching Issues on the European A
  rea

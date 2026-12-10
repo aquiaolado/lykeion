@@ -7,10 +7,10 @@ X-WR-CALNAME:Conferências e seminários de ciências agrárias e veteriná
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-09@lag
+UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-10@lag
  enda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
 SUMMARY:23.º Congresso da Sociedade Portuguesa de Etologia
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
 DESCRIPTION:https://ciencias.ulisboa.pt/eventos/23-congresso-da-sociedade-p
@@ -19,45 +19,9 @@ URL:https://lykeion.pt/e/23-o-congresso-da-sociedade-portuguesa-de-etologia
  -116bb.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-viagens-com-ciencia-o-olhar-dos-investigadores-8501f-2026-12-
- 09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Exposição “Viagens com Ciência: O Olhar dos Investigadores
-LOCATION:Laboratório Associado TERRA
-DESCRIPTION:https://labterra.pt/agenda/exposicao-viagens-com-ciencia-o-olha
- r-dos-investigadores/
-URL:https://lykeion.pt/e/exposicao-viagens-com-ciencia-o-olhar-dos-investig
- adores-8501f.html
-END:VEVENT
-BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Floresta: Uma Experiência de Raiz
-LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
- ões
-DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
- e-raiz/
-URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
-END:VEVENT
-BEGIN:VEVENT
-UID:seminario-floresta-e-agricultura-perante-o-eudr-desafios-em-cae5e-2026-
- 12-09@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Lisbon:20261209T090000
-SUMMARY:Seminário | Floresta e agricultura perante o EUDR: desafios em deb
- ate
-LOCATION:Ordem dos Engenheiros
-DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/seminario-florest
- a-e-agricultura-perante-o-eudr-desafios-em-debate/
-URL:https://lykeion.pt/e/seminario-floresta-e-agricultura-perante-o-eudr-de
- safios-em-cae5e.html
-END:VEVENT
-BEGIN:VEVENT
 UID:cef-talks-o-tempo-das-florestas-e-das-paisagens-510fb-2026-12-10@lagend
  a.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20261210T160000
 SUMMARY:CEF Talks – «O tempo das florestas e das paisagens»
 LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
@@ -67,8 +31,31 @@ URL:https://lykeion.pt/e/cef-talks-o-tempo-das-florestas-e-das-paisagens-51
  0fb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:exposicao-viagens-com-ciencia-o-olhar-dos-investigadores-8501f-2026-12-
+ 10@lagenda.pt
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Exposição “Viagens com Ciência: O Olhar dos Investigadores
+LOCATION:Laboratório Associado TERRA
+DESCRIPTION:https://labterra.pt/agenda/exposicao-viagens-com-ciencia-o-olha
+ r-dos-investigadores/
+URL:https://lykeion.pt/e/exposicao-viagens-com-ciencia-o-olhar-dos-investig
+ adores-8501f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-10@lagenda.pt
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Floresta: Uma Experiência de Raiz
+LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
+ ões
+DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
+ e-raiz/
+URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
+END:VEVENT
+BEGIN:VEVENT
 UID:viii-jornadas-do-gtie-a6c40-2026-12-13@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:VIII Jornadas do GTIE
 LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
@@ -79,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-ciisa-convida-ciclo-de-seminarios-cientificos-sara-silva-p-f9f15-2026
  -12-15@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:O CIISA conVIDA - Ciclo de Seminários Científicos - Sara Silva Pe
  reira
@@ -91,8 +78,8 @@ URL:https://lykeion.pt/e/o-ciisa-convida-ciclo-de-seminarios-cientificos-sa
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-com-o-tema-jardins-japoneses-00320-2026-12-17@lagenda.pt
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261217
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T150000
 SUMMARY:Aula aberta com o tema Jardins Japoneses
 LOCATION:Centro de Ecologia Aplicada Prof Baeta Neves
 DESCRIPTION:https://www.isa.ulisboa.pt/evento/aula-aberta-com-o-tema-jardin
@@ -103,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:horizon-europe-info-dayscluster-6-food-bioeconomy-natural-re-ed404-2027
  -01-13@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Horizon Europe info days—Cluster 6 Food\, Bioeconomy\, Natural Re
  sources\, Agriculture and Environment
@@ -115,7 +102,7 @@ URL:https://lykeion.pt/e/horizon-europe-info-dayscluster-6-food-bioeconomy-
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-dia-aberto-fmv-2026-0ef06-2027-05-06@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Lisbon:20270506T140000
 SUMMARY:Open DAY / DIA Aberto FMV 2026
 LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
@@ -126,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primeira-cimeira-europeia-de-bem-estar-mental-na-medicina-ve-28d5b-2027
  -05-06@lagenda.pt
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Primeira Cimeira Europeia de Bem-estar Mental na Medicina Veteriná
  ria - Faro\, 06 e 07 de maio de 2027
