@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:50-anos-de-constitucionalismo-democratico-memorias-principio-e8be6-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
 SUMMARY:50 Anos de Constitucionalismo Democrático: Memórias\, Princípios
   e Desafios
 LOCATION:Centro de Estudos e Investigação em Direito
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminars-sessao-de-apresentacao-relatorio-da-negociacao-cole-16001-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Seminars: Sessão de Apresentação | Relatório da Negociação Co
  letiva de 2025
@@ -30,5 +30,17 @@ DESCRIPTION:https://ceid.fd.ucp.pt/events/sessao-de-apresentacao-relatorio-
  da-negociacao-coletiva-de-2025
 URL:https://lykeion.pt/e/seminars-sessao-de-apresentacao-relatorio-da-negoc
  iacao-cole-16001.html
+END:VEVENT
+BEGIN:VEVENT
+UID:international-conference-ethics-in-the-eu-ai-act-4fb5e-2027-01-29@lagen
+ da.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:International Conference | 'Ethics in the EU AI Act'
+LOCATION:Centro de Estudos e Investigação em Direito
+DESCRIPTION:https://ceid.fd.ucp.pt/events/international-conference-ethics-e
+ u-ai-act
+URL:https://lykeion.pt/e/international-conference-ethics-in-the-eu-ai-act-4
+ fb5e.html
 END:VEVENT
 END:VCALENDAR

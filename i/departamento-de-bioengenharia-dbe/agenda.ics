@@ -6,8 +6,18 @@ X-WR-CALNAME:Departamento de Bioengenharia (DBE) (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:seminarios-do-dbe-2be2c-2026-12-14@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Seminários do DBE
+LOCATION:Departamento de Bioengenharia (DBE)
+DESCRIPTION:https://dbe.tecnico.ulisboa.pt/eventos/conferencias/dbe-lunch-s
+ eminar-31
+URL:https://lykeion.pt/e/seminarios-do-dbe-2be2c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prova-de-doutoramento-155f1-2026-12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T090000
 SUMMARY:Prova de Doutoramento
 LOCATION:Departamento de Bioengenharia (DBE)

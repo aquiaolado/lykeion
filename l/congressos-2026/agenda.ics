@@ -6,24 +6,24 @@ X-WR-CALNAME:Congressos científicos em Portugal em 2026 (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:10-o-encontro-do-grupo-de-debates-em-jornalismo-literario-do-6ec5d-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T163000
-SUMMARY:10.º encontro do grupo de debates em Jornalismo Literário do ISCS
- P: Entre histórias e debates: caminhos do jornalismo literário
-LOCATION:Instituto Superior de Ciências Sociais e Políticas
-DESCRIPTION:https://www.iscsp.ulisboa.pt/pt/servicos/comunicacao/eventos/10
- -encontro-do-grupo-de-debates-em-jornalismo-literario-do-iscsp-entre-histo
- rias-e-debates-caminhos-do-jornalismo-literario
-URL:https://lykeion.pt/e/10-o-encontro-do-grupo-de-debates-em-jornalismo-li
- terario-do-6ec5d.html
+UID:1st-international-meeting-of-ecology-25th-national-ecology-m-f31a6-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:1st International Meeting of Ecology & 25th National Ecology Meetin
+ g
+LOCATION:Centro de Investigação e de Tecnologias Agro-Ambientais e Biolog
+ icas\, Vila Real
+DESCRIPTION:https://www.citab.utad.pt/events/1st-international-meeting-of-e
+ cology-25th-national-ecology-meeting
+URL:https://lykeion.pt/e/1st-international-meeting-of-ecology-25th-national
+ -ecology-m-f31a6.html
 END:VEVENT
 BEGIN:VEVENT
-UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-10@lag
+UID:23-o-congresso-da-sociedade-portuguesa-de-etologia-116bb-2026-12-11@lag
  enda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
 SUMMARY:23.º Congresso da Sociedade Portuguesa de Etologia
 LOCATION:Faculdade de Ciências da Universidade de Lisboa
 DESCRIPTION:https://ciencias.ulisboa.pt/eventos/23-congresso-da-sociedade-p
@@ -33,9 +33,9 @@ URL:https://lykeion.pt/e/23-o-congresso-da-sociedade-portuguesa-de-etologia
 END:VEVENT
 BEGIN:VEVENT
 UID:23rd-congress-of-the-portuguese-ethological-society-spe-2026-68019-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
 SUMMARY:23rd Congress of the Portuguese Ethological Society (SPE 2026)
 LOCATION:Associação BIOPOLIS - Rede de Investigação em Biodiversidade e
   Biologia Evolutiva\, Vila do Conde
@@ -46,9 +46,9 @@ URL:https://lykeion.pt/e/23rd-congress-of-the-portuguese-ethological-societ
 END:VEVENT
 BEGIN:VEVENT
 UID:25o-encontro-nacional-de-ecologia-1st-international-meeting-33796-2026-
- 12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T090000
+ 12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T090000
 SUMMARY:25o Encontro Nacional de Ecologia - 1st International Meeting of Ec
  ology
 LOCATION:Universidade de Trás-os-Montes e Alto Douro\, Vila Real
@@ -57,281 +57,9 @@ URL:https://lykeion.pt/e/25o-encontro-nacional-de-ecologia-1st-internationa
  l-meeting-33796.html
 END:VEVENT
 BEGIN:VEVENT
-UID:3o-encontro-de-jornalismo-cultural-93694-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:3o Encontro de Jornalismo Cultural
-LOCATION:Universidade da Maia\, Maia
-DESCRIPTION:https://www.umaia.pt/pt/eventos/2026/3-encontro-de-jornalismo-c
- ultural
-URL:https://lykeion.pt/e/3o-encontro-de-jornalismo-cultural-93694.html
-END:VEVENT
-BEGIN:VEVENT
-UID:cesem-annual-meeting-7eddd-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T110000
-SUMMARY:CESEM Annual Meeting
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
-DESCRIPTION:https://cesem.fcsh.unl.pt/en/event/cesem-annual-meeting-2/
-URL:https://lykeion.pt/e/cesem-annual-meeting-7eddd.html
-END:VEVENT
-BEGIN:VEVENT
-UID:cnn-summit-e8632-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:CNN Summit
-LOCATION:Laboratório da Paisagem\, Guimarães
-DESCRIPTION:https://labpaisagem.pt
-URL:https://lykeion.pt/e/cnn-summit-e8632.html
-END:VEVENT
-BEGIN:VEVENT
-UID:catolica-lisbon-sbe-finance-forum-b6f73-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T173000
-SUMMARY:Católica-Lisbon SBE Finance Forum
-LOCATION:Universidade Católica Portuguesa
-DESCRIPTION:https://www.ucp.pt/pt-pt/eventos/catolica-lisbon-sbe-finance-fo
- rum-1a-edicao
-URL:https://lykeion.pt/e/catolica-lisbon-sbe-finance-forum-b6f73.html
-END:VEVENT
-BEGIN:VEVENT
-UID:coloquio-a-ordem-internacional-crise-desafios-e-respostas-o-b8200-2026-
- 12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T143000
-SUMMARY:Colóquio “A ordem internacional: crise\, desafios e respostas 
- – o uso da força\, justiça internacional e sustentabilidade
-LOCATION:Politécnico do Porto\, Porto
-DESCRIPTION:https://centrodecultura.ipp.pt/evento/coloquio-a-ordem-internac
- ional-crise-desafios-e-respostas-o-uso-da-forca-justica-internacional-e-su
- stentabilidade/
-URL:https://lykeion.pt/e/coloquio-a-ordem-internacional-crise-desafios-e-re
- spostas-o-b8200.html
-END:VEVENT
-BEGIN:VEVENT
-UID:conferencia-internacional-o-futuro-da-democracia-e2a0b-2026-12-10@lagen
- da.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T093000
-SUMMARY:Conferência Internacional “O Futuro da Democracia
-LOCATION:Associacao Portuguesa de Sociologia\, Avenidas Novas
-DESCRIPTION:https://aps.pt/event/conferencia-internacional-o-futuro-da-demo
- cracia/
-URL:https://lykeion.pt/e/conferencia-internacional-o-futuro-da-democracia-e
- 2a0b.html
-END:VEVENT
-BEGIN:VEVENT
-UID:dia-10-de-dezembro-das-15h30-as-18h00-a-mediateca-instala-se-92435-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Dia **10 de dezembro****\, das 15h30 às 18h00**\, a Mediateca inst
- ala-se no **Lycée Français Charles Lepierre** para dar a conhecer os seu
- s serviços e ir ao encontro de novos leitores.
-LOCATION:Instituto Francês de Portugal
-DESCRIPTION:
-URL:https://lykeion.pt/e/dia-10-de-dezembro-das-15h30-as-18h00-a-mediateca-
- instala-se-92435.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ehc26-20th-european-headache-congress-82ab2-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:EHC26 - 20th European Headache Congress
-LOCATION:Sociedade Portuguesa de Cirurgia
-DESCRIPTION:https://www.spcir.com/evento/212
-URL:https://lykeion.pt/e/ehc26-20th-european-headache-congress-82ab2.html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-anual-do-cesem-72eb9-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T110000
-SUMMARY:Encontro Anual do CESEM
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
-DESCRIPTION:https://cesem.fcsh.unl.pt/event/encontro-anual-do-cesem-2/
-URL:https://lykeion.pt/e/encontro-anual-do-cesem-72eb9.html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-internacional-interdisciplinar-em-saude-debate-comu-e7fd3-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T183000
-SUMMARY:Encontro Internacional Interdisciplinar em Saúde debate comunicaç
- ão e disseminação do conhecimento científico
-LOCATION:Instituto Piaget\, Viseu
-DESCRIPTION:https://www.ipiaget.org/2026/11/23/encontro-internacional-inter
- disciplinar-em-saude-reune-comunidade-academica-de-quatro-paises/
-URL:https://lykeion.pt/e/encontro-internacional-interdisciplinar-em-saude-d
- ebate-comu-e7fd3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-os-rebanhos-tambem-chegam-a-lisboa-ca027-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T140000
-SUMMARY:Encontro “Os Rebanhos também chegam a Lisboa
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
-DESCRIPTION:https://aps.pt/event/encontro-os-rebanhos-tambem-chegam-a-lisbo
- a/
-URL:https://lykeion.pt/e/encontro-os-rebanhos-tambem-chegam-a-lisboa-ca027.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-apresentacao-de-um-atlas-da-religiao-em-portugal-bc64c-2026-12
- -10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Encontro: Apresentação de «Um Atlas da Religião em Portugal»
-LOCATION:Centro de Investigação em Teologia e Estudos da Religião
-DESCRIPTION:https://citer.ucp.pt/events/apresentacao-de-um-atlas-da-religia
- o-em-portugal
-URL:https://lykeion.pt/e/encontro-apresentacao-de-um-atlas-da-religiao-em-p
- ortugal-bc64c.html
-END:VEVENT
-BEGIN:VEVENT
-UID:encontro-para-alem-das-palavras-dadas-genero-e-inclusao-869c1-2026-12-1
- 0@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T183000
-SUMMARY:Encontro: Para além das palavras dadas: género e inclusão
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
-DESCRIPTION:https://www.fcsh.unl.pt/eventos/para-alem-das-palavras-dadas-ge
- nero-e-inclusao/
-URL:https://lykeion.pt/e/encontro-para-alem-das-palavras-dadas-genero-e-inc
- lusao-869c1.html
-END:VEVENT
-BEGIN:VEVENT
-UID:10-12-26-iv-coloquio-para-a-interdisciplinaridade-10-dezembr-47191-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:IV Colóquio para a Interdisciplinaridade 10 dezembro RÓMULO - Cen
- tro de Ciência da Universidade de Coimbra
-LOCATION:Universidade de Coimbra\, Coimbra
-DESCRIPTION:https://www.uc.pt/ceis20/conferencias/iv-coloquio-para-a-interd
- isciplinaridade/
-URL:https://lykeion.pt/e/10-12-26-iv-coloquio-para-a-interdisciplinaridade-
- 10-dezembr-47191.html
-END:VEVENT
-BEGIN:VEVENT
-UID:jornadas-anuais-do-ciref-2026-dialogos-ibericos-de-fronteira-7bf14-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Jornadas Anuais do CIREF 2026 | Diálogos Ibéricos de Fronteira
-LOCATION:Instituto Politécnico de Bragança\, Bragança
-DESCRIPTION:https://unipb.pt/pt/eventos/jornadas-anuais-do-ciref-2026-dialo
- gos-ibericos-de-fronteira-353
-URL:https://lykeion.pt/e/jornadas-anuais-do-ciref-2026-dialogos-ibericos-de
- -fronteira-7bf14.html
-END:VEVENT
-BEGIN:VEVENT
-UID:jornadas-de-restauro-fluvial-2026-8171d-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Jornadas de Restauro Fluvial 2026
-LOCATION:Departamento Ambiente e Recursos Naturais\, Bragança
-DESCRIPTION:https://esa.unipb.pt/eventos/jornadas-de-restauro-fluvial-2026/
-URL:https://lykeion.pt/e/jornadas-de-restauro-fluvial-2026-8171d.html
-END:VEVENT
-BEGIN:VEVENT
-UID:jornadas-do-fotovoltaico-e-territorio-d8158-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Jornadas do Fotovoltaico e Território
-LOCATION:Universidade de Évora\, Évora
-DESCRIPTION:https://www.uevora.pt/ue-media/agenda?item=47701
-URL:https://lykeion.pt/e/jornadas-do-fotovoltaico-e-territorio-d8158.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pisa-ciclo-de-encontros-portugues-lingua-dos-oceanos-9207b-2026-12-10@l
- agenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Pisa : Ciclo de Encontros “Português\, Língua dos Oceanos
-LOCATION:Camões - Instituto da Cooperação e da Língua
-DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
- portuguesa/agenda/pisa-ciclo-de-encontros-portugues-lingua-dos-oceanos
-URL:https://lykeion.pt/e/pisa-ciclo-de-encontros-portugues-lingua-dos-ocean
- os-9207b.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ship-snd-lhc-group-meeting-01ce2-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T150000
-SUMMARY:SHiP/SND@LHC Group meeting
-LOCATION:LIP - Laboratório de Instrumentação e Física Experimental de P
- artículas
-DESCRIPTION:https://indico.lip.pt/event/2349/
-URL:https://lykeion.pt/e/ship-snd-lhc-group-meeting-01ce2.html
-END:VEVENT
-BEGIN:VEVENT
-UID:simposio-ferramentas-para-uma-saude-inclusiva-12468-2026-12-10@lagenda.
- pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T093000
-SUMMARY:Simpósio: Ferramentas para uma saúde inclusiva
-LOCATION:Centro de Estudos Sociais\, Coimbra
-DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2026/ferram
- entas-para-uma-saude-inclusiva
-URL:https://lykeion.pt/e/simposio-ferramentas-para-uma-saude-inclusiva-1246
- 8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:universidade-politecnica-de-santarem-recebe-conferencia-inte-a01a4-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261210T093000
-SUMMARY:Universidade Politécnica de Santarém recebe conferência internac
- ional sobre Cuidado Integrado em Saúde
-LOCATION:Instituto Politécnico de Santarém\, Santarém
-DESCRIPTION:https://www.unisantarem.pt/universidade-politecnica-de-santarem
- -recebe-conferencia-internacional-sobre-cuidado-integrado-em-saude/
-URL:https://lykeion.pt/e/universidade-politecnica-de-santarem-recebe-confer
- encia-inte-a01a4.html
-END:VEVENT
-BEGIN:VEVENT
-UID:viii-congresso-internacional-do-seminario-paeninsulae-af1ef-2026-12-10@
- lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:VIII Congresso Internacional do Seminário Paeninsulae
-LOCATION:Faculdade de Direito da Universidade de Lisboa
-DESCRIPTION:https://www.fd.ulisboa.pt/events/viii-congresso-internacional-d
- o-seminario-paeninsulae/
-URL:https://lykeion.pt/e/viii-congresso-internacional-do-seminario-paeninsu
- lae-af1ef.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xiv-encontro-de-instituicoes-e-unidades-de-elearning-do-ensi-0df71-2026
- -12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:XIV Encontro de Instituições e Unidades de eLearning do Ensino Su
- perior
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/xiv-encontro-de-
- instituicoes-e-unidades-de-elearning-do-ensino-superior
-URL:https://lykeion.pt/e/xiv-encontro-de-instituicoes-e-unidades-de-elearni
- ng-do-ensi-0df71.html
-END:VEVENT
-BEGIN:VEVENT
-UID:1st-international-meeting-of-ecology-25th-national-ecology-m-f31a6-2026
- -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261211
-SUMMARY:1st International Meeting of Ecology & 25th National Ecology Meetin
- g
-LOCATION:Universidade de Trás-os-Montes e Alto Douro\, Vila Real
-DESCRIPTION:https://www.citab.utad.pt/events/1st-international-meeting-of-e
- cology-25th-national-ecology-meeting
-URL:https://lykeion.pt/e/1st-international-meeting-of-ecology-25th-national
- -ecology-m-f31a6.html
-END:VEVENT
-BEGIN:VEVENT
 UID:57-o-encontro-grupo-informacao-comunicacao-e-cultura-digital-0ba13-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T181000
 SUMMARY:57.º Encontro Grupo Informação\, Comunicação e Cultura Digital
  _Tea(m) Time
@@ -343,9 +71,22 @@ URL:https://lykeion.pt/e/57-o-encontro-grupo-informacao-comunicacao-e-cultu
  ra-digital-0ba13.html
 END:VEVENT
 BEGIN:VEVENT
+UID:10-12-2026-11-12-2026-a-historiografia-portuguesa-1976-2026-50ae1-2026-
+ 12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:A Historiografia Portuguesa (1976 - 2026) Congresso 10 dezembro Anf
+ iteatro III (piso 4\, FLUC)
+LOCATION:Faculdade de Letras da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/fluc/agenda-fluc/a-historiografia-portuguesa-
+ 1976-2026/
+URL:https://lykeion.pt/e/10-12-2026-11-12-2026-a-historiografia-portuguesa-
+ 1976-2026-50ae1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:arglab-coloquio-11-12-2026-arglab-research-colloquium-fabriz-d135a-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T110000
 SUMMARY:ArgLab • Colóquio 11/12/2026 ArgLab Research Colloquium Fabrizio
   Macagno sobre “Rhetorical questions and the... ArgLab Research Colloqui
@@ -359,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:birth-congress-clinical-challenges-in-labor-and-deliver-11th-548ac-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T210000
 SUMMARY:Birth Congress – Clinical Challenges in Labor and Deliver – 11t
  h Edition
@@ -370,9 +111,33 @@ URL:https://lykeion.pt/e/birth-congress-clinical-challenges-in-labor-and-de
  liver-11th-548ac.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ciclo-de-encontros-40f10-2026-12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T170000
+SUMMARY:Ciclo de Encontros
+LOCATION:Biblioteca Nacional de Portugal\, Alvalade
+DESCRIPTION:https://www.bnportugal.gov.pt/index.php?option=com_content&view
+ =article&id=2204%3Aciclo-de-encontros-manuscritos-fora-da-estante&catid=17
+ 8%3A2026&Itemid=2189&lang=pt
+URL:https://lykeion.pt/e/ciclo-de-encontros-40f10.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-vinte-e-cinco-anos-da-formacao-inicial-de-professor-8ef9e-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Colóquio: Vinte e cinco anos da formação inicial de professores 
+ de espanhol na U. Porto
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://citcem.org/eventos/vinte-e-cinco-anos-da-formacao-inici
+ al-de-professores-de-espanhol-na-u-porto/
+URL:https://lykeion.pt/e/coloquio-vinte-e-cinco-anos-da-formacao-inicial-de
+ -professor-8ef9e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ecij-2026-encontro-cientifico-de-investigacao-ee0b0-2026-12-11@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:ECIJ 2026 – Encontro Científico de Investigação...
 LOCATION:Universidade de Évora\, Évora
@@ -381,9 +146,45 @@ URL:https://lykeion.pt/e/ecij-2026-encontro-cientifico-de-investigacao-ee0b
  0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontro-manuscritos-fora-da-estante-encontros-com-patrimoni-189e5-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T180000
+SUMMARY:ENCONTRO | Manuscritos fora da estante. Encontros com património
+LOCATION:Biblioteca Nacional de Portugal\, Alvalade
+DESCRIPTION:http://www.bnportugal.pt
+URL:https://lykeion.pt/e/encontro-manuscritos-fora-da-estante-encontros-com
+ -patrimoni-189e5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:11-12-2026-12-12-2026-encontro-cearq-td-02-investigacao-tema-1f541-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261211T091500
+SUMMARY:Encontro CeArq-TD #02: Investigação\, Temas\, Projeto
+LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
+ oimbra
+DESCRIPTION:https://www.uc.pt/fctuc/darq/eventos/encontro-cearq-td-02-inves
+ tigacao-temas-projeto/
+URL:https://lykeion.pt/e/11-12-2026-12-12-2026-encontro-cearq-td-02-investi
+ gacao-tema-1f541.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-apresentacao-de-um-atlas-da-religiao-em-portugal-bc64c-2026-12
+ -11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Encontro: Apresentação de «Um Atlas da Religião em Portugal»
+LOCATION:Centro de Investigação em Teologia e Estudos da Religião
+DESCRIPTION:https://citer.ucp.pt/events/apresentacao-de-um-atlas-da-religia
+ o-em-portugal
+URL:https://lykeion.pt/e/encontro-apresentacao-de-um-atlas-da-religiao-em-p
+ ortugal-bc64c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:encontro-lancamento-do-european-culture-and-health-hub-echh-b90de-2026-
  12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T090000
 SUMMARY:Encontro: Lançamento do European Culture and Health Hub (ECHH)
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -396,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-mulheres-rurais-sistemas-alimentares-e-agroecologia-fac66-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Encontro: Mulheres Rurais\, Sistemas Alimentares e Agroecologia
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -407,7 +208,7 @@ URL:https://lykeion.pt/e/encontro-mulheres-rurais-sistemas-alimentares-e-ag
 END:VEVENT
 BEGIN:VEVENT
 UID:encontros-great-artists-on-campus-2-porto-1629a-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Encontros: Great Artists on Campus #2 | Porto
 LOCATION:Universidade Lusófona
@@ -419,7 +220,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ii-jornadas-internacionais-de-cenografia-figurinos-14441-2026-12-11@lag
  enda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T090000
 SUMMARY:II Jornadas Internacionais de Cenografia & Figurinos
 LOCATION:Escola Superior de Teatro e Cinema\, Amadora
@@ -429,18 +230,41 @@ URL:https://lykeion.pt/e/ii-jornadas-internacionais-de-cenografia-figurinos
  -14441.html
 END:VEVENT
 BEGIN:VEVENT
-UID:jornadas-do-poder-local-59faa-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+UID:jornadas-anuais-do-ciref-2026-dialogos-ibericos-de-fronteira-7bf14-2026
+ -12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
-SUMMARY:Jornadas do Poder Local
-LOCATION:Cine-Teatro S. João\, Palmela\, Palmela
-DESCRIPTION:https://www.cm-palmela.pt/viver/cultura/agenda-de-eventos/event
- o/jornadas-do-poder-local
-URL:https://lykeion.pt/e/jornadas-do-poder-local-59faa.html
+SUMMARY:Jornadas Anuais do CIREF 2026 | Diálogos Ibéricos de Fronteira
+LOCATION:Instituto Politécnico de Bragança\, Bragança
+DESCRIPTION:https://unipb.pt/pt/eventos/jornadas-anuais-do-ciref-2026-dialo
+ gos-ibericos-de-fronteira-353
+URL:https://lykeion.pt/e/jornadas-anuais-do-ciref-2026-dialogos-ibericos-de
+ -fronteira-7bf14.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jornadas-de-restauro-fluvial-2026-8171d-2026-12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Jornadas de Restauro Fluvial 2026
+LOCATION:Departamento Ambiente e Recursos Naturais\, Bragança
+DESCRIPTION:https://esa.unipb.pt/eventos/jornadas-de-restauro-fluvial-2026/
+URL:https://lykeion.pt/e/jornadas-de-restauro-fluvial-2026-8171d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pisa-ciclo-de-encontros-portugues-lingua-dos-oceanos-9207b-2026-12-11@l
+ agenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Pisa : Ciclo de Encontros “Português\, Língua dos Oceanos
+LOCATION:Camões - Instituto da Cooperação e da Língua
+DESCRIPTION:https://www.instituto-camoes.pt/activity/o-que-fazemos/cultura-
+ portuguesa/agenda/pisa-ciclo-de-encontros-portugues-lingua-dos-oceanos
+URL:https://lykeion.pt/e/pisa-ciclo-de-encontros-portugues-lingua-dos-ocean
+ os-9207b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:second-international-congress-of-the-613d3-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Second International Congress of the Center for research in economi
  cs and comparative development ciedec
@@ -453,7 +277,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:11-a-12-de-dezembro-v-congresso-do-direito-de-lingua-portugu-5b184-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T120000
 SUMMARY:V Congresso do Direito de Língua Portuguesa
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -463,8 +287,20 @@ URL:https://lykeion.pt/e/11-a-12-de-dezembro-v-congresso-do-direito-de-ling
  ua-portugu-5b184.html
 END:VEVENT
 BEGIN:VEVENT
+UID:viii-congresso-internacional-do-seminario-paeninsulae-af1ef-2026-12-11@
+ lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIII Congresso Internacional do Seminário Paeninsulae
+LOCATION:Faculdade de Direito da Universidade de Lisboa
+DESCRIPTION:https://www.fd.ulisboa.pt/events/viii-congresso-internacional-d
+ o-seminario-paeninsulae/
+URL:https://lykeion.pt/e/viii-congresso-internacional-do-seminario-paeninsu
+ lae-af1ef.html
+END:VEVENT
+BEGIN:VEVENT
 UID:futuros-encontros-6a6fa-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T110000
 SUMMARY:Workshop tertúlia online vamos conversar sobre “progenitores det
  idos e direitos de visita”
@@ -477,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xiv-encontro-de-instituicoes-e-unidades-de-elearning-do-ensi-0df71-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:XIV Encontro de Instituições e Unidades de eLearning do Ensino Su
  perior
@@ -491,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apo-adbi-unu-ai-summit-2026-genuine-ai-action-3f95d-2026-12-12@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T090000
 SUMMARY:APO-ADBI-UNU AI Summit 2026: Genuine AI Action
 LOCATION:United Nations University\, Guimarães
@@ -502,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:12-e-13-de-dezembro-congresso-cientifico-internacional-50-an-bc754-2026
  -12-12@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T120000
 SUMMARY:Congresso Científico Internacional 50 anos do código civil
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -514,7 +350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-almoco-de-natal-da-delegacao-distrital-de-santarem-9ca51-2026-
  12-12@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T130000
 SUMMARY:Encontro: Almoço de Natal da Delegação Distrital de Santarém
 LOCATION:Ordem dos Engenheiros
@@ -525,7 +361,7 @@ URL:https://lykeion.pt/e/encontro-almoco-de-natal-da-delegacao-distrital-de
 END:VEVENT
 BEGIN:VEVENT
 UID:second-international-congress-of-the-3a796-2026-12-12@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:Second International Congress of the Center for research in economi
  cs and comparative development ciedec
@@ -538,7 +374,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2026-12-12@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T153000
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -550,7 +386,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xii-forum-inet-md-em-desassossego-nos-movemos-20660-2026-12-12@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:XII Fórum INET-md – Em Desassossego nos Movemos
 LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
@@ -560,23 +396,8 @@ URL:https://lykeion.pt/e/xii-forum-inet-md-em-desassossego-nos-movemos-2066
  0.html
 END:VEVENT
 BEGIN:VEVENT
-UID:symposium-charting-the-future-of-evidence-synthesis-for-heal-4dff2-2026
- -12-13@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261213T090000
-SUMMARY:Symposium Charting the Future of Evidence Synthesis for Health Tech
- nology Assessment and Decision-Making» apresenta BFREE
-LOCATION:Centro de Investigação em Tecnologias e Serviços de Saúde\, Po
- rto
-DESCRIPTION:https://cintesis.eu/pt/symposium-charting-the-future-of-evidenc
- e-synthesis-for-health-technology-assessment-and-decision-making-apresenta
- -projeto-bfree/
-URL:https://lykeion.pt/e/symposium-charting-the-future-of-evidence-synthesi
- s-for-heal-4dff2.html
-END:VEVENT
-BEGIN:VEVENT
 UID:viii-jornadas-do-gtie-a6c40-2026-12-13@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:VIII Jornadas do GTIE
 LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
@@ -587,7 +408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2o-encontro-violencia-domestica-e-de-generos-2eb74-2026-12-14@lagenda.p
  t
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:2o Encontro Violência Doméstica e de Géneros
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -600,7 +421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centre-of-biological-engineering-annual-meeting-2026-strateg-1716b-2026
  -12-14@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T100000
 SUMMARY:Centre of Biological Engineering Annual Meeting 2026 – Strategic 
  Reflection\, Community and Science
@@ -610,9 +431,20 @@ URL:https://lykeion.pt/e/centre-of-biological-engineering-annual-meeting-20
  26-strateg-1716b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:coloquio-de-homenagem-a-carlos-mendes-de-sousa-972fc-2026-12-14@lagenda
+ .pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T090000
+SUMMARY:Colóquio de Homenagem a Carlos Mendes de Sousa
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://eventos.cehum.elach.uminho.pt/CMSousa2026/
+URL:https://lykeion.pt/e/coloquio-de-homenagem-a-carlos-mendes-de-sousa-972
+ fc.html
+END:VEVENT
+BEGIN:VEVENT
 UID:15-e-16-de-dezembro-coloquio-internacional-tradicoes-juridic-98a3d-2026
  -12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T120000
 SUMMARY:Colóquio Internacional «Tradições Jurídicas Católicas na Euro
  pa e América (sécs. XVIII e XIX)»
@@ -625,7 +457,7 @@ URL:https://lykeion.pt/e/15-e-16-de-dezembro-coloquio-internacional-tradico
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-a-relacao-escola-familia-3413e-2026-12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T160000
 SUMMARY:Encontro: A Relação Escola Família
 LOCATION:Escola Superior de Ciências da Administração do Instituto Polit
@@ -637,7 +469,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-researching-at-the-frontiers-theology-and-political-b88c7-2026
  -12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Encontro: Researching at the frontiers: theology and political scie
  nce in dialogue
@@ -649,16 +481,16 @@ URL:https://lykeion.pt/e/encontro-researching-at-the-frontiers-theology-and
 END:VEVENT
 BEGIN:VEVENT
 UID:viii-forum-cns-226a3-2026-12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T154500
 SUMMARY:VIII Fórum CNS
-LOCATION:Ordem dos Médicos Veterinários
+LOCATION:Ordem dos Médicos Veterinários\, Avenidas Novas
 DESCRIPTION:https://www.omv.pt/publicacoes/agenda/viii-forum-cns
 URL:https://lykeion.pt/e/viii-forum-cns-226a3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
@@ -668,7 +500,7 @@ URL:https://lykeion.pt/e/xvii-jornadas-cientificas-do-ihmt-nova-ad881.html
 END:VEVENT
 BEGIN:VEVENT
 UID:10-a-conferencia-anual-da-redesaude-caadc-2026-12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:10.ª Conferência Anual da redeSAÚDE
 LOCATION:Biblioteca Noronha Feio\, Oeiras
@@ -679,7 +511,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10-a-conferencia-anual-da-redesaude-da-universidade-de-lisbo-52e26-2026
  -12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T090000
 SUMMARY:10.ª Conferência Anual da redeSAÚDE da Universidade de Lisboa 
  “Citizen Science in Health: from Individual Participation to Societal Im
@@ -694,7 +526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ama21-2026-6th-international-conference-on-applied-managemen-ab4ba-2026
  -12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:AMA21 2026 – 6th International Conference on Applied Management A
  dvances in the 21st Century
@@ -705,8 +537,21 @@ URL:https://lykeion.pt/e/ama21-2026-6th-international-conference-on-applied
  -managemen-ab4ba.html
 END:VEVENT
 BEGIN:VEVENT
+UID:colab-net4co2-promotes-workshop-on-co2-capture-by-absorption-ec556-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T103000
+SUMMARY:CoLAB Net4CO2 promotes workshop on CO2 Capture by Absorption: Funda
+ mentals and Applications
+LOCATION:Associação NET4CO2 Network for a Sustainable CO2 Economy\, Porto
+DESCRIPTION:https://www.net4co2.pt/2026/11/13/colab-net4co2-promotes-worksh
+ op-on-co2-capture-by-absorption-fundamentals-and-applications/
+URL:https://lykeion.pt/e/colab-net4co2-promotes-workshop-on-co2-capture-by-
+ absorption-ec556.html
+END:VEVENT
+BEGIN:VEVENT
 UID:encontro-cafe-com-afasia-088eb-2026-12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Encontro: Café com Afasia
 LOCATION:Universidade Lusófona
@@ -716,7 +561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-natal-solidario-2026-delegacao-distrital-de-aveiro-4bb61-2026-
  12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Encontro: Natal Solidário 2026 - Delegação Distrital de Aveiro d
  a OE
@@ -727,21 +572,34 @@ URL:https://lykeion.pt/e/encontro-natal-solidario-2026-delegacao-distrital-
  de-aveiro-4bb61.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ii-encontros-participativos-e-interculturais-b9cf0-2026-12-16@lagenda.p
- t
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261216T100000
-SUMMARY:II Encontros Participativos e Interculturais
-LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
-DESCRIPTION:https://www.ulusofona.pt/evento/ii-encontros-participativos-e-i
- nterculturais-4-sessao
-URL:https://lykeion.pt/e/ii-encontros-participativos-e-interculturais-b9cf0
- .html
+UID:ii-encontros-participativos-e-interculturais-4-a-sessao-043dc-2026-12-1
+ 6@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:II Encontros Participativos e Interculturais | 4.ª Sessão
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/ii-encontros-participativos-e-
+ interculturais-4-sessao
+URL:https://lykeion.pt/e/ii-encontros-participativos-e-interculturais-4-a-s
+ essao-043dc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ii-encontros-participativos-e-interculturais-inclusao-e-dive-b5280-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:II Encontros Participativos e Interculturais: Inclusão e Diversida
+ de
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/ii-encontros-participativos-e-
+ interculturais-inclusao-e-diversidade
+URL:https://lykeion.pt/e/ii-encontros-participativos-e-interculturais-inclu
+ sao-e-dive-b5280.html
 END:VEVENT
 BEGIN:VEVENT
 UID:iii-forum-da-internacionalizacao-e-mobilidade-0472f-2026-12-16@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T173000
 SUMMARY:III Fórum da Internacionalização e Mobilidade
 LOCATION:Politécnico do Porto\, Porto
@@ -751,7 +609,7 @@ URL:https://lykeion.pt/e/iii-forum-da-internacionalizacao-e-mobilidade-0472
 END:VEVENT
 BEGIN:VEVENT
 UID:info-10-a-conferencia-anual-da-redesaude-c874f-2026-12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Info — 10.ª Conferência Anual da redeSAÚDE
 LOCATION:Faculdade de Medicina da Universidade de Lisboa
@@ -763,7 +621,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vi-encontro-nacional-de-estudantes-de-criminologia-de081-2026-12-16@lag
  enda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T180000
 SUMMARY:VI Encontro Nacional de Estudantes de Criminologia
 LOCATION:Universidade Lusíada (Porto)\, Porto
@@ -774,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2nd-lisbon-conference-on-intergenerational-justice-85e7b-2026-12-17@lag
  enda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T093000
 SUMMARY:2nd Lisbon Conference on Intergenerational Justice
 LOCATION:Instituto de Filosofia da Nova
@@ -784,8 +642,18 @@ URL:https://lykeion.pt/e/2nd-lisbon-conference-on-intergenerational-justice
  -85e7b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:coloquio-a7174-2026-12-17@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Colóquio de córdova a marraquexe o mundo de averróis
+LOCATION:Universidade de Lisboa\, Campo Grande
+DESCRIPTION:https://chul.letras.ulisboa.pt/evento/coloquio-de-cordova-a-mar
+ raquexe-o-mundo-de-averrois/
+URL:https://lykeion.pt/e/coloquio-a7174.html
+END:VEVENT
+BEGIN:VEVENT
 UID:encontro-nacional-crescer-em-portugal-2f40e-2026-12-17@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Encontro Nacional Crescer em Portugal
 LOCATION:Universidade Lusófona
@@ -796,7 +664,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jantar-encontro-dos-engenheiros-da-regiao-de-castelo-branco-d6f54-2026-
  12-17@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T193000
 SUMMARY:Jantar / Encontro dos Engenheiros da Região de Castelo Branco – 
  Época de Natal
@@ -809,7 +677,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vi-encontro-nacional-de-estudantes-de-criminologia-b0f14-2026-12-17@lag
  enda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T090000
 SUMMARY:VI Encontro Nacional de Estudantes de Criminologia
 LOCATION:Universidade Lusíada\, Porto
@@ -819,7 +687,7 @@ URL:https://lykeion.pt/e/vi-encontro-nacional-de-estudantes-de-criminologia
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-cafe-ec1ff-2026-12-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T130000
 SUMMARY:Fórum Café · Instituto de Educação da Universidade de Lisboa
 LOCATION:Instituto de Educação da Universidade de Lisboa
@@ -829,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:18-12-26-i-jornadas-qualidade-e-inovacao-em-enfermagem-desaf-7c6f9-2026
  -12-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:I Jornadas: Qualidade e Inovação em Enfermagem: desafios para o e
  nsino e a prática na era da Inteligência Artificial A ESEUC promove\,…
@@ -841,7 +709,7 @@ URL:https://lykeion.pt/e/18-12-26-i-jornadas-qualidade-e-inovacao-em-enferm
 END:VEVENT
 BEGIN:VEVENT
 UID:the-unfinished-project-symposium-2027-429ce-2026-12-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:The Unfinished Project Symposium 2027
 LOCATION:Centro de Estudos de Arquitectura e Urbanismo\, Porto
@@ -852,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:18-00-concerto-de-natal-de-apoio-ao-centro-apoio-idosos-de-f-c1ff4-2026
  -12-20@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261220T180000
 SUMMARY:Concerto de Natal de apoio ao Centro Apoio Idosos de Ferragudo Cent
  ro de Congressos de Lagoa

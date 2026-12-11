@@ -6,9 +6,20 @@ X-WR-CALNAME:Centro Ciência Viva da Floresta (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:exposicoes-no-centro-ciencia-viva-da-floresta-e3c8c-2026-12-11@lagenda.
+ pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Exposições no Centro Ciência Viva da Floresta
+LOCATION:Centro Ciência Viva da Floresta\, Proença-a-Nova
+DESCRIPTION:
+URL:https://lykeion.pt/e/exposicoes-no-centro-ciencia-viva-da-floresta-e3c8
+ c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:distribuicao-gratuita-de-pinheiros-de-natal-provenientes-de-6d0da-2026-
  12-21@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261221T090000
 SUMMARY:Distribuição gratuita de pinheiros de Natal (provenientes de desb
  astes)
@@ -20,8 +31,8 @@ URL:https://lykeion.pt/e/distribuicao-gratuita-de-pinheiros-de-natal-proven
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-borboletas-de-proenca-a-nova-24c19-2026-12-21@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Lisbon:20261221T183000
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T090000
 SUMMARY:Exposição - Borboletas de Proença-a-Nova
 LOCATION:Centro Ciência Viva da Floresta\, Proença-a-Nova
 DESCRIPTION:https://www.ccvfloresta.com/actividades/exposicoes-temporarias/

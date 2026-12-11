@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:algebra-and-topology-d9b5a-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T100000
 SUMMARY:Algebra and Topology
 LOCATION:Centro de Análise Matemática Geometria e Sistemas Dinâmicos
@@ -17,7 +17,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nicolas-gues-2026-12-11-10-00-00-00-10h-on-the-tame-homotopy-793ca-2026
  -12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Nicolas Guès\, 2026-12-11/10:00:00+00\, 10h\, On the tame homotopy
   type of knot spaces
@@ -26,5 +26,19 @@ DESCRIPTION:https://math.tecnico.ulisboa.pthttps://math.tecnico.ulisboa.pt/
  seminars/algebra?action=show&amp\,id=7906
 URL:https://lykeion.pt/e/nicolas-gues-2026-12-11-10-00-00-00-10h-on-the-tam
  e-homotopy-793ca.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ragini-singhal-2026-12-15-15-00-00-00-15h-an-inhomogeneous-n-c1345-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Ragini Singhal\, 2026-12-15/15:00:00+00\, 15h\, An Inhomogeneous Ne
+ arly Parallel $G_2$-Structure on the Berger Space and a Sine Cone Desingul
+ arisation
+LOCATION:Centro de Análise Matemática Geometria e Sistemas Dinâmicos
+DESCRIPTION:https://math.tecnico.ulisboa.pthttps://geolis.math.tecnico.ulis
+ boa.pt/seminars?action=show&amp\,id=7911
+URL:https://lykeion.pt/e/ragini-singhal-2026-12-15-15-00-00-00-15h-an-inhom
+ ogeneous-n-c1345.html
 END:VEVENT
 END:VCALENDAR

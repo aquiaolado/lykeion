@@ -6,19 +6,8 @@ X-WR-CALNAME:Pavilhão do Conhecimento - Centro Ciência Viva (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-10@lagenda.pt
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Floresta: Uma Experiência de Raiz
-LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
- ões
-DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
- e-raiz/
-URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
-END:VEVENT
-BEGIN:VEVENT
 UID:acampamento-lunar-d3c51-2026-12-11@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Acampamento Lunar
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
@@ -27,9 +16,20 @@ DESCRIPTION:https://www.esero.pt/acampamento-espacial/2026
 URL:https://lykeion.pt/e/acampamento-lunar-d3c51.html
 END:VEVENT
 BEGIN:VEVENT
+UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-11@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Floresta: Uma Experiência de Raiz
+LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
+ ões
+DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
+ e-raiz/
+URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lancamento-do-livro-o-patrimonio-genetico-portugues-revisita-a4067-2026
  -12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Lançamento do livro: O Património Genético Português Revisitado
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
@@ -41,7 +41,7 @@ URL:https://lykeion.pt/e/lancamento-do-livro-o-patrimonio-genetico-portugue
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-de-natal-2026-05ed7-2026-12-17@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T193000
 SUMMARY:Conferência de Natal 2026
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç

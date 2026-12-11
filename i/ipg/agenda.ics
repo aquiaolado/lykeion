@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:provas-de-mestrado-ciencias-aplicadas-a-saude-f2e24-2026-12-11@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261211T143000
 SUMMARY:Provas de Mestrado – Ciências Aplicadas à Saúde: Cláudia Fili
  pa Batista Patrício
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-c368c-2026
  -12-14@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T143000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica:
   Arafan Djbuguei
@@ -34,9 +34,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-f6653-2026
  -12-16@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T143000
-SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
+SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica:
+  Cátia Gomes
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-enferma
  gem-de-saude-infantil-e-pediatrica/
@@ -46,10 +47,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-educacao-pre-escolar-e-ensino-do-1-o-c-5a938-2026
  -12-17@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T150000
 SUMMARY:Provas de Mestrado em Educação Pré-Escolar e Ensino do 1.º Cicl
- o do Ensino Básico
+ o do Ensino Básico: Ana Raquel Ramos Caldeira da Silva
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-em-educ
  acao-pre-escolar-e-ensino-do-1-o-ciclo-do-ensino-basico-4/
@@ -59,10 +60,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-marketing-e-comunicacao-especializacao-6f098-2026
  -12-17@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T090000
 SUMMARY:Provas de Mestrado em Marketing e Comunicação – Especializaçã
- o em Marketing
+ o em Marketing: Arlete Moreira Fernandes
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-em-mark
  eting-e-comunicacao-especializacao-em-marketing/
@@ -70,9 +71,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-marketing-e-comunicacao-espe
  cializacao-6f098.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-enfermagem-comunitaria-35653-2026-12-17@lagenda.pt
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T100000
+SUMMARY:Provas de Mestrado – Enfermagem Comunitária: Carla Quaresma Braz
+LOCATION:Instituto Politécnico da Guarda\, Guarda
+DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-enferma
+ gem-comunitaria-36/
+URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-comunitaria-35653.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-ciencias-aplicadas-a-saude-3dbca-2026-12-18@lagenda.
  pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T103000
 SUMMARY:Provas de Mestrado – Ciências Aplicadas à Saúde
 LOCATION:Instituto Politécnico da Guarda\, Guarda
@@ -82,20 +94,20 @@ URL:https://lykeion.pt/e/provas-de-mestrado-ciencias-aplicadas-a-saude-3dbc
  a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-enfermagem-comunitaria-1c2bb-2026-12-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+UID:provas-de-mestrado-enfermagem-comunitaria-38cb1-2026-12-18@lagenda.pt
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T143000
 SUMMARY:Provas de Mestrado – Enfermagem Comunitária
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-enferma
  gem-comunitaria-35/
-URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-comunitaria-1c2bb.ht
+URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-comunitaria-38cb1.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-60675-2026
  -12-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T100000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
 LOCATION:Instituto Politécnico da Guarda\, Guarda
@@ -107,7 +119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-15e85-2027
  -01-05@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T103000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
 LOCATION:Instituto Politécnico da Guarda\, Guarda
@@ -119,7 +131,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-gestao-especializacao-em-administracao-pu-bb2a7-2027
  -01-06@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T143000
 SUMMARY:Provas de Mestrado – Gestão – Especialização em Administraç
  ão Pública
@@ -132,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-4209d-2027
  -01-15@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T100000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
 LOCATION:Instituto Politécnico da Guarda\, Guarda
@@ -144,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-e5548-2027
  -01-18@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T100000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica
 LOCATION:Instituto Politécnico da Guarda\, Guarda
@@ -156,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-gestao-especializacao-em-contabilidade-30677-2027-02
  -19@lagenda.pt
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T100000
 SUMMARY:Provas de Mestrado – Gestão – Especialização em Contabilidad
  e
