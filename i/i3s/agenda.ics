@@ -8,11 +8,20 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:13th-mcbiology-symposium-719b8-2027-03-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:13th MCBiology Symposium
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
 DESCRIPTION:https://www.i3s.up.pt/event.php?v=429
 URL:https://lykeion.pt/e/13th-mcbiology-symposium-719b8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:international-health-think-tank-meeting-23be6-2027-04-05@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20270405T090000
+SUMMARY:International Health Think Tank meeting
+LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
+DESCRIPTION:https://www.i3s.up.pt/event.php?v=434
+URL:https://lykeion.pt/e/international-health-think-tank-meeting-23be6.html
 END:VEVENT
 END:VCALENDAR

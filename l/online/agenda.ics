@@ -6,8 +6,20 @@ X-WR-CALNAME:Online (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:apa-bases-de-dados-sobre-psicologia-webinar-ebsco-b0cfa-2026-12-14@lage
+ nda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:APA: Bases de dados sobre Psicologia (webinar Ebsco)
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/apa-bases-de-dados-sobre-psicologia-webinar
+ -ebsco
+URL:https://lykeion.pt/e/apa-bases-de-dados-sobre-psicologia-webinar-ebsco-
+ b0cfa.html
+END:VEVENT
+BEGIN:VEVENT
 UID:minicursos-de-astronomia-a4124-2026-12-14@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T130000
 SUMMARY:Minicursos de Astronomia
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -15,9 +27,32 @@ DESCRIPTION:https://planetario.up.pt/pt/evento/minicurso-astro26
 URL:https://lykeion.pt/e/minicursos-de-astronomia-a4124.html
 END:VEVENT
 BEGIN:VEVENT
+UID:online-talk-4070c-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T180000
+SUMMARY:Online Talk
+LOCATION:Escola Superior de Tecnologia da Saúde de Coimbra\, Coimbra
+DESCRIPTION:https://www.estesc.ipc.pt/eventos/talk-madeinestesc-celebrar-a-
+ nutricao-valorizar-a-nossa-comunidade/
+URL:https://lykeion.pt/e/online-talk-4070c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-jose-daniel-ferreira-carvalho-a-caract-5b1ef-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de mestrado de José Daniel Ferreira Carvalho — A Caracter
+ ização da Motivação e da Satisfação nos Diferentes Regimes de Trabal
+ ho (Híbrido\, Presencial e Remoto)
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-jose-daniel-ferreira-carvalh
+ o-a-caract-5b1ef.html
+END:VEVENT
+BEGIN:VEVENT
 UID:spot-promove-webinar-internacional-sobre-impressao-3d-em-ort-0ffc0-2026
  -12-14@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T190000
 SUMMARY:SPOT promove webinar internacional sobre impressão 3D em Ortopedia
 LOCATION:Sociedade Portuguesa de Ortopedia e Traumatologia
@@ -27,9 +62,46 @@ URL:https://lykeion.pt/e/spot-promove-webinar-internacional-sobre-impressao
  -3d-em-ort-0ffc0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminario-online-beyond-refusal-engaging-abolicionism-in-sci-80c90-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Seminário online: Beyond refusal - Engaging Abolicionism in Scienc
+ e and Technology Studies
+LOCATION:Departamento de Documentos Institucionais
+DESCRIPTION:https://www.iscte-iul.pt/evento/beyond-refusal-engaging-abolici
+ onism-in-science-and-technology-studies
+URL:https://lykeion.pt/e/seminario-online-beyond-refusal-engaging-abolicion
+ ism-in-sci-80c90.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-cheias-quando-o-perigo-transborda-b63d5-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T100000
+SUMMARY:Webinar “Cheias – Quando o perigo transborda
+LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
+DESCRIPTION:https://www.essl.upl.pt/eventos/webinar-cheias-quando-o-perigo-
+ transborda
+URL:https://lykeion.pt/e/webinar-cheias-quando-o-perigo-transborda-b63d5.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ipdj-promove-webinar-sobre-o-impacto-dos-estereotipos-de-gen-7bd8e-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T170000
+SUMMARY:IPDJ promove webinar sobre o impacto dos estereótipos de género n
+ as escolhas profissionais dos jovens
+LOCATION:Instituto Português do Desporto e Juventude IP\, Olivais
+DESCRIPTION:https://ipdj.gov.pt/-/webinar-sobre-impacto-dos-estereotipos-ge
+ nero-nas-escolhas-profissionais-dos-jovens
+URL:https://lykeion.pt/e/ipdj-promove-webinar-sobre-o-impacto-dos-estereoti
+ pos-de-gen-7bd8e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-objecao-de-consciencia-questoes-eticas-na-pratica-fa-ce96a-2026
  -12-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T180000
 SUMMARY:Webinar «Objeção de Consciência – questões éticas na práti
  ca farmacêutica»
@@ -40,8 +112,22 @@ URL:https://lykeion.pt/e/webinar-objecao-de-consciencia-questoes-eticas-na-
  pratica-fa-ce96a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinario-saber-tomar-decisoes-em-contexto-de-lideranca-toma-0330a-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T160000
+SUMMARY:Webinário Saber Tomar Decisões em Contexto de Liderança Tomar de
+ cisões é uma das responsabilidades centrais da liderança e\, simultanea
+ mente\, uma das fontes mais frequentes de ansiedade\, erro e desgast
+LOCATION:Instituto CRIAP\, Porto
+DESCRIPTION:https://www.institutocriap.com/evento/webinario/saber-tomar-dec
+ isoes-em-contexto-de-lideranca
+URL:https://lykeion.pt/e/webinario-saber-tomar-decisoes-em-contexto-de-lide
+ ranca-toma-0330a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
@@ -52,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-online-cirurgia-de-guerra-e-em-contexto-humanita-7ec91-2026
  -12-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Aula aberta online: “Cirurgia de Guerra e em Contexto Humanitári
  o
@@ -63,8 +149,18 @@ URL:https://lykeion.pt/e/aula-aberta-online-cirurgia-de-guerra-e-em-context
  o-humanita-7ec91.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinar-apocv-sessao-de-esclarecimentos-537b0-2026-12-16@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T213000
+SUMMARY:Webinar APOCV: sessão de esclarecimentos
+LOCATION:Sociedade Portuguesa de Oftalmologia
+DESCRIPTION:https://spoftalmologia.pt/evento/webinar-apocv-sessao-de-esclar
+ ecimentos-16-dezembro-2026/
+URL:https://lykeion.pt/e/webinar-apocv-sessao-de-esclarecimentos-537b0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-atlantico-4-16-de-dezembro-df25b-2026-12-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T103000
 SUMMARY:Webinar Atlântico 4 | 16 de dezembro
 LOCATION:Sociedade Portuguesa de Investigação em Educação Matemática
@@ -73,7 +169,7 @@ URL:https://lykeion.pt/e/webinar-atlantico-4-16-de-dezembro-df25b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-atlantico-4-2026-3e117-2026-12-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T163000
 SUMMARY:Webinar Atlântico 4 | 2026
 LOCATION:Sociedade Portuguesa de Investigação em Educação Matemática
@@ -82,7 +178,7 @@ URL:https://lykeion.pt/e/webinar-atlantico-4-2026-3e117.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-sensing-migration-4ed2b-2026-12-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T130000
 SUMMARY:Webinar «Sensing Migration»
 LOCATION:Centro de Estudos Geográficos
@@ -92,7 +188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-citacao-e-bibliografia-com-o-mendeley-73d34-2026-12-16@lagenda.
  pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T110000
 SUMMARY:Webinar “Citação e bibliografia com o Mendeley
 LOCATION:Instituto Superior Técnico
@@ -103,7 +199,7 @@ URL:https://lykeion.pt/e/webinar-citacao-e-bibliografia-com-o-mendeley-73d3
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-em-gestao-edbb6-2026-12-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Provas de Agregação em Gestão
 LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
@@ -114,7 +210,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-josefina-jorge-caires-cultura-organiza-b7d9e-2026
  -12-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Provas de mestrado de Josefina Jorge Caires — Cultura Organizacio
  nal e Internalização de Práticas de Gestão numa Organização Pública
@@ -126,8 +222,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-josefina-jorge-caires-cultur
  a-organiza-b7d9e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:seminario-cegist-closing-the-loop-by-law-textile-epr-in-euro-99b5a-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T143000
+SUMMARY:Seminário CEGIST “Closing the Loop by Law? Textile EPR in Europe
+  as a Research Opportunity
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://tecnico.ulisboa.pt/pt/eventos/seminario-cegist-closing-
+ the-loop-by-law-textile-epr-in-europe-as-a-research-opportunity/
+URL:https://lykeion.pt/e/seminario-cegist-closing-the-loop-by-law-textile-e
+ pr-in-euro-99b5a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-55f2b-2026-12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Webinar · Laboratório Associado de Energia\, Transportes e Aeron
  áutica
@@ -138,36 +247,22 @@ DESCRIPTION:https://www.inegi.pt/pt/eventos/webinar-moving2neutrality-gesta
 URL:https://lykeion.pt/e/webinar-55f2b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:21-12-2026-22-12-2026-a-uniao-europeia-poder-politico-e-cida-62c8b-2026
- -12-21@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:A União Europeia: poder político e cidadania ativa A União Europ
- eia: poder político e cidadania ativa - Seminário para uma cidadania pol
- ítica Informada na UE 21 dezembro Online
-LOCATION:Centro de Estudos Interdisciplinares do Século XX\, Coimbra
-DESCRIPTION:https://www.uc.pt/ceis20/seminarios/a-uniao-europeia-poder-poli
- tico-e-cidadania-ativa/
-URL:https://lykeion.pt/e/21-12-2026-22-12-2026-a-uniao-europeia-poder-polit
- ico-e-cida-62c8b.html
-END:VEVENT
-BEGIN:VEVENT
-UID:05-01-2027-17-02-2027-ciclo-de-oficinas-de-desenvolvimento-p-0495b-2027
+UID:provas-de-doutoramento-de-rogerio-paulo-pais-da-costa-criaca-e3649-2027
  -01-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270105
-SUMMARY:Ciclo de Oficinas de Desenvolvimento Pedagógico e Supervisivo [ No
- vas datas a definir ] Oficinas gratuitas\, em formato online\, dedicado à
-  integração institucional e ao desenvolvi
-LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
-DESCRIPTION:https://www.uc.pt/eseuc/agenda/ciclo-de-oficinas-de-desenvolvim
- ento-pedagogico-e-supervisivo/
-URL:https://lykeion.pt/e/05-01-2027-17-02-2027-ciclo-de-oficinas-de-desenvo
- lvimento-p-0495b.html
+SUMMARY:Provas de doutoramento de Rogério Paulo Pais da Costa — Criaçã
+ o e desenvolvimento de uma comunidade de prática online: o caso da plataf
+ orma e-Fer
+LOCATION:Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
+ mail.com/public/basic.ics
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-rogerio-paulo-pais-da-co
+ sta-criaca-e3649.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-zotero-essencial-e-complementar-88559-2027-01-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 SUMMARY:Webinar – Zotero essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -178,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-online-relacao-de-ajuda-e-plano-individual-e-int-0b64d-2027
  -01-08@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Aula Aberta Online «Relação de Ajuda e Plano Individual e Integr
  ado de Cuidados: Importância Da Comunicação Abordagem de casos prático
@@ -193,7 +288,7 @@ URL:https://lykeion.pt/e/aula-aberta-online-relacao-de-ajuda-e-plano-indivi
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-workshop-de-latex-ef2eb-2027-01-13@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T140000
 SUMMARY:Webinar – Workshop de LaTeX
 LOCATION:Instituto Superior Técnico
@@ -202,9 +297,20 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-workshop-de-la
 URL:https://lykeion.pt/e/webinar-workshop-de-latex-ef2eb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinars-financial-support-at-forward-college-20-jan-532b3-2027-01-13@l
+ agenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Webinars Financial Support at Forward College 20 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_Jcm1sK9YSEyc-Cw-8Q43Yw
+URL:https://lykeion.pt/e/webinars-financial-support-at-forward-college-20-j
+ an-532b3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-gratuito-intervencao-sistemica-a-familia-5e599-2027-01-16@lagen
  da.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Webinar Gratuito «Intervenção Sistémica à Família»
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -217,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-de-biodescodificacao-do-sistema-muscular-esqueletic-2d49b-2027
  -01-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270117T060000
 SUMMARY:Workshop de Biodescodificação do sistema muscular\, esquelético 
  e articular € 65.00 Horas de formação: 6 horas Data: 17 de janeiro de 
@@ -231,7 +337,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-evitar-o-plagio-na-escrita-de-trabalhos-academi-ae1c8-2027
  -01-20@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T163000
 SUMMARY:Webinar – Como evitar o plágio na escrita de trabalhos académic
  os
@@ -242,8 +348,31 @@ URL:https://lykeion.pt/e/webinar-como-evitar-o-plagio-na-escrita-de-trabalh
  os-academi-ae1c8.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinars-how-forward-college-prepares-students-for-a-post-ai-ab29b-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Webinars How Forward College Prepares Students for a Post-AI World 
+ 27 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_nBL5Hc9TTpC0P0K2ytsMvQ
+URL:https://lykeion.pt/e/webinars-how-forward-college-prepares-students-for
+ -a-post-ai-ab29b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinars-forward-college-pre-university-summer-school-13-jan-1a629-2027
+ -01-27@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Webinars Forward College Pre-University Summer School 13 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_0-XQsqhzTQm0Z3McyfrTLw
+URL:https://lykeion.pt/e/webinars-forward-college-pre-university-summer-sch
+ ool-13-jan-1a629.html
+END:VEVENT
+BEGIN:VEVENT
 UID:e3udres2-online-i-living-labs-3271d-2027-01-30@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270130T150000
 SUMMARY:E3udres2 Online I Living Labs
 LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
@@ -253,7 +382,7 @@ URL:https://lykeion.pt/e/e3udres2-online-i-living-labs-3271d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:workshop-tertulia-online-f4231-2027-01-30@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270130T110000
 SUMMARY:Workshop - Tertúlia Online
 LOCATION:Centro de Direito da Família\, Coimbra
@@ -264,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-enfermagem-medico-cirurgica-num-mundo-global-transfo-de50b-2027
  -02-03@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T140000
 SUMMARY:Webinar «Enfermagem Médico-Cirúrgica num Mundo Global: Transform
  ar Cuidados\, Construir o Futuro»
@@ -277,7 +406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-recommendations-for-publishing-in-international-jour-37b83-2027
  -02-03@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T163000
 SUMMARY:Webinar – Recommendations for publishing in international journal
  s
@@ -290,7 +419,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-a-way-forward-on-migration-under-the-portuguese-pres-78e23-2027
  -02-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270205T140000
 SUMMARY:Webinar: A way forward on migration under the Portuguese presidency
   of the European Union?
@@ -302,7 +431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-conhecer-os-servicos-da-biblioteca-do-tecnico-via-zo-18ab0-2027
  -02-06@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T153000
 SUMMARY:Webinar – Conhecer os serviços da Biblioteca do Técnico – via
   Zoom meeting
@@ -314,7 +443,7 @@ URL:https://lykeion.pt/e/webinar-conhecer-os-servicos-da-biblioteca-do-tecn
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-53ff7-2027-02-10@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270210T100000
 SUMMARY:Webinar oficina do canva como criar apresentações dinâmicas e in
  clusivas
@@ -324,19 +453,9 @@ DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-oficina-do-can
 URL:https://lykeion.pt/e/webinar-53ff7.html
 END:VEVENT
 BEGIN:VEVENT
-UID:webinar-osteoartrite-felina-7319d-2027-02-11@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270211T180000
-SUMMARY:Webinar: Osteoartrite Felina
-LOCATION:Associação Portuguesa de Médicos Veterinários Especialistas em
-  Animais de Companhia
-DESCRIPTION:https://apmveac.pt/evento/osteoartrite-felina/
-URL:https://lykeion.pt/e/webinar-osteoartrite-felina-7319d.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-aceder-ao-conhecimento-a-biblioteca-do-tecnico-ajuda-84af5-2027
  -02-12@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270212T100000
 SUMMARY:Webinar – Aceder ao conhecimento: a Biblioteca do Técnico ajuda!
 LOCATION:Instituto Superior Técnico
@@ -347,7 +466,7 @@ URL:https://lykeion.pt/e/webinar-aceder-ao-conhecimento-a-biblioteca-do-tec
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-8bb2b-2027-02-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270217T100000
 SUMMARY:Webinar como fazer uma apresentação de sucesso
 LOCATION:Instituto Superior Técnico
@@ -358,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-conhecer-os-servicos-da-biblioteca-do-ist-via-zoom-4e0ca-2027-
  02-22@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270222T100000
 SUMMARY:Formação – Conhecer os serviços da Biblioteca do IST – via Z
  oom meeting
@@ -371,7 +490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-literacia-em-saude-comunicar-capacitar-e-combater-a-dde4b-2027-
  02-23@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T173000
 SUMMARY:Webinar «Literacia em Saúde: Comunicar\, Capacitar e Combater a D
  esinformação»
@@ -381,24 +500,10 @@ URL:https://lykeion.pt/e/webinar-literacia-em-saude-comunicar-capacitar-e-c
  ombater-a-dde4b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:webinar-de-olhos-postos-nas-manifestacoes-oculares-de-doenca-7bc58-2027
- -02-23@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270223T130000
-SUMMARY:Webinar: De Olhos Postos nas Manifestações Oculares de Doenças S
- istémicas no Cão
-LOCATION:Associação Portuguesa de Médicos Veterinários Especialistas em
-  Animais de Companhia
-DESCRIPTION:https://apmveac.pt/evento/de-olhos-postos-nas-manifestacoes-ocu
- lares-de-doencas-sistemicas-no-cao/
-URL:https://lykeion.pt/e/webinar-de-olhos-postos-nas-manifestacoes-oculares
- -de-doenca-7bc58.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-0e2fc-2027-02-24@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270224T100000
-SUMMARY:Webinar ebsco Discovery Service pesquisa de informação para os tr
+SUMMARY:Webinar ebsco Discovery service pesquisa de informação para os tr
  abalhos académicos
 LOCATION:Instituto Superior Técnico
 DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/webinar-ebsco-discover
@@ -408,7 +513,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-scholar-desvendando-o-labirinto-guia-para-o-deposito-181f7-2027
  -02-26@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T170000
 SUMMARY:Webinar – Scholar\, desvendando o labirinto: guia para o depósit
  o no Repositório Institucional
@@ -421,7 +526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-comportamento-etico-na-ciencia-citar-e-referenciar-e-90894-2027
  -02-27@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T163000
 SUMMARY:Webinar – Comportamento ético na ciência: citar e referenciar e
  m trabalhos científicos – via Zoom meeting
@@ -435,7 +540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-conhecer-os-servicos-da-biblioteca-do-tecnico-via-z-4e0ca-2027
  -03-07@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T100000
 SUMMARY:Formação – Conhecer os serviços da Biblioteca do Técnico – 
  via Zoom meeting
@@ -447,7 +552,7 @@ URL:https://lykeion.pt/e/formacao-conhecer-os-servicos-da-biblioteca-do-tec
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-viver-o-amor-na-adolescencia-87978-2027-03-08@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:Webinar - Viver o Amor na Adolescência
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -458,7 +563,7 @@ URL:https://lykeion.pt/e/webinar-viver-o-amor-na-adolescencia-87978.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-vivencia-do-namoro-saudavel-815d6-2027-03-08@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270308T100000
 SUMMARY:Webinar - Vivência do Namoro Saudável
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -470,7 +575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-a-conversa-com-a-enfermagem-de-saude-infantil-e-pedi-6e750-2027
  -03-10@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270310T090000
 SUMMARY:Webinar - À conversa com a Enfermagem de Saúde Infantil e Pediát
  rica
@@ -483,7 +588,7 @@ URL:https://lykeion.pt/e/webinar-a-conversa-com-a-enfermagem-de-saude-infan
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-5e6cb-2027-03-10@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Webinar revistas científicas onde publicar
 LOCATION:Instituto Superior Técnico
@@ -493,7 +598,7 @@ URL:https://lykeion.pt/e/webinar-5e6cb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-4bdb6-2027-03-11@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270311T143000
 SUMMARY:Webinar human centric Manufacturing
 LOCATION:Laboratório Associado de Energia\, Transportes e Aeronáutica\, C
@@ -505,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-18h30-speed-as-ameacas-hibridas-uma-abordagem-conc-868a6-2027
  -03-13@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270313T120000
 SUMMARY:Seminário: 18h30: SPEED «As ameaças híbridas - uma abordagem co
  ncetual no quadro da UE e da OTAN»
@@ -518,7 +623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-recuperar-informacao-com-a-b-on-via-zoom-meetin-bc18b-2027
  -03-13@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270313T153000
 SUMMARY:Webinar – Como recuperar informação com a b-on – via Zoom mee
  ting
@@ -529,19 +634,8 @@ URL:https://lykeion.pt/e/webinar-como-recuperar-informacao-com-a-b-on-via-z
  oom-meetin-bc18b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:workshop-tertulia-online-6a6fa-2027-03-14@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270314T110000
-SUMMARY:Workshop - Tertúlia Online
-LOCATION:Centro de Direito da Família\, Coimbra
-DESCRIPTION:https://www.centrodedireitodafamilia.org/encontros/workshop-ter
- t%C3%BAlia-online-vamos-conversar-sobre-%E2%80%9Centre-liberdade-e-prote%C
- 3%A7%C3%A3o-das-crian%C3%A7as-e
-URL:https://lykeion.pt/e/workshop-tertulia-online-6a6fa.html
-END:VEVENT
-BEGIN:VEVENT
 UID:ciclo-de-webinarios-de-protecao-de-dados-22-5a699-2027-03-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270315T120000
 SUMMARY:Ciclo de webinários de Proteção de Dados ’22
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -553,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-comportamento-etico-na-ciencia-citar-e-referenciar-dd840-2027-
  03-21@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T170000
 SUMMARY:Formação – Comportamento ético na ciência: citar e referencia
  r em trabalhos científicos – via Zoom meeting
@@ -566,7 +660,7 @@ URL:https://lykeion.pt/e/formacao-comportamento-etico-na-ciencia-citar-e-re
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-0aa15-2027-03-21@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T153000
 SUMMARY:Webinar integração da IA na Academia ferramentas e reflexões ét
  icas
@@ -577,7 +671,7 @@ URL:https://lykeion.pt/e/webinar-0aa15.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-enfermagem-e-o-direito-3471c-2027-03-23@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270323T160000
 SUMMARY:Webinar - Enfermagem e o Direito
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -589,7 +683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-a-conversa-com-a-enfermagem-de-saude-familiar-6e750-2027-03-24@
  lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270324T090000
 SUMMARY:Webinar - À conversa com a Enfermagem de Saúde Familiar
 LOCATION:Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega\
@@ -602,7 +696,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-europeu-media-representation-of-persons-with-disabil-bdb78-2027
  -03-24@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270324T100000
 SUMMARY:Webinar europeu «Media representation of persons with disabilities
   in sport»
@@ -614,7 +708,7 @@ URL:https://lykeion.pt/e/webinar-europeu-media-representation-of-persons-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-migration-and-coronavirus-00b16-2027-03-24@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270324T153000
 SUMMARY:Webinar: Migration and coronavirus
 LOCATION:Observatório da Emigração
@@ -622,20 +716,9 @@ DESCRIPTION:https://observatorioemigracao.pt/np4/7419.html
 URL:https://lykeion.pt/e/webinar-migration-and-coronavirus-00b16.html
 END:VEVENT
 BEGIN:VEVENT
-UID:workshop-tertulia-online-6a6fa-2027-03-27@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270327T110000
-SUMMARY:Workshop - Tertúlia Online
-LOCATION:Centro de Direito da Família\, Coimbra
-DESCRIPTION:https://www.centrodedireitodafamilia.org/encontros/workshop-ter
- t%C3%BAlia-online-vamos-conversar-sobre-%E2%80%9Cprotec%C3%A7%C3%A3o-de-cr
- ian%C3%A7as-e-jovens-em-contexto
-URL:https://lykeion.pt/e/workshop-tertulia-online-6a6fa.html
-END:VEVENT
-BEGIN:VEVENT
 UID:formacao-descubra-os-recursos-de-informacao-da-universidade-f0e89-2027-
  03-28@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T100000
 SUMMARY:Formação – Descubra os recursos de informação da Universidade
   de Lisboa: EDS e B-on – via Zoom meeting
@@ -649,7 +732,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-dedicado-a-mobilidade-nas-cidades-do-amanha-aeaf4-2027-03-28@la
  genda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:Webinar dedicado à Mobilidade nas Cidades do Amanhã
 LOCATION:Centro de Investigação do Território Transportes e Ambiente\, P
@@ -661,7 +744,7 @@ URL:https://lykeion.pt/e/webinar-dedicado-a-mobilidade-nas-cidades-do-amanh
 END:VEVENT
 BEGIN:VEVENT
 UID:webinars-mendeley-20-1357c-2027-03-28@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T153000
 SUMMARY:Webinars Mendeley ― 20
 LOCATION:Instituto Superior Técnico
@@ -671,7 +754,7 @@ URL:https://lykeion.pt/e/webinars-mendeley-20-1357c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-549f9-2027-03-31@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270331T100000
 SUMMARY:Webinar Mendeley essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -682,7 +765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-de-latex-4-de-abril-via-zoom-meeting-9aad7-2027-04-04@lagenda.
  pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270404T140000
 SUMMARY:Workshop de LaTeX ― 4 de abril ― via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -694,7 +777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:no-dia-6-de-abril-decorreu-no-iscte-o-painel-sobre-transform-9215d-2027
  -04-06@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:No dia 6 de Abril decorreu no Iscte o Painel sobre “Transformaç
  ão Digital no Turismo
@@ -706,7 +789,7 @@ URL:https://lykeion.pt/e/no-dia-6-de-abril-decorreu-no-iscte-o-painel-sobre
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-9883d-2027-04-07@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Webinar google sites para promover projetos de investigação
 LOCATION:Instituto Superior Técnico
@@ -717,7 +800,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-recuperar-informacao-com-a-b-on-17687-2027-04-08@lagenda.p
  t
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T100000
 SUMMARY:Webinar ― Como recuperar informação com a b-on
 LOCATION:Instituto Superior Técnico
@@ -729,7 +812,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-como-encontrar-publicacoes-na-b-on-conheca-a-nova-i-afdf8-2027
  -04-11@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270411T100000
 SUMMARY:Formação – Como encontrar publicações na B-on: conheça a nov
  a interface de pesquisa – via Zoom meeting
@@ -743,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-utilizar-a-biblioteca-do-conhecimento-online-b-on-v-f1140-2027
  -04-13@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270413T150000
 SUMMARY:Formação – Utilizar a Biblioteca do Conhecimento Online (b-on) 
  – via Zoom meeting
@@ -756,7 +839,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-fazer-uma-apresentacao-de-sucesso-via-zoom-meet-8bb2b-2027
  -04-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270415T100000
 SUMMARY:Webinar – Como fazer uma apresentação de sucesso – via Zoom m
  eeting
@@ -768,7 +851,7 @@ URL:https://lykeion.pt/e/webinar-como-fazer-uma-apresentacao-de-sucesso-via
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-aberto-de-empreendedorismo-online-cbda8-2027-04-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:Dia Aberto de Empreendedorismo Online
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -778,21 +861,8 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/dia-aberto-de-empreendedorism
 URL:https://lykeion.pt/e/dia-aberto-de-empreendedorismo-online-cbda8.html
 END:VEVENT
 BEGIN:VEVENT
-UID:webinar-de-olhos-postos-na-oftalmologia-felina-7d51d-2027-04-20@lagenda
- .pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270420T120000
-SUMMARY:Webinar: De Olhos Postos na Oftalmologia Felina
-LOCATION:Associação Portuguesa de Médicos Veterinários Especialistas em
-  Animais de Companhia
-DESCRIPTION:https://apmveac.pt/evento/de-olhos-postos-na-oftalmologia-felin
- a/
-URL:https://lykeion.pt/e/webinar-de-olhos-postos-na-oftalmologia-felina-7d5
- 1d.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinars-research-smarter-web-of-science-5b9bd-2027-04-20@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270420T103000
 SUMMARY:Webinars “Research. Smarter.” – Web of Science
 LOCATION:Instituto Superior Técnico
@@ -803,7 +873,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-repositorio-institucional-do-tecnico-scholar-822fb-2027-04-21@l
  agenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270421T163000
 SUMMARY:Webinar – Repositório Institucional do Técnico: Scholar
 LOCATION:Instituto Superior Técnico
@@ -813,29 +883,9 @@ URL:https://lykeion.pt/e/webinar-repositorio-institucional-do-tecnico-schol
  ar-822fb.html
 END:VEVENT
 BEGIN:VEVENT
-UID:workshop-tertulia-online-6a6fa-2027-04-22@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270422T110000
-SUMMARY:Workshop-Tertúlia online
-LOCATION:Centro de Direito da Família\, Coimbra
-DESCRIPTION:https://www.centrodedireitodafamilia.org/encontros/workshop-ter
- t%C3%BAlia-online-vamos-conversar-sobre-%E2%80%9C-voz-da-crian%C3%A7a
-URL:https://lykeion.pt/e/workshop-tertulia-online-6a6fa.html
-END:VEVENT
-BEGIN:VEVENT
-UID:maus-tratos-na-infancia-webinar-687d8-2027-04-24@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270424T150000
-SUMMARY:Maus-Tratos na Infância - webinar
-LOCATION:Ordem dos Advogados
-DESCRIPTION:https://portal.oa.pt/comunicacao/appnews/2026/24-de-abril-maus-
- tratos-na-infancia-webinar/
-URL:https://lykeion.pt/e/maus-tratos-na-infancia-webinar-687d8.html
-END:VEVENT
-BEGIN:VEVENT
 UID:formacao-introducao-ao-mendeley-via-zoom-meeting-2dd7e-2027-04-27@lagen
  da.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270427T150000
 SUMMARY:Formação – Introdução ao Mendeley – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -847,7 +897,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-utilizar-a-biblioteca-do-conhecimento-online-b-on-v-f1140-2027
  -04-27@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270427T100000
 SUMMARY:Formação – Utilizar a Biblioteca do Conhecimento Online (b-on) 
  – via Zoom meeting
@@ -858,23 +908,9 @@ URL:https://lykeion.pt/e/formacao-utilizar-a-biblioteca-do-conhecimento-onl
  ine-b-on-v-f1140.html
 END:VEVENT
 BEGIN:VEVENT
-UID:webinar-actualizacao-em-leishmaniose-abordagem-integrada-do-849ee-2027-
- 04-27@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270427T170000
-SUMMARY:Webinar: Actualização em Leishmaniose - abordagem integrada do c
- ão ao gato
-LOCATION:Associação Portuguesa de Médicos Veterinários Especialistas em
-  Animais de Companhia
-DESCRIPTION:https://apmveac.pt/evento/actualizacao-em-leishmaniose-abordage
- m-integrada-do-cao-ao-gato/
-URL:https://lykeion.pt/e/webinar-actualizacao-em-leishmaniose-abordagem-int
- egrada-do-849ee.html
-END:VEVENT
-BEGIN:VEVENT
 UID:1a-edicao-webinar-conectar-o-cerebro-ao-coracao-21838-2027-04-29@lagend
  a.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:1a Edição Webinar CONECTAR O Cérebro Ao Coração
 LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
@@ -883,22 +919,9 @@ URL:https://lykeion.pt/e/1a-edicao-webinar-conectar-o-cerebro-ao-coracao-21
  838.html
 END:VEVENT
 BEGIN:VEVENT
-UID:simuladores-y-laboratorios-virtuales-en-la-ensenanza-de-las-11da4-2027-
- 04-30@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270430T143000
-SUMMARY:Simuladores y laboratorios virtuales en la enseñanza de las cienci
- as: potenciales y desafíos
-LOCATION:Centro de Investigação em Educação\, Braga
-DESCRIPTION:https://cied.uminho.pt/evento-conferencia/simuladores-y-laborat
- orios-virtuales-en-la-ensenanza-de-las-ciencias-potenciales-y-desafios/
-URL:https://lykeion.pt/e/simuladores-y-laboratorios-virtuales-en-la-ensenan
- za-de-las-11da4.html
-END:VEVENT
-BEGIN:VEVENT
 UID:formacao-mendeley-revisitado-descubra-o-novo-mendeley-refere-0a611-2027
  -05-02@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270502T100000
 SUMMARY:Formação – Mendeley revisitado: descubra o novo Mendeley Refere
  nce Manager – via Zoom meeting
@@ -911,7 +934,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2027-05-02@lagenda.
  pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -922,7 +945,7 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-zotero-via-zoom-meeting-770e
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-88559-2027-05-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T100000
 SUMMARY:Webinar Zotero essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -933,7 +956,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxi-meeting-of-studies-and-debates-on-freshwater-of-santarem-942db-2027
  -05-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T140000
 SUMMARY:XXI Meeting of Studies and Debates on Freshwater of Santarem and th
  e Lower Amazon | 4th and 5th May | Online
@@ -946,7 +969,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-the-effects-of-covid-19-on-mobility-and-citizenship-3f626-2027-
  05-06@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270506T150000
 SUMMARY:Webinar: The effects of covid-19 on mobility and citizenship
 LOCATION:Observatório da Emigração
@@ -957,7 +980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-cienciavitae-plataforma-nacional-de-gestao-curricula-54a5f-2027
  -05-09@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270509T153000
 SUMMARY:Webinar – CIÊNCIAVITAE – Plataforma Nacional de Gestão Curric
  ular – via Zoom meeting
@@ -968,15 +991,30 @@ URL:https://lykeion.pt/e/webinar-cienciavitae-plataforma-nacional-de-gestao
  -curricula-54a5f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:webinar-atualizacao-em-endocrinologia-felina-e7ca0-2027-06-03@lagenda.p
- t
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20270603T170000
-SUMMARY:Webinar: Atualização em Endocrinologia Felina
-LOCATION:Associação Portuguesa de Médicos Veterinários Especialistas em
-  Animais de Companhia
-DESCRIPTION:https://apmveac.pt/evento/atualizacao-em-endocrinologia-felina/
-URL:https://lykeion.pt/e/webinar-atualizacao-em-endocrinologia-felina-e7ca0
- .html
+UID:webinar-series-in-spatial-data-sciences-think-spatially-abou-76d58-2027
+ -05-11@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20270511T123000
+SUMMARY:"Webinar Series in Spatial Data Sciences ...think spatially about y
+ our data sci...
+LOCATION:Centro de Recursos Naturais e Ambiente
+DESCRIPTION:https://cerena.pt/events/webinar-series-spatial-data-sciences-t
+ hink-spatially-about-your-data-science-problems
+URL:https://lykeion.pt/e/webinar-series-in-spatial-data-sciences-think-spat
+ ially-abou-76d58.html
+END:VEVENT
+BEGIN:VEVENT
+UID:formacao-como-pesquisar-e-recuperar-recursos-de-informacao-d-85a6d-2027
+ -05-12@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20270512T150000
+SUMMARY:Formação – Como pesquisar e recuperar recursos de informação 
+ da ULisboa (serviço EDS) – via Zoom meeting
+LOCATION:Instituto Superior Técnico
+DESCRIPTION:https://bist.tecnico.ulisboa.pt/arquivos/formacao-como-pesquisa
+ r-e-recuperar-recursos-de-informacao-da-ulisboa-servico-eds-via-zoom-meeti
+ ng/
+URL:https://lykeion.pt/e/formacao-como-pesquisar-e-recuperar-recursos-de-in
+ formacao-d-85a6d.html
 END:VEVENT
 END:VCALENDAR

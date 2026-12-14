@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CIDP (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:aula-de-jubilacao-do-prof-doutor-paulo-de-sousa-mendes-2f835-2027-05-11
+ @lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270511
+SUMMARY:Aula de Jubilação do Prof. Doutor Paulo de Sousa Mendes
+LOCATION:Centro de Investigação de Direito Privado
+DESCRIPTION:https://www.cidp.pt/noticia/aula-de-jubilacao-do-prof-doutor-pa
+ ulo-de-sousa-mendes/137
+URL:https://lykeion.pt/e/aula-de-jubilacao-do-prof-doutor-paulo-de-sousa-me
+ ndes-2f835.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:IPBeja (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jornadas-create-2027-18c63-2027-01-28@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Jornadas CREATE 2027
+LOCATION:Instituto Politécnico de Beja\, Évora
+DESCRIPTION:https://www.create.uevora.pt/index.php/event/jornadas-create-20
+ 27-2/
+URL:https://lykeion.pt/e/jornadas-create-2027-18c63.html
+END:VEVENT
+END:VCALENDAR

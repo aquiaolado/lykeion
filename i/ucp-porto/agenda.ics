@@ -6,9 +6,18 @@ X-WR-CALNAME:Universidade Católica Portuguesa (Porto) (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:o-que-nos-une-e-o-que-partilhamos-1ae32-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T040000
+SUMMARY:O que nos une é o que partilhamos
+LOCATION:Centro de Enfermagem da Católica\, Porto
+DESCRIPTION:https://enfermagem.porto.ucp.pt/pt-pt
+URL:https://lykeion.pt/e/o-que-nos-une-e-o-que-partilhamos-1ae32.html
+END:VEVENT
+BEGIN:VEVENT
 UID:10th-edition-industrial-marketing-management-imm-summit-9fef9-2027-01-1
  2@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:10th edition - Industrial Marketing Management (IMM) Summit
 LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto

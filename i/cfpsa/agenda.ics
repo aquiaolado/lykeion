@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:aplicar-principios-de-microbiologia-alimentar-6e79f-2027-01-11@lagenda.
  pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Aplicar princípios de microbiologia alimentar
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -19,7 +19,7 @@ URL:https://lykeion.pt/e/aplicar-principios-de-microbiologia-alimentar-6e79
 END:VEVENT
 BEGIN:VEVENT
 UID:confecionar-massas-folhadas-3ee5b-2027-01-11@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Confecionar massas folhadas
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -29,7 +29,7 @@ URL:https://lykeion.pt/e/confecionar-massas-folhadas-3ee5b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planear-e-organizar-a-producao-de-cozinha-45901-2027-01-11@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Planear e organizar a produção de cozinha
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perfil-e-potencial-do-empreendedor-diagnostico-desenvolvimen-547f6-2027
  -01-13@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Perfil e Potencial do Empreendedor - Diagnóstico / Desenvolvimento
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -52,7 +52,7 @@ URL:https://lykeion.pt/e/perfil-e-potencial-do-empreendedor-diagnostico-des
 END:VEVENT
 BEGIN:VEVENT
 UID:introducao-as-tecnicas-basicas-de-cozinha-96e99-2027-01-14@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Introdução às técnicas básicas de cozinha
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -62,9 +62,21 @@ URL:https://lykeion.pt/e/introducao-as-tecnicas-basicas-de-cozinha-96e99.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
+UID:aplicacoes-informaticas-na-otica-do-utilizador-839d8-2027-01-18@lagenda
+ .pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20270118T123000
+SUMMARY:Aplicações informáticas na ótica do utilizador
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/13832.html?order_by=-1
+URL:https://lykeion.pt/e/aplicacoes-informaticas-na-otica-do-utilizador-839
+ d8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:participar-na-implementacao-de-um-sistema-de-gestao-da-quali-0fa78-2027
  -01-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Participar na implementação de um sistema de gestão da qualidade
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -74,13 +86,35 @@ URL:https://lykeion.pt/e/participar-na-implementacao-de-um-sistema-de-gesta
  o-da-quali-0fa78.html
 END:VEVENT
 BEGIN:VEVENT
+UID:projetos-de-organizacao-de-eventos-planeamento-e-gestao-85517-2027-01-1
+ 8@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Projetos de Organização de Eventos - Planeamento e Gestão
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/8568.html?order_by=-1
+URL:https://lykeion.pt/e/projetos-de-organizacao-de-eventos-planeamento-e-g
+ estao-85517.html
+END:VEVENT
+BEGIN:VEVENT
 UID:saber-comer-para-bem-viver-337b6-2027-01-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T120000
 SUMMARY:Saber comer para bem viver
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
  as
 DESCRIPTION:https://www.cfpsa.pt/courses/show/17808.html?order_by=-1
 URL:https://lykeion.pt/e/saber-comer-para-bem-viver-337b6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:executar-mixologia-no-servico-de-bar-e26e7-2027-01-19@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Executar Mixologia no serviço de bar
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18250.html?order_by=-1
+URL:https://lykeion.pt/e/executar-mixologia-no-servico-de-bar-e26e7.html
 END:VEVENT
 END:VCALENDAR

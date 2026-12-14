@@ -6,21 +6,21 @@ X-WR-CALNAME:UAlg (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-one-memory-worth-a-thousand-pieces-of-paper-bedc5-2026-12-13@
- lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20261213T170000
-SUMMARY:Exposição «One Memory Worth a Thousand Pieces of Paper»
-LOCATION:Universidade do Algarve\, Faro
-DESCRIPTION:https://www.ualg.pt/exposicao-one-memory-worth-thousand-pieces-
- paper
-URL:https://lykeion.pt/e/exposicao-one-memory-worth-a-thousand-pieces-of-pa
- per-bedc5.html
+UID:apa-bases-de-dados-sobre-psicologia-webinar-ebsco-b0cfa-2026-12-14@lage
+ nda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:APA: Bases de dados sobre Psicologia (webinar Ebsco)
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/apa-bases-de-dados-sobre-psicologia-webinar
+ -ebsco
+URL:https://lykeion.pt/e/apa-bases-de-dados-sobre-psicologia-webinar-ebsco-
+ b0cfa.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cardiotech-satellite-event-cardiovascular-imaging-innovation-bf5f5-2026
  -12-14@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261214T090000
 SUMMARY:CardioTech Satellite Event: Cardiovascular Imaging Innovation & Tra
  nslation
@@ -31,9 +31,65 @@ URL:https://lykeion.pt/e/cardiotech-satellite-event-cardiovascular-imaging-
  innovation-bf5f5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:exposicao-one-memory-worth-a-thousand-pieces-of-paper-bedc5-2026-12-14@
+ lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T170000
+SUMMARY:Exposição «One Memory Worth a Thousand Pieces of Paper»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://www.ualg.pt/exposicao-one-memory-worth-thousand-pieces-
+ paper
+URL:https://lykeion.pt/e/exposicao-one-memory-worth-a-thousand-pieces-of-pa
+ per-bedc5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-aquacultura-e-pescas-ramo-pescas-02189-2026-12-14
+ @lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de Mestrado em Aquacultura e Pescas - Ramo Pescas
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-aquacultura-e-pescas-
+ ramo-pescas-9
+URL:https://lykeion.pt/e/provas-de-mestrado-em-aquacultura-e-pescas-ramo-pe
+ scas-02189.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-ciencias-biomedicas-mecanismos-de-doen-d044c-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de Mestrado em Ciências Biomédicas - Mecanismos de Doença
+ s
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-ciencias-biomedicas-m
+ ecanismos-de-doencas-27
+URL:https://lykeion.pt/e/provas-de-mestrado-em-ciencias-biomedicas-mecanism
+ os-de-doen-d044c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-gestao-de-pme-db625-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Provas de Mestrado em Gestão de PME
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-gestao-de-pme-8
+URL:https://lykeion.pt/e/provas-de-mestrado-em-gestao-de-pme-db625.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-sistemas-de-concentracao-solar-fe26f-2026-12-17@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T104000
+SUMMARY:Seminário Sistemas de concentração solar
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://ise.ualg.pt/seminario-sistemas-de-concentracao-solar
+URL:https://lykeion.pt/e/seminario-sistemas-de-concentracao-solar-fe26f.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-83fbb-2027
  -01-06@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T114500
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
@@ -46,7 +102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -01-06@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T100000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -59,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -01-07@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T104500
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -72,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciac-pldis-promove-3-o-summit-internacional-sobre-literacia-045ab-2027-
  01-19@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:CIAC-PLDIS promove 3.º Summit Internacional sobre Literacia Digita
  l e Inclusão Social e lança Chamada para Artigos Científicos
@@ -86,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-83fbb-2027
  -01-19@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T153000
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
@@ -99,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-o-emprego-dos-teus-sonhos-seria-um-trab-e70b6-2027
  -01-20@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T153000
 SUMMARY:Palestra Equipa UAlg «O emprego dos teus sonhos...seria um trabalh
  o digno?»
@@ -111,7 +167,7 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-o-emprego-dos-teus-sonhos-ser
 END:VEVENT
 BEGIN:VEVENT
 UID:7-o-seminario-de-inverno-do-ise-ualg-9f069-2027-01-23@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270123T190000
 SUMMARY:7.º Seminário de Inverno do ISE-UALG
 LOCATION:Universidade do Algarve\, Faro
@@ -122,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -02-04@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270204T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -135,7 +191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -03-04@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270304T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -148,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-grafos-o-caminho-mais-curto-a4f99-2027-03-16@lagen
  da.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270316T143500
 SUMMARY:Palestra Equipa UAlg «Grafos - o caminho mais curto»
 LOCATION:Universidade do Algarve\, Faro
@@ -160,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-voluntariado-fazer-o-bem-aos-outros-o-q-acee9-2027
  -03-23@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270323T110000
 SUMMARY:Palestra Equipa UAlg «Voluntariado: fazer o bem aos outros o que f
  az por mim?»
@@ -173,7 +229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-internacional-paisagem-representacao-percecao-e-ide-a12d8-2027
  -04-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:Colóquio Internacional: Paisagem\, Representação\, Perceção e 
  Identidade
@@ -186,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-coloquio-cinemas-do-mediterraneo-o-cinema-da-europa-medit-e571e-2027
  -04-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:IV Colóquio Cinemas do Mediterrâneo – O Cinema da Europa Medite
  rrânea. Novas perspectivas para o século XXI

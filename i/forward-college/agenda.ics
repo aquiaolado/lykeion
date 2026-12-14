@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Forward College (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:webinars-financial-support-at-forward-college-20-jan-532b3-2027-01-13@l
+ agenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Webinars Financial Support at Forward College 20 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_Jcm1sK9YSEyc-Cw-8Q43Yw
+URL:https://lykeion.pt/e/webinars-financial-support-at-forward-college-20-j
+ an-532b3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinars-how-forward-college-prepares-students-for-a-post-ai-ab29b-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Webinars How Forward College Prepares Students for a Post-AI World 
+ 27 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_nBL5Hc9TTpC0P0K2ytsMvQ
+URL:https://lykeion.pt/e/webinars-how-forward-college-prepares-students-for
+ -a-post-ai-ab29b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinars-forward-college-pre-university-summer-school-13-jan-1a629-2027
+ -01-27@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Webinars Forward College Pre-University Summer School 13 Jan.
+LOCATION:Forward College
+DESCRIPTION:https://zoom.us/webinar/register/WN_0-XQsqhzTQm0Z3McyfrTLw
+URL:https://lykeion.pt/e/webinars-forward-college-pre-university-summer-sch
+ ool-13-jan-1a629.html
+END:VEVENT
+END:VCALENDAR

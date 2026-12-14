@@ -7,12 +7,22 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:desafio-das-pontes-c27cb-2026-12-17@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T140000
 SUMMARY:«Desafio das Pontes»
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
 DESCRIPTION:https://braganca.cienciaviva.pt/4678/_desafio-das-pontes_---17-
  de-dezembro
 URL:https://lykeion.pt/e/desafio-das-pontes-c27cb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:noite-de-reis-observacao-astronomica-5bee0-2027-01-06@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T203000
+SUMMARY:Noite de Reis - Observação Astronómica
+LOCATION:Centro Ciência Viva de Bragança\, Bragança
+DESCRIPTION:https://braganca.cienciaviva.pt/3855/noite-de-reis---observacao
+ -astronomica---6-de-janeiro-2027
+URL:https://lykeion.pt/e/noite-de-reis-observacao-astronomica-5bee0.html
 END:VEVENT
 END:VCALENDAR

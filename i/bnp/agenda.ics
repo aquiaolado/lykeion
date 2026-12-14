@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:BNP (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:seminario-a-paisagem-e-os-filhos-da-noite-5a62c-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T143000
+SUMMARY:SEMINÁRIO | A Paisagem e os Filhos da Noite
+LOCATION:Biblioteca Nacional de Portugal\, Alvalade
+DESCRIPTION:http://www.bnportugal.pt
+URL:https://lykeion.pt/e/seminario-a-paisagem-e-os-filhos-da-noite-5a62c.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:workshop-inquisitorial-records-and-transcultural-people-the-c680b-2026-
+ 12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T093000
+SUMMARY:WORKSHOP | Inquisitorial Records and Transcultural People: The View
+  from Early Modern Portugal and its Empire
+LOCATION:Biblioteca Nacional de Portugal\, Alvalade
+DESCRIPTION:http://www.bnportugal.pt
+URL:https://lykeion.pt/e/workshop-inquisitorial-records-and-transcultural-p
+ eople-the-c680b.html
+END:VEVENT
+END:VCALENDAR

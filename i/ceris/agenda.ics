@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CERIS (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ceris-seminar-the-geometry-of-earthquake-shaking-understandi-6eeb8-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T153000
+SUMMARY:CERIS Seminar “The Geometry of Earthquake Shaking​. Understandi
+ ng and modelling response-spectrum directionality​” by Rajesh Rupakhet
+ y
+LOCATION:Civil Engineering Research and Innovation for Sustainability
+DESCRIPTION:https://ceris.pt/event/ceris-seminar-the-geometry-of-earthquake
+ -shaking-understanding-and-modelling-response-spectrum-directionality-by-r
+ ajesh-rupakhety/
+URL:https://lykeion.pt/e/ceris-seminar-the-geometry-of-earthquake-shaking-u
+ nderstandi-6eeb8.html
+END:VEVENT
+END:VCALENDAR

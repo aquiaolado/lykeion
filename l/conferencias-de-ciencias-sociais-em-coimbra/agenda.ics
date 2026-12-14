@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:22-10-2026-22-12-2026-exposicao-itinerante-landscape-togethe-275dc-2026
- -12-13@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20261213T170000
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T170000
 SUMMARY:Exposição itinerante Landscape Together
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
  oimbra
@@ -20,9 +20,30 @@ URL:https://lykeion.pt/e/22-10-2026-22-12-2026-exposicao-itinerante-landsca
  pe-togethe-275dc.html
 END:VEVENT
 BEGIN:VEVENT
+UID:online-talk-4070c-2026-12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T180000
+SUMMARY:Online Talk
+LOCATION:Escola Superior de Tecnologia da Saúde de Coimbra\, Coimbra
+DESCRIPTION:https://www.estesc.ipc.pt/eventos/talk-madeinestesc-celebrar-a-
+ nutricao-valorizar-a-nossa-comunidade/
+URL:https://lykeion.pt/e/online-talk-4070c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:15-12-26-aula-aberta-523f7-2026-12-15@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Aula aberta behind the Business global careers João Tomé Mariana 
+ Simões Vieira
+LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/feuc/eventos/aula-aberta-behind-the-business-
+ global-careers-joao-tome-mariana-simoes-vieira/
+URL:https://lykeion.pt/e/15-12-26-aula-aberta-523f7.html
+END:VEVENT
+BEGIN:VEVENT
 UID:seminario-a-cooperacao-na-era-da-crise-como-as-relacoes-econ-07b65-2026
  -12-16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T150000
 SUMMARY:Seminário: A Cooperação na Era da Crise: como as relações econ
  ómicas estão a definir novas cartografias da Ajuda Pública ao Desenvolv
@@ -34,22 +55,9 @@ URL:https://lykeion.pt/e/seminario-a-cooperacao-na-era-da-crise-como-as-rel
  acoes-econ-07b65.html
 END:VEVENT
 BEGIN:VEVENT
-UID:18-12-26-i-jornadas-qualidade-e-inovacao-em-enfermagem-desaf-7c6f9-2026
- -12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261218
-SUMMARY:I Jornadas: Qualidade e Inovação em Enfermagem: desafios para o e
- nsino e a prática na era da Inteligência Artificial A ESEUC promove\,…
-LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
-DESCRIPTION:https://www.uc.pt/eseuc/agenda/i-jornadas-qualidade-e-inovacao-
- em-enfermagem/
-URL:https://lykeion.pt/e/18-12-26-i-jornadas-qualidade-e-inovacao-em-enferm
- agem-desaf-7c6f9.html
-END:VEVENT
-BEGIN:VEVENT
 UID:slovenian-premiere-of-outlasting-living-archives-of-older-qu-03a6e-2026
  -12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T100000
 SUMMARY:Slovenian Premiere of Outlasting – Living Archives of Older Queer
  s \, followed by panel discussion
@@ -60,23 +68,9 @@ URL:https://lykeion.pt/e/slovenian-premiere-of-outlasting-living-archives-o
  f-older-qu-03a6e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:21-12-2026-22-12-2026-a-uniao-europeia-poder-politico-e-cida-62c8b-2026
- -12-21@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:A União Europeia: poder político e cidadania ativa A União Europ
- eia: poder político e cidadania ativa - Seminário para uma cidadania pol
- ítica Informada na UE 21 dezembro Online
-LOCATION:Centro de Estudos Interdisciplinares do Século XX\, Coimbra
-DESCRIPTION:https://www.uc.pt/ceis20/seminarios/a-uniao-europeia-poder-poli
- tico-e-cidadania-ativa/
-URL:https://lykeion.pt/e/21-12-2026-22-12-2026-a-uniao-europeia-poder-polit
- ico-e-cida-62c8b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:seminario-racismo-eugenia-e-violencia-de-estado-representaco-91abc-2027
  -01-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T140000
 SUMMARY:Seminário: Racismo\, Eugenia e Violência de Estado: representaç
  ões sociais e resistências
@@ -89,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuidin-2-0-avaliar-saude-mental-dos-cuidadores-informais-3f479-2027-01-
  16@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:CuidIn 2.0: Avaliar saúde mental dos cuidadores informais
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -99,22 +93,8 @@ URL:https://lykeion.pt/e/cuidin-2-0-avaliar-saude-mental-dos-cuidadores-inf
  ormais-3f479.html
 END:VEVENT
 BEGIN:VEVENT
-UID:21-01-2027-22-01-2027-ii-congresso-internacional-de-enfermag-dd8e7-2027
- -01-21@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270121
-SUMMARY:II Congresso Internacional de Enfermagem de Saúde Infantil e Pedi
- átrica - Garantir Direitos\, Humanizar Cuidados\, Transformar Vidas Congr
- esso Internacional dedicado à Enfermagem d
-LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
-DESCRIPTION:https://www.uc.pt/eseuc/agenda/ii-congresso-internacional-enf-s
- aude-infantil-pediatrica/
-URL:https://lykeion.pt/e/21-01-2027-22-01-2027-ii-congresso-internacional-d
- e-enfermag-dd8e7.html
-END:VEVENT
-BEGIN:VEVENT
 UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T093000
 SUMMARY:Congresso 'Direito da Saúde em Transição'
 LOCATION:Centro de Direito Biomédico\, Coimbra
@@ -124,7 +104,7 @@ URL:https://lykeion.pt/e/congresso-direito-da-saude-em-transicao-9335d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-miguel-bandeira-jeronimo-f2b84-2027-04-05@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Seminário: Miguel Bandeira Jerónimo
 LOCATION:Centro de História da Sociedade e da Cultura\, Coimbra
@@ -134,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tripla-cooperacao-internacional-para-uma-economia-circular-g-b8bd9-2027
  -04-20@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:Tripla Cooperação Internacional para uma Economia Circular Global
 LOCATION:Associação CECOLAB – Collaborative Laboratory Towards Circular

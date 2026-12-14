@@ -7,10 +7,34 @@ X-WR-CALNAME:Conferências e seminários de humanidades e artes em Braga (L
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:coloquio-de-homenagem-a-carlos-mendes-de-sousa-972fc-2026-12-14@lagenda
+ .pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T090000
+SUMMARY:Colóquio de Homenagem a Carlos Mendes de Sousa
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://eventos.cehum.elach.uminho.pt/CMSousa2026/
+URL:https://lykeion.pt/e/coloquio-de-homenagem-a-carlos-mendes-de-sousa-972
+ fc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-30-anos-30-alumni-30-percursos-celebra-as-tres-dec-7722e-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:Exposição «30 anos + 30 alumni + 30 percursos» celebra as três
+  décadas da EAAD
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69555
+URL:https://lykeion.pt/e/exposicao-30-anos-30-alumni-30-percursos-celebra-a
+ s-tres-dec-7722e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-pelo-corpo-e0e7e-2026-
- 12-13@lagenda.pt
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
+ 12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
 SUMMARY:Exposição “rio Seiva Vapor – do RIO AO Mar\, Passando Pelo Co
  rpo
 LOCATION:Universidade do Minho\, Guimarães
@@ -20,20 +44,9 @@ URL:https://lykeion.pt/e/exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-p
  elo-corpo-e0e7e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:coloquio-de-homenagem-a-carlos-mendes-de-sousa-972fc-2026-12-14@lagenda
- .pt
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T090000
-SUMMARY:Colóquio de Homenagem a Carlos Mendes de Sousa
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://eventos.cehum.elach.uminho.pt/CMSousa2026/
-URL:https://lykeion.pt/e/coloquio-de-homenagem-a-carlos-mendes-de-sousa-972
- fc.html
-END:VEVENT
-BEGIN:VEVENT
 UID:51-o-aniversario-da-escola-de-letras-artes-e-ciencias-humana-f67cf-2026
  -12-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:51.º Aniversário da Escola de Letras\, Artes e Ciências Humanas 
  da UMinho
@@ -46,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encerramento-da-exposicao-30-anos-30-alumni-30-percursos-mar-e0e7e-2026
  -12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:Encerramento da exposição «30 anos + 30 alumni + 30 percursos» 
  marcado por Mesa Redonda
@@ -59,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-museu-eaad-be94e-2026-
  12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T180000
 SUMMARY:Exposição Até 18 de dezembro de 2026 | 10h00-18h00 | Museu EAAD\
  , Campus de Azurém\, Guimarães
@@ -71,9 +84,9 @@ URL:https://lykeion.pt/e/exposicao-ate-18-de-dezembro-de-2026-10h00-18h00-m
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-be94e-2026-12-18@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T180000
-SUMMARY:Exposição ensaios de tectónica digital
+SUMMARY:Exposição ensaios de Tectónica digital
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
 DESCRIPTION:https://lab2pt.net/exhibitions/exposicao-ensaios-de-tectonica-d
  igital
@@ -82,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b-2026-12-31@lagenda.p
  t
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Chamada de trabalhos para a Revista PSIAX#10
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
@@ -93,7 +106,7 @@ URL:https://lykeion.pt/e/chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-ad233-2027-01-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T210000
 SUMMARY:Amor em busca de si mesmo
 LOCATION:Espaço Vita\, Braga
@@ -103,7 +116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vanesa-trivino-beyond-construction-and-biology-an-emergentis-55983-2027
  -01-15@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T100000
 SUMMARY:Vanesa Triviño // Beyond Construction and Biology: An Emergentist 
  Account of Sex-Gender Classes
@@ -115,7 +128,7 @@ URL:https://lykeion.pt/e/vanesa-trivino-beyond-construction-and-biology-an-
 END:VEVENT
 BEGIN:VEVENT
 UID:hugo-drochon-elites-and-democracy-26e36-2027-03-04@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Lisbon:20270304T150000
 SUMMARY:Hugo Drochon // Elites and Democracy
 LOCATION:Centro de Ética Política e Sociedade\, Braga

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Engenharia de Recursos Minerais e Energéticos
+  (DER) (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:der-talks-blasting-at-snowy-2-0-2de77-2026-12-15@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T123000
+SUMMARY:DER Talks: Blasting at Snowy 2.0
+LOCATION:Departamento de Engenharia de Recursos Minerais e Energéticos (DE
+ R)
+DESCRIPTION:https://der.tecnico.ulisboa.pt/eventos/alumni/der-talks-blastin
+ g-at-snowy-2-0-2
+URL:https://lykeion.pt/e/der-talks-blasting-at-snowy-2-0-2de77.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Molecular Structural and Cellular Microbiology (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:masters-thesis-in-computational-biology-and-bioinformatics-r-b1752-2026
+ -12-14@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261214T100000
+SUMMARY:Master’s Thesis in Computational Biology and Bioinformatics: Rica
+ rdo Bernardo Reis
+LOCATION:Molecular Structural and Cellular Microbiology\, Oeiras
+DESCRIPTION:https://www.itqb.unl.pt/events/masters-thesis-in-computational-
+ biology-and-bioinformatics-ricardo-bernardo-reis/
+URL:https://lykeion.pt/e/masters-thesis-in-computational-biology-and-bioinf
+ ormatics-r-b1752.html
+END:VEVENT
+BEGIN:VEVENT
+UID:metallanucleosides-synthesis-and-applications-dbd9b-2026-12-16@lagenda.
+ pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T120000
+SUMMARY:Metallanucleosides: Synthesis and Applications
+LOCATION:Molecular Structural and Cellular Microbiology\, Oeiras
+DESCRIPTION:https://www.itqb.unl.pt/events/ana-petronilho-2/
+URL:https://lykeion.pt/e/metallanucleosides-synthesis-and-applications-dbd9
+ b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-science-comes-to-town-19022-2026-12-18@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T180000
+SUMMARY:Lançamento Science Comes to Town
+LOCATION:Molecular Structural and Cellular Microbiology\, Oeiras
+DESCRIPTION:https://www.itqb.unl.pt/events/lancamento-science-comes-to-town
+ /
+URL:https://lykeion.pt/e/lancamento-science-comes-to-town-19022.html
+END:VEVENT
+END:VCALENDAR

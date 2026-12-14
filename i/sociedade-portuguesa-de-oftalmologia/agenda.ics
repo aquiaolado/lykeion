@@ -6,8 +6,18 @@ X-WR-CALNAME:Sociedade Portuguesa de Oftalmologia (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:webinar-apocv-sessao-de-esclarecimentos-537b0-2026-12-16@lagenda.pt
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T213000
+SUMMARY:Webinar APOCV: sessão de esclarecimentos
+LOCATION:Sociedade Portuguesa de Oftalmologia
+DESCRIPTION:https://spoftalmologia.pt/evento/webinar-apocv-sessao-de-esclar
+ ecimentos-16-dezembro-2026/
+URL:https://lykeion.pt/e/webinar-apocv-sessao-de-esclarecimentos-537b0.html
+END:VEVENT
+BEGIN:VEVENT
 UID:18-o-congresso-eucornea-80a2a-2027-05-14@lagenda.pt
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270514
 SUMMARY:18.º Congresso EuCornea
 LOCATION:Sociedade Portuguesa de Oftalmologia
