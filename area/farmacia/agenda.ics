@@ -9,7 +9,7 @@ BEGIN:VEVENT
 UID:provas-de-mestrado-integrado-em-ciencias-farmaceuticas-c67b0-2026-12-15
  @lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T170000
 SUMMARY:Provas de Mestrado Integrado em Ciências Farmacêuticas
 LOCATION:Universidade do Algarve\, Faro
 DESCRIPTION:https://fct.ualg.pt/provas-de-mestrado-integrado-em-ciencias-fa
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 UID:provas-de-mestrado-de-isabel-maria-janeiro-mestre-fisiopatol-4f15e-2026
  -12-15@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T170000
 SUMMARY:Provas de mestrado de Isabel Maria Janeiro Mestre — Fisiopatologi
  a e Farmacoterapia da Doença Bipolar
 LOCATION:Universidade do Algarve\, Faro

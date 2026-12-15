@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:jornadas-de-contratacao-publica-76b68-2026-12-16@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261216
+DTSTART;TZID=Europe/Lisbon:20261216T090000
 SUMMARY:Jornadas de Contratação Pública
 LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
 DESCRIPTION:https://eventos.utad.pt/evento/jornadas-contratacao-publica/

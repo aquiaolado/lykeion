@@ -376,7 +376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T093000
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
 DESCRIPTION:https://www.ihmt.unl.pt/events/xvii-jornadas-cientificas-do-ihm
@@ -2023,20 +2023,6 @@ DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/3-de-maio-speed-segredo-de
  -estado-em-mocambique
 URL:https://lykeion.pt/e/seminario-speed-segredo-de-estado-em-mocambique-57
  a58.html
-END:VEVENT
-BEGIN:VEVENT
-UID:10-a-conferencia-de-lisboa-musica-e-instrumentos-musicais-ch-57371-2027
- -05-04@lagenda.pt
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270504
-SUMMARY:10.ª Conferência de Lisboa: Música e Instrumentos Musicais Chine
- ses
-LOCATION:Instituto de Etnomusicologia - Centro de Estudos em Música e Dan
- ça
-DESCRIPTION:https://www.inetmd.pt/eventos/10-a-conferencia-de-lisboa-musica
- -e-instrumentos-musicais-chineses/
-URL:https://lykeion.pt/e/10-a-conferencia-de-lisboa-musica-e-instrumentos-m
- usicais-ch-57371.html
 END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-alojamento-local-plataformas-digitais-e-protecao-do-0c5ba-2027

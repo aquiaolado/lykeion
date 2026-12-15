@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T093000
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
 DESCRIPTION:https://www.ihmt.unl.pt/events/xvii-jornadas-cientificas-do-ihm

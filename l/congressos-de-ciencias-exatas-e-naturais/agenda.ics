@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T093000
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
 DESCRIPTION:https://www.ihmt.unl.pt/events/xvii-jornadas-cientificas-do-ihm
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-contratacao-publica-76b68-2026-12-16@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261216
+DTSTART;TZID=Europe/Lisbon:20261216T090000
 SUMMARY:Jornadas de Contratação Pública
 LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
 DESCRIPTION:https://eventos.utad.pt/evento/jornadas-contratacao-publica/

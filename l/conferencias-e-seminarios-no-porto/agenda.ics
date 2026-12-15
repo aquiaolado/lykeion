@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:aula-aberta-a-relacao-entre-geracoes-enquanto-processo-pedag-67c5c-2026
  -12-15@lagenda.pt
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
+DTSTART;TZID=Europe/Lisbon:20261215T103000
 SUMMARY:Aula Aberta “A Relação Entre Gerações Enquanto Processo Pedag
  ógico Intencional
 LOCATION:Departamento de Arquitetura e Multimédia Gallaecia\, Porto
@@ -207,19 +207,6 @@ DESCRIPTION:https://ucibio.iucs.cespu.pt/?q=content/feline-biomarkers-multi
  modal-approach-diagnostic-prognostic-and-monitoring-palliative
 URL:https://lykeion.pt/e/feline-biomarkers-a-multimodal-approach-for-diagno
  stic-progn-5d064.html
-END:VEVENT
-BEGIN:VEVENT
-UID:gaia-assinala-o-centenario-de-maria-barroso-com-exposicao-e-cc941-2026-
- 12-15@lagenda.pt
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Lisbon:20261215T160000
-SUMMARY:Gaia assinala o centenário de Maria Barroso com exposição e cicl
- o de conferências
-LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
-DESCRIPTION:https://www.cm-gaia.pt/pt/eventos/gaia-assinala-o-centenario-de
- -maria-barroso-com-exposicao-e-ciclo-de-conferencias/
-URL:https://lykeion.pt/e/gaia-assinala-o-centenario-de-maria-barroso-com-ex
- posicao-e-cc941.html
 END:VEVENT
 BEGIN:VEVENT
 UID:havia-sempre-mais-para-ver-joaquim-guerreiro-viana-jorge-190-ad41a-2026
