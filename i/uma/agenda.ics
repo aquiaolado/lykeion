@@ -6,21 +6,8 @@ X-WR-CALNAME:UMa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:reflexoes-ciclo-de-conferencias-do-conselho-pedagogico-unive-1fa7f-2026
- -12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T143000
-SUMMARY:ReflexõES - Ciclo de Conferências do Conselho Pedagógico Univers
- itário 14.30 - 16:30 | Edifício da Reitoria\, Colégio dos Jesuitas
-LOCATION:Universidade da Madeira\, Funchal
-DESCRIPTION:https://www.uma.pt/noticias/reflexoes-ciclo-de-conferencias-do-
- conselho-pedagogico-universitario
-URL:https://lykeion.pt/e/reflexoes-ciclo-de-conferencias-do-conselho-pedago
- gico-unive-1fa7f.html
-END:VEVENT
-BEGIN:VEVENT
 UID:last-minute-seminars-befcd-2026-12-15@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261215T090000
 SUMMARY:Last minute seminars
 LOCATION:Centro de Química da Madeira\, Funchal
@@ -31,7 +18,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-alexandra-maria-ascenso-fernandes-fina-68803-2026
  -12-15@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de mestrado de Alexandra Maria Ascenso Fernandes — Financi
  ng Models for Supporting Circular Economy Practices: The Case of the Auton
@@ -45,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-consultar-documentacao-edital-o-contri-57b6a-2026
  -12-15@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Provas de mestrado de Consultar Documentação Edital — O Contrib
  uto da Tecnologia para a Redução do Desperdício e o Reforço da Sustent
@@ -57,10 +44,24 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-consultar-documentacao-edita
  l-o-contri-57b6a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-petra-sofia-nunes-silva-educacao-matem-6c361-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Provas de mestrado de Petra Sofia Nunes Silva — Educação Matem
+ átca Crítica no estudo das Funções no 7o ano : Uma investigação sobr
+ e a prática pedagógica.
+LOCATION:Universidade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-petra-sofia-nunes-silva-educ
+ acao-matem-6c361.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-a-engenharia-fisica-e-computacional-na-industria-de-63666-2026
  -12-16@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261216
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T163000
 SUMMARY:Palestra: A Engenharia Física e Computacional na indústria de alt
  a tecnologia 16:30 | Campus da Penteada\, Anfiteatro 4
 LOCATION:Universidade da Madeira\, Funchal
@@ -70,9 +71,35 @@ URL:https://lykeion.pt/e/palestra-a-engenharia-fisica-e-computacional-na-in
  dustria-de-63666.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-milton-david-vieira-velosa-mestrado-me-499ad-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Provas de mestrado de Milton David Vieira Velosa — Mestrado - Mes
+ trado em Ensino de Educação Física nos Ensinos Básico e Secundário
+LOCATION:Universidade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-milton-david-vieira-velosa-m
+ estrado-me-499ad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-carlos-miguel-sousa-milho-mestrado-mes-15e64-2026
+ -12-17@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:Provas de mestrado de Carlos Miguel Sousa Milho — Mestrado - Mest
+ rado em Ensino de Educação Física nos Ensinos Básico e Secundário
+LOCATION:Universidade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-carlos-miguel-sousa-milho-me
+ strado-mes-15e64.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-josefina-jorge-caires-cultura-organiza-b7d9e-2026
  -12-17@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Provas de mestrado de Josefina Jorge Caires — Cultura Organizacio
  nal e Internalização de Práticas de Gestão numa Organização Pública
@@ -86,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-filipa-maria-rodrigues-rego-mestrado-m-d76a2-2027
  -01-06@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de mestrado de Filipa Maria Rodrigues Rego — Mestrado - Me
  strado em Educação Pré-Escolar e Ensino do 1o Ciclo do Ensino Básico
@@ -99,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-jessica-raquel-mendes-do-espirito-sant-f213e-2027
  -01-06@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de mestrado de Jéssica Raquel Mendes do Espírito Santo —
   Impactos Económicos e Financeiros na Transição Energética de Fuelóle
@@ -113,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mesa-tematica-forcas-motrizes-para-a-inclusao-aderir-reinter-51d4e-2027
  -01-08@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T093000
 SUMMARY:Mesa Temática: Forças motrizes para a inclusão: Aderir\, reinter
  pretar\, mobilizar!
@@ -124,8 +151,22 @@ URL:https://lykeion.pt/e/mesa-tematica-forcas-motrizes-para-a-inclusao-ader
  ir-reinter-51d4e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ana-catarina-vieira-fernandes-a-percec-7e369-2027
+ -01-28@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Provas de mestrado de Ana Catarina Vieira Fernandes — A perceçã
+ o sobre as artes nos processos de educação e bem-estar dos adultos e ido
+ sos institucionalizados com perturbações mentais: Um estudo de ca
+LOCATION:Universidade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-catarina-vieira-fernande
+ s-a-percec-7e369.html
+END:VEVENT
+BEGIN:VEVENT
 UID:5th-cqm-annual-meeting-38b77-2027-02-03@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:5th CQM Annual Meeting
 LOCATION:Centro de Química da Madeira\, Funchal
@@ -136,7 +177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxii-coloquio-cie-uma-e-ii-congresso-internacional-de-educac-702da-2027
  -02-23@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:XXII Colóquio CIE-UMa e II Congresso Internacional de Educação
 LOCATION:Centro de Investigação em Educação\, Funchal
@@ -148,7 +189,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mesa-tematica-a-fusao-de-ciclos-no-ensino-basico-que-projeto-cef45-2027
  -03-19@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:Mesa Temática: A Fusão de Ciclos no Ensino Básico: Que projeto p
  iloto para o ano 2027-2028?

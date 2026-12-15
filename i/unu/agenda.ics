@@ -6,21 +6,9 @@ X-WR-CALNAME:UNU (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:seminar-dag-hammarskjold-and-japans-accession-to-the-united-3294d-2026-
- 12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T090000
-SUMMARY:Seminar: Dag Hammarskjöld and Japan’s Accession to the United Na
- tions: Lessons for International Peace
-LOCATION:United Nations University\, Guimarães
-DESCRIPTION:https://unu.edu/events
-URL:https://lykeion.pt/e/seminar-dag-hammarskjold-and-japans-accession-to-t
- he-united-3294d.html
-END:VEVENT
-BEGIN:VEVENT
 UID:united-nations-university-program-on-digital-technology-and-b4476-2027-
  01-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T090000
 SUMMARY:United Nations University Program on Digital Technology and Sustain
  able Development
@@ -29,5 +17,15 @@ LOCATION:United Nations University Operating Unit on Policy-Driven Electron
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/united-nations-university-program-on-digital-techn
  ology-and-b4476.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dresden-nexus-conference-2027-e536f-2027-04-27@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270427T090000
+SUMMARY:Dresden Nexus Conference 2027
+LOCATION:United Nations University\, Guimarães
+DESCRIPTION:https://unu.edu/resource-nexus/conference/dresden-nexus-confere
+ nce-2027
+URL:https://lykeion.pt/e/dresden-nexus-conference-2027-e536f.html
 END:VEVENT
 END:VCALENDAR

@@ -7,8 +7,17 @@ X-WR-CALNAME:i3S – Instituto de Investigação e Inovação em Saúde (Ly
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:vi-msc-open-day-9a928-2027-02-05@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270205T140000
+SUMMARY:VI MSc Open Day
+LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
+DESCRIPTION:https://www.i3s.up.pt/event.php?v=437
+URL:https://lykeion.pt/e/vi-msc-open-day-9a928.html
+END:VEVENT
+BEGIN:VEVENT
 UID:13th-mcbiology-symposium-719b8-2027-03-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:13th MCBiology Symposium
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
@@ -17,7 +26,7 @@ URL:https://lykeion.pt/e/13th-mcbiology-symposium-719b8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:international-health-think-tank-meeting-23be6-2027-04-05@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270405T090000
 SUMMARY:International Health Think Tank meeting
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto

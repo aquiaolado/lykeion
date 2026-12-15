@@ -6,9 +6,18 @@ X-WR-CALNAME:Departamento de Educação e Psicologia (DEP) (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:jornadas-de-contratacao-publica-76b68-2026-12-16@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Jornadas de Contratação Pública
+LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
+DESCRIPTION:https://eventos.utad.pt/evento/jornadas-contratacao-publica/
+URL:https://lykeion.pt/e/jornadas-de-contratacao-publica-76b68.html
+END:VEVENT
+BEGIN:VEVENT
 UID:workshop-comunicacao-interpessoal-pilar-de-vida-2c260-2026-12-17@lagend
  a.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T150000
 SUMMARY:Workshop – Comunicação Interpessoal\, Pilar de Vida
 LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
@@ -20,7 +29,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-iberico-4gm-granitos-geomorfologia-geoquimica-geoc-4e1b8-2027
  -04-23@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270423T090000
 SUMMARY:Seminário Ibérico 4GM – Granitos: Geomorfologia\, Geoquímica\,
   Geocronologia\, Mineralizações

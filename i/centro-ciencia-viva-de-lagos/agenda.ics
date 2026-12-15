@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:astronomia-no-centro-ciencia-viva-de-lagos-18-dezembro-19h00-3ca98-2026
  -12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T190000
 SUMMARY:Astronomia No Centro Ciência Viva de Lagos 18 dezembro 19h00 Centr
  o Ciência Viva de Lagos
@@ -20,12 +20,51 @@ URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
 END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-ccvlagos-53c4c-2026-12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T190000
 SUMMARY:Astronomia no CCVLagos
 LOCATION:Centro Ciência Viva de Lagos\, Lagos
 DESCRIPTION:https://lagos.cienciaviva.pt/12982/astronomia-no-ccvlagos-|-18-
  de-dezembro-19h00
 URL:https://lykeion.pt/e/astronomia-no-ccvlagos-53c4c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
+ 01-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T190000
+SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
+  Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16435-astronomia-no-c
+ entro-ciência-viva-de-lagos_16435
+URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-15-jane
+ iro-19h00-6fa2d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ciencia-em-familia-segredos-vivos-24-janeiro-10h30-centro-ci-32559-2027
+ -01-24@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+SUMMARY:Ciência Em Família | Segredos Vivos 24 janeiro 10h30 Centro Ciên
+ cia Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16446-ciência-em-fam
+ ília-segredos-vivos
+URL:https://lykeion.pt/e/ciencia-em-familia-segredos-vivos-24-janeiro-10h30
+ -centro-ci-32559.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aniversario-do-centro-ciencia-viva-de-lagos-maior-de-idade-m-dd07d-2027
+ -01-30@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270130T140000
+SUMMARY:Aniversário do Centro Ciência Viva de Lagos | Maior de idade\, ma
+ s sempre curioso 30 janeiro 14h00 Centro Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16455-aniversário-do
+ -centro-ciência-viva-de-lagos-maior-de-idade\,-mas-sempre-curioso
+URL:https://lykeion.pt/e/aniversario-do-centro-ciencia-viva-de-lagos-maior-
+ de-idade-m-dd07d.html
 END:VEVENT
 END:VCALENDAR

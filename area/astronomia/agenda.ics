@@ -6,9 +6,9 @@ X-WR-CALNAME:Astronomia e Espaço (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T100000
+UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T100000
 SUMMARY:Antropo(cénico): No tempo dos Humanos
 LOCATION:Museu Nacional de História Natural e da Ciência\, Santo António
 DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
@@ -16,9 +16,9 @@ DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
 URL:https://lykeion.pt/e/antropo-cenico-no-tempo-dos-humanos-da89b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-painel-vicente-78be9-2026-12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T090000
+UID:exposicao-painel-vicente-78be9-2026-12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T090000
 SUMMARY:Exposição Painel Vicente
 LOCATION:Escola Superior de Teatro e Cinema\, Amadora
 DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-painel-vicente-cendre
@@ -26,29 +26,8 @@ DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-painel-vicente-cendre
 URL:https://lykeion.pt/e/exposicao-painel-vicente-78be9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:minicursos-de-astronomia-a4124-2026-12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T130000
-SUMMARY:Minicursos de Astronomia
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:https://planetario.up.pt/pt/evento/minicurso-astro26
-URL:https://lykeion.pt/e/minicursos-de-astronomia-a4124.html
-END:VEVENT
-BEGIN:VEVENT
-UID:requisite-e-leia-da-biblioteca-da-faculdade-de-ciencias-soci-34347-2026
- -12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-SUMMARY:Requisite e Leia da Biblioteca da Faculdade de Ciências Sociais e 
- Humanas dedicado à «Diversidade\, Inclusão e Solidariedade»
-LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Covilhã
-DESCRIPTION:https://www.ubi.pt/Evento/24255
-URL:https://lykeion.pt/e/requisite-e-leia-da-biblioteca-da-faculdade-de-cie
- ncias-soci-34347.html
-END:VEVENT
-BEGIN:VEVENT
 UID:jantar-debate-antonio-costa-silva-936ad-2026-12-15@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Jantar - Debate António Costa Silva
 LOCATION:Ordem dos Engenheiros
@@ -57,8 +36,32 @@ DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/jantar-debate-ant
 URL:https://lykeion.pt/e/jantar-debate-antonio-costa-silva-936ad.html
 END:VEVENT
 BEGIN:VEVENT
+UID:requisite-e-leia-da-biblioteca-da-faculdade-de-ciencias-soci-34347-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Requisite e Leia da Biblioteca da Faculdade de Ciências Sociais e 
+ Humanas dedicado à «Diversidade\, Inclusão e Solidariedade»
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Covilhã
+DESCRIPTION:https://www.ubi.pt/Evento/24255
+URL:https://lykeion.pt/e/requisite-e-leia-da-biblioteca-da-faculdade-de-cie
+ ncias-soci-34347.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ser-preciso-ser-aqui-conversas-com-pessoas-dotadas-de-minuci-d99e4-2026
+ -12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T180000
+SUMMARY:Ser Preciso\, Ser Aqui: Conversas com Pessoas Dotadas de Minúcia
+LOCATION:Teatro Académico de Gil Vicente\, Coimbra
+DESCRIPTION:https://tagv.pt/agenda/ser-preciso-ser-aqui-conversas-com-pesso
+ as-dotadas-de-minucia-3/
+URL:https://lykeion.pt/e/ser-preciso-ser-aqui-conversas-com-pessoas-dotadas
+ -de-minuci-d99e4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:xvii-jornadas-cientificas-do-ihmt-nova-ad881-2026-12-15@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:XVII Jornadas Científicas do Ihmt Nova
 LOCATION:Instituto de Higiene e Medicina Tropical
@@ -69,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de-lancamento-da-escola-ciencia-viva-2026-2027-be979-2026-12-16@lagenda
  .pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T030000
 SUMMARY:De lançamento da Escola Ciência Viva 2026/2027
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -80,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bullying-e-cyberbullying-a-conversa-com-inspetor-pedro-azeve-b9a68-2026
  -12-17@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T140000
 SUMMARY:Bullying e cyberbullying – “À conversa com... Inspetor Pedro A
  zevedo” – 17 de dezembro – 14h00 (Inscrições Gratuitas)
@@ -93,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-centro-ciencia-viva-de-lagos-18-dezembro-19h00-3ca98-2026
  -12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T190000
 SUMMARY:Astronomia No Centro Ciência Viva de Lagos 18 dezembro 19h00 Centr
  o Ciência Viva de Lagos
@@ -105,7 +108,7 @@ URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-18-deze
 END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-ccvlagos-53c4c-2026-12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T190000
 SUMMARY:Astronomia no CCVLagos
 LOCATION:Centro Ciência Viva de Lagos\, Lagos
@@ -115,7 +118,7 @@ URL:https://lykeion.pt/e/astronomia-no-ccvlagos-53c4c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-cafe-ec1ff-2026-12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T130000
 SUMMARY:Fórum Café · Instituto de Educação da Universidade de Lisboa
 LOCATION:Instituto de Educação da Universidade de Lisboa
@@ -124,7 +127,7 @@ URL:https://lykeion.pt/e/forum-cafe-ec1ff.html
 END:VEVENT
 BEGIN:VEVENT
 UID:mais-perto-das-estrelas-dezembro-2026-ef4ef-2026-12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T210000
 SUMMARY:Mais Perto das Estrelas – dezembro 2026
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -134,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-natal-da-lua-e-de-saturno-observacao-astronomica-8d7b6-2026-12-18@lag
  enda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T210000
 SUMMARY:O Natal da Lua e de Saturno (Observação Astronómica)
 LOCATION:Centro Multimeios de Espinho\, Espinho
@@ -145,7 +148,7 @@ URL:https://lykeion.pt/e/o-natal-da-lua-e-de-saturno-observacao-astronomica
 END:VEVENT
 BEGIN:VEVENT
 UID:observacao-astronomica-com-telescopios-ef4ef-2026-12-18@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T210000
 SUMMARY:Observação astronómica com telescópios
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -154,7 +157,7 @@ URL:https://lykeion.pt/e/observacao-astronomica-com-telescopios-ef4ef.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-3clipse-7b4cd-2026-12-19@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261219T160000
 SUMMARY:Planetário do Porto- 3CLIPSE
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -164,7 +167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-31673-2026-12-19@lagend
  a.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261219T150000
 SUMMARY:Planetário do Porto- O Vitor e a Sofia vão à Lua
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -174,7 +177,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-31
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-ha-formas-no-espaco-9fc64-2026-12-26@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20261226T150000
 SUMMARY:Planetário do Porto- Há Formas no Espaço
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -183,7 +186,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
 END:VEVENT
 BEGIN:VEVENT
 UID:noite-de-reis-observacao-astronomica-5bee0-2027-01-06@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T203000
 SUMMARY:Noite de Reis - Observação Astronómica
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -192,8 +195,21 @@ DESCRIPTION:https://braganca.cienciaviva.pt/3855/noite-de-reis---observacao
 URL:https://lykeion.pt/e/noite-de-reis-observacao-astronomica-5bee0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
+ 01-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T190000
+SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
+  Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16435-astronomia-no-c
+ entro-ciência-viva-de-lagos_16435
+URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-15-jane
+ iro-19h00-6fa2d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciencia-e-sociedade-5645b-2027-01-29@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T100000
 SUMMARY:Ciência e Sociedade
 LOCATION:Centro em Rede de Investigacao em Antropologia
@@ -203,7 +219,7 @@ URL:https://lykeion.pt/e/ciencia-e-sociedade-5645b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-horizonte-europa-67204-2027-02-08@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270208T143000
 SUMMARY:Jornadas Horizonte Europa
 LOCATION:Centro de Estudos em Inovação Tecnologia e Políticas de Desenvo
@@ -214,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-delfim-dos-santos-bismarck-alvares-991ae-2027
  -02-10@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Provas de doutoramento de Delfim dos Santos Bismarck Álvares Ferre
  ira — Aveiro e o seu termo - Espaço e Sociedade (Séculos X a XVI)
@@ -227,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipo-lisboa-promove-jornadas-sobre-bem-estar-humano-e-planeta-5436b-2027
  -02-19@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T090000
 SUMMARY:IPO Lisboa promove Jornadas sobre bem estar humano e planetário | 
  19 fevereiro 2027
@@ -240,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uma-imagem-com-uma-arvore-no-centro-dividida-em-galhos-secos-85cfd-2027
  -02-23@lagenda.pt
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261215T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T150000
 SUMMARY:Uma imagem com uma árvore no centro\, dividida em galhos secos num
   campo seco e com folhas verdes na outra metade num campo verdejante
@@ -251,16 +267,12 @@ URL:https://lykeion.pt/e/uma-imagem-com-uma-arvore-no-centro-dividida-em-ga
  lhos-secos-85cfd.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-voluntariado-sau-c6044-2027
- -04-29@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270429
-SUMMARY:IPDJ dinamiza espaço na Ovibeja com foco no Voluntariado\, Saúde 
- e Mobilidade
-LOCATION:Instituto Português do Desporto e Juventude IP
-DESCRIPTION:https://ipdj.gov.pt/-/ipdj-dinamiza-espaco-na-ovibeja-com-foco-
- no-voluntariado-saude-e-mobilidade
-URL:https://lykeion.pt/e/ipdj-dinamiza-espaco-na-ovibeja-com-foco-no-volunt
- ariado-sau-c6044.html
+UID:protocols-of-planetary-sensibility-dc9a5-2027-05-12@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270512
+SUMMARY:Protocols of Planetary Sensibility
+LOCATION:Instituto de História Contemporânea
+DESCRIPTION:https://ihc.fcsh.unl.pt/events/protocols-planetary-sensibility/
+URL:https://lykeion.pt/e/protocols-of-planetary-sensibility-dc9a5.html
 END:VEVENT
 END:VCALENDAR

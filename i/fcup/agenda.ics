@@ -6,12 +6,37 @@ X-WR-CALNAME:Faculdade de Ciências da Universidade do Porto (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-o-caminho-da-beleza-1d9fd-2026-12-14@lagenda.pt
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Lisbon:20261214T160000
+UID:dcc-talks-uma-introducao-a-sistemas-de-reescrita-de-termos-570da-2026-1
+ 2-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T143000
+SUMMARY:DCC Talks | Uma Introdução a Sistemas de Reescrita de Termos
+LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/dcc-talks-uma-introducao-a-sist
+ emas-de-reescrita
+URL:https://lykeion.pt/e/dcc-talks-uma-introducao-a-sistemas-de-reescrita-d
+ e-termos-570da.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-o-caminho-da-beleza-1d9fd-2026-12-15@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261215T160000
 SUMMARY:Exposição | O Caminho da Beleza
 LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
 DESCRIPTION:https://www.up.pt/eventos/event/exposicao-caminho-beleza
 URL:https://lykeion.pt/e/exposicao-o-caminho-da-beleza-1d9fd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc-talks-on-the-design-of-programming-languages-for-safe-an-56a34-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:Dcc Talks | On the design of programming languages for safe and eff
+ icient quantum computing
+LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/dcc-talks-on-the-design-of-prog
+ ramming-languages
+URL:https://lykeion.pt/e/dcc-talks-on-the-design-of-programming-languages-f
+ or-safe-an-56a34.html
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CETAPS (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:https-www-cetaps-com-events-dickens-150-1bdb5-2027-02-14@lagenda.pt
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Conferência e palestra · Centre for English\, Translation\, and A
+ nglo-Portuguese Studies
+LOCATION:Centre for English\, Translation\, and Anglo-Portuguese Studies
+DESCRIPTION:https://www.cetaps.com/events/dickens-150/
+URL:https://lykeion.pt/e/https-www-cetaps-com-events-dickens-150-1bdb5.html
+END:VEVENT
+END:VCALENDAR
