@@ -6,6 +6,15 @@ X-WR-CALNAME:Planetário do Porto - Centro Ciência Viva (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:academia-da-robotica-20262027-4e764-2026-12-16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T020000
+SUMMARY:Academia da Robótica 2026–2027
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
+URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
+END:VEVENT
+BEGIN:VEVENT
 UID:de-lancamento-da-escola-ciencia-viva-2026-2027-be979-2026-12-16@lagenda
  .pt
 DTSTAMP:20261216T000000Z
@@ -53,6 +62,15 @@ LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
 DESCRIPTION:
 URL:https://lykeion.pt/e/planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-31
  673.html
+END:VEVENT
+BEGIN:VEVENT
+UID:planetario-do-porto-somos-os-guardioes-68265-2026-12-23@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261223T160000
+SUMMARY:Planetário do Porto- Somos os Guardiões
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:
+URL:https://lykeion.pt/e/planetario-do-porto-somos-os-guardioes-68265.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planettario-do-porto-biosfera-da-escuridao-96180-2026-12-26@lagenda.pt

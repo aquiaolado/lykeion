@@ -6,6 +6,18 @@ X-WR-CALNAME:Faculdade de Letras da Universidade de Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:artis-workshops-de-historia-da-arte-e-patrimonio-1db2b-2026-12-16@lagen
+ da.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T110000
+SUMMARY:Artis + [workshops de História da Arte e Património
+LOCATION:Faculdade de Letras da Universidade de Lisboa\, Santo António
+DESCRIPTION:http://www.artis.letras.ulisboa.pt/eventos\,9\,2454\,detalhe.as
+ px
+URL:https://lykeion.pt/e/artis-workshops-de-historia-da-arte-e-patrimonio-1
+ db2b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:hphil-seminar-december-10-2026-854fc-2026-12-17@lagenda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20261217T160000
@@ -160,6 +172,16 @@ DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-h
  istoria-historia-moderna-e-da-expansao-europeia?Itemid=0
 URL:https://lykeion.pt/e/provas-de-mestrado-em-historia-historia-moderna-e-
  da-expansa-b2778.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-32ab4-2027-01-06@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T090000
+SUMMARY:Colóquio novos caminhos nos estudos Comparatistas
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/coloquio-novos-caminhos
+ -nos-estudos-comparatistas-1
+URL:https://lykeion.pt/e/coloquio-32ab4.html
 END:VEVENT
 BEGIN:VEVENT
 UID:curso-livre-da-ideia-a-publicacao-investigacao-em-humanidade-a97d9-2027

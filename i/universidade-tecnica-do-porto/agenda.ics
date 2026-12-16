@@ -22,7 +22,7 @@ BEGIN:VEVENT
 UID:workshop-6aa3d-2026-12-16@lagenda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T190000
-SUMMARY:Workshop mapping science with bibliometrix
+SUMMARY:Workshop mapping Science with bibliometrix
 LOCATION:CIICESI\, Felgueiras
 DESCRIPTION:https://ciicesi.estg.ipp.pt/event/workshop-mapping-science-with
  -bibliometrix
@@ -33,8 +33,7 @@ UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Provas Públicas de Mestrado
-LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
- Sistemas de Informação\, Felgueiras
+LOCATION:Escola Superior de Tecnologia e Gestão\, Felgueiras
 DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
  iqas-1
 URL:https://lykeion.pt/e/provas-publicas-de-mestrado-e3dc2.html
@@ -174,6 +173,20 @@ DESCRIPTION:https://www.iscap.pt/cei/masterclass-do-mestrado-em-intercultur
  usiness-school-pestana-hotel-group-29-de-abril-1830-sala-015/
 URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
  or-busines-b760c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:masterclass-rethinking-development-through-culture-sustainab-b2bd0-2027
+ -05-14@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20270514T183000
+SUMMARY:Masterclass “Rethinking Development Through Culture: Sustainabili
+ ty\, Gender and Business Practices
+LOCATION:Centro de Estudos Interculturais\, Matosinhos
+DESCRIPTION:https://www.iscap.pt/cei/masterclass-rethinking-development-thr
+ ough-culture-sustainability-gender-and-business-practices-14-de-maio-18-30
+ -sala-204/
+URL:https://lykeion.pt/e/masterclass-rethinking-development-through-culture
+ -sustainab-b2bd0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gmb-conference-global-marketing-business-innovation-strategy-dfcc6-2027

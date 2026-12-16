@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UMaia (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-joao-luis-linhares-cibrao-da-silva-7a5ce-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Provas de doutoramento de João Luís Linhares Cibrão da Silva —
+  Agrupamento De Escolas Alberto Sampaio
+LOCATION:Universidade da Maia\, Maia
+DESCRIPTION:https://www.umaia.pt/pt/ensino/provas-publicas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-joao-luis-linhares-cibra
+ o-da-silva-7a5ce.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-goncalo-beca-marques-teixeira-cost-0f5a9-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Provas de doutoramento de Gonçalo Beça Marques Teixeira Costa —
+  Fresenius Medical Care Nehprocare Braga
+LOCATION:Universidade da Maia\, Maia
+DESCRIPTION:https://www.umaia.pt/pt/ensino/provas-publicas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-goncalo-beca-marques-tei
+ xeira-cost-0f5a9.html
+END:VEVENT
+END:VCALENDAR

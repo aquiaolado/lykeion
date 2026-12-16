@@ -6,6 +6,15 @@ X-WR-CALNAME:Engenharia Eletrotécnica e de Computadores (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:academia-da-robotica-20262027-4e764-2026-12-16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T020000
+SUMMARY:Academia da Robótica 2026–2027
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:https://planetario.up.pt/pt/evento/robotica26_27
+URL:https://lykeion.pt/e/academia-da-robotica-20262027-4e764.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-relatorio-de-pratica-de-ensino-supervi-bb557-2026
  -12-16@lagenda.pt
 DTSTAMP:20261216T000000Z
@@ -36,7 +45,7 @@ BEGIN:VEVENT
 UID:exposicao-be94e-2026-12-18@lagenda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T180000
-SUMMARY:Exposição ensaios de tectónica digital
+SUMMARY:Exposição ensaios de Tectónica digital
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
 DESCRIPTION:https://lab2pt.net/exhibitions/exposicao-ensaios-de-tectonica-d
  igital

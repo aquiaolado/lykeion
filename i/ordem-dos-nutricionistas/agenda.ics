@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ordem dos Nutricionistas (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:curso-breve-on-comunicacao-clinica-e-estrategias-motivaciona-f08a4-2026
+ -12-16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T143000
+SUMMARY:Curso Breve ON - Comunicação Clínica e Estratégias Motivacionai
+ s
+LOCATION:Ordem dos Nutricionistas\, Porto
+DESCRIPTION:https://www.ordemdosnutricionistas.pt/evento.php?id=1473
+URL:https://lykeion.pt/e/curso-breve-on-comunicacao-clinica-e-estrategias-m
+ otivaciona-f08a4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-o-nutricionista-e-o-marketing-alimentar-0a83f-2026-12-17@lagend
+ a.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261217T143000
+SUMMARY:Webinar - O Nutricionista e o Marketing Alimentar
+LOCATION:Ordem dos Nutricionistas\, Porto
+DESCRIPTION:https://www.ordemdosnutricionistas.pt/evento.php?id=1493
+URL:https://lykeion.pt/e/webinar-o-nutricionista-e-o-marketing-alimentar-0a
+ 83f.html
+END:VEVENT
+END:VCALENDAR

@@ -6,6 +6,17 @@ X-WR-CALNAME:Livros e estudos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:apresentacao-de-livro-os-majores-de-maio-a4a85-2026-12-16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20261216T150000
+SUMMARY:Apresentação de livro “Os Majores de Maio
+LOCATION:Museu do Abade de Baçal\, Bragança
+DESCRIPTION:https://www.mabadebacal.gov.pt/event-item/apresentacao-de-livro
+ -os-majores-de-maio/
+URL:https://lykeion.pt/e/apresentacao-de-livro-os-majores-de-maio-a4a85.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:apresentacao-do-livro-38def-2026-12-16@lagenda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20261216T180000
@@ -14,19 +25,6 @@ LOCATION:Biblioteca Francisco Pereira de Moura
 DESCRIPTION:https://www.iseg.ulisboa.pt/event/apresentacao-do-livro-gestao-
  semantica-platitudes/
 URL:https://lykeion.pt/e/apresentacao-do-livro-38def.html
-END:VEVENT
-BEGIN:VEVENT
-UID:lancamento-do-livro-o-patrimonio-genetico-portugues-revisita-a4067-2026
- -12-16@lagenda.pt
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Lançamento do livro: O Património Genético Português Revisitado
-LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
- ões
-DESCRIPTION:https://www.pavconhecimento.pt/programacao-geral/o-patrimonio-g
- enetico-portugues-revisitado
-URL:https://lykeion.pt/e/lancamento-do-livro-o-patrimonio-genetico-portugue
- s-revisita-a4067.html
 END:VEVENT
 BEGIN:VEVENT
 UID:beira-lancamento-do-livro-desterros-e-continuidade-de-carlos-6fb40-2026
@@ -199,5 +197,17 @@ DESCRIPTION:https://ined.ese.ipp.pt/index.php/pt/eventos/apresentacao-publi
  ca-do-projeto-o-25-de-abril-e-democracia-portuguesa-visibilidade-e
 URL:https://lykeion.pt/e/apresentacao-publica-do-projeto-o-25-de-abril-e-a-
  democracia-aa6b4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:apresentacao-do-livro-estrategia-de-seguranca-nacional-2f5db-2027-05-14
+ @lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20270514T120000
+SUMMARY:Apresentação do livro «Estratégia de Segurança Nacional»
+LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
+DESCRIPTION:https://cedis.novalaw.unl.pt/eventos/14-de-maio-apresentacao-do
+ -livro-estrategia-de-seguranca-nacional
+URL:https://lykeion.pt/e/apresentacao-do-livro-estrategia-de-seguranca-naci
+ onal-2f5db.html
 END:VEVENT
 END:VCALENDAR

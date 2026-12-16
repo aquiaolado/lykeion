@@ -6,6 +6,20 @@ X-WR-CALNAME:Prazos de bolsas\, prémios e concursos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:prazo-euraxess-mphil-project-assure-ai-security-assurance-framework-ai-
+ assi@lykeion.pt
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Prazo: MPhil Project: ASSURE-AI: A Security Assurance Framework for
+  AI-Assisted Software Development
+DESCRIPTION:Technological University Dublin. https://euraxess.ec.europa.eu/
+ jobs/funding/mphil-project-assure-ai-security-assurance-framework-ai-assis
+ ted-software-development
+URL:https://euraxess.ec.europa.eu/jobs/funding/mphil-project-assure-ai-secu
+ rity-assurance-framework-ai-assisted-software-development
+END:VEVENT
+BEGIN:VEVENT
 UID:prazo-euraxess-erratum-notice-concerning-period-between-5-and-19-novemb
  er@lykeion.pt
 DTSTAMP:20261216T000000Z
@@ -40,17 +54,6 @@ DESCRIPTION:Comissão Europeia (Horizonte Europa). https://ec.europa.eu/inf
  HORIZON-EIE-2027-02-CONNECT-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01
-END:VEVENT
-BEGIN:VEVENT
-UID:prazo-euraxess-fulbright-hildeman-fellowship-sweden-usa-0@lykeion.pt
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Prazo: Fulbright Hildeman Fellowship (Sweden to USA)
-DESCRIPTION:Fulbright Commission Sweden. https://euraxess.ec.europa.eu/jobs
- /funding/fulbright-hildeman-fellowship-sweden-usa-0
-URL:https://euraxess.ec.europa.eu/jobs/funding/fulbright-hildeman-fellowshi
- p-sweden-usa-0
 END:VEVENT
 BEGIN:VEVENT
 UID:prazo-eu-erc-2027-cog@lykeion.pt

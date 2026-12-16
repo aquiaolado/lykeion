@@ -7,6 +7,18 @@ X-WR-CALNAME:Conferências e seminários de ciências sociais em Setúbal (
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:dcm-de-portas-abertas-para-58-alunos-do-ensino-secundario-4893e-2026-12
+ -16@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:DCM de portas abertas para 58 alunos do Ensino Secundário
+LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
+DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/11/dcm-de-portas-abert
+ as-para-58-alunos-do-ensino-secundario
+URL:https://lykeion.pt/e/dcm-de-portas-abertas-para-58-alunos-do-ensino-sec
+ undario-4893e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:seminario-carteira-de-competencias-partilha-de-testemunhos-123be-2026-1
  2-16@lagenda.pt
 DTSTAMP:20261216T000000Z
@@ -76,7 +88,7 @@ UID:seminario-investigacao-em-ciencias-empresariais-bba5b-2027-04-07@lagend
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20270407T183000
 SUMMARY:Seminário | Investigação em Ciências Empresariais
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/seminario-investigacao-em-ciencia
  s-empresariais/
 URL:https://lykeion.pt/e/seminario-investigacao-em-ciencias-empresariais-bb
@@ -93,16 +105,16 @@ DESCRIPTION:https://estsetubal.unips.pt/eventos/10a-semana-da-comunicacao-s
 URL:https://lykeion.pt/e/10a-semana-da-comunicacao-social-b5dd0.html
 END:VEVENT
 BEGIN:VEVENT
-UID:i-conferencia-internacional-de-marketing-cim-2026-016ad-2027-04-16@lage
+UID:i-conferencia-internacional-de-marketing-cim-2026-cc923-2027-04-16@lage
  nda.pt
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20270416T150000
-SUMMARY:I Conferência Internacional de Marketing (cim 2026)
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
-DESCRIPTION:https://esce.unips.pt/eventos/i-conferencia-internacional-de-ma
- rketing-cim-2026/
+SUMMARY:I Conferência Internacional de Marketing – CIM 2026
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://www.unips.pt/eventos/i-conferencia-internacional-de-mar
+ keting-cim-2026/
 URL:https://lykeion.pt/e/i-conferencia-internacional-de-marketing-cim-2026-
- 016ad.html
+ cc923.html
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-trajetorias-e-perfis-dos-profissionais-de-gestao-d-b091c-2027
@@ -111,7 +123,7 @@ DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20270418T100000
 SUMMARY:Seminário | Trajetórias e Perfis dos Profissionais de Gestão de 
  Recursos Humanos: Testemunhos na 1a Pessoa
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/seminario-trajetorias-e-perfis-do
  s-profissionais-de-gestao-de-recursos-humanos-testemunhos-na-1a-pessoa/
 URL:https://lykeion.pt/e/seminario-trajetorias-e-perfis-dos-profissionais-d
@@ -148,10 +160,23 @@ UID:seminario-de-investigacao-em-ciencias-empresariais-b6f9d-2027-04-30@lag
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Lisbon:20270430T183000
 SUMMARY:Seminário de Investigação em Ciências Empresariais
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
 DESCRIPTION:https://esce.unips.pt/eventos/seminario-de-investigacao-em-cien
  cias-empresariais/
 URL:https://lykeion.pt/e/seminario-de-investigacao-em-ciencias-empresariais
  -b6f9d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mentes-fora-da-caixa-conversa-com-especialistas-saude-mental-4b9b4-2027
+ -05-14@lagenda.pt
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Lisbon:20270514T163000
+SUMMARY:Mentes fora da Caixa | Conversa com especialistas: Saúde Mental e 
+ Sexualidade
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://www.unips.pt/eventos/mentes-fora-da-caixa-conversa-com-
+ especialistas-saude-mental-sexualidade/
+URL:https://lykeion.pt/e/mentes-fora-da-caixa-conversa-com-especialistas-sa
+ ude-mental-4b9b4.html
 END:VEVENT
 END:VCALENDAR
