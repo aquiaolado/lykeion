@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:provas-de-agregacao-do-prof-doutor-daniel-cunha-monteiro-de-bc275-2027-
  02-26@lagenda.pt
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T110000
 SUMMARY:Provas de Agregação do Prof. Doutor Daniel Cunha Monteiro de Sous
  a
@@ -17,5 +17,17 @@ DESCRIPTION:https://www.ispa.pt/agenda/eventos/provas-de-agregacao-do-prof-
  doutor-daniel-cunha-monteiro-de-sousa/
 URL:https://lykeion.pt/e/provas-de-agregacao-do-prof-doutor-daniel-cunha-mo
  nteiro-de-bc275.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-agregacao-do-prof-doutor-david-manuel-dias-neto-029e0-2027-03
+ -03@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270303T100000
+SUMMARY:Provas de Agregação do Prof. Doutor David Manuel Dias Neto
+LOCATION:ISPA – Instituto Universitário
+DESCRIPTION:https://www.ispa.pt/agenda/eventos/provas-de-agregacao-do-prof-
+ doutor-david-manuel-dias-neto/
+URL:https://lykeion.pt/e/provas-de-agregacao-do-prof-doutor-david-manuel-di
+ as-neto-029e0.html
 END:VEVENT
 END:VCALENDAR

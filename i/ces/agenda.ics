@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:slovenian-premiere-of-outlasting-living-archives-of-older-qu-03a6e-2026
  -12-18@lagenda.pt
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Lisbon:20261218T100000
 SUMMARY:Slovenian Premiere of Outlasting – Living Archives of Older Queer
  s \, followed by panel discussion
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-racismo-eugenia-e-violencia-de-estado-representaco-91abc-2027
  -01-05@lagenda.pt
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T140000
 SUMMARY:Seminário: Racismo\, Eugenia e Violência de Estado: representaç
  ões sociais e resistências
@@ -30,5 +30,50 @@ DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/racism
  o-eugenia-e-violencia-de-estado
 URL:https://lykeion.pt/e/seminario-racismo-eugenia-e-violencia-de-estado-re
  presentaco-91abc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-nowtopias-speculative-stories-for-a-brighter-futur-e6ce8-2027
+ -01-29@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T110000
+SUMMARY:Seminário: Nowtopias: speculative stories for a brighter future
+LOCATION:Centro de Estudos Sociais\, Coimbra
+DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/nowtop
+ ias
+URL:https://lykeion.pt/e/seminario-nowtopias-speculative-stories-for-a-brig
+ hter-futur-e6ce8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-4-a2bab-2027-02-03@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270203T170000
+SUMMARY:Encontro 4
+LOCATION:Centro de Estudos Sociais\, Coimbra
+DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/encont
+ ro-4
+URL:https://lykeion.pt/e/encontro-4-a2bab.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-5-16bc1-2027-03-03@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270303T173000
+SUMMARY:Encontro 5
+LOCATION:Centro de Estudos Sociais\, Coimbra
+DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/encont
+ ro-5
+URL:https://lykeion.pt/e/encontro-5-16bc1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-novas-abordagens-velhas-geografias-os-estudos-afri-4d7ba-2027
+ -03-17@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270317T150000
+SUMMARY:Seminário: Novas abordagens\, velhas geografias: os estudos africa
+ nos em Portugal nos últimos 30 anos
+LOCATION:Centro de Estudos Sociais\, Coimbra
+DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/novas-
+ abordagens-velhas-geografias
+URL:https://lykeion.pt/e/seminario-novas-abordagens-velhas-geografias-os-es
+ tudos-afri-4d7ba.html
 END:VEVENT
 END:VCALENDAR

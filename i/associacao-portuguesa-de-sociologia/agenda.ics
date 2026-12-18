@@ -6,52 +6,23 @@ X-WR-CALNAME:Associacao Portuguesa de Sociologia (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:vii-conferencia-rumos-b6df3-2027-01-14@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20270114T203500
+SUMMARY:VII Conferência Rumos
+LOCATION:Associacao Portuguesa de Sociologia
+DESCRIPTION:https://aps.pt/vii-conferencia-rumos-2/
+URL:https://lykeion.pt/e/vii-conferencia-rumos-b6df3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:workshops-cursos-formacao-newsletter-aps-no-881-ddc15-2027-01-26@lagend
  a.pt
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:WORKSHOPS – CURSOS – FORMAÇÃO [ Newsletter APS no 881
 LOCATION:Associacao Portuguesa de Sociologia
 DESCRIPTION:https://aps.pt/workshops-cursos-formacao-newsletter-aps-no-881/
 URL:https://lykeion.pt/e/workshops-cursos-formacao-newsletter-aps-no-881-dd
  c15.html
-END:VEVENT
-BEGIN:VEVENT
-UID:conferencia-internacional-sociologies-of-leisure-and-tourism-1b0b6-2027
- -02-15@lagenda.pt
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20270215
-SUMMARY:Conferência Internacional “Sociologies of Leisure and Tourism: P
- erspectives\, Debates and Research Agendas
-LOCATION:Associacao Portuguesa de Sociologia
-DESCRIPTION:https://aps.pt/event/conferencia-internacional-sociologies-of-l
- eisure-and-tourism-perspectives-debates-and-research-agendas/
-URL:https://lykeion.pt/e/conferencia-internacional-sociologies-of-leisure-a
- nd-tourism-1b0b6.html
-END:VEVENT
-BEGIN:VEVENT
-UID:aps-2027-xiv-congresso-portugues-de-sociologia-cbd5e-2027-03-22@lagenda
- .pt
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20270322
-SUMMARY:APS 2027 – XIV Congresso Português de Sociologia
-LOCATION:Associacao Portuguesa de Sociologia
-DESCRIPTION:https://aps.pt/event/aps-2027-xiv-congresso-portugues-de-sociol
- ogia/
-URL:https://lykeion.pt/e/aps-2027-xiv-congresso-portugues-de-sociologia-cbd
- 5e.html
-END:VEVENT
-BEGIN:VEVENT
-UID:jar-association-conference-2027-justice-systems-at-a-crossro-d5bbd-2027
- -06-08@lagenda.pt
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20270608
-SUMMARY:JAR-Association Conference 2027 | “Justice Systems at a Crossroad
- s: Resilience\, Transformation and Democratic Safeguards
-LOCATION:Associacao Portuguesa de Sociologia
-DESCRIPTION:https://aps.pt/event/jar-association-conference-2027-justice-sy
- stems-at-a-crossroads-resilience-transformation-and-democratic-safeguards/
-URL:https://lykeion.pt/e/jar-association-conference-2027-justice-systems-at
- -a-crossro-d5bbd.html
 END:VEVENT
 END:VCALENDAR

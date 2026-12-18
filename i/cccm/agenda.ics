@@ -6,10 +6,35 @@ X-WR-CALNAME:CCCM (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:2-jantar-comemorativo-do-9-o-aniversario-da-anrs-e2af8-2026-12-18@lagen
+ da.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T193000
+SUMMARY:2. Jantar comemorativo do 9.º aniversário da ANRS
+LOCATION:Centro Científico e Cultural de Macau
+DESCRIPTION:https://www.cccm.gov.pt/events/2-jantar-comemorativo-do-9-o-ani
+ versario-da-anrs/
+URL:https://lykeion.pt/e/2-jantar-comemorativo-do-9-o-aniversario-da-anrs-e
+ 2af8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-celebracao-do-27-o-aniversario-da-regiao-administra-96009-2026
+ -12-18@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T140000
+SUMMARY:Colóquio “Celebração do 27.º Aniversário da Região Administ
+ rativa Especial de Macau
+LOCATION:Centro Científico e Cultural de Macau
+DESCRIPTION:https://www.cccm.gov.pt/events/coloquio-celebracao-do-27-o-aniv
+ ersario-da-regiao-administrativa-especial-de-macau/
+URL:https://lykeion.pt/e/coloquio-celebracao-do-27-o-aniversario-da-regiao-
+ administra-96009.html
+END:VEVENT
+BEGIN:VEVENT
 UID:exposicao-haizhuan-a-escrita-do-mar-entre-a-china-e-portugal-a5afb-2026
- -12-17@lagenda.pt
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Lisbon:20261217T173000
+ -12-18@lagenda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T173000
 SUMMARY:Exposição “Haizhuan\, a Escrita do Mar. Entre a China e Portuga
  l
 LOCATION:Centro Científico e Cultural de Macau
@@ -17,5 +42,17 @@ DESCRIPTION:https://www.cccm.gov.pt/events/exposicao-haizhuan-a-escrita-do-
  mar-entre-a-china-e-portugal-2/
 URL:https://lykeion.pt/e/exposicao-haizhuan-a-escrita-do-mar-entre-a-china-
  e-portugal-a5afb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:inauguracao-da-exposicao-ceramicas-da-china-antiga-da7be-2026-12-18@lag
+ enda.pt
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Lisbon:20261218T183000
+SUMMARY:Inauguração da exposição Cerâmicas da China Antiga
+LOCATION:Centro Científico e Cultural de Macau
+DESCRIPTION:https://www.cccm.gov.pt/events/inauguracao-da-exposicao-ceramic
+ as-da-china-antiga/
+URL:https://lykeion.pt/e/inauguracao-da-exposicao-ceramicas-da-china-antiga
+ -da7be.html
 END:VEVENT
 END:VCALENDAR
