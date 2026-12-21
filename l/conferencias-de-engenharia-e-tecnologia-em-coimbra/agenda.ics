@@ -7,9 +7,19 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia em Coim
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:palestra-com-janaina-leite-on-line-4bd2d-2026-12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T103000
+SUMMARY:Palestra com Janaina Leite (on-line)
+LOCATION:Teatro Académico de Gil Vicente\, Coimbra
+DESCRIPTION:https://tagv.pt/agenda/do-real-documental-ao-real-obsceno-pales
+ tra-online-com-janaina-leite/
+URL:https://lykeion.pt/e/palestra-com-janaina-leite-on-line-4bd2d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
  4@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -21,7 +31,7 @@ URL:https://lykeion.pt/e/h2oforall-nominated-for-the-ersar-innovation-award
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-4bdb6-2027-03-11@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270311T143000
 SUMMARY:Webinar human centric Manufacturing
 LOCATION:Laboratório Associado de Energia\, Transportes e Aeronáutica\, C
@@ -29,16 +39,5 @@ LOCATION:Laboratório Associado de Energia\, Transportes e Aeronáutica\, C
 DESCRIPTION:https://www.inegi.pt/pt/eventos/webinar-human-centric-manufactu
  ring/
 URL:https://lykeion.pt/e/webinar-4bdb6.html
-END:VEVENT
-BEGIN:VEVENT
-UID:17-03-27-dia-aberto-7fb81-2027-03-17@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270317
-SUMMARY:Dia aberto departamentos de física e de química
-LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
- oimbra
-DESCRIPTION:https://www.uc.pt/fctuc/dquimica/eventos/dia-aberto-departament
- os-de-fisica-e-de-quimica-2027/
-URL:https://lykeion.pt/e/17-03-27-dia-aberto-7fb81.html
 END:VEVENT
 END:VCALENDAR

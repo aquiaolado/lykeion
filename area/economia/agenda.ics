@@ -6,10 +6,10 @@ X-WR-CALNAME:Economia e Gestão (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-damao-fogo-do-coracao-de-ana-janeiro-30838-2026-12-20@lagenda
+UID:exposicao-damao-fogo-do-coracao-de-ana-janeiro-30838-2026-12-21@lagenda
  .pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261220T170000
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T170000
 SUMMARY:Exposição | Damão Fogo do Coração\, de Ana Janeiro
 LOCATION:Instituto de Historia da Arte
 DESCRIPTION:https://institutodehistoriadaarte.com/event/exposicao-damao-fog
@@ -19,9 +19,9 @@ URL:https://lykeion.pt/e/exposicao-damao-fogo-do-coracao-de-ana-janeiro-308
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-a-diaspora-transatlantica-da-regiao-de-leiria-sala-1993d-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
 SUMMARY:Exposição “A Diáspora Transatlântica da Região de Leiria” 
  – Sala Berlenga (ESTM – Peniche) // Entrada Livre – até 15 de janei
  ro
@@ -32,19 +32,33 @@ URL:https://lykeion.pt/e/exposicao-a-diaspora-transatlantica-da-regiao-de-l
  eiria-sala-1993d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:lideranca-motivacao-e-gestao-de-equipas-472a5-2026-12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-SUMMARY:Liderança\, Motivação e Gestão de Equipas
-LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
-DESCRIPTION:https://www.cenertec.pt/cursos/lideranca-motivacao-e-gestao-de-
- equipas/
-URL:https://lykeion.pt/e/lideranca-motivacao-e-gestao-de-equipas-472a5.html
+UID:provas-de-mestrado-em-direcao-e-gestao-hoteleira-c36cb-2026-12-21@lagen
+ da.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de Mestrado em Direção e Gestão Hoteleira
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-direcao-e-gestao-hote
+ leira-126
+URL:https://lykeion.pt/e/provas-de-mestrado-em-direcao-e-gestao-hoteleira-c
+ 36cb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-gestao-de-marketing-88a78-2026-12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de Mestrado em Gestão de Marketing: Mariana Fortunado Trind
+ ade
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-gestao-de-marketing-1
+ 12
+URL:https://lykeion.pt/e/provas-de-mestrado-em-gestao-de-marketing-88a78.ht
+ ml
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-maria-de-fatima-martins-lorena-de-oli-711fe-2026
  -12-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Provas de agregação de Maria de Fátima Martins Lorena de Oliveir
  a — Provas de Agregação no Ramo de Gestão
@@ -54,8 +68,33 @@ URL:https://lykeion.pt/e/provas-de-agregacao-de-maria-de-fatima-martins-lor
  ena-de-oli-711fe.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-beatriz-patricio-martins-felix-aranha-b4f8e-2026-
+ 12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de mestrado de Beatriz Patrício Martins Félix Aranha — A
+ plicação do método de eletrocoagulação no tratamento de águas residu
+ ais numa unidade de gestão de resíduos
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-beatriz-patricio-martins-fel
+ ix-aranha-b4f8e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-guilherme-da-silva-presas-gestao-de-id-3bb6e-2026
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Provas de mestrado de Guilherme da Silva Presas — Gestão de Iden
+ tidades na ULisboa
+LOCATION:Faculdade de Ciências da Universidade de Lisboa
+DESCRIPTION:https://ciencias.ulisboa.pt/provas-academicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-guilherme-da-silva-presas-ge
+ stao-de-id-3bb6e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lancamento-do-livro-disco-kyries-tenebrarum-33c98-2026-12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20261222T160000
 SUMMARY:Lançamento do livro-disco “Kyries Tenebrarum
 LOCATION:Centro de Estudos em Música
@@ -65,47 +104,44 @@ URL:https://lykeion.pt/e/lancamento-do-livro-disco-kyries-tenebrarum-33c98.
  html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-danilson-simao-saqui-balur-di-kiriason-4411c-2026
- -12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+UID:provas-de-mestrado-em-fiscalidade-8e98b-2026-12-22@lagenda.pt
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261222
-SUMMARY:Provas de mestrado de Danilson Simão Saqui — «Balur di Kiriason
- » - Música como fonte de conhecimento cultural\, económico e sociopolí
- tico guineense. Estudo de caso da vida e obra de Binhan Quimor
-LOCATION:Iscte – Instituto Universitário de Lisboa
-DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-danilson-simao-saqui-balur-d
- i-kiriason-4411c.html
+SUMMARY:Provas de Mestrado em Fiscalidade
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/provas-de-mestrado-em-fiscalidade-63
+URL:https://lykeion.pt/e/provas-de-mestrado-em-fiscalidade-8e98b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-francisco-rodrigues-miranda-tornar-se-e6e51-2026-
- 12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261222
-SUMMARY:Provas de mestrado de Francisco Rodrigues Miranda — Tornar-se Ren
- tista: Trajetória da Economia Política Portuguesa depois da Crise Financ
- eira Global.
-LOCATION:Iscte – Instituto Universitário de Lisboa
-DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-francisco-rodrigues-miranda-
- tornar-se-e6e51.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-bruno-miguel-monteiro-simoes-literacia-f0057-2026
+UID:provas-de-mestrado-de-bruno-miguel-monteiro-simoes-literacia-ac9a3-2026
  -12-23@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:Provas de mestrado de Bruno Miguel Monteiro Simões — Literacia F
  inanceira: Jovens em Portugal vs. União Europeia
 LOCATION:Iscte – Instituto Universitário de Lisboa
 DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-bruno-miguel-monteiro-simoes
- -literacia-f0057.html
+ -literacia-ac9a3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-fabiano-das-neves-simeao-organizacao-d-cd499-2026
+ -12-28@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261228T150000
+SUMMARY:Provas de mestrado de Fabiano das Neves Simeão — Organização d
+ os serviços de prevenção\, na modalidade de serviços internos\, em emp
+ resa prestadora de cuidados de saúde
+LOCATION:Escola Superior de Tecnologia da Saúde de Lisboa
+DESCRIPTION:https://www.essl.upl.pt/viver/ser-estudante/informacoes-academi
+ cas/provas-publicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-fabiano-das-neves-simeao-org
+ anizacao-d-cd499.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-carlota-sofia-russo-pessanha-o-corpora-d9474-2026
  -12-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:Provas de mestrado de Carlota Sofia Russo Pessanha — O corporate 
  governance nas empresas públicas
@@ -115,8 +151,45 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-carlota-sofia-russo-pessanha
  -o-corpora-d9474.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-ines-tomas-abrantes-direito-das-empres-48b01-2026
+ -12-29@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:Provas de mestrado de Inês Tomás Abrantes — Direito das Empresa
+ s e do Trabalho
+LOCATION:Iscte – Instituto Universitário de Lisboa
+DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-tomas-abrantes-direito-
+ das-empres-48b01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-teresa-maria-santos-pinto-do-levantame-d7835-2026
+ -12-29@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:Provas de mestrado de Teresa Maria Santos Pinto — Do Levantamento
+  à Gestão: Abordagem Integrada à Vegetação Arbustiva do Montado.
+LOCATION:Universidade de Évora\, Évora
+DESCRIPTION:https://www.uevora.pt/estudar/provas-publicas/provas-mestrado
+URL:https://lykeion.pt/e/provas-de-mestrado-de-teresa-maria-santos-pinto-do
+ -levantame-d7835.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-sharjah-ibrahim-cultura-corporativa-et-8de1a-2026
+ -12-30@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:Provas de mestrado de Sharjah Ibrahim — Cultura Corporativa Étic
+ a e a Integração de Trabalhadores Imigrantes: Evidências de Empresas Mu
+ ltinacionais em Portugal
+LOCATION:Iscte – Instituto Universitário de Lisboa
+DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-sharjah-ibrahim-cultura-corp
+ orativa-et-8de1a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:impossible-things-workshop-2027-63271-2026-12-31@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Impossible Things Workshop 2027
 LOCATION:MARE - Centro de Ciências do Mar e do Ambiente\, Coimbra
@@ -124,20 +197,9 @@ DESCRIPTION:https://mare-centre.pt/impossible-things-workshop-2027-2/
 URL:https://lykeion.pt/e/impossible-things-workshop-2027-63271.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T090000
-SUMMARY:Provas Públicas de Mestrado
-LOCATION:Centro de Inovação e Investigação em Ciências Empresariais e 
- Sistemas de Informação\, Felgueiras
-DESCRIPTION:https://www.estg.ipp.pt/noticias/provas-publicas-de-mestrado-mg
- iqas-1
-URL:https://lykeion.pt/e/provas-publicas-de-mestrado-e3dc2.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-patrocinia-ferreira-sobrinho-4edaa-2027
  -01-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T150000
 SUMMARY:Provas de doutoramento de Maria Patrocinia Ferreira Sobrinho Correi
  a — Ecossistema empreendedor académico: o papel do ensino superior num 
@@ -149,7 +211,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-maria-patrocinia-ferreir
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-da-mudanca-organizacional-366c1-2027-01-05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T080000
 SUMMARY:Gestão da Mudança Organizacional
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -160,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-dos-reis-castilho-o-papel-08f23-2027-
  01-05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de doutoramento de Daniela dos Reis Castilho — O Papel dos
   Investimentos em Turismo no Caminho para a Sustentabilidade
@@ -173,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ruben-filipe-braga-botelho-da-silva-a-e3772-2027-
  01-05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T140000
 SUMMARY:Provas de mestrado de Ruben Filipe Braga Botelho da Silva — A rel
  ação entre desempenho financeiro e sustentabilidade: um estudo do setor 
@@ -186,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-gestao-especializacao-em-administracao-pu-bb2a7-2027
  -01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T143000
 SUMMARY:Provas de Mestrado – Gestão – Especialização em Administraç
  ão Pública: Edmildo António Cabral
@@ -199,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-adriana-silveira-de-andrade-orphan-med-ff577-2027
  -01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T140000
 SUMMARY:Provas de mestrado de Adriana Silveira de Andrade — Orphan medici
  nes for rare hepatic and biliary diseases: from designation to marketing a
@@ -212,9 +274,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-adriana-silveira-de-andrade-
  orphan-med-ff577.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-filipa-maria-rodrigues-rego-cultura-or-71ebb-2027
+ -01-06@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Provas de mestrado de Filipa Maria Rodrigues Rego — Cultura Organ
+ izacional e Internalização de Práticas de Gestão numa Organização P
+ ública Híbrida: Estudo de caso na IHM - Investimentos Habitacionais
+LOCATION:Universidade da Madeira\, Funchal
+DESCRIPTION:https://www.uma.pt/sobre/servicos-administrativos/unidade-de-as
+ suntos-academicos-uaa/provas/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-maria-rodrigues-rego-
+ cultura-or-71ebb.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-jessica-raquel-mendes-do-espirito-sant-f213e-2027
  -01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de mestrado de Jéssica Raquel Mendes do Espírito Santo —
   Impactos Económicos e Financeiros na Transição Energética de Fuelóle
@@ -226,20 +302,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-jessica-raquel-mendes-do-esp
  irito-sant-f213e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:conferencias-e-coloquios-760a9-2027-01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270107
-SUMMARY:Call papers Enlightenment libraries circulation and appropriation e
- conomic ideas
-LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
-DESCRIPTION:https://www.ics.ulisboa.pt/evento/call-papers-enlightenment-lib
- raries-circulation-and-appropriation-economic-ideas
-URL:https://lykeion.pt/e/conferencias-e-coloquios-760a9.html
-END:VEVENT
-BEGIN:VEVENT
 UID:first-lisbon-research-workshop-on-economics-and-econometrics-92dae-2027
  -01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:First Lisbon Research Workshop on Economics and Econometrics of Edu
  cation
@@ -251,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-shahab-mohammad-beyki-gestao-e-pla-14027-2027
  -01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Provas de doutoramento de Shahab Mohammad Beyki — Gestão e Plane
  amento de Evacuação em Caso de Incêndios Florestais
@@ -262,22 +327,35 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-shahab-mohammad-beyki-ge
  stao-e-pla-14027.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-marketing-e-comunicacao-especializacao-e237e-2027
+UID:palestra-valorizacao-do-conhecimento-a-partir-dos-processos-0feb7-2027-
+ 01-08@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270108T143000
+SUMMARY:Palestra | Valorização do Conhecimento a partir dos Processos de 
+ I&D
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://estsetubal.unips.pt/eventos/palestra-valorizacao-do-con
+ hecimento-a-partir-dos-processos-de-id/
+URL:https://lykeion.pt/e/palestra-valorizacao-do-conhecimento-a-partir-dos-
+ processos-0feb7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-marketing-e-comunicacao-especializacao-6f098-2027
  -01-08@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T143000
 SUMMARY:Provas de Mestrado em Marketing e Comunicação – Especializaçã
- o em Comunicação: Ana Maria de Castro Vieira
+ o em Comunicação
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/provas-de-mestrado-em-mark
  eting-e-comunicacao-especializacao-em-comunicacao-4/
 URL:https://lykeion.pt/e/provas-de-mestrado-em-marketing-e-comunicacao-espe
- cializacao-e237e.html
+ cializacao-6f098.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-margarida-oliveira-aires-eficiencia-en-e2abb-2027
  -01-11@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T143000
 SUMMARY:Provas de mestrado de Margarida Oliveira Aires — Eficiência ener
  gética e sustentabilidade empresarial: um estudo sobre a redução de emi
@@ -289,7 +367,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-margarida-oliveira-aires-efi
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-final-do-projeto-pyrotur-1e480-2027-01-11@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T140000
 SUMMARY:Seminário Final do Projeto PYROTuR
 LOCATION:Centro de Estudos Geográficos
@@ -300,7 +378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10th-edition-industrial-marketing-management-imm-summit-9fef9-2027-01-1
  2@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:10th edition - Industrial Marketing Management (IMM) Summit
 LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto
@@ -310,8 +388,20 @@ URL:https://lykeion.pt/e/10th-edition-industrial-marketing-management-imm-s
  ummit-9fef9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:bru-research-seminar-professor-carlos-flavian-c5af7-2027-01-12@lagenda.
+ pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T133000
+SUMMARY:BRU Research Seminar: Professor Carlos Flavián
+LOCATION:Iscte – Instituto Universitário de Lisboa
+DESCRIPTION:https://bru.iscte-iul.pt/event/bru-research-seminar-professor-c
+ arlos-flavian/
+URL:https://lykeion.pt/e/bru-research-seminar-professor-carlos-flavian-c5af
+ 7.html
+END:VEVENT
+BEGIN:VEVENT
 UID:introducao-pratica-a-ia-na-gestao-ambiental-29125-2027-01-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Introdução Prática à IA na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -321,9 +411,9 @@ URL:https://lykeion.pt/e/introducao-pratica-a-ia-na-gestao-ambiental-29125.
  html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-de-tiago-inacio-valente-a-importancia-755a2-2027
+UID:provas-de-doutoramento-de-tiago-inacio-valente-a-importancia-5bb3b-2027
  -01-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T130000
 SUMMARY:Provas de doutoramento de Tiago Inácio Valente — A importância 
  da sensibilização e da capacitação para a promoção da acessibilidade
@@ -331,12 +421,12 @@ SUMMARY:Provas de doutoramento de Tiago Inácio Valente — A importância
 LOCATION:Universidade Aberta
 DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-tiago-inacio-valente-a-i
- mportancia-755a2.html
+ mportancia-5bb3b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-daniela-filipa-dos-santos-leitao-gesta-538c7-2027
  -01-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T113000
 SUMMARY:Provas de mestrado de Daniela Filipa dos Santos Leitão — Gestão
   e Perceção dos Riscos Associados aos Gases Fluorados
@@ -348,7 +438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perfil-e-potencial-do-empreendedor-diagnostico-desenvolvimen-547f6-2027
  -01-13@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Perfil e Potencial do Empreendedor - Diagnóstico / Desenvolvimento
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -360,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-mafalda-filipa-povoa-monteiro-fast-fas-50f46-2027
  -01-13@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T113000
 SUMMARY:Provas de mestrado de Mafalda Filipa Póvoa Monteiro — Fast Fashi
  on e Sustentabilidade Ambiental: Desafios e Caminhos para a Economia Circu
@@ -373,7 +463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinars-financial-support-at-forward-college-20-jan-532b3-2027-01-13@l
  agenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Webinars Financial Support at Forward College 20 Jan.
 LOCATION:Forward College
@@ -384,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-e-validacao-de-certificados-de-calibracao-analise-de-2cacc-2027-
  01-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T090000
 SUMMARY:Gestão e Validação de Certificados de Calibração – Análise 
  de Casos Práticos
@@ -396,7 +486,7 @@ URL:https://lykeion.pt/e/gestao-e-validacao-de-certificados-de-calibracao-a
 END:VEVENT
 BEGIN:VEVENT
 UID:predictability-of-financial-markets-97702-2027-01-16@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Predictability of Financial Markets
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -406,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-on-stochastic-dynamics-and-control-in-finance-23482-2027-
  01-16@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Winter School on Stochastic Dynamics and Control in Finance and Eco
  nomics
@@ -418,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:participar-na-implementacao-de-um-sistema-de-gestao-da-quali-0fa78-2027
  -01-18@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T210000
 SUMMARY:Participar na implementação de um sistema de gestão da qualidade
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -430,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:projetos-de-organizacao-de-eventos-planeamento-e-gestao-85517-2027-01-1
  8@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Projetos de Organização de Eventos - Planeamento e Gestão
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -442,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:second-lisbon-research-workshop-on-economics-statistics-and-f3d08-2027-
  01-18@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Second Lisbon Research Workshop on Economics\, Statistics and Econo
  metrics of Education
@@ -452,9 +542,20 @@ URL:https://lykeion.pt/e/second-lisbon-research-workshop-on-economics-stati
  stics-and-f3d08.html
 END:VEVENT
 BEGIN:VEVENT
+UID:empreendedorismo-sessao-de-abertura-3679c-2027-01-19@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Empreendedorismo: Sessão de Abertura
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/empreendedorismo
+ -sessao-de-abertura
+URL:https://lykeion.pt/e/empreendedorismo-sessao-de-abertura-3679c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-de-emergencias-em-contexto-industrial-75a8a-2027-01-19@lagenda.p
  t
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Gestão de Emergências em Contexto Industrial
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -464,9 +565,20 @@ URL:https://lykeion.pt/e/gestao-de-emergencias-em-contexto-industrial-75a8a
  .html
 END:VEVENT
 BEGIN:VEVENT
+UID:empreendedorismo-sessao-de-abertura-3679c-2027-01-20@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Empreendedorismo: Sessão de Abertura
+LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
+ mada
+DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/empreendedorismo
+ -sessao-de-abertura
+URL:https://lykeion.pt/e/empreendedorismo-sessao-de-abertura-3679c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lisbon-economics-and-statistics-of-education-629f6-2027-01-20@lagenda.p
  t
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Lisbon Economics and Statistics of Education
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -477,7 +589,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-monica-garcia-gestao-de-acervos-da-d77e2-2027
  -01-20@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Provas de doutoramento de Mônica Garcia — Gestão de Acervos da 
  Fiocruz na Perspectiva da Ciência Aberta
@@ -488,9 +600,23 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-monica-garcia-gestao-de-
  acervos-da-d77e2.html
 END:VEVENT
 BEGIN:VEVENT
+UID:colabor-organiza-conferencia-final-do-projeto-managender-a-2-87f95-2027
+ -01-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:CoLABOR organiza conferência final do projeto ManaGENDER a 21 de j
+ aneiro de 2027
+LOCATION:Laboratório Colaborativo para o Trabalho\, Emprego e Proteção S
+ ocial\, Santo António
+DESCRIPTION:https://www.colabor.pt/noticias/colabor-organiza-conferencia-fi
+ nal-do-projeto-managender-a-21-de-janeiro-de-2027
+URL:https://lykeion.pt/e/colabor-organiza-conferencia-final-do-projeto-mana
+ gender-a-2-87f95.html
+END:VEVENT
+BEGIN:VEVENT
 UID:gestao-de-energia-e-eficiencia-energetica-em-sistemas-de-dis-d9e8b-2027
  -01-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Gestão de Energia e Eficiência Energética em Sistemas de Distrib
  uição e Tratamento de Água – Conceitos Básicos
@@ -504,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-residuos-de-construcao-e-demolicao-rcd-praticas-e-7f44e-2027-
  01-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T080000
 SUMMARY:Gestão de Resíduos de Construção e Demolição (RCD) – Práti
  cas e Conformidade Legal
@@ -516,7 +642,7 @@ URL:https://lykeion.pt/e/gestao-de-residuos-de-construcao-e-demolicao-rcd-p
 END:VEVENT
 BEGIN:VEVENT
 UID:synclusive-final-european-conference-0eb6d-2027-01-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:SYNCLUSIVE Final European Conference
 LOCATION:Unidade de Investigação em Desenvolvimento Empresarial
@@ -526,7 +652,7 @@ URL:https://lykeion.pt/e/synclusive-final-european-conference-0eb6d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-congresso-karl-marx-51ec1-2027-01-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:IV Congresso Karl Marx
 LOCATION:Instituto de História Contemporânea
@@ -536,7 +662,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-obras-para-nao-construtores-contratar-acompanhar-e-d8962-2027
  -01-25@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270125T080000
 SUMMARY:Gestão de Obras para Não Construtores – Contratar\, Acompanhar 
  e Receber Obras
@@ -547,25 +673,26 @@ URL:https://lykeion.pt/e/gestao-de-obras-para-nao-construtores-contratar-ac
  ompanhar-e-d8962.html
 END:VEVENT
 BEGIN:VEVENT
-UID:5-o-encontro-nacional-dos-profissionais-de-enoturismo-a177c-2027-01-27@
+UID:5-o-encontro-nacional-dos-profissionais-de-enoturismo-62a4c-2027-01-27@
  lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20270127T090000
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270127
 SUMMARY:5.º Encontro Nacional dos Profissionais de Enoturismo
-LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
-DESCRIPTION:https://www.ulusofona.pt/evento/5-encontro-nacional-dos-profiss
- ionais-de-enoturismo
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/eventos/5-encontro-nacional-dos-profis
+ sionais-de-enoturismo
 URL:https://lykeion.pt/e/5-o-encontro-nacional-dos-profissionais-de-enoturi
- smo-a177c.html
+ smo-62a4c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:symposium-climate-security-and-geoeconomic-dynamics-in-the-i-ef540-2027
  -01-28@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T090000
 SUMMARY:Symposium: Climate Security and Geoeconomic Dynamics in the Indo-Pa
  cific
-LOCATION:United Nations University\, Guimarães
+LOCATION:United Nations University Operating Unit on Policy-Driven Electron
+ ic Governance\, Guimarães
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/symposium-climate-security-and-geoeconomic-dynamic
  s-in-the-i-ef540.html
@@ -573,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-do-stress-e-resiliencia-nas-organizacoes-5ddc7-2027-01-29@lagend
  a.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Gestão do Stress e Resiliência nas Organizações
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -585,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-compras-e-fornecedores-num-mundo-vuca-volatility-u-2f6c2-2027
  -02-02@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Gestão de Compras e Fornecedores num mundo VUCA (Volatility\, Unce
  rtainty\, Complexity e Ambiguity)
@@ -598,7 +725,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:novas-tendencias-da-agua-reutilizacao-nexus-agua-energia-emi-c683d-2027
  -02-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Novas Tendências da Água: Reutilização\, Nexus Água-Energia\, 
  Emissões de GEE\, Gestão de Dados e Desafios Futuros
@@ -612,7 +739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-marine-carriere-de-miranda-o-domin-5eb9f-2027
  -02-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Provas de doutoramento de Marine Carriere de Miranda — O domínio
   do facto na comparticipação\, l’auteur moral e a criminalidade de emp
@@ -626,7 +753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:curators-in-the-loop-human-centred-ai-for-the-digital-curati-0514f-2027
  -02-09@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270209T130000
 SUMMARY:Curators in the loop: human-centred AI for the digital curation of 
  cultural heritage collections
@@ -638,7 +765,7 @@ URL:https://lykeion.pt/e/curators-in-the-loop-human-centred-ai-for-the-digi
 END:VEVENT
 BEGIN:VEVENT
 UID:financas-para-nao-financeiros-1f2ae-2027-02-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270215T200000
 SUMMARY:Finanças Para Não Financeiros
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -648,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:emissoes-difusas-de-cov-enquadramento-legal-plano-de-gestao-29b59-2027-
  02-16@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Emissões Difusas de COV: Enquadramento Legal\, Plano de Gestão de
   Solventes e Monitorização de Efluentes Gasosos
@@ -661,7 +788,7 @@ URL:https://lykeion.pt/e/emissoes-difusas-de-cov-enquadramento-legal-plano-
 END:VEVENT
 BEGIN:VEVENT
 UID:xii-olimpiadas-de-marketing-e-publicidade-090fe-2027-02-17@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:XII Olimpíadas de Marketing e Publicidade
 LOCATION:Centro de Investigação Interdisciplinar e Intervenção Comunit
@@ -674,7 +801,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-gestao-especializacao-em-contabilidade-30677-2027-02
  -19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T100000
 SUMMARY:Provas de Mestrado – Gestão – Especialização em Contabilidad
  e
@@ -687,7 +814,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-sessao-de-apresentacao-do-nova-financial-markets-0457b-2027-0
  2-19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T120000
 SUMMARY:Seminário: Sessão de Apresentação do NOVA Financial Markets
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -699,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:simulacao-empresarial-uma-unidade-curricular-de-sucesso-d8866-2027-02-1
  9@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270219T183000
 SUMMARY:Simulação Empresarial | UMA Unidade Curricular de Sucesso
 LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
@@ -711,7 +838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-da-seguranca-em-ambiente-industrial-e-construcao-c7670-2027-02-2
  3@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Gestão da Segurança em Ambiente Industrial e Construção
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -723,7 +850,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:incoterms-2020-e-gestao-de-risco-no-comercio-internacional-2f220-2027-0
  2-23@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T080000
 SUMMARY:Incoterms 2020 e Gestão de Risco no Comércio Internacional
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -735,7 +862,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uma-imagem-com-uma-arvore-no-centro-dividida-em-galhos-secos-85cfd-2027
  -02-23@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T150000
 SUMMARY:Uma imagem com uma árvore no centro\, dividida em galhos secos num
   campo seco e com folhas verdes na outra metade num campo verdejante
@@ -748,7 +875,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conf-livrobrancodiscrimin-multipla-interseccional-thumbnail-d2171-2027-
  02-26@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T141500
 SUMMARY:Conferência final do projeto multiversidade
 LOCATION:NOVA School of Law
@@ -760,7 +887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-comportamento-etico-na-ciencia-citar-e-referenciar-e-90894-2027
  -02-27@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T163000
 SUMMARY:Webinar – Comportamento ético na ciência: citar e referenciar e
  m trabalhos científicos – via Zoom meeting
@@ -774,7 +901,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sara-manuela-santos-ribeiro-relatorio-69932-2027-
  02-28@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:Provas de mestrado de Sara Manuela Santos Ribeiro — Relatório de
   estágio: "A importância da formação dos enfermeiros na gestão de ala
@@ -788,7 +915,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-a-gestao-das-operacoes-e-os-sistemas-de-gestao-d-7a77f-2027
  -03-03@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270303T100000
 SUMMARY:Aula Aberta | A Gestão das Operações e os Sistemas de Gestão da
   Manutenção
@@ -801,7 +928,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-laboratorios-industriais-controlo-e-garantia-da-qu-33100-2027
  -03-03@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:Gestão de Laboratórios Industriais – controlo e garantia da qua
  lidade dos ensaios
@@ -814,7 +941,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fred-talks-conferences-in-psychological-science-baddc-2027-03-09@lagend
  a.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270309T150000
 SUMMARY:Fred Talks | Conferences in Psychological Science
 LOCATION:Faculdade de Psicologia da Universidade de Lisboa
@@ -824,7 +951,7 @@ URL:https://lykeion.pt/e/fred-talks-conferences-in-psychological-science-ba
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-stocks-e-armazens-8fd83-2027-03-09@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270309
 SUMMARY:Gestão de Stocks e Armazéns
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -832,19 +959,8 @@ DESCRIPTION:https://www.cenertec.pt/cursos/gestao-de-stocks-e-armazens/
 URL:https://lykeion.pt/e/gestao-de-stocks-e-armazens-8fd83.html
 END:VEVENT
 BEGIN:VEVENT
-UID:seminario-turismo-de-saude-e-termalismo-2c422-2027-03-09@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270309
-SUMMARY:Seminário Turismo de Saúde e Termalismo
-LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
- eira de Azeméis
-DESCRIPTION:https://essnortecvp.pt/pt/eventos/seminario-turismo-de-saude-e-
- termalismo/
-URL:https://lykeion.pt/e/seminario-turismo-de-saude-e-termalismo-2c422.html
-END:VEVENT
-BEGIN:VEVENT
 UID:ia-avancada-na-gestao-ambiental-d242b-2027-03-10@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:IA Avançada na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -853,7 +969,7 @@ URL:https://lykeion.pt/e/ia-avancada-na-gestao-ambiental-d242b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-projetos-metodologia-pmbok-56c75-2027-03-16@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270316
 SUMMARY:Gestão de Projetos – Metodologia PMBOK
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -863,7 +979,7 @@ URL:https://lykeion.pt/e/gestao-de-projetos-metodologia-pmbok-56c75.html
 END:VEVENT
 BEGIN:VEVENT
 UID:initiate-hackathon-portugal-cd797-2027-03-18@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270318T083000
 SUMMARY:INITIATE Hackathon – Portugal
 LOCATION:Unidade de Investigação em Desenvolvimento Empresarial
@@ -873,7 +989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-comportamento-etico-na-ciencia-citar-e-referenciar-dd840-2027-
  03-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T170000
 SUMMARY:Formação – Comportamento ético na ciência: citar e referencia
  r em trabalhos científicos – via Zoom meeting
@@ -887,7 +1003,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-conference-in-law-and-financial-markets-the-future-of-in-9e39d-2027
  -03-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270322T120000
 SUMMARY:III Conference in Law and Financial Markets - The Future of Insuran
  ce Distribution in Europe
@@ -901,7 +1017,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:participacao-no-workshop-inovacao-para-circularidade-na-bioe-d28c6-2027
  -03-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270322
 SUMMARY:Participação no Workshop «Inovação para Circularidade na Bioec
  onomia» no CBE
@@ -914,7 +1030,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-fornecedores-e-compras-industriais-b7c95-2027-03-30@lagenda.p
  t
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270330T080000
 SUMMARY:Gestão de Fornecedores e Compras Industriais
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -926,7 +1042,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lean-para-principiantes-5s-gestao-visual-standard-work-vsm-s-4a72d-2027
  -04-01@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270401
 SUMMARY:Lean para Principiantes: 5S\, Gestão Visual\, Standard Work\, VSM\
  , SMED e PDCA
@@ -939,7 +1055,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:no-dia-6-de-abril-decorreu-no-iscte-o-painel-sobre-transform-9215d-2027
  -04-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:No dia 6 de Abril decorreu no Iscte o Painel sobre “Transformaç
  ão Digital no Turismo
@@ -952,7 +1068,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-investigacao-em-ciencias-empresariais-bba5b-2027-04-07@lagend
  a.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270407T183000
 SUMMARY:Seminário | Investigação em Ciências Empresariais
 LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
@@ -964,7 +1080,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-de-projetos-tecnologicos-dos-requisitos-a-estimativa-00c87-2027-
  04-08@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T160000
 SUMMARY:Gestão de Projetos Tecnológicos — Dos Requisitos à Estimativa 
  e Orçamentação
@@ -977,7 +1093,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T183000
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business “Sh
  adows of the Past\, Narratives of the Present
@@ -989,20 +1105,9 @@ URL:https://lykeion.pt/e/masterclass-do-mestrado-em-intercultural-studies-f
  or-busines-b760c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dia-aberto-de-empreendedorismo-online-cbda8-2027-04-16@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270416
-SUMMARY:Dia Aberto de Empreendedorismo Online
-LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
- eira de Azeméis
-DESCRIPTION:https://essnortecvp.pt/pt/eventos/dia-aberto-de-empreendedorism
- o-online/
-URL:https://lykeion.pt/e/dia-aberto-de-empreendedorismo-online-cbda8.html
-END:VEVENT
-BEGIN:VEVENT
 UID:i-conferencia-internacional-de-marketing-cim-2026-016ad-2027-04-16@lage
  nda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270416T150000
 SUMMARY:I Conferência Internacional de Marketing (cim 2026)
 LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
@@ -1014,7 +1119,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-trajetorias-e-perfis-dos-profissionais-de-gestao-d-b091c-2027
  -04-18@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270418T100000
 SUMMARY:Seminário | Trajetórias e Perfis dos Profissionais de Gestão de 
  Recursos Humanos: Testemunhos na 1a Pessoa
@@ -1027,7 +1132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tripla-cooperacao-internacional-para-uma-economia-circular-g-b8bd9-2027
  -04-20@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:Tripla Cooperação Internacional para uma Economia Circular Global
 LOCATION:Associação CECOLAB – Collaborative Laboratory Towards Circular
@@ -1039,7 +1144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9th-international-conference-on-finance-economics-management-e8c5e-2027
  -04-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:9th International Conference on Finance\, Economics\, Management an
  d IT Business
@@ -1052,7 +1157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminarios-de-estudos-de-desenvolvimento-2026-f8bc2-2027-04-21@lagenda.
  pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270421T200000
 SUMMARY:Seminários de Estudos de Desenvolvimento 2026
 LOCATION:ISEG – Lisbon School of Economics and Management
@@ -1065,7 +1170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sustentabilidade-industrial-e-economia-circular-974b4-2027-04-27@lagend
  a.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Sustentabilidade Industrial e Economia Circular
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -1077,7 +1182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-de-ativismo-corporativo-regressam-a-nova-fcsh-em-966dd-2027
  -04-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:IV Jornadas de Ativismo Corporativo regressam à Nova Fcsh em abril
   de 2027
@@ -1090,7 +1195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business: “R
  eading the World Through Art”\, Rita Marques (Porto Business School & Pe
@@ -1105,7 +1210,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-de-investigacao-em-ciencias-empresariais-b6f9d-2027-04-30@lag
  enda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270430T183000
 SUMMARY:Seminário de Investigação em Ciências Empresariais
 LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
@@ -1117,7 +1222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:modeling-seasonality-in-economic-time-series-cc148-2027-05-03@lagenda.p
  t
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270503
 SUMMARY:Modeling Seasonality in Economic Time Series
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -1126,22 +1231,9 @@ URL:https://lykeion.pt/e/modeling-seasonality-in-economic-time-series-cc148
  .html
 END:VEVENT
 BEGIN:VEVENT
-UID:cer2027-abertas-as-submissoes-para-o-xi-congresso-de-estudos-61811-2027
- -05-06@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270506
-SUMMARY:CER2027 – Abertas as submissões para o XI Congresso de Estudos R
- urais
-LOCATION:Sociedade Portuguesa de Estudos Rurais
-DESCRIPTION:https://sper.pt/blog/2026/11/04/cer2027-abertas-as-submissoes-p
- ara-o-xi-congresso-de-estudos-rurais/
-URL:https://lykeion.pt/e/cer2027-abertas-as-submissoes-para-o-xi-congresso-
- de-estudos-61811.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-cienciavitae-plataforma-nacional-de-gestao-curricula-54a5f-2027
  -05-09@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270509T153000
 SUMMARY:Webinar – CIÊNCIAVITAE – Plataforma Nacional de Gestão Curric
  ular – via Zoom meeting
@@ -1154,7 +1246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:defesa-de-tese-de-doutoramento-em-gestao-do-turismo-de-crist-1be62-2027
  -05-10@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270510
 SUMMARY:Defesa de Tese de Doutoramento em Gestão do Turismo de Cristina Ol
  iveira
@@ -1168,7 +1260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ii-curso-breve-sobre-ordenamento-e-gestao-do-mar-d9fb0-2027-05-13@lagen
  da.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270513T120000
 SUMMARY:II Curso Breve sobre Ordenamento e Gestão do Mar
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -1178,22 +1270,47 @@ URL:https://lykeion.pt/e/ii-curso-breve-sobre-ordenamento-e-gestao-do-mar-d
  9fb0.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gmb-conference-global-marketing-business-innovation-strategy-dfcc6-2027
+UID:webinar-da-consola-a-gestao-de-carreiras-em-esports-c3576-2027-05-17@la
+ genda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270517T190000
+SUMMARY:Webinar “Da Consola à Gestão de Carreiras em Esports
+LOCATION:Instituto de Estudos Superiores Financeiros e Fiscais\, Porto
+DESCRIPTION:https://www.abs.pt/webinar-da-consola-a-gestao-de-carreiras-em-
+ esports/
+URL:https://lykeion.pt/e/webinar-da-consola-a-gestao-de-carreiras-em-esport
+ s-c3576.html
+END:VEVENT
+BEGIN:VEVENT
+UID:primeiro-seminario-contabilidade-em-movimento-8ea9e-2027-05-19@lagenda.
+ pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270519T180000
+SUMMARY:Primeiro Seminário: Contabilidade em Movimento
+LOCATION:Instituto Superior Politécnico Gaya\, Vila Nova de Gaia
+DESCRIPTION:https://ispgaya.pt/pt/vida-academica/eventos/primeiro-seminario
+ -contabilidade-em-movimento
+URL:https://lykeion.pt/e/primeiro-seminario-contabilidade-em-movimento-8ea9
+ e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-helder-correia-fernandes-telereabilita-682c1-2027
  -05-19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270519
-SUMMARY:GMB Conference – Global Marketing & Business: Innovation\, Strate
- gy and Global Impact
-LOCATION:CIICESI\, Felgueiras
-DESCRIPTION:https://ciicesi.estg.ipp.pt/event/gmb-conference-global-marketi
- ng-business-innovation-strategy-and-global-impact
-URL:https://lykeion.pt/e/gmb-conference-global-marketing-business-innovatio
- n-strategy-dfcc6.html
+SUMMARY:Provas de mestrado de Hélder Correia Fernandes — Telereabilitaç
+ ão na gestão terapêutica da pessoa adulta com Doença Pulmonar Obstruti
+ va Crónica
+LOCATION:Centro de Investigação em Enfermagem\, Braga
+DESCRIPTION:https://www.ese.uminho.pt/pt/posgraduacao/provasacademicas/Pagi
+ nas/default.aspx
+URL:https://lykeion.pt/e/provas-de-mestrado-de-helder-correia-fernandes-tel
+ ereabilita-682c1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:vi-socantur-congresso-internacional-de-sociologia-e-antropol-e81e3-2027
  -06-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T090000
 SUMMARY:VI SOCANTUR – Congresso Internacional de Sociologia e Antropologi
  a do Turismo

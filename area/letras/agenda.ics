@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:bolonha-e-milao-exposicao-revolucoes-guine-bissau-angola-e-p-6fb40-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
 SUMMARY:Bolonha e Milão: Exposição “Revoluções. Guiné-Bissau\, Ango
  la e Portugal (1969-1974)
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -20,9 +20,18 @@ URL:https://lykeion.pt/e/bolonha-e-milao-exposicao-revolucoes-guine-bissau-
  angola-e-p-6fb40.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-queridas-amigas-af305-2026-12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261220T180000
+UID:encontro-cycles-sujets-sensibles-3-cf99c-2026-12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Encontro: Cycles Sujets Sensibles 3
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/cycles-sujets-sensibles-3
+URL:https://lykeion.pt/e/encontro-cycles-sujets-sensibles-3-cf99c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-queridas-amigas-af305-2026-12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T180000
 SUMMARY:Exposição | Queridas Amigas
 LOCATION:Instituto de Historia da Arte
 DESCRIPTION:https://institutodehistoriadaarte.com/event/exposicao-queridas-
@@ -31,9 +40,9 @@ URL:https://lykeion.pt/e/exposicao-queridas-amigas-af305.html
 END:VEVENT
 BEGIN:VEVENT
 UID:madrid-exposicao-camoes-vida-obra-e-permanencia-na-cultura-h-0f0e2-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
 SUMMARY:Madrid: Exposição: “Camões: vida\, obra e permanência na cult
  ura hispânica”\, na Biblioteca Nacional de Espanha
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -44,10 +53,36 @@ URL:https://lykeion.pt/e/madrid-exposicao-camoes-vida-obra-e-permanencia-na
  -cultura-h-0f0e2.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-mariana-sobreira-de-barros-titulo-do-t-e2769-2026
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T110000
+SUMMARY:Provas de mestrado de Mariana Sobreira de Barros — Título do tra
+ balho: “Frankenstein Depois de Frankenstein: REMEDIAÇÃO E Reinscriçã
+ o do Romance de Mary Shelley Em Frankenstein (2025)\, DE GUILLERMO…
+LOCATION:Escola Superior de Comunicação Social
+DESCRIPTION:https://www.escs.upl.pt/provas-publicas-mestrado
+URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-sobreira-de-barros-t
+ itulo-do-t-e2769.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-em-linguistica-de-paulo-javela-francisco-273bb-2026-
+ 12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T120000
+SUMMARY:Provas de mestrado em Linguística de Paulo Javela Francisco — Co
+ nstruções interrogativas-wh em umbundu (r11)
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
+ inguistica-100?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-linguistica-de-paulo-javela-
+ francisco-273bb.html
+END:VEVENT
+BEGIN:VEVENT
 UID:varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-vaz-de-40406-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261220T180000
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T180000
 SUMMARY:Varsóvia: Exposição «As plantas na obra poética de Luís Vaz d
  e Camões»
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -58,22 +93,9 @@ URL:https://lykeion.pt/e/varsovia-exposicao-as-plantas-na-obra-poetica-de-l
  uis-vaz-de-40406.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-em-linguistica-de-paulo-javela-francisco-3b266-2026-
- 12-21@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261221T120000
-SUMMARY:Provas de mestrado em Linguística de Paulo Javela Francisco — Co
- nstruções interrogativas-wh em umbundu (r11)
-LOCATION:Faculdade de Letras da Universidade de Lisboa
-DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
- inguistica-100?Itemid=0
-URL:https://lykeion.pt/e/provas-de-mestrado-em-linguistica-de-paulo-javela-
- francisco-3b266.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-em-traducao-de-paulo-renato-castro-pereir-d527d-2026
  -12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20261222T120000
 SUMMARY:Provas de mestrado em Tradução de Paulo Renato Castro Pereira —
   Relatório de estágio na Sintagma: Tradução para Legendagem e a import
@@ -87,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-portugues-como-lingua-estrangeira-ling-849fa-2026
  -12-23@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20261223T153000
 SUMMARY:Provas de mestrado em Português como Língua Estrangeira/Língua S
  egunda de Yangduo Zhu — Materiais Suplementares com Conteúdos Multicult
@@ -99,21 +121,8 @@ URL:https://lykeion.pt/e/provas-de-mestrado-em-portugues-como-lingua-estran
  geira-ling-849fa.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-ines-margarida-dias-cruz-estratificaca-faf9a-2027
- -01-05@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270105
-SUMMARY:Provas de mestrado de Inês Margarida Dias Cruz — “ Estratifica
- ção e intervenção de enfermagem no perfil de fragilidade e autocuidado
-  da pessoa com doença oncológica
-LOCATION:Escola Superior de Enfermagem de Lisboa
-DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-margarida-dias-cruz-est
- ratificaca-faf9a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-zotero-essencial-e-complementar-88559-2027-01-05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 SUMMARY:Webinar – Zotero essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -124,7 +133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-99b9d-2027-
  01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T160000
 SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de Ol
  iwia Zofia Bik — A geographical mishmash: Exploring the influence of Ear
@@ -138,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-rosiomar-santos-pessoa-a-evasao-es-37497-2027
  -01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T143000
 SUMMARY:Provas de doutoramento de Rosiomar Santos Pessoa — A evasão esco
  lar no ensino superior público na amazônia: um estudo de caso numa unive
@@ -151,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sara-raquel-ferreira-costa-entre-l-fe362-2027
  -01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T130000
 SUMMARY:Provas de doutoramento de Sara Raquel Ferreira Costa — Entre Lín
  guas e Lirismos: A Arte da Tradução em Camilo Pessanha
@@ -161,9 +170,22 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-sara-raquel-ferreira-cos
  ta-entre-l-fe362.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-linguistica-de-maren-stilz-sobre-os-co-91f19-2027
+ -01-07@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T100000
+SUMMARY:Provas de mestrado em Linguística de Maren Stilz — Sobre os cone
+ ctores coordenativos e subordinativos em língua cabo-verdiana
+LOCATION:Faculdade de Letras da Universidade de Lisboa
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-l
+ inguistica-102?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-linguistica-de-maren-stilz-s
+ obre-os-co-91f19.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-hugo-miguel-mendes-coelho-amaral-d-3272e-2027
  -01-08@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Provas de doutoramento de Hugo Miguel Mendes Coelho Amaral — Derr
  ida - a Escrita ou o Desejo em Tradução
@@ -176,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sonia-marina-varzea-de-jesus-intervenc-f1e8a-2027
  -01-08@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T143000
 SUMMARY:Provas de mestrado de  Sónia Marina Várzea de Jesus — Interv
  enção Psicológica em Contexto de Vulnerabilidade Psicossocial\, à Luz 
@@ -188,7 +210,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-sonia-marina-varzea-de-jesus
 END:VEVENT
 BEGIN:VEVENT
 UID:lingua-estrangeira-iniciacao-ingles-d963b-2027-01-11@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T120000
 SUMMARY:Língua estrangeira - iniciação - inglês
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -199,7 +221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-lisbon-winter-school-for-the-study-of-communication-medi-45937-2027
  -01-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:7th Lisbon Winter School for the Study of Communication: Media and 
  Dignity
@@ -210,9 +232,22 @@ URL:https://lykeion.pt/e/7th-lisbon-winter-school-for-the-study-of-communic
  ation-medi-45937.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-monica-augusta-rodrigues-fernandes-mor-f47b2-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T130000
+SUMMARY:Provas de mestrado de Mónica Augusta Rodrigues Fernandes Moreira 
+ — LivreMente: Encontros de Bem-Estar literários Implementação de Atel
+ iers Biblioterapêuticos na Biblioteca Escolar
+LOCATION:Universidade Aberta
+DESCRIPTION:https://portal.uab.pt/noticias/provas-publicas-agenda/
+URL:https://lykeion.pt/e/provas-de-mestrado-de-monica-augusta-rodrigues-fer
+ nandes-mor-f47b2.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-cristina-maria-carvalho-mota-cuidados-12439-2027-
  01-13@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T110000
 SUMMARY:Provas de mestrado de Cristina Maria Carvalho Mota — Cuidados de 
  enfermagem à pessoa em situação critica submetida a oxigenoterapia de a
@@ -224,7 +259,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-cristina-maria-carvalho-mota
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-workshop-de-latex-ef2eb-2027-01-13@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T140000
 SUMMARY:Webinar – Workshop de LaTeX
 LOCATION:Instituto Superior Técnico
@@ -235,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-laura-fechas-rodrigues-portela-barbosa-fe718-2027
  -01-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Laura Fechas Rodrigues Portela Barbosa — A 
  Unidade Letiva “A Pessoa Humana” no programa de EMRC: contributos da p
@@ -246,9 +281,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-laura-fechas-rodrigues-porte
  la-barbosa-fe718.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-09cbb-2027-
+UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-cdb28-2027-
  01-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Rogério Augusto Fernandes Domingues — O pa
  pel da equipa de apoio e ligação à unidade de cuidados intensivos na tr
@@ -257,12 +292,12 @@ LOCATION:Centro de Investigação em Enfermagem\, Braga
 DESCRIPTION:https://www.ese.uminho.pt/pt/posgraduacao/provasacademicas/Pagi
  nas/default.aspx
 URL:https://lykeion.pt/e/provas-de-mestrado-de-rogerio-augusto-fernandes-do
- mingues-o-09cbb.html
+ mingues-o-cdb28.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-traducao-de-duarte-bento-leitao-bandei-d0a81-2027
  -01-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T153000
 SUMMARY:Provas de mestrado em Tradução de Duarte Bento Leitão Bandeira 
  — A Sensibilidade Crítica do Tradutor Literário: A importância da an
@@ -277,7 +312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-linguistica-especialidade-em-lingu-9a553-2027
  -01-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T123000
 SUMMARY:Provas de doutoramento em Linguística / Especialidade em Linguíst
  ica Clínica de Patrícia Alexandra Vieira de Oliveira — Contributos par
@@ -291,7 +326,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-teresa-maria-de-castro-coimbra-ribeiro-c586a-2027
  -01-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Provas de mestrado de Teresa Maria de Castro Coimbra Ribeiro Teles 
  — “ Esperança do cuidador familiar na pessoa em situação patiativa:
@@ -304,7 +339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:congresso-internacional-debate-portugues-como-lingua-global-32d3b-2027-
  01-19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Congresso Internacional debate Português como Língua Global
 LOCATION:Universidade Aberta
@@ -316,7 +351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-americo-manuel-da-costa-martins-de-oli-78877-2027
  -01-19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Provas de mestrado de Américo Manuel da Costa Martins de Oliveira 
  — Mestrado em Enfermagem Médico-Cirúrgica na área de Enfermagem à Pe
@@ -329,7 +364,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-evitar-o-plagio-na-escrita-de-trabalhos-academi-ae1c8-2027
  -01-20@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T163000
 SUMMARY:Webinar – Como evitar o plágio na escrita de trabalhos académic
  os
@@ -342,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-vitoria-ferreira-raposo-historias-com-d3582-2027-
  01-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Provas de mestrado de Vitória Ferreira Raposo — Histórias com L
  ugar em Todo o Lado: a Literatura Infantil como estratégia de aprendizage
@@ -356,7 +391,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:circulo-ifs-2o-encontro-de-psicoterapeutas-ifs-de-lingua-por-b23ba-2027
  -01-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T090000
 SUMMARY:CÍRCULO IFS - 2o Encontro de Psicoterapeutas IFS de Lingua Portugu
  esa - Jan 2027
@@ -369,7 +404,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-filomena-simoes-patricio-interve-bdb4f-2027
  -01-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Provas de mestrado de Maria Filomena Simões Patrício — “ Inte
  rvenção do Enfermeiro Especialista na satisfação das Necessidades Espi
@@ -380,9 +415,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-filomena-simoes-patric
  io-interve-bdb4f.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-em-traducao-de-miguel-simoes-feliciano-mu-d310d-2027
+ -01-26@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270126T100000
+SUMMARY:Provas de mestrado em Tradução de Miguel Simões Feliciano Murtin
+ ho Gomes — Da tradução à personalização: um novo olhar sobre a Loca
+ lização em contexto educativo
+LOCATION:Faculdade de Letras da Universidade de Lisboa\, Campo Grande
+DESCRIPTION:https://www.letras.ulisboa.pt/pt/component/ohanah/mestrado-em-t
+ raducao-187?Itemid=0
+URL:https://lykeion.pt/e/provas-de-mestrado-em-traducao-de-miguel-simoes-fe
+ liciano-mu-d310d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-em-literaturas-artes-e-culturas-modernas-b6210-2027-
  01-28@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T113000
 SUMMARY:Provas de mestrado em Literaturas\, Artes e Culturas Modernas de In
  ês Fabiana Rodrigues Tomé — Wealth Disparities and Social Control: Exa
@@ -396,7 +445,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sabado-30-de-janeiro-das-11h00-as-12h50criptoativos-desafios-5a2b2-2027
  -01-30@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:Sábado\, 30 de janeiro\, das 11h00 às 12h50Criptoativos: desafios
   fiscais (Daniela Pessoa e Rodrigo Rabeca Domingues)
@@ -408,7 +457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-recommendations-for-publishing-in-international-jour-37b83-2027
  -02-03@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T163000
 SUMMARY:Webinar – Recommendations for publishing in international journal
  s
@@ -421,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-berta-oliveira-monteiro-relatorio-9bb2d-2027-
  02-08@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Provas de mestrado de Ana Berta Oliveira Monteiro — Relatório de
   estágio: «Transporte Intra-hospitalar da Pessoa em Situação Crítica:
@@ -434,7 +483,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-berta-oliveira-monteiro-
 END:VEVENT
 BEGIN:VEVENT
 UID:lingua-e-identidade-portuguesa-no-canada-33e56-2027-02-09@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270209T173000
 SUMMARY:Língua e identidade portuguesa no Canadá
 LOCATION:Observatório da Emigração
@@ -445,7 +494,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-entre-livros-e-artigos-a-arte-de-fazer-uma-revisao-86b87-2027-
  02-10@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270210T090000
 SUMMARY:Workshop | Entre Livros e Artigos: a Arte de Fazer UMA Revisão da 
  Literatura
@@ -457,7 +506,7 @@ URL:https://lykeion.pt/e/workshop-entre-livros-e-artigos-a-arte-de-fazer-um
 END:VEVENT
 BEGIN:VEVENT
 UID:https-www-cetaps-com-events-dickens-150-1bdb5-2027-02-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:Conferência e palestra · Centre for English\, Translation\, and A
  nglo-Portuguese Studies
@@ -466,23 +515,9 @@ DESCRIPTION:https://www.cetaps.com/events/dickens-150/
 URL:https://lykeion.pt/e/https-www-cetaps-com-events-dickens-150-1bdb5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aula-aberta-da-reabilitacao-a-inclusao-da-pessoa-com-deficie-5fd20-2027
- -02-15@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20270215T150000
-SUMMARY:Aula Aberta «Da Reabilitação à Inclusão da Pessoa com Deficiê
- ncia: Perspetivas (inter)nacionais»
-LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
- eira de Azeméis
-DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-da-reabilitacao-a
- -inclusao-da-pessoa-com-deficiencia-perspetivas-internacionais/
-URL:https://lykeion.pt/e/aula-aberta-da-reabilitacao-a-inclusao-da-pessoa-c
- om-deficie-5fd20.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-nuno-alexandre-brandao-nogueira-relato-6e960-2027
  -02-16@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Provas de mestrado de Nuno Alexandre Brandão Nogueira — Relatór
  io de estágio: «Intervenções autónomas de enfermagem na pessoa em sit
@@ -495,7 +530,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-nuno-alexandre-brandao-nogue
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-8bb2b-2027-02-17@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270217T100000
 SUMMARY:Webinar como fazer uma apresentação de sucesso
 LOCATION:Instituto Superior Técnico
@@ -506,7 +541,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-carla-cristina-maiato-amorim-competenc-f02b3-2027
  -02-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Provas de mestrado de Carla Cristina Maiato Amorim — Competência
   Emocional do Enfermeiro do Serviço de Urgência no Cuidado à Pessoa em 
@@ -520,7 +555,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-do-livro-a-surdez-e-a-pessoa-com-disfuncao-audi-5f3f9-2027
  -02-25@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270225T130000
 SUMMARY:Apresentação do livro “A Surdez e a Pessoa com Disfunção Audi
  tiva
@@ -533,7 +568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:obras-e-autores-censurados-em-portugal-ciclo-jose-cardoso-pi-f3b29-2027
  -02-25@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Obras e Autores censurados em Portugal: Ciclo José Cardoso Pires
 LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
@@ -544,7 +579,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-internacional-shifts-in-world-geopolitics-cooperat-6721e-2027
  -02-25@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270225T140000
 SUMMARY:Seminário internacional “Shifts in world geopolitics: cooperatio
  n and competition in the Atlantic
@@ -557,7 +592,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-scholar-desvendando-o-labirinto-guia-para-o-deposito-181f7-2027
  -02-26@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270226T170000
 SUMMARY:Webinar – Scholar\, desvendando o labirinto: guia para o depósit
  o no Repositório Institucional
@@ -570,7 +605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -581,7 +616,7 @@ URL:https://lykeion.pt/e/iii-simposio-internacional-de-harmonizacao-orofaci
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-5e6cb-2027-03-10@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Webinar revistas científicas onde publicar
 LOCATION:Instituto Superior Técnico
@@ -591,7 +626,7 @@ URL:https://lykeion.pt/e/webinar-5e6cb.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-mundial-da-poesia-a577a-2027-03-20@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270320T100000
 SUMMARY:Dia Mundial da Poesia
 LOCATION:Centro Cultural de Belém\, Belém
@@ -600,7 +635,7 @@ URL:https://lykeion.pt/e/dia-mundial-da-poesia-a577a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-0aa15-2027-03-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T153000
 SUMMARY:Webinar integração da ia na Academia ferramentas e reflexões ét
  icas
@@ -612,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:revista-dobra-s-abre-chamada-para-artigos-sobre-terminologia-884e0-2027
  -03-31@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Revista dObra[s] abre chamada para artigos sobre terminologia e pat
  rimónio do vestuário em língua portuguesa
@@ -623,7 +658,7 @@ URL:https://lykeion.pt/e/revista-dobra-s-abre-chamada-para-artigos-sobre-te
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-549f9-2027-03-31@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270331T100000
 SUMMARY:Webinar Mendeley essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -634,7 +669,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:classics-in-the-public-sphere-education-outreach-and-engagem-6b1b8-2027
  -04-03@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:Classics in the Public Sphere: Education\, Outreach and Engagement 
  CFP
@@ -646,7 +681,7 @@ URL:https://lykeion.pt/e/classics-in-the-public-sphere-education-outreach-a
 END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-de-homenagem-a-vanda-anastacio-65f99-2027-04-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Colóquio de Homenagem a Vanda Anastácio
 LOCATION:Centro de Estudos Clássicos
@@ -656,7 +691,7 @@ URL:https://lykeion.pt/e/coloquio-de-homenagem-a-vanda-anastacio-65f99.html
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-9883d-2027-04-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Webinar google sites para promover projetos de investigação
 LOCATION:Instituto Superior Técnico
@@ -667,7 +702,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-revisao-da-literatura-com-ferramentas-de-ia-7fd31-2027-04-08@
  lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T183000
 SUMMARY:Seminário | Revisão da literatura com ferramentas de IA
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -679,7 +714,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-recuperar-informacao-com-a-b-on-17687-2027-04-08@lagenda.p
  t
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T100000
 SUMMARY:Webinar ― Como recuperar informação com a b-on
 LOCATION:Instituto Superior Técnico
@@ -691,7 +726,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T183000
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business “Sh
  adows of the Past\, Narratives of the Present
@@ -705,7 +740,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-fazer-uma-apresentacao-de-sucesso-via-zoom-meet-8bb2b-2027
  -04-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270415T100000
 SUMMARY:Webinar – Como fazer uma apresentação de sucesso – via Zoom m
  eeting
@@ -718,7 +753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxi-forum-de-partilha-linguistica-chamada-de-trabalhos-25fbb-2027-04-15
  @lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:XXI Fórum de Partilha Linguística: Chamada de Trabalhos
 LOCATION:Centro de Linguística
@@ -729,7 +764,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-trajetorias-e-perfis-dos-profissionais-de-gestao-d-b091c-2027
  -04-18@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270418T100000
 SUMMARY:Seminário | Trajetórias e Perfis dos Profissionais de Gestão de 
  Recursos Humanos: Testemunhos na 1a Pessoa
@@ -742,7 +777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:masterclass-do-mestrado-em-intercultural-studies-for-busines-b760c-2027
  -04-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Masterclass do Mestrado em Intercultural Studies for Business: “R
  eading the World Through Art”\, Rita Marques (Porto Business School & Pe
@@ -757,7 +792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-e-30-de-abril-vi-condilp-congresso-do-direito-de-lingua-p-4679b-2027
  -04-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270429T120000
 SUMMARY:VI CONDILP - Congresso do Direito de Língua Portuguesa
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -769,7 +804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2027-05-02@lagenda.
  pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270502
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -780,7 +815,7 @@ URL:https://lykeion.pt/e/webinar-introducao-ao-zotero-via-zoom-meeting-770e
 END:VEVENT
 BEGIN:VEVENT
 UID:webinar-88559-2027-05-05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T100000
 SUMMARY:Webinar Zotero essencial e complementar
 LOCATION:Instituto Superior Técnico
@@ -791,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centenario-luiz-pacheco-exposicao-nem-surrealista-ou-neo-abj-f19d8-2027
  -05-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:Centenário Luiz Pacheco: Exposição (Nem) Surrealista ou (Neo) Ab
  jeccionista
@@ -803,7 +838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centenario-luiz-pacheco-exposicao-arquivo-e-sonho-7782c-2027-05-07@lage
  nda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:Centenário Luiz Pacheco: Exposição Arquivo e Sonho
 LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
@@ -814,7 +849,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-revistas-cientificas-onde-publicar-via-zoom-meeting-5e6cb-2027-
  05-13@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270513T100000
 SUMMARY:Webinar – Revistas científicas: onde publicar? – via Zoom meet
  ing
@@ -827,7 +862,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-dialogos-possiveis-500-anos-de-camoes-daaa2-2027-05-16@lagend
  a.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270516T090000
 SUMMARY:Exposição “Diálogos possíveis: 500 anos de Camões
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -835,5 +870,19 @@ DESCRIPTION:https://www.unips.pt/eventos/exposicao-dialogos-possiveis-500-a
  nos-de-camoes/
 URL:https://lykeion.pt/e/exposicao-dialogos-possiveis-500-anos-de-camoes-da
  aa2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-helder-correia-fernandes-telereabilita-682c1-2027
+ -05-19@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:Provas de mestrado de Hélder Correia Fernandes — Telereabilitaç
+ ão na gestão terapêutica da pessoa adulta com Doença Pulmonar Obstruti
+ va Crónica
+LOCATION:Centro de Investigação em Enfermagem\, Braga
+DESCRIPTION:https://www.ese.uminho.pt/pt/posgraduacao/provasacademicas/Pagi
+ nas/default.aspx
+URL:https://lykeion.pt/e/provas-de-mestrado-de-helder-correia-fernandes-tel
+ ereabilita-682c1.html
 END:VEVENT
 END:VCALENDAR

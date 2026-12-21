@@ -6,10 +6,22 @@ X-WR-CALNAME:Geografia e Território (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-fotografica-o-natal-na-cidade-da-guarda-c3668-2026-12-20@lage
+UID:exposicao-151-anos-da-sociedade-de-geografia-5147e-2026-12-21@lagenda.p
+ t
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Exposição 151 anos da Sociedade de Geografia
+LOCATION:Sociedade de Geografia de Lisboa
+DESCRIPTION:https://www.agendalx.pt/events/event/exposicao-151-anos-da-soci
+ edade-de-geografia/
+URL:https://lykeion.pt/e/exposicao-151-anos-da-sociedade-de-geografia-5147e
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-fotografica-o-natal-na-cidade-da-guarda-c3668-2026-12-21@lage
  nda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261220T080000
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T080000
 SUMMARY:Exposição fotográfica “O Natal na Cidade da Guarda
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/exposicao-fotografica-o-na
@@ -19,9 +31,9 @@ URL:https://lykeion.pt/e/exposicao-fotografica-o-natal-na-cidade-da-guarda-
 END:VEVENT
 BEGIN:VEVENT
 UID:22-10-2026-22-12-2026-exposicao-itinerante-landscape-togethe-275dc-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Lisbon:20261220T170000
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20261221T170000
 SUMMARY:Exposição itinerante Landscape Together
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
  oimbra
@@ -32,9 +44,9 @@ URL:https://lykeion.pt/e/22-10-2026-22-12-2026-exposicao-itinerante-landsca
 END:VEVENT
 BEGIN:VEVENT
 UID:istambul-artista-portuguesa-monica-baptista-na-exposicao-flo-6a1bf-2026
- -12-20@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
+ -12-21@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
 SUMMARY:Istambul: Artista portuguesa Mónica Baptista na exposição Flowin
  g City
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -45,21 +57,9 @@ URL:https://lykeion.pt/e/istambul-artista-portuguesa-monica-baptista-na-exp
  osicao-flo-6a1bf.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-151-anos-da-sociedade-de-geografia-5147e-2026-12-21@lagenda.p
- t
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Exposição 151 anos da Sociedade de Geografia
-LOCATION:Sociedade de Geografia de Lisboa
-DESCRIPTION:https://www.agendalx.pt/events/event/exposicao-151-anos-da-soci
- edade-de-geografia/
-URL:https://lykeion.pt/e/exposicao-151-anos-da-sociedade-de-geografia-5147e
- .html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-heverson-luiz-de-souza-a-migracao-de-r-eacfd-2026
  -12-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Provas de mestrado de Heverson Luiz de Souza — A Migração de Re
  torno ao Brasil no Contexto das Trajetórias Migratórias
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joao-carlos-de-oliveira-da-graca-o-ace-ea560-2026
  -12-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20261221T163000
 SUMMARY:Provas de mestrado de João Carlos de Oliveira da Graça — O aces
  so ao ensino superior e a influência do rendimento per capita\, da classi
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joao-delgado-vicente-analise-e-modelac-d061e-2026
  -12-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:Provas de mestrado de João Delgado Vicente — Análise e Modelaç
  ão da Utilização do Potencial Eólico nas Regiões Montanhosas de Portu
@@ -96,9 +96,21 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-joao-delgado-vicente-analise
  -e-modelac-d061e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:conferencia-coesao-territorial-e-futuro-do-interior-0beeb-2026-12-22@la
+ genda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:Conferência “Coesão Territorial e Futuro do Interior
+LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
+ ilhã
+DESCRIPTION:https://www.ubi.pt/Evento/24286
+URL:https://lykeion.pt/e/conferencia-coesao-territorial-e-futuro-do-interio
+ r-0beeb.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-andre-joel-de-jesus-alves-geografi-12d69-2026
  -12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:Provas de doutoramento de André Joel de Jesus Alves — Geografia 
  da energia solar fotovoltaica em Portugal Continental: determinantes\, con
@@ -111,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-carolina-magano-de-sousa-terapias-40eff-2026-
  12-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20261222T113000
 SUMMARY:Provas de mestrado de Ana Carolina Magano de Sousa — Terapias com
   radiofármacos em Portugal – Acessibilidade em território nacional
@@ -122,7 +134,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-carolina-magano-de-sousa
 END:VEVENT
 BEGIN:VEVENT
 UID:jornal-arkivo-2233e-2026-12-31@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Jornal Arkivo
 LOCATION:Arquivo Municipal de Lisboa\, Campolide
@@ -130,9 +142,18 @@ DESCRIPTION:https://www.agendalx.pt/events/event/jornal-arkivo/
 URL:https://lykeion.pt/e/jornal-arkivo-2233e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:curso-breve-da-cidade-ao-urbano-e8ffe-2027-01-04@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270104T180000
+SUMMARY:Curso Breve — da Cidade AO Urbano
+LOCATION:Bib. M. Almeida Garrett\, Porto
+DESCRIPTION:
+URL:https://lykeion.pt/e/curso-breve-da-cidade-ao-urbano-e8ffe.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-patrocinia-ferreira-sobrinho-4edaa-2027
  -01-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T150000
 SUMMARY:Provas de doutoramento de Maria Patrocinia Ferreira Sobrinho Correi
  a — Ecossistema empreendedor académico: o papel do ensino superior num 
@@ -145,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-relatorio-de-pratica-de-ensino-supervi-208da-2027
  -01-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Provas de mestrado de Relatório de Prática de Ensino Supervisiona
  da — Como um Domínio de Autonomia Curricular pode potenciar o estudo da
@@ -156,9 +177,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
  no-supervi-208da.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-relatorio-de-pratica-de-ensino-supervi-c0b48-2027
+ -01-05@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Provas de mestrado de Relatório de Prática de Ensino Supervisiona
+ da — A promoção da interculturalidade em áreas urbanas: uma proposta 
+ de trabalho colaborativo no 8.º ano de escolaridade
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
+ no-supervi-c0b48.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T100000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -171,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sergio-salatiel-huo-percecao-do-ri-e6280-2027
  -01-06@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de doutoramento de Sérgio Salatiel Huó — Perceção do r
  isco de inundações e comportamentos de enfrentamento em contextos urbano
@@ -184,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -01-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T104500
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -195,22 +229,8 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-preciso-mexer-me-e-nao-me-dei
  xam-por-fa-b710a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:seminario-avanzado-de-investigacion-doctoral-paisaje-y-terri-d3ec6-2027
- -01-11@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270111
-SUMMARY:Seminario Avanzado de Investigación Doctoral «Paisaje y Territori
- o en el Mundo Antiguo» | 11 a 13 de janeiro | Facultad de Filosofía y Le
- tras | Universidade de Cádiz
-LOCATION:Centro de Arqueologia
-DESCRIPTION:https://www.uniarq.net/uploads/4/7/1/5/4715235/programa_ulterio
- r_11-13__1_.pdf
-URL:https://lykeion.pt/e/seminario-avanzado-de-investigacion-doctoral-paisa
- je-y-terri-d3ec6.html
-END:VEVENT
-BEGIN:VEVENT
 UID:seminario-final-do-projeto-pyrotur-1e480-2027-01-11@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T140000
 SUMMARY:Seminário Final do Projeto PYROTuR
 LOCATION:Centro de Estudos Geográficos
@@ -221,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sasa-tkalec-self-organization-as-d-ad15a-2027
  -01-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Provas de doutoramento de Sasa Tkalec — Self-organization as disa
  ster risk mitigation strategy for cultural heritage: Comparative study of 
@@ -232,9 +252,35 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-sasa-tkalec-self-organiz
  ation-as-d-ad15a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-doutoramento-de-marcia-alexandra-neves-matias-urba-44abd-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Provas de doutoramento de Márcia Alexandra Neves Matias — Urban 
+ Climate Changes: The impact of thermally inefficient surfaces on Urban Hea
+ t Islands in Lisbon
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-marcia-alexandra-neves-m
+ atias-urba-44abd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-relatorio-de-estagio-rede-de-transport-b1b82-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Provas de mestrado de Relatório de Estágio — Rede de Transporte
+  Público na Região Oeste: Análise Espacial para o Diagnóstico e Apoio 
+ ao Planeamento
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-estagio-rede-de
+ -transport-b1b82.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-rui-joao-ramos-afonso-o-artico-e-as-ro-d7308-2027
  -01-14@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Rui João Ramos Afonso — O Ártico e as rot
  as da Passagem do Nordeste: reconfiguração e representações geopolíti
@@ -245,9 +291,60 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-rui-joao-ramos-afonso-o-arti
  co-e-as-ro-d7308.html
 END:VEVENT
 BEGIN:VEVENT
+UID:apresentacao-do-livro-mulheres-portuguesas-no-quebeque-camin-604f7-2027
+ -01-16@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270116T170000
+SUMMARY:Apresentação do livro Mulheres Portuguesas no Quebeque – Caminh
+ os da Liberdade
+LOCATION:Observatório da Emigração
+DESCRIPTION:https://observatorioemigracao.pt/np4/10759.html
+URL:https://lykeion.pt/e/apresentacao-do-livro-mulheres-portuguesas-no-queb
+ eque-camin-604f7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:projeto-agrisol-alentejo-manifestacao-de-interesse-para-opor-2b4d6-2027
+ -01-17@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Projeto AGRISOL-ALENTEJO | Manifestação de interesse para oportun
+ idade de investigação
+LOCATION:Instituto Mediterrâneo para a Agricultura Ambiente e Desenvolvime
+ nto\, Évora
+DESCRIPTION:https://www.med.uevora.pt/pt/projeto-agrisol-alentejo-manifesta
+ cao-de-interesse-para-oportunidade-de-investigacao/
+URL:https://lykeion.pt/e/projeto-agrisol-alentejo-manifestacao-de-interesse
+ -para-opor-2b4d6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-de-carlo-guadagno-exploring-governanc-05f37-2027
+ -01-18@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Provas de doutoramento de Carlo Guadagno — Exploring governance g
+ aps to prevent overtourism in the Côa Valley and beyond
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-carlo-guadagno-exploring
+ -governanc-05f37.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-relatorio-de-pratica-de-ensino-supervi-54800-2027
+ -01-18@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Provas de mestrado de Relatório de Prática de Ensino Supervisiona
+ da — Ferramentas digitais promotoras de aprendizagem sobre transportes n
+ a Geografia do 11.º ano de escolaridade
+LOCATION:Instituto de Geografia e Ordenamento do Território
+DESCRIPTION:https://www.igot.ulisboa.pt/provas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-pratica-de-ensi
+ no-supervi-54800.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-marcio-alexandre-teixeira-pereira-76875-2027-
  01-19@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T095000
 SUMMARY:Provas de doutoramento de Márcio Alexandre Teixeira Pereira — Re
  flexão crítica sobre modelos de paisagem multifuncional e resiliente par
@@ -260,7 +357,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-arqueologia-de-mariana-nogueira-pinto-a19c2-2027-
  01-20@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T160000
 SUMMARY:Provas de mestrado em Arqueologia de Mariana Nogueira Pinto — Ant
  ropomorfos Pós-Paleolíticos pintados no Norte e Centro de Portugal: comp
@@ -274,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-relatorio-de-estagio-a-inauguracao-de-cf5bf-2027-
  01-21@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Provas de mestrado de Relatório de Estágio — A inauguração de
   um Hotel. O estudo de caso do MACAM
@@ -284,9 +381,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-relatorio-de-estagio-a-inaug
  uracao-de-cf5bf.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2930-de-janeiro-2027-nacional-coloquios-de-oftalmologia-2027-2bff3-2027
+ -01-29@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T090000
+SUMMARY:29–30 de Janeiro\, 2027 Nacional Colóquios de Oftalmologia 2027 
+ Formato Presencial Local Pavilhão de Portugal\, Lisboa Cidade Lisboa\, Po
+ rtugal Horário 09:00
+LOCATION:Sociedade Portuguesa de Oftalmologia\, Parque das Nações
+DESCRIPTION:https://spoftalmologia.pt/evento/coloquios-de-oftalmologia-2027
+ /
+URL:https://lykeion.pt/e/2930-de-janeiro-2027-nacional-coloquios-de-oftalmo
+ logia-2027-2bff3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ricardo-coelho-guerreiro-da-silva-4bff7-2027-
  01-29@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Provas de doutoramento de Ricardo Coelho Guerreiro da Silva Camacho
   — Sem a cidade: a prática translocal de arquitectura de António Teixe
@@ -300,7 +411,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fernanda-eugenia-puga-de-magalhaes-a-e-5116d-2027
  -02-01@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:Provas de mestrado de Fernanda Eugénia Puga de Magalhães — A ev
  olução do sistema viário em Braga: desde a cidade romana à cidade mode
@@ -314,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -02-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270204T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -325,22 +436,9 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-preciso-mexer-me-e-nao-me-dei
  xam-por-fa-b710a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:16-o-encontro-nacional-de-grupos-balint-em-fevereiro-na-cida-cc6da-2027
- -02-05@lagenda.pt
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270205
-SUMMARY:16.º Encontro Nacional de Grupos Balint em fevereiro na cidade de 
- Évora
-LOCATION:Associacao Portuguesa de Medicina Geral e Familiar
-DESCRIPTION:https://apmgf.pt/evento/16-o-encontro-nacional-de-grupos-balint
- -em-fevereiro-na-cidade-de-evora/
-URL:https://lykeion.pt/e/16-o-encontro-nacional-de-grupos-balint-em-feverei
- ro-na-cida-cc6da.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-martins-pereira-da-silva-d-bf420-2027
  -02-26@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:Provas de doutoramento de Daniela Martins Pereira da Silva — Da G
  eografia do Direito ao Direto da Geografia: Mutações Geográficas superv
@@ -354,7 +452,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -03-04@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270304T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -367,7 +465,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-7-e-8-de-marco-igualdade-de-genero-e-mobilidade-de-6753f-2027
  -03-07@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T120000
 SUMMARY:Seminário: 7 e 8 de Março: Igualdade de Género e Mobilidade - De
  safios e Oportunidades para o Desenvolvimento na Lusofonia
@@ -380,7 +478,7 @@ URL:https://lykeion.pt/e/seminario-7-e-8-de-marco-igualdade-de-genero-e-mob
 END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-sessoes-ao-12-dia-6e59b-2027-03-15@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270315T120000
 SUMMARY:Ciclo de sessões ao 1⁄2 dia
 LOCATION:Centro de Investigação do Território Transportes e Ambiente\, P
@@ -391,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-novas-abordagens-velhas-geografias-os-estudos-afri-4d7ba-2027
  -03-17@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270317T150000
 SUMMARY:Seminário: Novas abordagens\, velhas geografias: os estudos africa
  nos em Portugal nos últimos 30 anos
@@ -403,7 +501,7 @@ URL:https://lykeion.pt/e/seminario-novas-abordagens-velhas-geografias-os-es
 END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-sessoes-ao-12-dia-b2c13-2027-03-22@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270322T120000
 SUMMARY:Ciclo de sessões ao 1⁄2 dia
 LOCATION:Centro de Investigação do Território Transportes e Ambiente\, P
@@ -414,7 +512,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-as-minas-na-cidade-dos-arquivos-chega-ao-lousal-62ca6-2027-03
  -28@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T170000
 SUMMARY:Exposição “As Minas na Cidade dos Arquivos” chega ao Lousal
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -426,7 +524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-dedicado-a-mobilidade-nas-cidades-do-amanha-aeaf4-2027-03-28@la
  genda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:Webinar dedicado à Mobilidade nas Cidades do Amanhã
 LOCATION:Centro de Investigação do Território Transportes e Ambiente\, P
@@ -439,7 +537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:whatnext-law-inteligencia-artificial-na-cidade-do-futuro-7bd6d-2027-04-
  05@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270405T120000
 SUMMARY:WhatNext.Law | Inteligência Artificial na Cidade do Futuro
 LOCATION:NOVA School of Law
@@ -451,7 +549,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lancamento-do-livro-a-construcao-juridica-dos-territorios-ul-c2dbf-2027
  -04-12@lagenda.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270412T120000
 SUMMARY:Lançamento do livro 'A Construção Jurídica dos Territórios Ult
  ramarinos Portugueses no século XIX. Modelos\, Doutrinas e Leis'
@@ -465,7 +563,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ii-curso-breve-sobre-ordenamento-e-gestao-do-mar-d9fb0-2027-05-13@lagen
  da.pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270513T120000
 SUMMARY:II Curso Breve sobre Ordenamento e Gestão do Mar
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade

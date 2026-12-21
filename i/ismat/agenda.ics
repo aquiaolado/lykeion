@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ISMAT (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:xi-jornadas-de-iniciacao-a-investigacao-cientifica-em-psicol-68e1b-2027
+ -01-07@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T161500
+SUMMARY:XI Jornadas De Iniciação À Investigação Científica Em Psicolo
+ gia
+LOCATION:Instituto Superior Manuel Teixeira Gomes\, Portimão
+DESCRIPTION:https://www.ismat.pt/pt/agenda-de-eventos/xi-jornadas-de-inicia
+ cao-a-investigacao-cientifica-em-psicologia
+URL:https://lykeion.pt/e/xi-jornadas-de-iniciacao-a-investigacao-cientifica
+ -em-psicol-68e1b.html
+END:VEVENT
+END:VCALENDAR

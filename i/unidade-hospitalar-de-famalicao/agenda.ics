@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677a5-2027-01-22@lagenda
  .pt
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T073000
 SUMMARY:I Jornadas da Urgência Médico-Cirúrgica e VMER
 LOCATION:Unidade Hospitalar de Famalicão\, Vila Nova de Famalicão
@@ -16,5 +16,15 @@ DESCRIPTION:https://www.ulsmave.min-saude.pt/eventos/i-jornadas-da-urgencia
  -medico-cirurgica-e-vmer/
 URL:https://lykeion.pt/e/i-jornadas-da-urgencia-medico-cirurgica-e-vmer-677
  a5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:iv-jornadas-da-eli-santo-tirso-trofa-099a6-2027-01-27@lagenda.pt
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:IV Jornadas da ELI Santo Tirso/Trofa
+LOCATION:Unidade Hospitalar de Famalicão\, Vila Nova de Famalicão
+DESCRIPTION:https://www.ulsmave.min-saude.pt/eventos/iv-jornadas-da-eli-san
+ to-tirso-trofa-27-de-janeiro-de-2027/
+URL:https://lykeion.pt/e/iv-jornadas-da-eli-santo-tirso-trofa-099a6.html
 END:VEVENT
 END:VCALENDAR
