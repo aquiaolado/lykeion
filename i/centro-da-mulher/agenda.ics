@@ -7,8 +7,8 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:conversas-inspiradoras-cuf-oncologia-d0b76-2027-01-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Lisbon:20270121T183000
 SUMMARY:Conversas Inspiradoras CUF Oncologia
 LOCATION:Centro da Mulher
 DESCRIPTION:https://www.cuf.pt/eventos/conversas-inspiradoras-cuf-oncologia

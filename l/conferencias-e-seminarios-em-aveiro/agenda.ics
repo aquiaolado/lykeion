@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:exposicao-de-pintura-desenho-e-escultura-infinito-duplamente-cf56d-2026
- -12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=Europe/Lisbon:20261221T163000
+ -12-22@lagenda.pt
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T163000
 SUMMARY:Exposição de pintura\, desenho e escultura “Infinito Duplamente
   Simétrico
 LOCATION:Universidade de Aveiro\, Aveiro
@@ -21,20 +21,11 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-desenho-e-escultura-infinito-
 END:VEVENT
 BEGIN:VEVENT
 UID:domingo-de-manha-na-barriga-do-caracol-6c773-2027-01-10@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Lisbon:20270110T110000
 SUMMARY:Domingo de manhã na Barriga do Caracol
 LOCATION:Fábrica - Centro Ciência Viva de Aveiro\, Aveiro
 DESCRIPTION:
 URL:https://lykeion.pt/e/domingo-de-manha-na-barriga-do-caracol-6c773.html
-END:VEVENT
-BEGIN:VEVENT
-UID:palestra-95c30-2027-05-09@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270509
-SUMMARY:Palestra
-LOCATION:Aveiro\, Aveiro
-DESCRIPTION:https://www.jf-esgueira.pt/pt/agenda/eventos/palestra
-URL:https://lykeion.pt/e/palestra-95c30.html
 END:VEVENT
 END:VCALENDAR

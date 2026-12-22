@@ -6,9 +6,9 @@ X-WR-CALNAME:MEtRICs (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
+UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-22@lagenda.pt
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Lisbon:20261222T170000
 SUMMARY:Exposição de Fotografia | Mundo Visível
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -17,20 +17,9 @@ DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/exposicao-de-fot
 URL:https://lykeion.pt/e/exposicao-de-fotografia-mundo-visivel-9c352.html
 END:VEVENT
 BEGIN:VEVENT
-UID:guestseminars-ucibio-91e08-2026-12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=Europe/Lisbon:20261221T120000
-SUMMARY:GuestSeminars@UCIBIO
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/guestseminarsuci
- bio
-URL:https://lykeion.pt/e/guestseminars-ucibio-91e08.html
-END:VEVENT
-BEGIN:VEVENT
-UID:o-exilado-da-criacao-a-conservacao-d3fbe-2026-12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
+UID:o-exilado-da-criacao-a-conservacao-d3fbe-2026-12-22@lagenda.pt
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
 SUMMARY:O Exilado: da Criação à Conservação
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -40,9 +29,9 @@ URL:https://lykeion.pt/e/o-exilado-da-criacao-a-conservacao-d3fbe.html
 END:VEVENT
 BEGIN:VEVENT
 UID:p-superior-assinatura-gratuita-para-estudantes-universitario-634c3-2026
- -12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
+ -12-22@lagenda.pt
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
 SUMMARY:P Superior: assinatura gratuita para estudantes universitários
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -52,35 +41,10 @@ URL:https://lykeion.pt/e/p-superior-assinatura-gratuita-para-estudantes-uni
  versitario-634c3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:rede-14-torne-se-anfitria-o-abra-a-porta-a-um-estudante-da-n-72633-2026
- -12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Rede 1⁄4 - Torne-se anfitriã/o. Abra a porta a um estudante da N
- OVA
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/04/rede-torne-se-an
- fitriao-abra-porta-um-estudante-da-nova
-URL:https://lykeion.pt/e/rede-14-torne-se-anfitria-o-abra-a-porta-a-um-estu
- dante-da-n-72633.html
-END:VEVENT
-BEGIN:VEVENT
-UID:todas-as-mulheres-tem-nome-c6d8b-2026-12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-SUMMARY:Todas as mulheres têm nome
-LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
- mada
-DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/12/todas-mulheres-t
- em-nome
-URL:https://lykeion.pt/e/todas-as-mulheres-tem-nome-c6d8b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:toolkit-sobre-questoes-juridicas-protecao-de-dados-e-licenca-0b09f-2026
- -12-21@lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
+ -12-22@lagenda.pt
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
 SUMMARY:Toolkit sobre questões jurídicas\, proteção de dados e licença
  s
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -92,7 +56,7 @@ URL:https://lykeion.pt/e/toolkit-sobre-questoes-juridicas-protecao-de-dados
 END:VEVENT
 BEGIN:VEVENT
 UID:open-data-academy-challenge-0727e-2026-12-31@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Open Data Academy Challenge
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -104,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:extensao-de-prazo-european-roundtable-for-sustainable-consum-35377-2027
  -01-04@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Extensão de prazo: European Roundtable for Sustainable Consumption
   and Production (ERSCP’2027)
@@ -118,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:extensao-de-prazo-european-roundtable-for-sustainable-consum-35377-2027
  -01-10@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Extensão de prazo: European Roundtable for Sustainable Consumption
   and Production (ERSCP’2027)
@@ -131,7 +95,7 @@ URL:https://lykeion.pt/e/extensao-de-prazo-european-roundtable-for-sustaina
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-inovacao-pedagogica-2027-23ae8-2027-01-10@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Jornadas de Inovação Pedagógica 2027
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -142,7 +106,7 @@ URL:https://lykeion.pt/e/jornadas-de-inovacao-pedagogica-2027-23ae8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-inovacao-pedagogica-2027-23ae8-2027-01-13@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Jornadas de Inovação Pedagógica 2027
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -153,7 +117,7 @@ URL:https://lykeion.pt/e/jornadas-de-inovacao-pedagogica-2027-23ae8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:empreendedorismo-sessao-de-abertura-3679c-2027-01-19@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Empreendedorismo: Sessão de Abertura
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -164,7 +128,7 @@ URL:https://lykeion.pt/e/empreendedorismo-sessao-de-abertura-3679c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:empreendedorismo-sessao-de-abertura-3679c-2027-01-20@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Empreendedorismo: Sessão de Abertura
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -176,8 +140,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencias-xii-jornadas-de-investigacao-em-oncologia-97397-2027-01-31
  @lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270131
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Lisbon:20270131T180000
 SUMMARY:Conferências - XII Jornadas de Investigação em Oncologia
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -189,8 +153,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencias-xii-jornadas-de-investigacao-em-oncologia-97397-2027-02-04
  @lagenda.pt
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270204
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Lisbon:20270204T180000
 SUMMARY:Conferências - XII Jornadas de Investigação em Oncologia
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -201,7 +165,7 @@ URL:https://lykeion.pt/e/conferencias-xii-jornadas-de-investigacao-em-oncol
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-for-all-eba1c-2027-02-04@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Sustainability for All
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -212,7 +176,7 @@ URL:https://lykeion.pt/e/sustainability-for-all-eba1c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:sustainability-for-all-75462-2027-02-05@lagenda.pt
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Sustainability for All
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
