@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
- -12-22@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
+ -12-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
 SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
  as
 LOCATION:Universidade do Minho\, Braga
@@ -22,27 +22,36 @@ END:VEVENT
 BEGIN:VEVENT
 UID:symposium-climate-security-and-geoeconomic-dynamics-in-the-i-ef540-2027
  -01-28@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T090000
 SUMMARY:Symposium: Climate Security and Geoeconomic Dynamics in the Indo-Pa
  cific
-LOCATION:United Nations University Operating Unit on Policy-Driven Electron
- ic Governance\, Guimarães
+LOCATION:United Nations University\, Guimarães
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/symposium-climate-security-and-geoeconomic-dynamic
  s-in-the-i-ef540.html
 END:VEVENT
 BEGIN:VEVENT
-UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2027
- -01-29@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270129
-SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
- as
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
- o.aspx?Codigo=69336
-URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
- e-conferen-9d57d.html
+UID:short-training-course-in-sports-law-3c685-2027-02-06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270206T180000
+SUMMARY:Short Training Course in Sports Law
+LOCATION:Centro de Investigação em Justiça e Governação\, Braga
+DESCRIPTION:https://www.jusgov.uminho.pt/event/short-training-course-in-spo
+ rts-law-2026/
+URL:https://lykeion.pt/e/short-training-course-in-sports-law-3c685.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027
+ -03-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270305T090000
+SUMMARY:II Jornadas do Curso de Gestão de Unidades de Saúde do ISAVE: Inv
+ estigar\, Transformar e Inovar em Saúde
+LOCATION:Instituto Superior de Saúde do Alto Ave\, Póvoa de Lanhoso
+DESCRIPTION:https://isave.pt/evento/ii-jornadas-do-curso-de-gestao-de-unida
+ des-de-saude-do-isave/
+URL:https://lykeion.pt/e/ii-jornadas-do-curso-de-gestao-de-unidades-de-saud
+ e-do-isave-ea6fe.html
 END:VEVENT
 END:VCALENDAR

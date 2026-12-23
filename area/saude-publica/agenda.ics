@@ -6,35 +6,21 @@ X-WR-CALNAME:Saúde pública e cuidados (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-joana-manuela-monteiro-faria-80b28-2026-12-22@lag
- enda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Lisbon:20261222T100000
-SUMMARY:Provas de mestrado de Joana Manuela Monteiro Faria
-LOCATION:Instituto Politécnico do Cávado e do Ave\, Barcelos
-DESCRIPTION:https://esd.ipca.pt/oferta-educativa/cursos-de-mestrado/provas-
- publicas/
-URL:https://lykeion.pt/e/provas-de-mestrado-de-joana-manuela-monteiro-faria
- -80b28.html
-END:VEVENT
-BEGIN:VEVENT
-UID:provas-de-mestrado-de-sofia-santos-gomes-de-araujo-um-palco-78df0-2026-
- 12-22@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-SUMMARY:Provas de mestrado de Sofia Santos Gomes de Araújo — "Um palco p
- ara a toda a vida”: Um estudo qualitativo sobre os benefícios percebido
- s do teatro no bem-estar e desempenho cognitivo de pessoas idosas
-LOCATION:Iscte – Instituto Universitário de Lisboa
-DESCRIPTION:https://www.iscte-iul.pt/atualidade/provas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-sofia-santos-gomes-de-araujo
- -um-palco-78df0.html
+UID:ciclo-de-conferencias-enfermagem-forense-b2c07-2026-12-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:Ciclo de Conferências «Enfermagem Forense»
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69225
+URL:https://lykeion.pt/e/ciclo-de-conferencias-enfermagem-forense-b2c07.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:botanica-em-destaque-no-requisite-e-leia-da-biblioteca-da-fa-bdbbe-2026
- -12-22@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
+ -12-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
 SUMMARY:«Botânica» em destaque no Requisite e Leia da Biblioteca da Facu
  ldade de Ciências da Saúde
 LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
@@ -46,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fabiano-das-neves-simeao-organizacao-d-cd499-2026
  -12-28@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20261228T150000
 SUMMARY:Provas de mestrado de Fabiano das Neves Simeão — Organização d
  os serviços de prevenção\, na modalidade de serviços internos\, em emp
@@ -60,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-15e85-2027
  -01-05@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T103000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica:
   Maria José Saraiva Lucas
@@ -71,22 +57,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
  pediatrica-15e85.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-ines-margarida-dias-cruz-a-atividade-f-faf9a-2027
- -01-05@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270105
-SUMMARY:Provas de mestrado de Inês Margarida Dias Cruz — “ A atividade
-  física como intervenção do Enfermeiro Especialista em Enfermagem de Re
- abilitação ao atleta com lesão muscular .
-LOCATION:Escola Superior de Enfermagem de Lisboa
-DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-ines-margarida-dias-cruz-a-a
- tividade-f-faf9a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-mariana-carneiro-de-oliveira-impacto-d-17755-2027
  -01-05@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 SUMMARY:Provas de mestrado de Mariana Carneiro de Oliveira — Impacto do e
  stilo de liderança na satisfação e no burnout em profissionais de saúd
@@ -97,9 +70,23 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-carneiro-de-oliveira
  -impacto-d-17755.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aula-aberta-promocao-da-esperanca-em-cuidados-paliativos-evi-01924-2027
+ -01-06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Aula Aberta «Promoção da Esperança em Cuidados Paliativos: Evid
+ ências e Desafios»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-promocao-da-esper
+ anca-em-cuidados-paliativos-evidencias-e-desafios/
+URL:https://lykeion.pt/e/aula-aberta-promocao-da-esperanca-em-cuidados-pali
+ ativos-evi-01924.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prova-publica-de-mestrado-yuxuan-wan-provas-publicas-b4c07-2027-01-06@l
  agenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Prova Pública de Mestrado - Yuxuan Wan Provas Públicas
 LOCATION:Instituto Superior de Ciências Sociais e Políticas
@@ -111,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marilia-rosado-de-freitas-pereira-prom-ae13c-2027
  -01-06@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de mestrado de Marília Rosado de Freitas Pereira — “ Pr
  omoção da alimentação responsiva no contexto do cuidado de enfermagem:
@@ -122,9 +109,38 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-marilia-rosado-de-freitas-pe
  reira-prom-ae13c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-filipa-alexandra-costa-motta-a-interve-68d72-2027
+ -01-07@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Provas de mestrado de Filipa Alexandra Costa Motta — “ A Interv
+ enção de Enfermagem à Criança e Família Migrantes face ao Trauma nos 
+ Cuidados de Saúde
+LOCATION:Escola Superior de Enfermagem de Lisboa
+DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-alexandra-costa-motta
+ -a-interve-68d72.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-online-relacao-de-ajuda-e-plano-individual-e-int-0b64d-2027
+ -01-08@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Aula Aberta Online «Relação de Ajuda e Plano Individual e Integr
+ ado de Cuidados: Importância Da Comunicação Abordagem de casos prático
+ s»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-relacao-de-ajuda-
+ e-plano-individual-e-integrado-de-cuidados-importancia-da-comunicacao-abor
+ dagem-de-casos-praticos/
+URL:https://lykeion.pt/e/aula-aberta-online-relacao-de-ajuda-e-plano-indivi
+ dual-e-int-0b64d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-comunidade-surda-e-saude-mental-em-portugal-desafi-b903d-2027
  -01-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Congresso: Comunidade Surda e Saúde Mental em Portugal: Desafios\,
   Experiências e Caminhos para a Mudança
@@ -137,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-em-parasitologia-medica-laurinda-jose-ism-ef057-2027
  -01-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Provas de Mestrado em Parasitologia Médica • Laurinda José Isma
  el Sumalique
@@ -150,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-isabel-correia-dos-santos-a-percec-08d4f-2027
  -01-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T100000
 SUMMARY:Provas de mestrado de Ana Isabel Correia dos Santos — A perceçã
  o das sequelas dos enfermeiros sujeitos a episódios de violência no serv
@@ -161,22 +177,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ana-isabel-correia-dos-santo
  s-a-percec-08d4f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-filipa-alexandra-costa-motta-a-interve-2e038-2027
- -01-11@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270111
-SUMMARY:Provas de mestrado de Filipa Alexandra Costa Motta — “ A Interv
- enção de Enfermagem à Criança e Família Migrantes face ao Trauma nos 
- Cuidados de Saúde
-LOCATION:Escola Superior de Enfermagem de Lisboa
-DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-filipa-alexandra-costa-motta
- -a-interve-2e038.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-mestrado-de-karliny-sales-pinto-uchoa-benicio-psic-6fa16-2027
  -01-11@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T143000
 SUMMARY:Provas de mestrado de Karliny Sales Pinto Uchôa Benício — Psico
  logia Clínica e da Saúde
@@ -188,7 +191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-roberto-manuel-martins-meireles-dos-sa-ec9d3-2027
  -01-11@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T143000
 SUMMARY:Provas de mestrado de Roberto Manuel Martins Meireles dos Santos 
  — Psicologia Clínica e da Saúde
@@ -200,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:livros-para-o-mundo-ca-dentro-conversas-sobre-saude-e-bem-es-ed6b4-2027
  -01-12@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Livros para o Mundo Cá Dentro: conversas sobre saúde e bem-estar 
  inspiradas por livros
@@ -213,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-beatriz-afonso-oliveira-fernandes-peix-b223c-2027
  -01-12@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 SUMMARY:Provas de mestrado de Beatriz Afonso Oliveira Fernandes Peixoto —
   Conflito Trabalho-Família\, Burnout Digital e Consultas OnLine em Profis
@@ -226,7 +229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-monica-augusta-rodrigues-fernandes-mor-f47b2-2027
  -01-12@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T130000
 SUMMARY:Provas de mestrado de Mónica Augusta Rodrigues Fernandes Moreira 
  — LivreMente: Encontros de Bem-Estar literários Implementação de Atel
@@ -237,9 +240,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-monica-augusta-rodrigues-fer
  nandes-mor-f47b2.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-teresa-maria-de-castro-coimbra-ribeiro-0fdce-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:Provas de mestrado de Teresa Maria de Castro Coimbra Ribeiro Teles 
+ — “ Esperança do cuidador familiar na pessoa em situação patiativa:
+  Intervenções de Enfermagem.
+LOCATION:Escola Superior de Enfermagem de Lisboa
+DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-teresa-maria-de-castro-coimb
+ ra-ribeiro-0fdce.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aula-aberta-cuidados-paliativos-os-desafios-da-intervencao-n-351c5-2027
  -01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T133000
 SUMMARY:Aula Aberta “Cuidados Paliativos: Os Desafios da Intervenção no
   Fim de Vida
@@ -252,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-a-contribuicao-da-biomonitorizacao-humana-para-aval-29f75-2027
  -01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T103000
 SUMMARY:Palestra | A contribuição da biomonitorização humana para avali
  ação da exposição da população portuguesa a mercúrio
@@ -266,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-sofia-miguens-cruz-entre-o-saber-e-78459-2027
  -01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T113000
 SUMMARY:Provas de mestrado de Ana Sofia Miguéns Cruz — Entre o Saber e o
   Sentir: A relação entre Alterações Climáticas e Saúde na Perspetiva
@@ -279,7 +295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-cristina-maria-carvalho-mota-cuidados-12439-2027-
  01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T110000
 SUMMARY:Provas de mestrado de Cristina Maria Carvalho Mota — Cuidados de 
  enfermagem à pessoa em situação critica submetida a oxigenoterapia de a
@@ -292,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-hugo-miguel-carvalho-henriques-estudo-424b9-2027-
  01-14@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T113000
 SUMMARY:Provas de mestrado de Hugo Miguel Carvalho Henriques — Estudo da 
  relação entre rácio utente/fisioterapeuta e as alterações funcionais 
@@ -305,7 +321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-rogerio-augusto-fernandes-domingues-o-cdb28-2027-
  01-14@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Rogério Augusto Fernandes Domingues — O pa
  pel da equipa de apoio e ligação à unidade de cuidados intensivos na tr
@@ -319,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-4209d-2027
  -01-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T100000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica:
   Cátia Andreia Robalo Martins
@@ -330,22 +346,9 @@ URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
  pediatrica-4209d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-teresa-maria-de-castro-coimbra-ribeiro-c586a-2027
- -01-15@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:Provas de mestrado de Teresa Maria de Castro Coimbra Ribeiro Teles 
- — “ Esperança do cuidador familiar na pessoa em situação patiativa:
-  Intervenções de Enfermagem.
-LOCATION:Escola Superior de Enfermagem de Lisboa
-DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
-URL:https://lykeion.pt/e/provas-de-mestrado-de-teresa-maria-de-castro-coimb
- ra-ribeiro-c586a.html
-END:VEVENT
-BEGIN:VEVENT
 UID:cuidin-2-0-avaliar-saude-mental-dos-cuidadores-informais-3f479-2027-01-
  16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:CuidIn 2.0: Avaliar saúde mental dos cuidadores informais
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -355,9 +358,24 @@ URL:https://lykeion.pt/e/cuidin-2-0-avaliar-saude-mental-dos-cuidadores-inf
  ormais-3f479.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aula-aberta-transformar-o-sofrimento-novos-caminhos-e-organi-169c3-2027
+ -01-17@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Aula Aberta «Transformar o Sofrimento: Novos Caminhos e Organizaç
+ ão de Realidades Restritas em Cuidados Paliativos»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-transformar-o-sof
+ rimento-novos-caminhos-e-organizacao-de-realidades-restritas-em-cuidados-p
+ aliativos/
+URL:https://lykeion.pt/e/aula-aberta-transformar-o-sofrimento-novos-caminho
+ s-e-organi-169c3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ecec-promove-webinars-sobre-seguranca-e-saude-na-construcao-f0e43-2027-
  01-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:ECEC promove webinars sobre Segurança e Saúde na Construção
 LOCATION:Ordem dos Engenheiros
@@ -369,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-enfermagem-de-saude-infantil-e-pediatrica-e5548-2027
  -01-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T100000
 SUMMARY:Provas de Mestrado – Enfermagem de Saúde Infantil e Pediátrica:
   Cristiana Marisa Neves Ferreira
@@ -380,38 +398,35 @@ URL:https://lykeion.pt/e/provas-de-mestrado-enfermagem-de-saude-infantil-e-
  pediatrica-e5548.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-mestrado-de-americo-manuel-da-costa-martins-de-oli-78877-2027
- -01-19@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270119
+UID:provas-de-mestrado-de-americo-manuel-da-costa-martins-de-oli-519ef-2027
+ -01-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270118
 SUMMARY:Provas de mestrado de Américo Manuel da Costa Martins de Oliveira 
  — Mestrado em Enfermagem Médico-Cirúrgica na área de Enfermagem à Pe
  ssoa em Situação Crítica
 LOCATION:Escola Superior de Enfermagem de Lisboa
 DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
 URL:https://lykeion.pt/e/provas-de-mestrado-de-americo-manuel-da-costa-mart
- ins-de-oli-78877.html
+ ins-de-oli-519ef.html
 END:VEVENT
 BEGIN:VEVENT
-UID:prova-publica-de-doutoramento-em-psicologia-aplicada-saude-e-75c2a-2027
- -01-20@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270120
-SUMMARY:Prova pública de doutoramento em Psicologia Aplicada: Saúde e Bem
- -estar — «A dimensão social e relacional do abandono escolar nos aluno
- s [...]» / Mestre Emília Isabel Martins Loureiro da Silva. (2027
-LOCATION:Universidade Lusíada
-DESCRIPTION:https://news.ulusiada.pt/Home/Detalhe/Detalhes/prova-p250blica-
- de-doutoramento-em-psicologia-aplicada-sa250de-e-bem-estar-a-dimens227o-so
- cial-e-relacional-do-abandono-escolar-nos-alunos-mestre-em237lia-isabel-ma
- rtins-loureiro-da-silva
-URL:https://lykeion.pt/e/prova-publica-de-doutoramento-em-psicologia-aplica
- da-saude-e-75c2a.html
+UID:provas-de-mestrado-de-mariana-guerreiro-leal-intervencoes-de-78877-2027
+ -01-19@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Provas de mestrado de Mariana Guerreiro Leal — “ Intervenções
+  de Enfermagem de Reabilitação na Promoção da Mobilidade da Pessoa ap
+ ós Acidente Vascular Cerebral.
+LOCATION:Escola Superior de Enfermagem de Lisboa
+DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-mariana-guerreiro-leal-inter
+ vencoes-de-78877.html
 END:VEVENT
 BEGIN:VEVENT
 UID:clube-de-leitura-conversa-com-ana-encarnacao-sobre-saude-res-ab30b-2027
  -01-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T130000
 SUMMARY:Clube de Leitura conversa com Ana Encarnação sobre saúde\, resil
  iência e qualidade de vida
@@ -423,7 +438,7 @@ URL:https://lykeion.pt/e/clube-de-leitura-conversa-com-ana-encarnacao-sobre
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T093000
 SUMMARY:Congresso 'Direito da Saúde em Transição'
 LOCATION:Centro de Direito Biomédico\, Coimbra
@@ -432,9 +447,22 @@ DESCRIPTION:https://centrodedireitobiomedico.org/curso/congresso-direito-da
 URL:https://lykeion.pt/e/congresso-direito-da-saude-em-transicao-9335d.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-luis-filipe-miranda-alves-intervencao-83495-2027-
+ 01-22@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Provas de mestrado de Luís Filipe Miranda Alves — “ Intervenç
+ ão Especializada de Enfermagem na Prevenção de Quedas no Serviço de Ur
+ gência
+LOCATION:Escola Superior de Enfermagem de Lisboa
+DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-luis-filipe-miranda-alves-in
+ tervencao-83495.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-carolina-da-costa-silva-mi-4a920-2027
  -01-25@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Provas de doutoramento de Daniela Carolina da Costa Silva — Micro
  plásticos\, PAHs e metais em bivalves em aquaculturas e potenciais impact
@@ -446,9 +474,22 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-daniela-carolina-da-cost
  a-silva-mi-4a920.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-margarida-albuquerque-duarte-moniz-de-74756-2027-
+ 01-26@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:Provas de mestrado de Margarida Albuquerque Duarte Moniz de Almeida
+  — “ A Gestão da Sede na Pessoa em Situação Crítica em Unidade de 
+ Cuidados Intensivos: Intervenção Especializada de Enfermagem.
+LOCATION:Escola Superior de Enfermagem de Lisboa
+DESCRIPTION:https://enfermagem.ulisboa.pt/provasacademicas
+URL:https://lykeion.pt/e/provas-de-mestrado-de-margarida-albuquerque-duarte
+ -moniz-de-74756.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carlos-tadashi-kunioka-ecologia-e-2413c-2027-
  01-27@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Provas de doutoramento de Carlos Tadashi Kunioka — Ecologia e Sa
  úde Ambiental
@@ -460,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-ana-catarina-vieira-fernandes-a-percec-7e369-2027
  -01-28@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Provas de mestrado de Ana Catarina Vieira Fernandes — A perceçã
  o sobre as artes nos processos de educação e bem-estar dos adultos e ido
@@ -474,7 +515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-01-27-seminario-novos-horizontes-na-vigilancia-do-carcino-97507-2027
  -01-29@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Seminário Novos horizontes na Vigilância do Carcinoma Orofarínge
  o
@@ -486,7 +527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-everaldo-correia-de-lima-junior-ec-3eba2-2027
  -02-03@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:Provas de doutoramento de Everaldo Correia de Lima Júnior — Ecol
  ogia e Saúde Ambiental
@@ -498,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-enfermagem-medico-cirurgica-num-mundo-global-transfo-de50b-2027
  -02-03@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T140000
 SUMMARY:Webinar «Enfermagem Médico-Cirúrgica num Mundo Global: Transform
  ar Cuidados\, Construir o Futuro»
@@ -511,7 +552,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-speed-o-ativismo-judicial-e-a-reserva-do-possivel-d55d1-2027-
  02-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270207T120000
 SUMMARY:Seminário: SPEED 'O ativismo judicial e a reserva do possível na 
  Saúde Pública Brasileira: impactos negativos da concretização de direi
@@ -527,7 +568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-marlene-ramos-hipolito-relatorio-de-es-3d7d6-2027
  -02-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Provas de mestrado de Marlene Ramos Hipólito — Relatório de est
  ágio: «Abordagem do doente crítico com Hemorragia Digestiva: Cuidados d
@@ -539,9 +580,22 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-marlene-ramos-hipolito-relat
  orio-de-es-3d7d6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reuniao-cientifica-promovido-pelo-grupo-de-trabalho-temporar-fc5f5-2027
+ -02-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Reunião Científica promovido pelo Grupo de Trabalho Temporário d
+ e Enfermagem Cardiovascular
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-cientifica-promovido-pelo-grupo-d
+ e-trabalho-temporario-de-enfermagem-cardiovascular/
+URL:https://lykeion.pt/e/reuniao-cientifica-promovido-pelo-grupo-de-trabalh
+ o-temporar-fc5f5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2o-seminario-internacional-de-ciencia-da-implementacao-em-en-63928-2027
  -02-16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270216T090000
 SUMMARY:2o Seminário Internacional de Ciência da Implementação em Enfer
  magem
@@ -554,7 +608,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-nuno-alexandre-brandao-nogueira-relato-6e960-2027
  -02-16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Provas de mestrado de Nuno Alexandre Brandão Nogueira — Relatór
  io de estágio: «Intervenções autónomas de enfermagem na pessoa em sit
@@ -568,7 +622,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:longevidade-e-saude-oral-comunitaria-intervencao-em-odontoge-23014-2027
  -02-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Longevidade e Saúde Oral Comunitária: Intervenção em Odontogeri
  atria no Grande Porto
@@ -581,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-eduardo-henrique-bastos-motta-ecol-1320e-2027
  -02-20@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:Provas de doutoramento de Eduardo Henrique Bastos Motta — Ecologi
  a e Saúde Ambiental
@@ -593,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-estudos-da-crianca-na-especialidad-ccb45-2027
  -02-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Provas de Doutoramento em Estudos da Criança\, na Especialidade de
   Saúde Infantil e Educação Física
@@ -606,7 +660,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-literacia-em-saude-comunicar-capacitar-e-combater-a-dde4b-2027-
  02-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T173000
 SUMMARY:Webinar «Literacia em Saúde: Comunicar\, Capacitar e Combater a D
  esinformação»
@@ -618,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-pedro-miguel-dos-santos-gomes-relatori-b2f93-2027
  -02-27@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:Provas de mestrado de Pedro Miguel dos Santos Gomes — Relatório 
  de estágio: "Prevenção da Síndrome de Pós-Internamento de Cuidados In
@@ -630,8 +684,35 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-miguel-dos-santos-gome
  s-relatori-b2f93.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027
+ -03-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270305T090000
+SUMMARY:II Jornadas do Curso de Gestão de Unidades de Saúde do ISAVE: Inv
+ estigar\, Transformar e Inovar em Saúde
+LOCATION:Instituto Superior de Saúde do Alto Ave\, Póvoa de Lanhoso
+DESCRIPTION:https://isave.pt/evento/ii-jornadas-do-curso-de-gestao-de-unida
+ des-de-saude-do-isave/
+URL:https://lykeion.pt/e/ii-jornadas-do-curso-de-gestao-de-unidades-de-saud
+ e-do-isave-ea6fe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aulas-abertas-os-cuidados-paliativos-na-vanguarda-da-hodiern-43128-2027
+ -03-06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270306T160000
+SUMMARY:Aulas Abertas «Os Cuidados Paliativos na Vanguarda da Hodiernidade
+ »
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aulas-abertas-os-cuidados-pal
+ iativos-na-vanguarda-da-atualidade-e-hodiernidade/
+URL:https://lykeion.pt/e/aulas-abertas-os-cuidados-paliativos-na-vanguarda-
+ da-hodiern-43128.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciclo-de-seminarios-b0267-2027-03-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T153000
 SUMMARY:Ciclo de Seminários
 LOCATION:Centro de Investigação em Ciências da Saúde\, Covilhã
@@ -639,9 +720,48 @@ DESCRIPTION:https://www.ubi.pt/Sites/fcsaude/pt/Evento/1053
 URL:https://lykeion.pt/e/ciclo-de-seminarios-b0267.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aulas-abertas-os-cuidados-paliativos-na-vanguarda-da-hodiern-43128-2027
+ -03-08@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270308T160000
+SUMMARY:Aulas Abertas «Os Cuidados Paliativos na Vanguarda da Hodiernidade
+ »
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aulas-abertas-os-cuidados-pal
+ iativos-na-vanguarda-da-hodiernidade/
+URL:https://lykeion.pt/e/aulas-abertas-os-cuidados-paliativos-na-vanguarda-
+ da-hodiern-43128.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-turismo-de-saude-e-termalismo-2c422-2027-03-09@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270309
+SUMMARY:Seminário Turismo de Saúde e Termalismo
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/seminario-turismo-de-saude-e-
+ termalismo/
+URL:https://lykeion.pt/e/seminario-turismo-de-saude-e-termalismo-2c422.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-a-conversa-com-a-enfermagem-de-saude-infantil-e-pedi-6e750-2027
+ -03-10@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270310T090000
+SUMMARY:Webinar - À conversa com a Enfermagem de Saúde Infantil e Pediát
+ rica
+LOCATION:Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega\
+ , Vila Real
+DESCRIPTION:https://esscvpaltotamega.pt/ver/eventos/webinar-a-conversa-com-
+ a-enfermagem-de-saude-infantil-e-pediatrica
+URL:https://lykeion.pt/e/webinar-a-conversa-com-a-enfermagem-de-saude-infan
+ til-e-pedi-6e750.html
+END:VEVENT
+BEGIN:VEVENT
 UID:campus-do-piaget-no-algarve-organiza-jornadas-cientificas-de-63489-2027
  -03-17@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270317
 SUMMARY:Campus do Piaget no Algarve organiza Jornadas Científicas de Enfer
  magem
@@ -652,8 +772,32 @@ URL:https://lykeion.pt/e/campus-do-piaget-no-algarve-organiza-jornadas-cien
  tificas-de-63489.html
 END:VEVENT
 BEGIN:VEVENT
+UID:webinar-enfermagem-e-o-direito-3471c-2027-03-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270323T160000
+SUMMARY:Webinar - Enfermagem e o Direito
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/webinar-enfermagem-e-o-direit
+ o/
+URL:https://lykeion.pt/e/webinar-enfermagem-e-o-direito-3471c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-a-conversa-com-a-enfermagem-de-saude-familiar-6e750-2027-03-24@
+ lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270324T090000
+SUMMARY:Webinar - À conversa com a Enfermagem de Saúde Familiar
+LOCATION:Escola Superior de Saúde Cruz Vermelha Portuguesa - Alto Tâmega\
+ , Vila Real
+DESCRIPTION:https://esscvpaltotamega.pt/ver/eventos/webinar-a-conversa-com-
+ a-enfermagem-de-saude-familiar
+URL:https://lykeion.pt/e/webinar-a-conversa-com-a-enfermagem-de-saude-famil
+ iar-6e750.html
+END:VEVENT
+BEGIN:VEVENT
 UID:workshops-e-congressos-17d4f-2027-03-24@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270324
 SUMMARY:Workshops e Congressos
 LOCATION:Sociedade Portuguesa de Disfunção Temporomandibular e Dor Orofac
@@ -665,7 +809,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-as-mulheres-na-industria-e-o-bem-estar-e13c9-2027-03-26@lag
  enda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270326T143000
 SUMMARY:Conferência “As Mulheres na Indústria e o Bem-Estar
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -677,7 +821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-disponibiliza-novos-cadernos-cientificos-no-ambito-do-e-51c04-2027
  -03-26@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:SPSP disponibiliza novos Cadernos Científicos no âmbito do Encont
  ro “One Health
@@ -688,9 +832,48 @@ URL:https://lykeion.pt/e/spsp-disponibiliza-novos-cadernos-cientificos-no-a
  mbito-do-e-51c04.html
 END:VEVENT
 BEGIN:VEVENT
+UID:vii-conferencia-internacional-de-investigacao-em-saude-8ce5c-2027-04-02
+ @lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270402
+SUMMARY:VII Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/vii-conferencia-internacional
+ -de-investigacao-em-saude/
+URL:https://lykeion.pt/e/vii-conferencia-internacional-de-investigacao-em-s
+ aude-8ce5c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vii-conferencia-internacional-de-investigacao-em-saude-8ce5c-2027-04-04
+ @lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270404
+SUMMARY:VII Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/vii-conferencia-internacional
+ -de-investigacao-em-saude/
+URL:https://lykeion.pt/e/vii-conferencia-internacional-de-investigacao-em-s
+ aude-8ce5c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:viii-conferencia-internacional-de-investigacao-em-saude-e7313-2027-04-0
+ 5@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:VIII Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/viii-conferencia-internaciona
+ l-de-investigacao-em-saude/
+URL:https://lykeion.pt/e/viii-conferencia-internacional-de-investigacao-em-
+ saude-e7313.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lunch-seminar-6abr-06-de-abril-de-2022-seminario-b0912-2027-04-06@lagen
  da.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:Lunch Seminar :: 6Abr 06 de abril de 2022 - Seminário
 LOCATION:Centro de Investigação em Ciências da Saúde\, Covilhã
@@ -699,9 +882,22 @@ URL:https://lykeion.pt/e/lunch-seminar-6abr-06-de-abril-de-2022-seminario-b
  0912.html
 END:VEVENT
 BEGIN:VEVENT
+UID:viii-conferencia-internacional-de-investigacao-em-saude-e7313-2027-04-0
+ 7@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270407
+SUMMARY:VIII Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/viii-conferencia-internaciona
+ l-de-investigacao-em-saude/
+URL:https://lykeion.pt/e/viii-conferencia-internacional-de-investigacao-em-
+ saude-e7313.html
+END:VEVENT
+BEGIN:VEVENT
 UID:1o-seminario-internacional-de-ciencia-da-implementacao-e-enf-3c309-2027
  -04-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270408T140000
 SUMMARY:1o Seminário Internacional de Ciência da Implementação e Enferm
  agem
@@ -712,9 +908,131 @@ URL:https://lykeion.pt/e/1o-seminario-internacional-de-ciencia-da-implement
  acao-e-enf-3c309.html
 END:VEVENT
 BEGIN:VEVENT
+UID:v-conferencia-internacional-de-investigacao-em-saude-das-tec-b2a0c-2027
+ -04-08@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+SUMMARY:V Conferência Internacional de Investigação em Saúde: das tecno
+ logias à disseminação científica
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/v-conferencia-internacional-d
+ e-investigacao-em-saude-das-tecnologias-a-disseminacao-cientifica/
+URL:https://lykeion.pt/e/v-conferencia-internacional-de-investigacao-em-sau
+ de-das-tec-b2a0c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-a-sublime-dialetica-do-cuidado-desafios-e-comple-9efd6-2027
+ -04-09@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:Aula Aberta «A sublime dialética do cuidado: desafios e complexid
+ ades no fim de vida em contexto de cuidados intensivos»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-a-sublime-dialeti
+ ca-do-cuidado-desafios-e-complexidades-no-fim-de-vida-em-contexto-de-cuida
+ dos-intensivos/
+URL:https://lykeion.pt/e/aula-aberta-a-sublime-dialetica-do-cuidado-desafio
+ s-e-comple-9efd6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:i-congresso-internacional-de-pratica-colaborativa-interprofi-9129c-2027
+ -04-09@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270409T083000
+SUMMARY:I Congresso Internacional de Prática Colaborativa Interprofissiona
+ l em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/i-congresso-internacional-de-
+ pratica-colaborativa-interprofissional-em-saude/
+URL:https://lykeion.pt/e/i-congresso-internacional-de-pratica-colaborativa-
+ interprofi-9129c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:seminario-mestrado-em-enfermagem-de-reabilitacao-eeb5d-2027-04-09@lagen
+ da.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:Seminário - Mestrado em Enfermagem de Reabilitação
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/seminario-mestrado-em-enferma
+ gem-de-reabilitacao/
+URL:https://lykeion.pt/e/seminario-mestrado-em-enfermagem-de-reabilitacao-e
+ eb5d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:v-conferencia-internacional-de-investigacao-em-saude-das-tec-b2a0c-2027
+ -04-09@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:V Conferência Internacional de Investigação em Saúde: das tecno
+ logias à disseminação científica
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/v-conferencia-internacional-d
+ e-investigacao-em-saude-das-tecnologias-a-disseminacao-cientifica/
+URL:https://lykeion.pt/e/v-conferencia-internacional-de-investigacao-em-sau
+ de-das-tec-b2a0c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:iv-conferencia-internacional-de-investigacao-em-saude-na-res-59372-2027
+ -04-10@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:IV Conferência Internacional de Investigação em Saúde: na respo
+ sta ao mundo em mudança
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/iv-conferencia-internacional-
+ de-investigacao-em-saude-na-resposta-ao-mundo-em-mudanca/
+URL:https://lykeion.pt/e/iv-conferencia-internacional-de-investigacao-em-sa
+ ude-na-res-59372.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1o-forum-internacional-de-investigacao-de-enfermagem-em-doen-55a9e-2027
+ -04-13@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270413
+SUMMARY:1o Forúm Internacional de Investigação de Enfermagem em Doente C
+ rítico
+LOCATION:Sociedade Portuguesa de Enfermagem em Doente Crítico\, Coimbra
+DESCRIPTION:https://spedc.pt/event/1o-forum-internacional-de-investigacao-d
+ e-enfermagem-em-doente-critico/
+URL:https://lykeion.pt/e/1o-forum-internacional-de-investigacao-de-enfermag
+ em-em-doen-55a9e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:open-day-transforma-o-teu-futuro-com-saude-d52c0-2027-04-17@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270417T103000
+SUMMARY:Open Day: Transforma o teu futuro com saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/open-day-transforma-o-teu-fut
+ uro-com-saude/
+URL:https://lykeion.pt/e/open-day-transforma-o-teu-futuro-com-saude-d52c0.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:vi-conferencia-internacional-de-investigacao-em-saude-c472d-2027-04-19@
+ lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270419
+SUMMARY:VI Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/vi-conferencia-internacional-
+ de-investigacao-em-saude/
+URL:https://lykeion.pt/e/vi-conferencia-internacional-de-investigacao-em-sa
+ ude-c472d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:7th-congress-of-tropical-medicine-of-ihmt-nova-abstract-subm-9fce9-2027
  -04-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:7th Congress of Tropical Medicine of Ihmt Nova | Abstract Submissio
  ns open until December 21!
@@ -725,9 +1043,22 @@ URL:https://lykeion.pt/e/7th-congress-of-tropical-medicine-of-ihmt-nova-abs
  tract-subm-9fce9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:vi-conferencia-internacional-de-investigacao-em-saude-c472d-2027-04-21@
+ lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:VI Conferência Internacional de Investigação em Saúde
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/vi-conferencia-internacional-
+ de-investigacao-em-saude/
+URL:https://lykeion.pt/e/vi-conferencia-internacional-de-investigacao-em-sa
+ ude-c472d.html
+END:VEVENT
+BEGIN:VEVENT
 UID:7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-d-cc57d-2027
  -04-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:7.º Congresso de Medicina Tropical do Ihmt Nova • One Health –
   Doenças Transmitidas por Vetores
@@ -741,7 +1072,7 @@ URL:https://lykeion.pt/e/7-o-congresso-de-medicina-tropical-do-ihmt-nova-on
 END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-22-a-24-de-abril-de-2027-cc57d-2027-04-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Save the date: 22 a 24 de abril de 2027
 LOCATION:Unidade de Ensino e Investigação em Saúde Pública Global
@@ -754,7 +1085,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-aplicacoes-de-inteligencia-artificial-na-saude-c7a2e-2027-04-2
  9@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270429T100000
 SUMMARY:Palestra Aplicações de Inteligência Artificial na Saúde
 LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
@@ -767,7 +1098,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primeira-cimeira-europeia-de-bem-estar-mental-na-medicina-ve-28d5b-2027
  -05-06@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Primeira Cimeira Europeia de Bem-estar Mental na Medicina Veteriná
  ria - Faro\, 06 e 07 de maio de 2027
@@ -778,9 +1109,22 @@ URL:https://lykeion.pt/e/primeira-cimeira-europeia-de-bem-estar-mental-na-m
  edicina-ve-28d5b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:1o-congresso-internacional-de-enfermagem-especializada-5b840-2027-05-11
+ @lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270511T100000
+SUMMARY:1o Congresso Internacional de Enfermagem Especializada
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/1o-congresso-internacional-de
+ -enfermagem-especializada/
+URL:https://lykeion.pt/e/1o-congresso-internacional-de-enfermagem-especiali
+ zada-5b840.html
+END:VEVENT
+BEGIN:VEVENT
 UID:41-a-reuniao-anual-do-grupo-de-estudos-de-envelhecimento-cer-b9afb-2027
  -05-14@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270514
 SUMMARY:41.ª Reunião Anual do Grupo de Estudos de Envelhecimento Cerebral
   e Demência (GEECD)
@@ -793,7 +1137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mentes-fora-da-caixa-conversa-com-especialistas-saude-mental-4b9b4-2027
  -05-14@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270514T163000
 SUMMARY:Mentes fora da Caixa | Conversa com especialistas: Saúde Mental e 
  Sexualidade
@@ -806,7 +1150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-cesar-antonio-castro-e-silva-estrategi-b5419-2027
  -05-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270519
 SUMMARY:Provas de mestrado de César António Castro e Silva — Estratégi
  as de reabilitação respiratória na comunidade para doentes com DPOC
@@ -819,7 +1163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-helder-correia-fernandes-telereabilita-682c1-2027
  -05-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270519
 SUMMARY:Provas de mestrado de Hélder Correia Fernandes — Telereabilitaç
  ão na gestão terapêutica da pessoa adulta com Doença Pulmonar Obstruti
@@ -833,7 +1177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:universidade-politecnica-de-santarem-acolhe-viii-congresso-i-dfa16-2027
  -05-24@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270524
 SUMMARY:Universidade Politécnica de Santarém acolhe VIII Congresso Intern
  acional de Enfermagem de Saúde Familiar

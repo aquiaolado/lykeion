@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-adriana-soraia-bate-marcelino-3b214-2027-01-05@la
  genda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de mestrado de Adriana Soraia Bate Marcelino
 LOCATION:ISCAL – Instituto Superior de Contabilidade e Administração de
@@ -22,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-bruna-filipa-ferreira-fonseca-54a4e-2027-01-05@la
  genda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de mestrado de Bruna Filipa Ferreira Fonseca
 LOCATION:ISCAL – Instituto Superior de Contabilidade e Administração de
@@ -31,5 +31,31 @@ DESCRIPTION:https://www.iscal.upl.pt/provas-publicas-de-discussao-de-disser
  tacao
 URL:https://lykeion.pt/e/provas-de-mestrado-de-bruna-filipa-ferreira-fonsec
  a-54a4e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-isabel-alexandra-gaspar-dias-f0e2a-2027-01-14@lag
+ enda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Provas de mestrado de Isabel Alexandra Gaspar Dias
+LOCATION:ISCAL – Instituto Superior de Contabilidade e Administração de
+  Lisboa
+DESCRIPTION:https://www.iscal.upl.pt/provas-publicas-de-discussao-de-disser
+ tacao
+URL:https://lykeion.pt/e/provas-de-mestrado-de-isabel-alexandra-gaspar-dias
+ -f0e2a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-mestrado-de-goncalo-filipe-inacio-pereira-ee455-2027-01-21@la
+ genda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Provas de mestrado de Gonçalo Filipe Inácio Pereira
+LOCATION:ISCAL – Instituto Superior de Contabilidade e Administração de
+  Lisboa
+DESCRIPTION:https://www.iscal.upl.pt/provas-publicas-de-discussao-de-disser
+ tacao
+URL:https://lykeion.pt/e/provas-de-mestrado-de-goncalo-filipe-inacio-pereir
+ a-ee455.html
 END:VEVENT
 END:VCALENDAR

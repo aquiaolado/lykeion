@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SPCIR (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:26th-european-congress-of-trauma-emergency-surgery-ectes-202-8a7d1-2027
+ -04-25@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:26th European Congress of Trauma & Emergency Surgery (ECTES 2027)
+LOCATION:Sociedade Portuguesa de Cirurgia
+DESCRIPTION:https://www.spcir.com/evento/216
+URL:https://lykeion.pt/e/26th-european-congress-of-trauma-emergency-surgery
+ -ectes-202-8a7d1.html
+END:VEVENT
+END:VCALENDAR

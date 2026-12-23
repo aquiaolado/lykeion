@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:encontro-do-cicpsi-9d6d6-2027-01-06@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Encontro do CICPSI
 LOCATION:Faculdade de Psicologia da Universidade de Lisboa
@@ -15,9 +15,18 @@ DESCRIPTION:https://www.psicologia.ulisboa.pt/encontro-do-cicpsi/
 URL:https://lykeion.pt/e/encontro-do-cicpsi-9d6d6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:prp-summit-2027-600cf-2027-01-06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T093000
+SUMMARY:PRP Summit 2027
+LOCATION:Instituto Politécnico de Viseu\, Viseu
+DESCRIPTION:https://indico.esev.ipv.pt/event/54/
+URL:https://lykeion.pt/e/prp-summit-2027-600cf.html
+END:VEVENT
+BEGIN:VEVENT
 UID:first-lisbon-research-workshop-on-economics-and-econometrics-92dae-2027
  -01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:First Lisbon Research Workshop on Economics and Econometrics of Edu
  cation
@@ -29,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xi-jornadas-de-iniciacao-a-investigacao-cientifica-em-psicol-68e1b-2027
  -01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T161500
 SUMMARY:XI Jornadas De Iniciação À Investigação Científica Em Psicolo
  gia
@@ -42,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:congresso-comunidade-surda-e-saude-mental-em-portugal-desafi-b903d-2027
  -01-08@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Congresso: Comunidade Surda e Saúde Mental em Portugal: Desafios\,
   Experiências e Caminhos para a Mudança
@@ -54,7 +63,7 @@ URL:https://lykeion.pt/e/congresso-comunidade-surda-e-saude-mental-em-portu
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-inovacao-pedagogica-2027-23ae8-2027-01-10@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Jornadas de Inovação Pedagógica 2027
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -66,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10th-edition-industrial-marketing-management-imm-summit-9fef9-2027-01-1
  2@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:10th edition - Industrial Marketing Management (IMM) Summit
 LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto
@@ -77,7 +86,7 @@ URL:https://lykeion.pt/e/10th-edition-industrial-marketing-management-imm-s
 END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-de-inovacao-pedagogica-2027-23ae8-2027-01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Jornadas de Inovação Pedagógica 2027
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
@@ -88,7 +97,7 @@ URL:https://lykeion.pt/e/jornadas-de-inovacao-pedagogica-2027-23ae8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:simposio-e2h-janelas-e-fachadas-eficientes-d0849-2027-01-14@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270114T020000
 SUMMARY:Simpósio E2H - Janelas e Fachadas Eficientes
 LOCATION:Instituto de Investigação e Desenvolvimento Tecnológico para a 
@@ -99,7 +108,7 @@ URL:https://lykeion.pt/e/simposio-e2h-janelas-e-fachadas-eficientes-d0849.h
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-cafe-d8193-2027-01-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T130000
 SUMMARY:Fórum Café · Instituto de Educação da Universidade de Lisboa
 LOCATION:Instituto de Educação da Universidade de Lisboa
@@ -107,9 +116,22 @@ DESCRIPTION:https://www.ie.ulisboa.pt/evento/forum-cafe-2026-2027
 URL:https://lykeion.pt/e/forum-cafe-d8193.html
 END:VEVENT
 BEGIN:VEVENT
+UID:women-leaders-forum-mulheres-que-transformam-lideranca-e-emp-96bfd-2027
+ -01-15@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T123000
+SUMMARY:Women Leaders Forum | Mulheres que transformam: liderança e empree
+ ndedorismo social
+LOCATION:AESE Business School
+DESCRIPTION:https://www.aese.pt/agenda/almoco-women-leaders-forum-mulheres-
+ que-transformam-lideranca-e-empreendedorismo-social/
+URL:https://lykeion.pt/e/women-leaders-forum-mulheres-que-transformam-lider
+ anca-e-emp-96bfd.html
+END:VEVENT
+BEGIN:VEVENT
 UID:second-lisbon-research-workshop-on-economics-statistics-and-f3d08-2027-
  01-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Second Lisbon Research Workshop on Economics\, Statistics and Econo
  metrics of Education
@@ -121,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1st-international-conference-of-the-dru-project-on-the-democ-6c9bb-2027
  -01-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T090000
 SUMMARY:1st International Conference of the DRU project on the democratic r
  ole of universities Conference
@@ -133,7 +155,7 @@ URL:https://lykeion.pt/e/1st-international-conference-of-the-dru-project-on
 END:VEVENT
 BEGIN:VEVENT
 UID:6th-one-day-meeting-on-dynamical-systems-3bb7e-2027-01-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:6th One Day Meeting on Dynamical Systems
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -142,8 +164,22 @@ URL:https://lykeion.pt/e/6th-one-day-meeting-on-dynamical-systems-3bb7e.htm
  l
 END:VEVENT
 BEGIN:VEVENT
+UID:ciac-pldis-promove-3-o-summit-internacional-sobre-literacia-045ab-2027-
+ 01-19@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:CIAC-PLDIS promove 3.º Summit Internacional sobre Literacia Digita
+ l e Inclusão Social e lança Chamada para Artigos Científicos
+LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
+DESCRIPTION:https://ciac.pt/evento/ciac-pldis-promove-3-o-summit-internacio
+ nal-sobre-literacia-digital-e-inclusao-social-e-lanca-chamada-para-artigos
+ -cientificos/
+URL:https://lykeion.pt/e/ciac-pldis-promove-3-o-summit-internacional-sobre-
+ literacia-045ab.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T093000
 SUMMARY:Congresso 'Direito da Saúde em Transição'
 LOCATION:Centro de Direito Biomédico\, Coimbra
@@ -154,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:22-e-23-de-janeiro-iii-congresso-lusobrasileiro-sobre-aliena-dbf7c-2027
  -01-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T120000
 SUMMARY:III Congresso Lusobrasileiro sobre Alienação Parental - Ressignif
  icar conflitos
@@ -166,7 +202,7 @@ URL:https://lykeion.pt/e/22-e-23-de-janeiro-iii-congresso-lusobrasileiro-so
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-congresso-karl-marx-51ec1-2027-01-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:IV Congresso Karl Marx
 LOCATION:Instituto de História Contemporânea
@@ -176,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:x-jornadas-de-capacitacao-pedagogica-ensino-lusofona-8cbf9-2027-01-25@l
  agenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:X Jornadas de Capacitação Pedagógica Ensino Lusófona
 LOCATION:Universidade Lusófona
@@ -188,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5-o-encontro-nacional-dos-profissionais-de-enoturismo-62a4c-2027-01-27@
  lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:5.º Encontro Nacional dos Profissionais de Enoturismo
 LOCATION:Universidade Lusófona
@@ -200,12 +236,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:symposium-climate-security-and-geoeconomic-dynamics-in-the-i-ef540-2027
  -01-28@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T090000
 SUMMARY:Symposium: Climate Security and Geoeconomic Dynamics in the Indo-Pa
  cific
-LOCATION:United Nations University Operating Unit on Policy-Driven Electron
- ic Governance\, Guimarães
+LOCATION:United Nations University\, Guimarães
 DESCRIPTION:https://unu.edu/events
 URL:https://lykeion.pt/e/symposium-climate-security-and-geoeconomic-dynamic
  s-in-the-i-ef540.html
@@ -213,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2930-de-janeiro-2027-nacional-coloquios-de-oftalmologia-2027-2bff3-2027
  -01-29@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T090000
 SUMMARY:29–30 de Janeiro\, 2027 Nacional Colóquios de Oftalmologia 2027 
  Formato Presencial Local Pavilhão de Portugal\, Lisboa Cidade Lisboa\, Po
@@ -227,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-conference-ethics-in-the-eu-ai-act-4fb5e-2027-01-29@lagen
  da.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:International Conference | 'Ethics in the EU AI Act'
 LOCATION:Centro de Estudos e Investigação em Direito
@@ -239,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jornadas-pedagogicas-da-eseulisboa-inovacao-pedagogica-no-en-94ac8-2027
  -02-02@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270202T090000
 SUMMARY:Jornadas Pedagógicas da ESEULisboa | Inovação Pedagógica no Ens
  ino Superior: atores\, práticas e desafios
@@ -251,7 +286,7 @@ URL:https://lykeion.pt/e/jornadas-pedagogicas-da-eseulisboa-inovacao-pedago
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-4-a2bab-2027-02-03@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T170000
 SUMMARY:Encontro 4
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -260,9 +295,44 @@ DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/encont
 URL:https://lykeion.pt/e/encontro-4-a2bab.html
 END:VEVENT
 BEGIN:VEVENT
+UID:16-o-encontro-nacional-de-grupos-balint-em-fevereiro-na-cida-cc6da-2027
+ -02-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:16.º Encontro Nacional de Grupos Balint em fevereiro na cidade de 
+ Évora
+LOCATION:Associacao Portuguesa de Medicina Geral e Familiar
+DESCRIPTION:https://apmgf.pt/evento/16-o-encontro-nacional-de-grupos-balint
+ -em-fevereiro-na-cidade-de-evora/
+URL:https://lykeion.pt/e/16-o-encontro-nacional-de-grupos-balint-em-feverei
+ ro-na-cida-cc6da.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-gestao-que-lidera-ff5bd-2027-02-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270205T090000
+SUMMARY:Congresso «Gestão que Lidera».
+LOCATION:Instituto Politécnico de Viseu\, Viseu
+DESCRIPTION:https://essv.univiseu.pt/evento/congresso-gestao-que-lidera/
+URL:https://lykeion.pt/e/congresso-gestao-que-lidera-ff5bd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencia-internacional-sociologies-of-leisure-and-tourism-1b0b6-2027
+ -02-15@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Conferência Internacional “Sociologies of Leisure and Tourism: P
+ erspectives\, Debates and Research Agendas
+LOCATION:Associacao Portuguesa de Sociologia
+DESCRIPTION:https://aps.pt/event/conferencia-internacional-sociologies-of-l
+ eisure-and-tourism-perspectives-debates-and-research-agendas/
+URL:https://lykeion.pt/e/conferencia-internacional-sociologies-of-leisure-a
+ nd-tourism-1b0b6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:i-encontro-luso-brasileiro-de-direito-de-familia-5d753-2027-02-15@lagen
  da.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270215T120000
 SUMMARY:I Encontro Luso-Brasileiro de Direito de Família
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -274,7 +344,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxii-coloquio-cie-uma-e-ii-congresso-internacional-de-educac-702da-2027
  -02-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:XXII Colóquio CIE-UMa e II Congresso Internacional de Educação
 LOCATION:Centro de Investigação em Educação\, Funchal
@@ -285,7 +355,7 @@ URL:https://lykeion.pt/e/xxii-coloquio-cie-uma-e-ii-congresso-internacional
 END:VEVENT
 BEGIN:VEVENT
 UID:2as-jornadas-de-sociologia-58970-2027-02-27@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T093000
 SUMMARY:2as Jornadas de Sociologia
 LOCATION:Observatório da Emigração
@@ -295,7 +365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-comportamento-etico-na-ciencia-citar-e-referenciar-e-90894-2027
  -02-27@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T163000
 SUMMARY:Webinar – Comportamento ético na ciência: citar e referenciar e
  m trabalhos científicos – via Zoom meeting
@@ -308,7 +378,7 @@ URL:https://lykeion.pt/e/webinar-comportamento-etico-na-ciencia-citar-e-ref
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-5-16bc1-2027-03-03@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270303T173000
 SUMMARY:Encontro 5
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -317,21 +387,22 @@ DESCRIPTION:https://ces.uc.pt/agenda-noticias/agenda-de-eventos/2027/encont
 URL:https://lykeion.pt/e/encontro-5-16bc1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:4-o-encontro-bienal-da-sociedade-portuguesa-de-neuropsicolog-ff742-2027
- -03-04@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270304
-SUMMARY:4.º Encontro Bienal da Sociedade Portuguesa de Neuropsicologia
-LOCATION:Sociedade Portuguesa de Neuropsicologia
-DESCRIPTION:https://spnpsy.org/4-o-encontro-bienal-da-sociedade-portuguesa-
- de-neuropsicologia/
-URL:https://lykeion.pt/e/4-o-encontro-bienal-da-sociedade-portuguesa-de-neu
- ropsicolog-ff742.html
+UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027
+ -03-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270305T090000
+SUMMARY:II Jornadas do Curso de Gestão de Unidades de Saúde do ISAVE: Inv
+ estigar\, Transformar e Inovar em Saúde
+LOCATION:Instituto Superior de Saúde do Alto Ave\, Póvoa de Lanhoso
+DESCRIPTION:https://isave.pt/evento/ii-jornadas-do-curso-de-gestao-de-unida
+ des-de-saude-do-isave/
+URL:https://lykeion.pt/e/ii-jornadas-do-curso-de-gestao-de-unidades-de-saud
+ e-do-isave-ea6fe.html
 END:VEVENT
 BEGIN:VEVENT
 UID:formacao-comportamento-etico-na-ciencia-citar-e-referenciar-dd840-2027-
  03-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270321T170000
 SUMMARY:Formação – Comportamento ético na ciência: citar e referencia
  r em trabalhos científicos – via Zoom meeting
@@ -343,8 +414,20 @@ URL:https://lykeion.pt/e/formacao-comportamento-etico-na-ciencia-citar-e-re
  ferenciar-dd840.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aps-2027-xiv-congresso-portugues-de-sociologia-cbd5e-2027-03-22@lagenda
+ .pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:APS 2027 – XIV Congresso Português de Sociologia
+LOCATION:Associacao Portuguesa de Sociologia
+DESCRIPTION:https://aps.pt/event/aps-2027-xiv-congresso-portugues-de-sociol
+ ogia/
+URL:https://lykeion.pt/e/aps-2027-xiv-congresso-portugues-de-sociologia-cbd
+ 5e.html
+END:VEVENT
+BEGIN:VEVENT
 UID:i-congresso-luso-mocambicano-de-direito-81130-2027-03-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270323T120000
 SUMMARY:I Congresso Luso-Moçambicano de Direito
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -355,7 +438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:congresso-40-anos-da-constituicao-da-republica-portuguesa-7ffb3-2027-04
  -05@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270405T120000
 SUMMARY:Congresso 40 Anos da Constituição da República Portuguesa
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -367,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unforseen-paths-symposium-transcending-boundaries-and-sharin-a430f-2027
  -04-05@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Unforseen Paths Symposium – Transcending Boundaries and Sharing C
  ritical Approaches to Architectural Heritage – took place on 5th April
@@ -381,7 +464,7 @@ URL:https://lykeion.pt/e/unforseen-paths-symposium-transcending-boundaries-
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-6-eefc0-2027-04-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270407T170000
 SUMMARY:Encontro 6
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -392,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:legalpl-coloquio-final-pluralismo-juridico-no-imperio-portug-62d32-2027
  -04-11@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270411T090000
 SUMMARY:LEGALPL | Colóquio final – Pluralismo Jurídico no Império Port
  uguês (séculos XVIII-XX)
@@ -404,7 +487,7 @@ URL:https://lykeion.pt/e/legalpl-coloquio-final-pluralismo-juridico-no-impe
 END:VEVENT
 BEGIN:VEVENT
 UID:4-o-encontro-pubin-revistas-e-comunicacao-4a8c1-2027-04-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:4.º Encontro PubIN - Revistas e comunicação...
 LOCATION:Universidade de Évora\, Évora
@@ -413,21 +496,21 @@ URL:https://lykeion.pt/e/4-o-encontro-pubin-revistas-e-comunicacao-4a8c1.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
-UID:i-conferencia-internacional-de-marketing-cim-2026-016ad-2027-04-16@lage
+UID:i-conferencia-internacional-de-marketing-cim-2026-cc923-2027-04-16@lage
  nda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270416T150000
-SUMMARY:I Conferência Internacional de Marketing (cim 2026)
-LOCATION:Centro de Investigação em Ciências Empresariais\, Setúbal
-DESCRIPTION:https://esce.unips.pt/eventos/i-conferencia-internacional-de-ma
- rketing-cim-2026/
+SUMMARY:I Conferência Internacional de Marketing – CIM 2026
+LOCATION:Instituto Politécnico de Setúbal\, Setúbal
+DESCRIPTION:https://www.unips.pt/eventos/i-conferencia-internacional-de-mar
+ keting-cim-2026/
 URL:https://lykeion.pt/e/i-conferencia-internacional-de-marketing-cim-2026-
- 016ad.html
+ cc923.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9th-international-conference-on-finance-economics-management-e8c5e-2027
  -04-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:9th International Conference on Finance\, Economics\, Management an
  d IT Business
@@ -440,7 +523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:21-e-22-de-abril-jornadas-de-mediacao-familiar-8855f-2027-04-21@lagenda
  .pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270421T120000
 SUMMARY:Jornadas de Mediação Familiar
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -452,7 +535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:26-e-27-de-abril-16-o-congresso-nacional-e-9-o-forum-luso-br-b652f-2027
  -04-26@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270426T120000
 SUMMARY:16.º Congresso Nacional e 9.º Fórum Luso-Brasileiro: Ética e In
  tegridade Científica
@@ -465,7 +548,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-de-ativismo-corporativo-regressam-a-nova-fcsh-em-966dd-2027
  -04-29@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:IV Jornadas de Ativismo Corporativo regressam à Nova Fcsh em abril
   de 2027
@@ -478,7 +561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-e-30-de-abril-vi-condilp-congresso-do-direito-de-lingua-p-4679b-2027
  -04-29@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270429T120000
 SUMMARY:VI CONDILP - Congresso do Direito de Língua Portuguesa
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -490,7 +573,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-alojamento-local-plataformas-digitais-e-protecao-do-0c5ba-2027
  -05-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270504T120000
 SUMMARY:Colóquio «Alojamento local\, plataformas digitais e proteção do
  s consumidores » perspetivas Luso-Espanholas»
@@ -504,7 +587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:encontro-residencia-alternada-e-coparentalidade-consciente-696b9-2027-0
  5-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270504T120000
 SUMMARY:Encontro Residência Alternada e Coparentalidade Consciente
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -516,7 +599,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:journal-of-youth-studies-international-conference-2027-confe-277a7-2027
  -05-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270504
 SUMMARY:Journal of Youth Studies International Conference 2027 Conference 4
   - 6 May 2027
@@ -529,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nova-contemporary-music-meeting-2027-displaced-sounds-music-9bbc1-2027-
  05-05@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T110000
 SUMMARY:Nova Contemporary Music Meeting 2027 – Displaced Sounds: Music an
  d Algorithms
@@ -542,7 +625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-cienciavitae-plataforma-nacional-de-gestao-curricula-54a5f-2027
  -05-09@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270509T153000
 SUMMARY:Webinar – CIÊNCIAVITAE – Plataforma Nacional de Gestão Curric
  ular – via Zoom meeting
@@ -555,7 +638,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:15-e-16-de-maio-vi-consede-congresso-internacional-seguranca-132d0-2027
  -05-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270515T120000
 SUMMARY:VI CONSEDE - Congresso Internacional Segurança e Democracia
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -567,7 +650,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-publicacao-de-comunicacao-cientifica-ferramentas-via-6f6c6-2027
  -05-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270515T100000
 SUMMARY:Webinar – Publicação de comunicação científica: ferramentas 
  – via Zoom meeting
@@ -580,7 +663,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:formacao-publicacao-de-comunicacao-cientifica-web-of-science-56b2d-2027
  -05-16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270516T100000
 SUMMARY:Formação – Publicação de comunicação científica: Web of Sc
  ience – via Zoom meeting
@@ -593,7 +676,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:v-conferencia-internacional-de-politicas-publicas-e-ciencia-1901c-2027-
  06-01@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270601
 SUMMARY:V Conferência Internacional de Políticas Públicas e Ciência de 
  Dados já tem data e local marcados
@@ -604,9 +687,31 @@ URL:https://lykeion.pt/e/v-conferencia-internacional-de-politicas-publicas-
  e-ciencia-1901c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:iv-congresso-internacional-do-cieg-9b106-2027-06-03@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270603
+SUMMARY:IV Congresso Internacional do CIEG
+LOCATION:Instituto Superior de Ciências Sociais e Políticas
+DESCRIPTION:https://aps.pt/event/iv-congresso-internacional-do-cieg/
+URL:https://lykeion.pt/e/iv-congresso-internacional-do-cieg-9b106.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6o-socantur-congresso-internacional-de-sociologia-e-antropol-89040-2027
+ -06-15@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:6o SOCANTUR | Congresso Internacional de Sociologia e Antropologia 
+ do Turismo
+LOCATION:Universidade de Trás-os-Montes e Alto Douro
+DESCRIPTION:https://aps.pt/event/6o-socantur-congresso-internacional-de-soc
+ iologia-e-antropologia-do-turismo/
+URL:https://lykeion.pt/e/6o-socantur-congresso-internacional-de-sociologia-
+ e-antropol-89040.html
+END:VEVENT
+BEGIN:VEVENT
 UID:vi-socantur-congresso-internacional-de-sociologia-e-antropol-e81e3-2027
  -06-15@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T090000
 SUMMARY:VI SOCANTUR – Congresso Internacional de Sociologia e Antropologi
  a do Turismo
@@ -619,7 +724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:i-congresso-internacional-em-ciencias-humanas-tic-corpo-idad-f47dd-2027
  -06-17@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270617
 SUMMARY:I Congresso Internacional em Ciências Humanas-TIC: Corpo\, Idade e
   Género - Call for Papers

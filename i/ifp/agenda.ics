@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:IFP (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:neil-beloufa-algospeak-a9459-2026-12-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20261223T180000
+SUMMARY:Neïl Beloufa - «Algospeak»
+LOCATION:Instituto Francês de Portugal
+DESCRIPTION:https://www.ifp-lisboa.com/evenement/neil-beloufa-algospeak-por
+ trait-shop/
+URL:https://lykeion.pt/e/neil-beloufa-algospeak-a9459.html
+END:VEVENT
+END:VCALENDAR

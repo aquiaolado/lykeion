@@ -6,8 +6,26 @@ X-WR-CALNAME:IPV (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:prp-summit-2027-600cf-2027-01-06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T093000
+SUMMARY:PRP Summit 2027
+LOCATION:Instituto Politécnico de Viseu\, Viseu
+DESCRIPTION:https://indico.esev.ipv.pt/event/54/
+URL:https://lykeion.pt/e/prp-summit-2027-600cf.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-gestao-que-lidera-ff5bd-2027-02-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270205T090000
+SUMMARY:Congresso «Gestão que Lidera».
+LOCATION:Instituto Politécnico de Viseu\, Viseu
+DESCRIPTION:https://essv.univiseu.pt/evento/congresso-gestao-que-lidera/
+URL:https://lykeion.pt/e/congresso-gestao-que-lidera-ff5bd.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-internacional-99c84-2027-04-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:Congresso Internacional
 LOCATION:Instituto Politécnico de Viseu\, Viseu

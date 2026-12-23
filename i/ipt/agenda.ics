@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:narrativas-visuais-o-cartaz-como-extensao-do-filme-em-exposi-0d462-2026
- -12-22@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Lisbon:20261222T170000
+ -12-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20261223T170000
 SUMMARY:«Narrativas Visuais: O Cartaz como Extensão do Filme» em exposi
  ção na Biblioteca Municipal de Sardoal
 LOCATION:Instituto Politécnico de Tomar\, Tomar
@@ -18,5 +18,17 @@ DESCRIPTION:http://portal2.ipt.pt/pt/noticias/exposicoes/narrativas_visuais
  ardoal_2026_12_04
 URL:https://lykeion.pt/e/narrativas-visuais-o-cartaz-como-extensao-do-filme
  -em-exposi-0d462.html
+END:VEVENT
+BEGIN:VEVENT
+UID:uptomar-acolhe-a-eu-cybernet-winter-school-2027-d3c2a-2027-01-27@lagend
+ a.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:UPTomar acolhe a EU CyberNet Winter School 2027
+LOCATION:Instituto Politécnico de Tomar\, Tomar
+DESCRIPTION:http://portal2.ipt.pt/pt/noticias/conferencias/uptomar_acolhe_a
+ _eu_cybernet_winter_school_2027_2026_12_21
+URL:https://lykeion.pt/e/uptomar-acolhe-a-eu-cybernet-winter-school-2027-d3
+ c2a.html
 END:VEVENT
 END:VCALENDAR

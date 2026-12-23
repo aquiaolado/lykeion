@@ -6,9 +6,21 @@ X-WR-CALNAME:Conferências e seminários de saúde em Lisboa (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:6-o-meeting-de-casos-clinicos-da-seccao-da-coluna-da-spot-1beb4-2027-01
+ -06@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:6.º Meeting de Casos Clínicos da Secção da Coluna da SPOT
+LOCATION:Sociedade Portuguesa de Ortopedia e Traumatologia
+DESCRIPTION:https://spot.pt/eventos/6-o-meeting-de-casos-clinicos-da-seccao
+ -da-coluna-da-spot/
+URL:https://lykeion.pt/e/6-o-meeting-de-casos-clinicos-da-seccao-da-coluna-
+ da-spot-1beb4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ecec-promove-webinars-sobre-seguranca-e-saude-na-construcao-f0e43-2027-
  01-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:ECEC promove webinars sobre Segurança e Saúde na Construção
 LOCATION:Ordem dos Engenheiros
@@ -19,7 +31,7 @@ URL:https://lykeion.pt/e/ecec-promove-webinars-sobre-seguranca-e-saude-na-c
 END:VEVENT
 BEGIN:VEVENT
 UID:conversas-inspiradoras-cuf-oncologia-d0b76-2027-01-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T183000
 SUMMARY:Conversas Inspiradoras CUF Oncologia
 LOCATION:Centro da Mulher
@@ -27,9 +39,21 @@ DESCRIPTION:https://www.cuf.pt/eventos/conversas-inspiradoras-cuf-oncologia
 URL:https://lykeion.pt/e/conversas-inspiradoras-cuf-oncologia-d0b76.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontro-informal-da-sociedade-portuguesa-de-ortopedia-pedia-b2d44-2027
+ -01-23@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270123T100000
+SUMMARY:Encontro Informal da Sociedade Portuguesa de Ortopedia Pediátrica
+LOCATION:Sociedade Portuguesa de Ortopedia e Traumatologia
+DESCRIPTION:https://spot.pt/eventos/encontro-informal-da-sociedade-portugue
+ sa-de-ortopedia-pediatrica/
+URL:https://lykeion.pt/e/encontro-informal-da-sociedade-portuguesa-de-ortop
+ edia-pedia-b2d44.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lungz-27-4-a-edicao-do-congresso-nacional-de-pneumologia-do-3c78e-2027-
  01-28@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T090000
 SUMMARY:LUngZ'27 - 4.ª edição do Congresso Nacional de Pneumologia do Ho
  spital da Luz
@@ -40,21 +64,9 @@ URL:https://lykeion.pt/e/lungz-27-4-a-edicao-do-congresso-nacional-de-pneum
  ologia-do-3c78e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:1-a-reuniao-nacional-de-capsula-endoscopica-e-enteroscopia-6254e-2027-0
- 1-30@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270130
-SUMMARY:1.ª Reunião Nacional de Cápsula Endoscópica e Enteroscopia
-LOCATION:Sociedade Portuguesa de Gastrenterologia
-DESCRIPTION:https://www.spg.pt/events/1-a-reuniao-nacional-de-capsula-endos
- copica-e-enteroscopia/
-URL:https://lykeion.pt/e/1-a-reuniao-nacional-de-capsula-endoscopica-e-ente
- roscopia-6254e.html
-END:VEVENT
-BEGIN:VEVENT
 UID:webinar-enfermagem-medico-cirurgica-num-mundo-global-transfo-de50b-2027
  -02-03@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T140000
 SUMMARY:Webinar «Enfermagem Médico-Cirúrgica num Mundo Global: Transform
  ar Cuidados\, Construir o Futuro»
@@ -67,7 +79,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-speed-o-ativismo-judicial-e-a-reserva-do-possivel-d55d1-2027-
  02-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270207T120000
 SUMMARY:Seminário: SPEED 'O ativismo judicial e a reserva do possível na 
  Saúde Pública Brasileira: impactos negativos da concretização de direi
@@ -81,9 +93,22 @@ URL:https://lykeion.pt/e/seminario-speed-o-ativismo-judicial-e-a-reserva-do
  -possivel-d55d1.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reuniao-cientifica-promovido-pelo-grupo-de-trabalho-temporar-fc5f5-2027
+ -02-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Reunião Científica promovido pelo Grupo de Trabalho Temporário d
+ e Enfermagem Cardiovascular
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-cientifica-promovido-pelo-grupo-d
+ e-trabalho-temporario-de-enfermagem-cardiovascular/
+URL:https://lykeion.pt/e/reuniao-cientifica-promovido-pelo-grupo-de-trabalh
+ o-temporar-fc5f5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:webinar-literacia-em-saude-comunicar-capacitar-e-combater-a-dde4b-2027-
  02-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T173000
 SUMMARY:Webinar «Literacia em Saúde: Comunicar\, Capacitar e Combater a D
  esinformação»
@@ -93,8 +118,21 @@ URL:https://lykeion.pt/e/webinar-literacia-em-saude-comunicar-capacitar-e-c
  ombater-a-dde4b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
+ -02-25@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
+ ricárdio
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-anual-do-grupo-de-estudo-de-doenc
+ as-do-miocardio-e-do-pericardio-2/
+URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
+ cardio-e-d-2ed89.html
+END:VEVENT
+BEGIN:VEVENT
 UID:xviii-jornadas-de-farmacia-hospitalar-a40d4-2027-02-26@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:XVIII Jornadas de Farmácia Hospitalar
 LOCATION:Ordem dos Farmaceuticos
@@ -105,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vii-reuniao-anual-do-colegio-de-especialidade-de-farmacia-co-2bce8-2027
  -03-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270313
 SUMMARY:VII Reunião Anual do Colégio de Especialidade de Farmácia Comuni
  tária
@@ -116,9 +154,20 @@ URL:https://lykeion.pt/e/vii-reuniao-anual-do-colegio-de-especialidade-de-f
  armacia-co-2bce8.html
 END:VEVENT
 BEGIN:VEVENT
+UID:congresso-portugues-de-cardiologia-cpc2027-5714b-2027-03-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:Congresso Português de Cardiologia (CPC2027)
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/congresso-portugues-de-cardiologia-cpc202
+ 7/
+URL:https://lykeion.pt/e/congresso-portugues-de-cardiologia-cpc2027-5714b.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:seminario-internacional-do-projeto-free-choices-f2d31-2027-03-20@lagend
  a.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Seminário Internacional do projeto Free Choices
 LOCATION:Centro Interdisciplinar de Estudos de Género
@@ -130,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-gender-mainstreaming-in-medicine-and-medical-res-f2d31-2027
  -03-24@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270324
 SUMMARY:Conferência Gender Mainstreaming in Medicine and Medical Research
 LOCATION:Centro Interdisciplinar de Estudos de Género
@@ -143,7 +192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-disponibiliza-novos-cadernos-cientificos-no-ambito-do-e-51c04-2027
  -03-26@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:SPSP disponibiliza novos Cadernos Científicos no âmbito do Encont
  ro “One Health
@@ -156,7 +205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7th-congress-of-tropical-medicine-of-ihmt-nova-abstract-subm-9fce9-2027
  -04-21@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:7th Congress of Tropical Medicine of Ihmt Nova | Abstract Submissio
  ns open until December 21!
@@ -169,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7-o-congresso-de-medicina-tropical-do-ihmt-nova-one-health-d-cc57d-2027
  -04-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:7.º Congresso de Medicina Tropical do Ihmt Nova • One Health –
   Doenças Transmitidas por Vetores
@@ -183,7 +232,7 @@ URL:https://lykeion.pt/e/7-o-congresso-de-medicina-tropical-do-ihmt-nova-on
 END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-22-a-24-de-abril-de-2027-cc57d-2027-04-22@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Save the date: 22 a 24 de abril de 2027
 LOCATION:Unidade de Ensino e Investigação em Saúde Pública Global
@@ -196,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-aplicacoes-de-inteligencia-artificial-na-saude-c7a2e-2027-04-2
  9@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270429T100000
 SUMMARY:Palestra Aplicações de Inteligência Artificial na Saúde
 LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
@@ -209,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primeira-cimeira-europeia-de-bem-estar-mental-na-medicina-ve-28d5b-2027
  -05-06@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Primeira Cimeira Europeia de Bem-estar Mental na Medicina Veteriná
  ria - Faro\, 06 e 07 de maio de 2027
@@ -220,14 +269,14 @@ URL:https://lykeion.pt/e/primeira-cimeira-europeia-de-bem-estar-mental-na-m
  edicina-ve-28d5b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:congresso-nacional-dos-farmaceuticos-2027-f4d8d-2027-05-20@lagenda.pt
-DTSTAMP:20261222T000000Z
+UID:congresso-nacional-dos-farmaceuticos-2027-5a8ff-2027-05-20@lagenda.pt
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:Congresso Nacional dos Farmacêuticos 2027
-LOCATION:Ordem dos Farmaceuticos
-DESCRIPTION:https://www.ordemfarmaceuticos.pt/pt/eventos/congresso-nacional
- -dos-farmaceuticos-2027/
-URL:https://lykeion.pt/e/congresso-nacional-dos-farmaceuticos-2027-f4d8d.ht
+LOCATION:Departamento de Ciências Farmacêuticas e do Medicamento
+DESCRIPTION:https://www.ff.ulisboa.pt/eventos/congresso-nacional-dos-farmac
+ euticos-2027/
+URL:https://lykeion.pt/e/congresso-nacional-dos-farmaceuticos-2027-5a8ff.ht
  ml
 END:VEVENT
 END:VCALENDAR

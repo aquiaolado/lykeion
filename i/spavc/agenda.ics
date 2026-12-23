@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SPAVC (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:20o-congresso-portugues-do-avc-8d789-2027-01-28@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:20o Congresso Português do AVC
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/20o-congresso-portugues-do-avc/
+URL:https://lykeion.pt/e/20o-congresso-portugues-do-avc-8d789.html
+END:VEVENT
+BEGIN:VEVENT
+UID:18o-congresso-portugues-do-avc-d5600-2027-02-01@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270201T180000
+SUMMARY:18o Congresso Português do Avc
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/18o-congresso-portugues-do-avc-2/
+URL:https://lykeion.pt/e/18o-congresso-portugues-do-avc-d5600.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1a-edicao-webinar-conectar-o-cerebro-ao-coracao-21838-2027-04-29@lagend
+ a.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:1a Edição Webinar CONECTAR O Cérebro Ao Coração
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/webinar-conectar-o-cerebro-ao-coracao/
+URL:https://lykeion.pt/e/1a-edicao-webinar-conectar-o-cerebro-ao-coracao-21
+ 838.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-mitos-e-realidade-no-uso-de-anticoagulantes-orais-di-ee2f8-2027
+ -05-13@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:Webinar Mitos e Realidade no USO de Anticoagulantes Orais Directos 
+ Após AVC
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/webinar-mitos-e-realidade-no-uso-de-anticoagu
+ lantes-orais-directos-apos-avc/
+URL:https://lykeion.pt/e/webinar-mitos-e-realidade-no-uso-de-anticoagulante
+ s-orais-di-ee2f8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1o-webinar-fase-aguda-7d266-2027-05-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270518
+SUMMARY:1o Webinar Fase Aguda
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/1o-webinar-fase-aguda/
+URL:https://lykeion.pt/e/1o-webinar-fase-aguda-7d266.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2a-edicao-webinar-conectar-o-cerebro-ao-coracao-f36a4-2027-05-20@lagend
+ a.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270520
+SUMMARY:2a Edição Webinar CONECTAR O Cérebro Ao Coração
+LOCATION:Sociedade Portuguesa do Acidente Vascular Cerebral\, Porto
+DESCRIPTION:https://spavc.org/2a-edicao-webinar-conectar-o-cerebro-ao-corac
+ ao/
+URL:https://lykeion.pt/e/2a-edicao-webinar-conectar-o-cerebro-ao-coracao-f3
+ 6a4.html
+END:VEVENT
+END:VCALENDAR

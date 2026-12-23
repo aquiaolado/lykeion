@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:pequenas-arvores-grandes-descobertas-um-seminario-dinamizado-3e5d1-2027
  -01-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T093000
 SUMMARY:Pequenas «Árvores»\, Grandes Descobertas: Um seminário dinamiza
  do por estudantes
@@ -22,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:small-trees-big-discoveries-student-led-seminar-a42a1-2027-01-04@lagend
  a.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T093000
 SUMMARY:Small «Trees»\, Big Discoveries: Student-Led Seminar
 LOCATION:Instituto Politécnico da Lusofonia
@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:first-lisbon-research-workshop-on-economics-and-econometrics-92dae-2027
  -01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:First Lisbon Research Workshop on Economics and Econometrics of Edu
  cation
@@ -44,8 +44,19 @@ URL:https://lykeion.pt/e/first-lisbon-research-workshop-on-economics-and-ec
  onometrics-92dae.html
 END:VEVENT
 BEGIN:VEVENT
+UID:palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2-2027-01-07@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T121500
+SUMMARY:Palestra Equipa UAlg «O crivo de eratóstenes»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fct.ualg.pt/palestra-equipa-ualg-o-crivo-de-eratostenes
+ -0
+URL:https://lykeion.pt/e/palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2.
+ html
+END:VEVENT
+BEGIN:VEVENT
 UID:symposium-d06c6-2027-01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Symposium
 LOCATION:Departamento de Matemática (DM)
@@ -53,8 +64,18 @@ DESCRIPTION:https://symposium.math.tecnico.ulisboa.pt/
 URL:https://lykeion.pt/e/symposium-d06c6.html
 END:VEVENT
 BEGIN:VEVENT
+UID:tardes-de-matematica-matematicas-impuras-2fb26-2027-01-09@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+SUMMARY:Tardes de Matemática - Matemáticas Impuras
+LOCATION:Universidade de Coimbra\, Coimbra
+DESCRIPTION:
+URL:https://lykeion.pt/e/tardes-de-matematica-matematicas-impuras-2fb26.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:modelling-nonlinear-time-series-0e849-2027-01-10@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Modelling Nonlinear Time Series
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -62,9 +83,22 @@ DESCRIPTION:https://cemapre.iseg.ulisboa.pt/events/event.php?id=12
 URL:https://lykeion.pt/e/modelling-nonlinear-time-series-0e849.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-doutoramento-de-jobson-hugo-de-sousa-soares-gamifi-b1aab-2027
+ -01-13@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Provas de doutoramento de Jobson Hugo de Sousa Soares — Gamificat
+ ion in Mathematics Learning: A Study at the Secondary Education Level
+LOCATION:Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
+ mail.com/public/basic.ics
+URL:https://lykeion.pt/e/provas-de-doutoramento-de-jobson-hugo-de-sousa-soa
+ res-gamifi-b1aab.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-maria-de-jesus-do-estanque-espinho-ana-4f5be-2027
  -01-13@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T130000
 SUMMARY:Provas de mestrado de Maria de Jesus do Estanque Espinho — Análi
  se estatística para deteção de padrões anómalos em apostas desportiva
@@ -76,7 +110,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-maria-de-jesus-do-estanque-e
 END:VEVENT
 BEGIN:VEVENT
 UID:predictability-of-financial-markets-97702-2027-01-16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Predictability of Financial Markets
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -86,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-school-on-stochastic-dynamics-and-control-in-finance-23482-2027-
  01-16@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Winter School on Stochastic Dynamics and Control in Finance and Eco
  nomics
@@ -98,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-trends-in-data-driven-education-policy-scienti-60e70-2027
  -01-17@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:International Trends in Data-Driven Education Policy: Scientific Re
  search and Education
@@ -110,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:second-lisbon-research-workshop-on-economics-statistics-and-f3d08-2027-
  01-18@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Second Lisbon Research Workshop on Economics\, Statistics and Econo
  metrics of Education
@@ -121,7 +155,7 @@ URL:https://lykeion.pt/e/second-lisbon-research-workshop-on-economics-stati
 END:VEVENT
 BEGIN:VEVENT
 UID:6th-one-day-meeting-on-dynamical-systems-3bb7e-2027-01-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:6th One Day Meeting on Dynamical Systems
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -132,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lisbon-economics-and-statistics-of-education-629f6-2027-01-20@lagenda.p
  t
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Lisbon Economics and Statistics of Education
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -143,7 +177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:properties-of-inference-in-dynamic-panel-data-models-34591-2027-01-21@l
  agenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Properties of Inference in Dynamic Panel Data Models
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -153,7 +187,7 @@ URL:https://lykeion.pt/e/properties-of-inference-in-dynamic-panel-data-mode
 END:VEVENT
 BEGIN:VEVENT
 UID:combinatorial-game-theory-colloquium-ii-b41af-2027-01-25@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Combinatorial Game Theory Colloquium II
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -163,7 +197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fred-talks-conferences-in-psychological-science-58b44-2027-03-07@lagend
  a.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T140000
 SUMMARY:Fred Talks | Conferences in Psychological Science
 LOCATION:Faculdade de Psicologia da Universidade de Lisboa
@@ -173,7 +207,7 @@ URL:https://lykeion.pt/e/fred-talks-conferences-in-psychological-science-58
 END:VEVENT
 BEGIN:VEVENT
 UID:submission-deadline-30-april-2027-b65db-2027-04-30@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:Submission deadline: 30 April 2027
 LOCATION:Grupo de Física Matemática
@@ -183,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:modeling-seasonality-in-economic-time-series-cc148-2027-05-03@lagenda.p
  t
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270503
 SUMMARY:Modeling Seasonality in Economic Time Series
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -194,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:16-o-encontro-internacional-sobre-climatologia-estatistica-cebe3-2027-0
  5-31@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:16.º Encontro Internacional sobre Climatologia Estatística
 LOCATION:Faculdade de Ciências da Universidade de Lisboa

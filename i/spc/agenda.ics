@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SPC (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:reuniao-cientifica-promovido-pelo-grupo-de-trabalho-temporar-fc5f5-2027
+ -02-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Reunião Científica promovido pelo Grupo de Trabalho Temporário d
+ e Enfermagem Cardiovascular
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-cientifica-promovido-pelo-grupo-d
+ e-trabalho-temporario-de-enfermagem-cardiovascular/
+URL:https://lykeion.pt/e/reuniao-cientifica-promovido-pelo-grupo-de-trabalh
+ o-temporar-fc5f5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-anual-do-grupo-de-estudo-de-doencas-do-miocardio-e-d-2ed89-2027
+ -02-25@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Reunião anual do Grupo de Estudo de Doenças do Miocárdio e do Pe
+ ricárdio
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/reuniao-anual-do-grupo-de-estudo-de-doenc
+ as-do-miocardio-e-do-pericardio-2/
+URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
+ cardio-e-d-2ed89.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-portugues-de-cardiologia-cpc2027-5714b-2027-03-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:Congresso Português de Cardiologia (CPC2027)
+LOCATION:Sociedade Portuguesa de Cardiologia
+DESCRIPTION:https://spc.pt/evento/congresso-portugues-de-cardiologia-cpc202
+ 7/
+URL:https://lykeion.pt/e/congresso-portugues-de-cardiologia-cpc2027-5714b.h
+ tml
+END:VEVENT
+END:VCALENDAR

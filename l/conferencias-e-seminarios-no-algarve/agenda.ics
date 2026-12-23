@@ -6,10 +6,10 @@ X-WR-CALNAME:Conferências e seminários no Algarve (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-one-memory-worth-a-thousand-pieces-of-paper-bedc5-2026-12-22@
+UID:exposicao-one-memory-worth-a-thousand-pieces-of-paper-bedc5-2026-12-23@
  lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Lisbon:20261222T170000
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20261223T170000
 SUMMARY:Exposição «One Memory Worth a Thousand Pieces of Paper»
 LOCATION:Universidade do Algarve\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-one-memory-worth-thousand-pieces-
@@ -18,35 +18,59 @@ URL:https://lykeion.pt/e/exposicao-one-memory-worth-a-thousand-pieces-of-pa
  per-bedc5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-83fbb-2027
+UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-de9b4-2027
  -01-06@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Lisbon:20270106T114500
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
 LOCATION:Universidade do Algarve\, Faro
-DESCRIPTION:https://esght.ualg.pt/palestra-equipa-ualg-aprender-com-ia-o-qu
- e-mudou-e-o-que-vem-seguir
+DESCRIPTION:https://www.ualg.pt/palestra-equipa-ualg-aprender-com-ia-o-que-
+ mudou-e-o-que-vem-seguir
 URL:https://lykeion.pt/e/palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou
- -e-o-que-v-83fbb.html
+ -e-o-que-v-de9b4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
+UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-156bd-2027
  -01-06@lagenda.pt
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=Europe/Lisbon:20270106T100000
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
 LOCATION:Universidade do Algarve\, Faro
-DESCRIPTION:https://ess.ualg.pt/palestra-equipa-ualg-preciso-mexer-me-e-nao
+DESCRIPTION:https://www.ualg.pt/palestra-equipa-ualg-preciso-mexer-me-e-nao
  -me-deixam-por-favor-deixem-me-mexer
 URL:https://lykeion.pt/e/palestra-equipa-ualg-preciso-mexer-me-e-nao-me-dei
- xam-por-fa-b710a.html
+ xam-por-fa-156bd.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir-e-outra-h-9ef9a-2027
+ -01-07@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T102500
+SUMMARY:Palestra Equipa UAlg «Ganhar dinheiro é fácil. Gerir é outra hi
+ stória»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fe.ualg.pt/palestra-equipa-ualg-ganhar-dinheiro-e-facil
+ -gerir-e-outra-historia
+URL:https://lykeion.pt/e/palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir
+ -e-outra-h-9ef9a.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2-2027-01-07@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T121500
+SUMMARY:Palestra Equipa UAlg «O crivo de eratóstenes»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fct.ualg.pt/palestra-equipa-ualg-o-crivo-de-eratostenes
+ -0
+URL:https://lykeion.pt/e/palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2.
+ html
 END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T104500
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -59,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xi-jornadas-de-iniciacao-a-investigacao-cientifica-em-psicol-68e1b-2027
  -01-07@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T161500
 SUMMARY:XI Jornadas De Iniciação À Investigação Científica Em Psicolo
  gia
@@ -70,9 +94,114 @@ URL:https://lykeion.pt/e/xi-jornadas-de-iniciacao-a-investigacao-cientifica
  -em-psicol-68e1b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:clone-of-palestra-equipa-ualg-conceitos-fundamentais-de-educ-b43f9-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T113000
+SUMMARY:Clone of Palestra Equipa UAlg «Conceitos fundamentais de Educaçã
+ o Financeira»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://esght.ualg.pt/clone-palestra-equipa-ualg-conceitos-fund
+ amentais-de-educacao-financeira
+URL:https://lykeion.pt/e/clone-of-palestra-equipa-ualg-conceitos-fundamenta
+ is-de-educ-b43f9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-historia-de-um-reino-a-parte-o-reino-do-34838-2027
+ -01-12@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T093500
+SUMMARY:Palestra Equipa UAlg «História de um Reino à parte: o Reino do A
+ lgarve»
+LOCATION:Escola Superior de Educação e Comunicação (UAlg)\, Faro
+DESCRIPTION:https://esec.ualg.pt/palestra-equipa-ualg-historia-de-um-reino-
+ parte-o-reino-do-algarve-0
+URL:https://lykeion.pt/e/palestra-equipa-ualg-historia-de-um-reino-a-parte-
+ o-reino-do-34838.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-diabetes-podemos-prever-prevenir-e-trat-21871-2027
+ -01-14@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270114T162000
+SUMMARY:Palestra Equipa UAlg «Diabetes: podemos prever\, prevenir e tratar
+ ?»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://ess.ualg.pt/palestra-equipa-ualg-diabetes-podemos-preve
+ r-prevenir-e-tratar
+URL:https://lykeion.pt/e/palestra-equipa-ualg-diabetes-podemos-prever-preve
+ nir-e-trat-21871.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-o-que-os-genes-nos-podem-dizer-sobre-as-e7460-2027
+ -01-14@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270114T113000
+SUMMARY:Palestra Equipa UAlg «o que os genes nos podem dizer sobre as doen
+ ças?»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fmcb.ualg.pt/palestra-equipa-ualg-o-que-os-genes-nos-po
+ dem-dizer-sobre-doencas
+URL:https://lykeion.pt/e/palestra-equipa-ualg-o-que-os-genes-nos-podem-dize
+ r-sobre-as-e7460.html
+END:VEVENT
+BEGIN:VEVENT
+UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
+ 01-15@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T190000
+SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
+  Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16435-astronomia-no-c
+ entro-ciência-viva-de-lagos_16435
+URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-15-jane
+ iro-19h00-6fa2d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-a-navegacao-e-o-desenvolvimento-tecnolo-dc089-2027
+ -01-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270118T160500
+SUMMARY:Palestra Equipa UAlg «A navegação e o desenvolvimento tecnológi
+ co»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fct.ualg.pt/palestra-equipa-ualg-navegacao-e-o-desenvol
+ vimento-tecnologico-6
+URL:https://lykeion.pt/e/palestra-equipa-ualg-a-navegacao-e-o-desenvolvimen
+ to-tecnolo-dc089.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-mensagens-baralhadas-como-atividades-hu-73cf4-2027
+ -01-18@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270118T102000
+SUMMARY:Palestra Equipa UAlg «Mensagens baralhadas: como atividades humana
+ s afetam a comunicação»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fct.ualg.pt/palestra-equipa-ualg-mensagens-baralhadas-c
+ omo-atividades-humanas-afetam-comunicacao
+URL:https://lykeion.pt/e/palestra-equipa-ualg-mensagens-baralhadas-como-ati
+ vidades-hu-73cf4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ciac-pldis-promove-3-o-summit-internacional-sobre-literacia-045ab-2027-
+ 01-19@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:CIAC-PLDIS promove 3.º Summit Internacional sobre Literacia Digita
+ l e Inclusão Social e lança Chamada para Artigos Científicos
+LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
+DESCRIPTION:https://ciac.pt/evento/ciac-pldis-promove-3-o-summit-internacio
+ nal-sobre-literacia-digital-e-inclusao-social-e-lanca-chamada-para-artigos
+ -cientificos/
+URL:https://lykeion.pt/e/ciac-pldis-promove-3-o-summit-internacional-sobre-
+ literacia-045ab.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-83fbb-2027
  -01-19@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T153000
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
@@ -83,9 +212,22 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou
  -e-o-que-v-83fbb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:palestra-equipa-ualg-mensagens-baralhadas-como-atividades-hu-73cf4-2027
+ -01-19@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270119T131500
+SUMMARY:Palestra Equipa UAlg «Mensagens baralhadas: como atividades humana
+ s afetam a comunicação»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://fct.ualg.pt/palestra-equipa-ualg-mensagens-baralhadas-c
+ omo-atividades-humanas-afetam-comunicacao-0
+URL:https://lykeion.pt/e/palestra-equipa-ualg-mensagens-baralhadas-como-ati
+ vidades-hu-73cf4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-o-emprego-dos-teus-sonhos-seria-um-trab-e70b6-2027
  -01-20@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270120T153000
 SUMMARY:Palestra Equipa UAlg «O emprego dos teus sonhos...seria um trabalh
  o digno?»
@@ -97,7 +239,7 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-o-emprego-dos-teus-sonhos-ser
 END:VEVENT
 BEGIN:VEVENT
 UID:7-o-seminario-de-inverno-do-ise-ualg-9f069-2027-01-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270123T190000
 SUMMARY:7.º Seminário de Inverno do ISE-UALG
 LOCATION:Universidade do Algarve\, Faro
@@ -106,9 +248,48 @@ DESCRIPTION:https://ise.ualg.pt/7o-seminario-de-inverno-do-ise-ualg-climati
 URL:https://lykeion.pt/e/7-o-seminario-de-inverno-do-ise-ualg-9f069.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ciencia-em-familia-segredos-vivos-24-janeiro-10h30-centro-ci-32559-2027
+ -01-24@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+SUMMARY:Ciência Em Família | Segredos Vivos 24 janeiro 10h30 Centro Ciên
+ cia Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16446-ciência-em-fam
+ ília-segredos-vivos
+URL:https://lykeion.pt/e/ciencia-em-familia-segredos-vivos-24-janeiro-10h30
+ -centro-ci-32559.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aniversario-do-centro-ciencia-viva-de-lagos-maior-de-idade-m-dd07d-2027
+ -01-30@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270130T140000
+SUMMARY:Aniversário do Centro Ciência Viva de Lagos | Maior de idade\, ma
+ s sempre curioso 30 janeiro 14h00 Centro Ciência Viva de Lagos
+LOCATION:Centro Ciência Viva de Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16455-aniversário-do
+ -centro-ciência-viva-de-lagos-maior-de-idade\,-mas-sempre-curioso
+URL:https://lykeion.pt/e/aniversario-do-centro-ciencia-viva-de-lagos-maior-
+ de-idade-m-dd07d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-lagos-as-invasoes-francesas-e-os-militares-por-artu-7d28b-2027
+ -01-30@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270130T160000
+SUMMARY:PALESTRA “LAGOS\, As Invasões Francesas E OS MILITARES”\, por 
+ Artur de Jesus 30 janeiro 16h00 Biblioteca Municipal de Lagos
+LOCATION:Lagos\, Lagos
+DESCRIPTION:https://www.cm-lagos.pt/municipio/eventos/16456-palestra-“lag
+ os\,-as-invasões-francesas-e-os-militares”\,-por-artur-de-jesus
+URL:https://lykeion.pt/e/palestra-lagos-as-invasoes-francesas-e-os-militare
+ s-por-artu-7d28b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -02-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270204T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -119,9 +300,22 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-preciso-mexer-me-e-nao-me-dei
  xam-por-fa-b710a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:palestra-equipa-ualg-explorar-a-imagiologia-medica-a-radiote-a159b-2027
+ -02-05@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270205T113000
+SUMMARY:Palestra Equipa UAlg «Explorar a imagiologia médica\, a radiotera
+ pia e a IA»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://ess.ualg.pt/palestra-equipa-ualg-explorar-imagiologia-m
+ edica-radioterapia-e-ia
+URL:https://lykeion.pt/e/palestra-equipa-ualg-explorar-a-imagiologia-medica
+ -a-radiote-a159b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-preciso-mexer-me-e-nao-me-deixam-por-fa-b710a-2027
  -03-04@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270304T110000
 SUMMARY:Palestra Equipa UAlg «Preciso mexer-me e não me deixam! Por favor
  \, deixem-me mexer»"
@@ -134,7 +328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-grafos-o-caminho-mais-curto-a4f99-2027-03-16@lagen
  da.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270316T143500
 SUMMARY:Palestra Equipa UAlg «Grafos - o caminho mais curto»
 LOCATION:Universidade do Algarve\, Faro
@@ -144,9 +338,21 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-grafos-o-caminho-mais-curto-a
  4f99.html
 END:VEVENT
 BEGIN:VEVENT
+UID:palestra-equipa-ualg-a-molecula-que-mudou-o-mundo-1a630-2027-03-19@lage
+ nda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Lisbon:20270319T112000
+SUMMARY:Palestra Equipa UAlg «A molécula que mudou o mundo»
+LOCATION:Universidade do Algarve\, Faro
+DESCRIPTION:https://ess.ualg.pt/palestra-equipa-ualg-molecula-que-mudou-o-m
+ undo
+URL:https://lykeion.pt/e/palestra-equipa-ualg-a-molecula-que-mudou-o-mundo-
+ 1a630.html
+END:VEVENT
+BEGIN:VEVENT
 UID:palestra-equipa-ualg-voluntariado-fazer-o-bem-aos-outros-o-q-acee9-2027
  -03-23@lagenda.pt
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Lisbon:20270323T110000
 SUMMARY:Palestra Equipa UAlg «Voluntariado: fazer o bem aos outros o que f
  az por mim?»
@@ -155,5 +361,18 @@ DESCRIPTION:https://fchs.ualg.pt/palestra-equipa-ualg-voluntariado-fazer-o-
  bem-aos-outros-o-que-faz-por-mim
 URL:https://lykeion.pt/e/palestra-equipa-ualg-voluntariado-fazer-o-bem-aos-
  outros-o-q-acee9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:iv-coloquio-cinemas-do-mediterraneo-o-cinema-da-europa-medit-e571e-2027
+ -04-17@lagenda.pt
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:IV Colóquio Cinemas do Mediterrâneo – O Cinema da Europa Medite
+ rrânea. Novas perspectivas para o século XXI
+LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
+DESCRIPTION:https://ciac.pt/evento/iv-coloquio-cinemas-do-mediterraneo-o-ci
+ nema-da-europa-mediterranea-novas-perspectivas-para-o-seculo-xxi/
+URL:https://lykeion.pt/e/iv-coloquio-cinemas-do-mediterraneo-o-cinema-da-eu
+ ropa-medit-e571e.html
 END:VEVENT
 END:VCALENDAR
