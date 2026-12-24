@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-de9b4-2027
  -01-06@lagenda.pt
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270106
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T104500
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
 LOCATION:Universidade do Algarve\, Faro
@@ -21,7 +21,7 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou
 END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2-2027-01-07@lagenda.pt
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T121500
 SUMMARY:Palestra Equipa UAlg «O crivo de eratóstenes»
 LOCATION:Universidade do Algarve\, Faro
@@ -33,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
  01-15@lagenda.pt
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T190000
 SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
   Ciência Viva de Lagos
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-aprender-com-a-ia-o-que-mudou-e-o-que-v-83fbb-2027
  -01-19@lagenda.pt
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T153000
 SUMMARY:Palestra Equipa UAlg «Aprender com a IA: O que mudou e o que vem a
   seguir?»
@@ -59,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-explorar-a-imagiologia-medica-a-radiote-a159b-2027
  -02-05@lagenda.pt
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Lisbon:20270205T113000
 SUMMARY:Palestra Equipa UAlg «Explorar a imagiologia médica\, a radiotera
  pia e a IA»
