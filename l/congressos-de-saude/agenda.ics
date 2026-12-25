@@ -62,6 +62,18 @@ URL:https://lykeion.pt/e/encontro-informal-da-sociedade-portuguesa-de-ortop
  edia-pedia-b2d44.html
 END:VEVENT
 BEGIN:VEVENT
+UID:forum-des-igualdades-compreender-para-transformar-141c8-2027-01-25@lage
+ nda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270125T090000
+SUMMARY:Fórum: (DES)IGUALDADES: compreender para transformar
+LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
+DESCRIPTION:https://www.ulusofona.pt/evento/desigualdades-compreender-para-
+ transformar
+URL:https://lykeion.pt/e/forum-des-igualdades-compreender-para-transformar-
+ 141c8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:lungz-27-4-a-edicao-do-congresso-nacional-de-pneumologia-do-3c78e-2027-
  01-28@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -117,7 +129,7 @@ BEGIN:VEVENT
 UID:36as-jornadas-de-medicina-geral-e-familiar-de-evora-realizam-19d15-2027
  -02-18@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270218
+DTSTART;TZID=Europe/Lisbon:20270218T235900
 SUMMARY:36as Jornadas de Medicina Geral e Familiar de Évora realizam-se a 
  18 e 19 de fevereiro!
 LOCATION:Associacao Portuguesa de Medicina Geral e Familiar
@@ -138,16 +150,6 @@ DESCRIPTION:https://spc.pt/evento/reuniao-anual-do-grupo-de-estudo-de-doenc
  as-do-miocardio-e-do-pericardio-2/
 URL:https://lykeion.pt/e/reuniao-anual-do-grupo-de-estudo-de-doencas-do-mio
  cardio-e-d-2ed89.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xix-jornadas-de-farmacia-hospitalar-d3769-2027-02-27@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270227T110000
-SUMMARY:XIX Jornadas de Farmácia Hospitalar
-LOCATION:Ordem dos Farmaceuticos
-DESCRIPTION:https://www.ordemfarmaceuticos.pt/pt/eventos/xix-jornadas-de-fa
- rmacia-hospitalar/
-URL:https://lykeion.pt/e/xix-jornadas-de-farmacia-hospitalar-d3769.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027

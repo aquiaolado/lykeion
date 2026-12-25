@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:exposicao-o-mar-por-objeto-d5b06-2027-01-05@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270105
+DTSTART;TZID=Europe/Lisbon:20270105T160000
 SUMMARY:Exposição «O Mar por Objeto»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-o-mar-por-objeto
@@ -19,7 +19,7 @@ BEGIN:VEVENT
 UID:palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir-e-outra-h-6eb65-2027
  -01-07@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTART;TZID=Europe/Lisbon:20270107T092500
 SUMMARY:Palestra Equipa UAlg «Ganhar dinheiro é fácil. Gerir é outra hi
  stória»
 LOCATION:Universidade do Algarve\, Faro

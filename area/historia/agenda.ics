@@ -270,7 +270,7 @@ BEGIN:VEVENT
 UID:palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir-e-outra-h-6eb65-2027
  -01-07@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTART;TZID=Europe/Lisbon:20270107T092500
 SUMMARY:Palestra Equipa UAlg «Ganhar dinheiro é fácil. Gerir é outra hi
  stória»
 LOCATION:Universidade do Algarve\, Faro
@@ -653,19 +653,6 @@ URL:https://lykeion.pt/e/debate-o-legado-do-4-de-fevereiro-e-as-interrogaco
  es-do-pres-e27b5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:o-murmurio-da-lava-em-exposicao-no-museu-de-historia-natural-0af9b-2027
- -02-04@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270204T080000
-SUMMARY:O Murmúrio da Lava” em exposição no Museu de História Natural
-  do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/o-murmurio-da-lava-em-exposicao-no-museu
- -de-historia-natural-do-funchal/
-URL:https://lykeion.pt/e/o-murmurio-da-lava-em-exposicao-no-museu-de-histor
- ia-natural-0af9b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:escola-de-primavera-arqueologia-industrial-ebc0a-2027-02-08@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -699,20 +686,6 @@ DESCRIPTION:https://calendar.google.com/calendar/ical/provas.academicas%40g
  mail.com/public/basic.ics
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-delfim-dos-santos-bismar
  ck-alvares-991ae.html
-END:VEVENT
-BEGIN:VEVENT
-UID:inauguracao-da-exposicao-interativa-biotopia-o-patrimonio-na-517dd-2027
- -02-11@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270211T080000
-SUMMARY:Inauguração da Exposição Interativa “Biotopia – O Patrimón
- io Natural da Madeira” no Museu de História Natural do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/inauguracao-da-exposicao-interativa-biot
- opia-o-patrimonio-natural-da-madeira-no-museu-de-historia-natural-do-funch
- al/
-URL:https://lykeion.pt/e/inauguracao-da-exposicao-interativa-biotopia-o-pat
- rimonio-na-517dd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cursos-livres-casais-miticos-da-historia-7d64d-2027-02-15@lagenda.pt

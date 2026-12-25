@@ -61,7 +61,7 @@ BEGIN:VEVENT
 UID:palestra-equipa-ualg-biodiversidade-e-alteracoes-climaticas-73b17-2027-
  01-07@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTART;TZID=Europe/Lisbon:20270107T092000
 SUMMARY:Palestra Equipa UAlg «Biodiversidade e alterações climáticas: u
  m relação em risco»
 LOCATION:Universidade do Algarve\, Faro
@@ -299,6 +299,16 @@ LOCATION:Centro Interdisciplinar de Investigação Marinha e Ambiental\, Po
 DESCRIPTION:https://www.ciimar.up.pt/events/writing-in-quantitative-and-qua
  litative-methodologies-in-the-social-sciences/
 URL:https://lykeion.pt/e/workshop-07393.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oficinas-de-natal-3a55d-2027-01-29@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T210000
+SUMMARY:Oficinas de Natal
+LOCATION:Sociedade Portuguesa de Biotecnologia\, Braga
+DESCRIPTION:https://www.culturgest.pt/pt/programacao/joana-sa-corpo-territo
+ rio-variacoes-sobre-inquietacao/
+URL:https://lykeion.pt/e/oficinas-de-natal-3a55d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-alberto-junior-matavel-contribuica-8d1b6-2027

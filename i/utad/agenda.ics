@@ -6,6 +6,18 @@ X-WR-CALNAME:UTAD (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:seminario-critical-care-360-da-emergencia-a-recuperacao-27b15-2026-12-2
+ 5@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20261225T080000
+SUMMARY:Seminário Critical Care 360°: Da Emergência à Recuperação
+LOCATION:Universidade de Trás-os-Montes e Alto Douro\, Vila Real
+DESCRIPTION:https://www.utad.pt/ess/evento/seminario-critical-care-360-da-e
+ mergencia-a-recuperacao/
+URL:https://lykeion.pt/e/seminario-critical-care-360-da-emergencia-a-recupe
+ racao-27b15.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-patrocinia-ferreira-sobrinho-4edaa-2027
  -01-04@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -290,7 +302,7 @@ DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270423T090000
 SUMMARY:Seminário Ibérico 4GM – Granitos: Geomorfologia\, Geoquímica\,
   Geocronologia\, Mineralizações
-LOCATION:Departamento de Economia\, Sociologia e Gestão (DESG)\, Vila Real
+LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
 DESCRIPTION:https://eventos.utad.pt/evento/seminario-iberico-4gm/
 URL:https://lykeion.pt/e/seminario-iberico-4gm-granitos-geomorfologia-geoqu
  imica-geoc-4e1b8.html
@@ -310,26 +322,13 @@ URL:https://lykeion.pt/e/xx-international-conference-on-overarching-issues-
  on-the-eur-11f6f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:6o-socantur-congresso-internacional-de-sociologia-e-antropol-89040-2027
- -06-15@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270615
-SUMMARY:6o SOCANTUR | Congresso Internacional de Sociologia e Antropologia 
- do Turismo
-LOCATION:Universidade de Trás-os-Montes e Alto Douro
-DESCRIPTION:https://aps.pt/event/6o-socantur-congresso-internacional-de-soc
- iologia-e-antropologia-do-turismo/
-URL:https://lykeion.pt/e/6o-socantur-congresso-internacional-de-sociologia-
- e-antropol-89040.html
-END:VEVENT
-BEGIN:VEVENT
 UID:vi-socantur-congresso-internacional-de-sociologia-e-antropol-e81e3-2027
  -06-15@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T090000
 SUMMARY:VI SOCANTUR – Congresso Internacional de Sociologia e Antropologi
  a do Turismo
-LOCATION:Departamento de Economia\, Sociologia e Gestão (DESG)\, Vila Real
+LOCATION:Departamento de Educação e Psicologia (DEP)\, Vila Real
 DESCRIPTION:https://eventos.utad.pt/evento/vi-socantur-congresso-internacio
  nal-sociologia-antropologia-turismo/
 URL:https://lykeion.pt/e/vi-socantur-congresso-internacional-de-sociologia-

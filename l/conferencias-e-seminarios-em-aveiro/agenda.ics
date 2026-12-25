@@ -414,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-95c30-2027-05-09@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270509
+DTSTART;TZID=Europe/Lisbon:20270509T150000
 SUMMARY:Palestra
 LOCATION:Aveiro\, Aveiro
 DESCRIPTION:https://www.jf-esgueira.pt/pt/agenda/eventos/palestra

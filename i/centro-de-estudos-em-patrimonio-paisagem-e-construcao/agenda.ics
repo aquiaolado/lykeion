@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:exposicao-o-mar-por-objeto-d5b06-2027-01-05@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270105
+DTSTART;TZID=Europe/Lisbon:20270105T160000
 SUMMARY:Exposição «O Mar por Objeto»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-o-mar-por-objeto
@@ -18,7 +18,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-manuel-gomes-guerreiro-1982-1986-a1adb-2027-01-06@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270106
+DTSTART;TZID=Europe/Lisbon:20270106T150000
 SUMMARY:Exposição «Manuel Gomes Guerreiro: 1982 - 1986»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-manuel-gomes-guerreiro-1982-1986

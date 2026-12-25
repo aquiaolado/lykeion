@@ -6,6 +6,15 @@ X-WR-CALNAME:Ciência Viva (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:25-dezembro-4b366-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:25 Dezembro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
+URL:https://lykeion.pt/e/25-dezembro-4b366.html
+END:VEVENT
+BEGIN:VEVENT
 UID:vamos-iluminar-o-natal-0918d-2026-12-29@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20261229T130000

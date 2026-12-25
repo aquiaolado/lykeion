@@ -6,17 +6,6 @@ X-WR-CALNAME:Ciências Médicas e da Saúde (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ciclo-de-conferencias-enfermagem-forense-b2c07-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Ciclo de Conferências «Enfermagem Forense»
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
- o.aspx?Codigo=69225
-URL:https://lykeion.pt/e/ciclo-de-conferencias-enfermagem-forense-b2c07.htm
- l
-END:VEVENT
-BEGIN:VEVENT
 UID:clinical-validation-and-pilot-implementation-of-an-integrate-176c7-2026
  -12-25@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -369,7 +358,7 @@ BEGIN:VEVENT
 UID:seminarios-e-workshops-e4a60-2027-01-07@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T103000
-SUMMARY:African nurses colonial dynamics and anti colonial imaginaries enfe
+SUMMARY:African Nurses colonial dynamics and anti colonial imaginaries enfe
  rmeiros africanos
 LOCATION:Instituto de Ciências Sociais da Universidade de Lisboa
 DESCRIPTION:https://www.ics.ulisboa.pt/evento/african-nurses-colonial-dynam
@@ -973,6 +962,18 @@ URL:https://lykeion.pt/e/encontro-informal-da-sociedade-portuguesa-de-ortop
  edia-pedia-b2d44.html
 END:VEVENT
 BEGIN:VEVENT
+UID:forum-des-igualdades-compreender-para-transformar-141c8-2027-01-25@lage
+ nda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270125T090000
+SUMMARY:Fórum: (DES)IGUALDADES: compreender para transformar
+LOCATION:Departamento de Cinema e Artes dos Media (ULHT ECATI)
+DESCRIPTION:https://www.ulusofona.pt/evento/desigualdades-compreender-para-
+ transformar
+URL:https://lykeion.pt/e/forum-des-igualdades-compreender-para-transformar-
+ 141c8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-carolina-da-costa-silva-mi-4a920-2027
  -01-25@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -1226,7 +1227,7 @@ BEGIN:VEVENT
 UID:36as-jornadas-de-medicina-geral-e-familiar-de-evora-realizam-19d15-2027
  -02-18@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270218
+DTSTART;TZID=Europe/Lisbon:20270218T235900
 SUMMARY:36as Jornadas de Medicina Geral e Familiar de Évora realizam-se a 
  18 e 19 de fevereiro!
 LOCATION:Associacao Portuguesa de Medicina Geral e Familiar
@@ -1311,16 +1312,6 @@ DESCRIPTION:https://www.ese.uminho.pt/pt/estudar/cconselhopedagogico/Pagina
  s/Provasacademicas.aspx
 URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-miguel-dos-santos-gome
  s-relatori-b2f93.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xix-jornadas-de-farmacia-hospitalar-d3769-2027-02-27@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270227T110000
-SUMMARY:XIX Jornadas de Farmácia Hospitalar
-LOCATION:Ordem dos Farmaceuticos
-DESCRIPTION:https://www.ordemfarmaceuticos.pt/pt/eventos/xix-jornadas-de-fa
- rmacia-hospitalar/
-URL:https://lykeion.pt/e/xix-jornadas-de-farmacia-hospitalar-d3769.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027

@@ -76,15 +76,6 @@ DESCRIPTION:https://www.unips.pt/eventos/bibliotecas-ips-exposicoes-patente
 URL:https://lykeion.pt/e/bibliotecas-ips-exposicoes-patentes-6f8a9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:impossible-things-workshop-2027-63271-2026-12-31@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:Impossible Things Workshop 2027
-LOCATION:MARE - Centro de Ciências do Mar e do Ambiente\, Coimbra
-DESCRIPTION:https://mare-centre.pt/impossible-things-workshop-2027-2/
-URL:https://lykeion.pt/e/impossible-things-workshop-2027-63271.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
@@ -152,7 +143,7 @@ BEGIN:VEVENT
 UID:palestra-equipa-ualg-biodiversidade-e-alteracoes-climaticas-73b17-2027-
  01-07@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTART;TZID=Europe/Lisbon:20270107T092000
 SUMMARY:Palestra Equipa UAlg «Biodiversidade e alterações climáticas: u
  m relação em risco»
 LOCATION:Universidade do Algarve\, Faro
@@ -284,6 +275,19 @@ DESCRIPTION:https://braganca.cienciaviva.pt/18009/117-_-cafe-de-ciencia---2
 URL:https://lykeion.pt/e/117-o-cafe-de-ciencia-93f29.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ciclo-de-seminarios-inovacao-por-meio-de-aliancas-com-povos-7f107-2027-
+ 01-26@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270126T183000
+SUMMARY:Ciclo de Seminários | Inovação por Meio de Alianças com Povos e
+  Comunidades Tradicionais na Amazónia
+LOCATION:Departamento de Contabilidade e Finanças\, Setúbal
+DESCRIPTION:https://esce.unips.pt/eventos/ciclo-de-seminarios-inovacao-por-
+ meio-de-aliancas-com-povos-e-comunidades-tradicionais-na-amazonia/
+URL:https://lykeion.pt/e/ciclo-de-seminarios-inovacao-por-meio-de-aliancas-
+ com-povos-7f107.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carlos-tadashi-kunioka-ecologia-e-2413c-2027-
  01-27@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -294,6 +298,18 @@ LOCATION:Universidade Fernando Pessoa\, Porto
 DESCRIPTION:https://www.ufp.pt/provas-de-doutoramento/
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-carlos-tadashi-kunioka-e
  cologia-e-2413c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-safety-speed-talks-regulamento-ppwr-novas-regras-para-as-0c3d4-2027
+ -01-28@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270128T100000
+SUMMARY:Eco & Safety Speed Talks – Regulamento PPWR: Novas Regras para as
+  Embalagens
+LOCATION:Centro de Apoio Tecnológico à Indústria Metalomecânica\, Porto
+DESCRIPTION:https://catim.pt/eventos/eco-safety-speedtalks-regulamento-ppwr
+URL:https://lykeion.pt/e/eco-safety-speed-talks-regulamento-ppwr-novas-regr
+ as-para-as-0c3d4.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fernanda-eugenia-puga-de-magalhaes-a-e-5116d-2027
@@ -320,6 +336,17 @@ LOCATION:Universidade Fernando Pessoa\, Porto
 DESCRIPTION:https://www.ufp.pt/provas-de-doutoramento/
 URL:https://lykeion.pt/e/provas-de-doutoramento-de-everaldo-correia-de-lima
  -junior-ec-3eba2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cursos-livres-grandes-narrativas-de-africa-modulo-ii-a8c09-2027-02-05@l
+ agenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270205T180000
+SUMMARY:Cursos Livres: Grandes Narrativas de África – Módulo II
+LOCATION:Centro Nacional de Cultura\, Misericórdia
+DESCRIPTION:https://www.cnc.pt/grandes-narrativas-de-africa-modulo-ii/
+URL:https://lykeion.pt/e/cursos-livres-grandes-narrativas-de-africa-modulo-
+ ii-a8c09.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-alberto-correa-blaite-estudo-sobre-97fc4-2027
@@ -376,18 +403,6 @@ SUMMARY:IA Avançada na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
 DESCRIPTION:https://www.cenertec.pt/cursos/ia-avancada-na-gestao-ambiental/
 URL:https://lykeion.pt/e/ia-avancada-na-gestao-ambiental-d242b.html
-END:VEVENT
-BEGIN:VEVENT
-UID:advances-in-the-population-ecology-of-stream-salmonids-vii-a705a-2027-0
- 3-15@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270315
-SUMMARY:Advances in the Population Ecology of Stream Salmonids VII
-LOCATION:MARE - Centro de Ciências do Mar e do Ambiente\, Coimbra
-DESCRIPTION:https://mare-centre.pt/advances-in-the-population-ecology-of-st
- ream-salmonids-vii/
-URL:https://lykeion.pt/e/advances-in-the-population-ecology-of-stream-salmo
- nids-vii-a705a.html
 END:VEVENT
 BEGIN:VEVENT
 UID:13th-mcbiology-symposium-719b8-2027-03-18@lagenda.pt

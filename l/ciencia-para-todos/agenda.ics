@@ -6,6 +6,15 @@ X-WR-CALNAME:Ciência para todos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:25-dezembro-4b366-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:25 Dezembro
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
+URL:https://lykeion.pt/e/25-dezembro-4b366.html
+END:VEVENT
+BEGIN:VEVENT
 UID:bolonha-e-milao-exposicao-revolucoes-guine-bissau-angola-e-p-6fb40-2026
  -12-25@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -106,6 +115,34 @@ DESCRIPTION:https://www.uc.pt/fctuc/darq/eventos/exposicao-90-anos-90-histo
  rias-90-vozes-milhares-de-memorias/
 URL:https://lykeion.pt/e/20-11-2026-31-12-2026-exposicao-90-anos-90-histori
  as-90-voze-861f5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-alexandre-estrela-f8b8e-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Exposição Alexandre Estrela
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13478&lang=pt
+URL:https://lykeion.pt/e/exposicao-alexandre-estrela-f8b8e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-claudia-guerreiro-e-marta-castelo-e6686-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Exposição Cláudia Guerreiro e Marta Castelo
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13617&lang=pt
+URL:https://lykeion.pt/e/exposicao-claudia-guerreiro-e-marta-castelo-e6686.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-pedro-gomes-10c39-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Exposição Pedro Gomes
+LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
+DESCRIPTION:https://col-antoniocachola.com/?p=13622&lang=pt
+URL:https://lykeion.pt/e/exposicao-pedro-gomes-10c39.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-arte-ceramica-a-terra-tambem-escreve-de-pedro-r-fdbd3-2026
@@ -239,19 +276,6 @@ URL:https://lykeion.pt/e/exposicao-haizhuan-a-escrita-do-mar-entre-a-china-
  e-portugal-a5afb.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-nocturnos-objectos-unicos-em-forma-de-livro-e-port-91126-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposição “Nocturnos: objectos únicos em forma de livro e port
- efólios”\, de Carlos Corais\, na Casa Museu de Monção
-LOCATION:Universidade do Minho\, Braga
-DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
- o.aspx?Codigo=69585
-URL:https://lykeion.pt/e/exposicao-nocturnos-objectos-unicos-em-forma-de-li
- vro-e-port-91126.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exposicao-nostalgia-observacoes-extradimensionais-inauguraca-672a9-2026
  -12-25@lagenda.pt
 DTSTAMP:20261225T000000Z
@@ -265,15 +289,17 @@ URL:https://lykeion.pt/e/exposicao-nostalgia-observacoes-extradimensionais-
  inauguraca-672a9.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicoes-no-centro-ciencia-viva-da-floresta-d104d-2026-12-25@lagenda.
- pt
+UID:exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-pelo-corpo-b2a34-2026-
+ 12-25@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposições no Centro Ciência Viva da Floresta
-LOCATION:Centro Ciência Viva da Floresta\, Proença-a-Nova
-DESCRIPTION:
-URL:https://lykeion.pt/e/exposicoes-no-centro-ciencia-viva-da-floresta-d104
- d.html
+SUMMARY:Exposição “rio Seiva Vapor – do RIO AO Mar\, Passando Pelo Co
+ rpo
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69935
+URL:https://lykeion.pt/e/exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-p
+ elo-corpo-b2a34.html
 END:VEVENT
 BEGIN:VEVENT
 UID:feliz-natal-4f34c-2026-12-25@lagenda.pt
@@ -438,15 +464,6 @@ DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/explorat%C3%
 URL:https://lykeion.pt/e/explorastorias-dfa69.html
 END:VEVENT
 BEGIN:VEVENT
-UID:game-lab-ponto-de-contacto-ubongo-5ba8c-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T100000
-SUMMARY:Game Lab - Ponto de ConTacto - Ubongo
-LOCATION:Universidade de Coimbra\, Coimbra
-DESCRIPTION:
-URL:https://lykeion.pt/e/game-lab-ponto-de-contacto-ubongo-5ba8c.html
-END:VEVENT
-BEGIN:VEVENT
 UID:gamelab-ponto-de-contacto-6f50c-2026-12-26@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20261226T100000
@@ -474,17 +491,6 @@ SUMMARY:Planetário do Porto- Há Formas no Espaço
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
 DESCRIPTION:
 URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
-END:VEVENT
-BEGIN:VEVENT
-UID:a-ciencia-nao-vai-de-ferias-de-natal-no-uc-exploratorio-45c20-2026-12-2
- 8@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261228
-SUMMARY:A Ciência não vai de Férias... de Natal no UC Exploratório!
-LOCATION:Universidade de Coimbra\, Coimbra
-DESCRIPTION:
-URL:https://lykeion.pt/e/a-ciencia-nao-vai-de-ferias-de-natal-no-uc-explora
- torio-45c20.html
 END:VEVENT
 BEGIN:VEVENT
 UID:vamos-iluminar-o-natal-0918d-2026-12-29@lagenda.pt
@@ -595,7 +601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-o-mar-por-objeto-d5b06-2027-01-05@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270105
+DTSTART;TZID=Europe/Lisbon:20270105T160000
 SUMMARY:Exposição «O Mar por Objeto»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-o-mar-por-objeto
@@ -604,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-manuel-gomes-guerreiro-1982-1986-a1adb-2027-01-06@lagenda.pt
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270106
+DTSTART;TZID=Europe/Lisbon:20270106T150000
 SUMMARY:Exposição «Manuel Gomes Guerreiro: 1982 - 1986»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
 DESCRIPTION:https://www.ualg.pt/exposicao-manuel-gomes-guerreiro-1982-1986
@@ -796,19 +802,6 @@ DESCRIPTION:
 URL:https://lykeion.pt/e/planetario-do-porto-3clipse-03fd5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:o-murmurio-da-lava-em-exposicao-no-museu-de-historia-natural-0af9b-2027
- -02-04@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270204T080000
-SUMMARY:O Murmúrio da Lava” em exposição no Museu de História Natural
-  do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/o-murmurio-da-lava-em-exposicao-no-museu
- -de-historia-natural-do-funchal/
-URL:https://lykeion.pt/e/o-murmurio-da-lava-em-exposicao-no-museu-de-histor
- ia-natural-0af9b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:vi-msc-open-day-9a928-2027-02-05@lagenda.pt
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270205T140000
@@ -830,20 +823,6 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/exposicao-ods-agenda-2030-peq
  uenas-acoes-locais-grandes-mudancas-globais/
 URL:https://lykeion.pt/e/exposicao-ods-agenda-2030-pequenas-acoes-locais-gr
  andes-muda-17086.html
-END:VEVENT
-BEGIN:VEVENT
-UID:inauguracao-da-exposicao-interativa-biotopia-o-patrimonio-na-517dd-2027
- -02-11@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270211T080000
-SUMMARY:Inauguração da Exposição Interativa “Biotopia – O Patrimón
- io Natural da Madeira” no Museu de História Natural do Funchal
-LOCATION:Museu de História Natural do Funchal\, Funchal
-DESCRIPTION:https://mmf.funchal.pt/inauguracao-da-exposicao-interativa-biot
- opia-o-patrimonio-natural-da-madeira-no-museu-de-historia-natural-do-funch
- al/
-URL:https://lykeion.pt/e/inauguracao-da-exposicao-interativa-biotopia-o-pat
- rimonio-na-517dd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
@@ -1057,16 +1036,6 @@ SUMMARY:Horários
 LOCATION:Centro Ciência Viva de Alviela\, Alcanena
 DESCRIPTION:https://alviela.cienciaviva.pt/26/festas-de-aniversario
 URL:https://lykeion.pt/e/horarios-15235.html
-END:VEVENT
-BEGIN:VEVENT
-UID:open-day-dia-aberto-fmv-2026-0ef06-2027-05-06@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20270506T140000
-SUMMARY:Open DAY / DIA Aberto FMV 2026
-LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
-DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/atividades/open-day-dia-
- aberto-fmv-2026
-URL:https://lykeion.pt/e/open-day-dia-aberto-fmv-2026-0ef06.html
 END:VEVENT
 BEGIN:VEVENT
 UID:centenario-luiz-pacheco-exposicao-nem-surrealista-ou-neo-abj-f19d8-2027
