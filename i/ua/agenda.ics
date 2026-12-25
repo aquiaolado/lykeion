@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:exposicao-de-pintura-desenho-e-escultura-infinito-duplamente-cf56d-2026
- -12-24@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20261224T163000
+ -12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20261225T163000
 SUMMARY:Exposição de pintura\, desenho e escultura “Infinito Duplamente
   Simétrico
 LOCATION:Universidade de Aveiro\, Aveiro
@@ -20,22 +20,9 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-desenho-e-escultura-infinito-
  duplamente-cf56d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-educacao-de-jennifer-alejandra-ser-3dc81-2027
- -01-06@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20270106T150000
-SUMMARY:Provas de Doutoramento em Educação de Jennifer Alejandra Sérgio 
- da Silva — Avaliação externa de escolas: políticas e lideranças no d
- esenvolvimento de uma escola inclusiva
-LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/99781
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-educacao-de-jennifer-ale
- jandra-ser-3dc81.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-em-politicas-publicas-de-sergio-andre-94796-2027
  -01-08@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T093000
 SUMMARY:Provas de Doutoramento em Políticas Publicas de Sérgio André Lop
  es Resende — Uma justiça não digital? Análise ao fenómeno de resist
@@ -48,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-engenharia-civil-de-oscar-ignacio-bb04f-2027-
  01-13@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T143000
 SUMMARY:Provas de Doutoramento em Engenharia Civil de Oscar Ignacio Naranjo
   Cabello — Valorização de resíduos de minas como matérias primas sec
@@ -59,46 +46,72 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-engenharia-civil-de-osca
  r-ignacio-bb04f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-biologia-de-albano-ribeiro-pinto-e-9b1e8-2027
- -01-22@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20270122T143000
-SUMMARY:Provas de Doutoramento em Biologia de Albano Ribeiro Pinto — Efei
- tos fisiológicos e moleculares de neurotóxicos em daphnia magna
+UID:provas-de-doutoramento-em-engenharia-fisica-de-afonso-xavier-1495a-2027
+ -01-15@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T093000
+SUMMARY:Provas de Doutoramento em Engenharia Física de Afonso Xavier de Ma
+ tos Lamelas — Centros coloridos do grupo IV em diamante com propriedades
+  reprodutíveis
 LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100783
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-biologia-de-albano-ribei
- ro-pinto-e-9b1e8.html
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100932
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-engenharia-fisica-de-afo
+ nso-xavier-1495a.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-biologia-de-micael-mendes-neves-av-cf2bf-2027
- -01-26@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270126
-SUMMARY:Provas de Doutoramento em Biologia de Micael Mendes Neves — Avali
- ação de cenários de multi-stress em sistemas de água doce para determi
- nar o impacto de poluentes orgânico e inorgânico
+UID:provas-de-doutoramento-em-inovacao-em-empresas-de-alberto-an-e643b-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Provas de doutoramento em Inovação em Empresas de Alberto Antóni
+ o Bengue — Estratégias colaborativas em zonas francas com vocação por
+ tuária: Estudo de caso do porto de Luanada
 LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100835
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-biologia-de-micael-mende
- s-neves-av-cf2bf.html
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100927
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-inovacao-em-empresas-de-
+ alberto-an-e643b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:provas-de-doutoramento-em-engenharia-mecanica-de-sofia-barro-7ea47-2027
- -02-02@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270202
-SUMMARY:Provas de Doutoramento em Engenharia Mecânica de Sofia Barroca Mon
- teiro Aleixo Rocha — Ferramenta de apoio ao design de sistemas de contro
- lo de temperatura em moldes
+UID:provas-de-doutoramento-em-marketing-e-estrategia-de-filipa-m-328b0-2027
+ -01-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Provas de Doutoramento em Marketing e Estratégia de Filipa Margari
+ da da Eira Jorge
 LOCATION:Universidade de Aveiro\, Aveiro
-DESCRIPTION:https://www.ua.pt/pt/noticias/10/100857
-URL:https://lykeion.pt/e/provas-de-doutoramento-em-engenharia-mecanica-de-s
- ofia-barro-7ea47.html
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100925
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-marketing-e-estrategia-d
+ e-filipa-m-328b0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-em-engenharia-civil-de-reza-mehdizade-32c79-2027
+ -01-29@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Provas de Doutoramento em Engenharia Civil de Reza Mehdizadeh Anvig
+ h — Avaliação integrada de sistemas de drenagem sustentável e do dese
+ mpenho do tráfego urbano em condições de chuva intensa
+LOCATION:Universidade de Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100936
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-engenharia-civil-de-reza
+ -mehdizade-32c79.html
+END:VEVENT
+BEGIN:VEVENT
+UID:provas-de-doutoramento-em-politicas-publicas-de-rafaela-chou-53e75-2027
+ -02-10@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:Provas de Doutoramento em Políticas Publicas de Rafaela Choupeiro 
+ de Oliveira — A descentralização de competências no domínio da saúd
+ e para as autarquias locais
+LOCATION:Universidade de Aveiro\, Aveiro
+DESCRIPTION:https://www.ua.pt/pt/noticias/10/100926
+URL:https://lykeion.pt/e/provas-de-doutoramento-em-politicas-publicas-de-ra
+ faela-chou-53e75.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dialectics-of-images-talk-59b80-2027-03-07@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T113000
 SUMMARY:Dialectics of images_talk
 LOCATION:Instituto de Investigação em Design Media e Cultura\, Porto

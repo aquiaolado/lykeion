@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CEAU (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:seminar-a-matter-of-balance-modern-housing-retrofit-between-b56b3-2027-
+ 01-28@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270128T140000
+SUMMARY:Seminar: A Matter of Balance: Modern Housing Retrofit between Herit
+ age\, Energy and Comfort
+LOCATION:Centro de Estudos de Arquitectura e Urbanismo\, Porto
+DESCRIPTION:https://cenp.arq.up.pt/pt/highlights/events/a-matter-of-balance
+ -modern-housing-retrofit-between-heritage-energy-and-comfort
+URL:https://lykeion.pt/e/seminar-a-matter-of-balance-modern-housing-retrofi
+ t-between-b56b3.html
+END:VEVENT
+END:VCALENDAR

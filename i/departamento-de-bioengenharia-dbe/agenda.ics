@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Bioengenharia (DBE) (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:prova-de-doutoramento-588c5-2027-01-04@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270104T140000
+SUMMARY:Prova de Doutoramento
+LOCATION:Departamento de Bioengenharia (DBE)
+DESCRIPTION:https://dbe.tecnico.ulisboa.pt/eventos/provas-academicas/doctor
+ al-thesis-79
+URL:https://lykeion.pt/e/prova-de-doutoramento-588c5.html
+END:VEVENT
+END:VCALENDAR

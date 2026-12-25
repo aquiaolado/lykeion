@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:20-11-2026-31-12-2026-exposicao-90-anos-90-historias-90-voze-861f5-2026
- -12-24@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
+ -12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
 SUMMARY:Exposição 90 Anos\, 90 Histórias\, 90 Vozes\, Milhares de Memór
  ias
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
@@ -21,9 +21,22 @@ URL:https://lykeion.pt/e/20-11-2026-31-12-2026-exposicao-90-anos-90-histori
  as-90-voze-861f5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:conferencia-historia-das-mulheres-e-estudos-de-genero-e-femi-c3087-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270120T150000
+SUMMARY:Conferência “História das Mulheres e Estudos de Género e Femin
+ istas: Percursos e Desafios em Portugal
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/conferencia-historia-das-mulheres-e-es
+ tudos-de-genero-e-feministas-percursos-e-desafios-em-portugal/
+URL:https://lykeion.pt/e/conferencia-historia-das-mulheres-e-estudos-de-gen
+ ero-e-femi-c3087.html
+END:VEVENT
+BEGIN:VEVENT
 UID:o-departamento-de-fisica-da-uc-50-primaveras-1950-2000-e-out-8814c-2027
  -02-27@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:O Departamento de Física da UC: 50 Primaveras (1950-2000). E outra
  s histórias
@@ -35,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -45,12 +58,39 @@ URL:https://lykeion.pt/e/iii-simposio-internacional-de-harmonizacao-orofaci
  al-b2f7c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:iv-jornadas-internacionais-memorias-do-carvao-9c8b1-2027-03-18@lagenda.
+ pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:IV Jornadas Internacionais ‘Memórias do Carvão
+LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/iv-jornadas-internacionais-memorias-do
+ -carvao/
+URL:https://lykeion.pt/e/iv-jornadas-internacionais-memorias-do-carvao-9c8b
+ 1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:seminario-miguel-bandeira-jeronimo-f2b84-2027-04-05@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Seminário: Miguel Bandeira Jerónimo
 LOCATION:Centro de História da Sociedade e da Cultura\, Coimbra
 DESCRIPTION:https://chsc.uc.pt/investigador/miguel-bandeira-jeronimo-2/
 URL:https://lykeion.pt/e/seminario-miguel-bandeira-jeronimo-f2b84.html
+END:VEVENT
+BEGIN:VEVENT
+UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-a1cef-2027
+ -04-08@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270408
+SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
+  Da Memória ao Conhecimento: Investigação\, Interpretação e Participa
+ ção
+LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/vii-encontro-memoria-para-todos-para-q
+ ue-serve-a-historia-oral-da-memoria-ao-conhecimento-investigacao-interpret
+ acao-e-participacao/
+URL:https://lykeion.pt/e/vii-encontro-memoria-para-todos-para-que-serve-a-h
+ istoria-or-a1cef.html
 END:VEVENT
 END:VCALENDAR

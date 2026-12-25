@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ESSALTA (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:open-day-essatla-5a318-2027-05-21@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270521T140000
+SUMMARY:Open Day ESSATLA
+LOCATION:Escola Superior de Saúde Atlântica\, Amadora
+DESCRIPTION:https://essatla.pt/open-day-essatla-21-e-22-de-maio/
+URL:https://lykeion.pt/e/open-day-essatla-5a318.html
+END:VEVENT
+END:VCALENDAR

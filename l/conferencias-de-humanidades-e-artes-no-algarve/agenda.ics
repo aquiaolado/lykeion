@@ -7,22 +7,31 @@ X-WR-CALNAME:Conferências e seminários de humanidades e artes no Algarve
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir-e-outra-h-9ef9a-2027
+UID:exposicao-o-mar-por-objeto-d5b06-2027-01-05@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Exposição «O Mar por Objeto»
+LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
+DESCRIPTION:https://www.ualg.pt/exposicao-o-mar-por-objeto
+URL:https://lykeion.pt/e/exposicao-o-mar-por-objeto-d5b06.html
+END:VEVENT
+BEGIN:VEVENT
+UID:palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir-e-outra-h-6eb65-2027
  -01-07@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20270107T102500
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
 SUMMARY:Palestra Equipa UAlg «Ganhar dinheiro é fácil. Gerir é outra hi
  stória»
 LOCATION:Universidade do Algarve\, Faro
-DESCRIPTION:https://fe.ualg.pt/palestra-equipa-ualg-ganhar-dinheiro-e-facil
- -gerir-e-outra-historia
+DESCRIPTION:https://www.ualg.pt/palestra-equipa-ualg-ganhar-dinheiro-e-faci
+ l-gerir-e-outra-historia
 URL:https://lykeion.pt/e/palestra-equipa-ualg-ganhar-dinheiro-e-facil-gerir
- -e-outra-h-9ef9a.html
+ -e-outra-h-6eb65.html
 END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-historia-de-um-reino-a-parte-o-reino-do-34838-2027
  -01-12@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T093500
 SUMMARY:Palestra Equipa UAlg «História de um Reino à parte: o Reino do A
  lgarve»
@@ -35,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-a-navegacao-e-o-desenvolvimento-tecnolo-dc089-2027
  -01-18@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T160500
 SUMMARY:Palestra Equipa UAlg «A navegação e o desenvolvimento tecnológi
  co»
@@ -48,7 +57,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciac-pldis-promove-3-o-summit-internacional-sobre-literacia-045ab-2027-
  01-19@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:CIAC-PLDIS promove 3.º Summit Internacional sobre Literacia Digita
  l e Inclusão Social e lança Chamada para Artigos Científicos
@@ -60,9 +69,22 @@ URL:https://lykeion.pt/e/ciac-pldis-promove-3-o-summit-internacional-sobre-
  literacia-045ab.html
 END:VEVENT
 BEGIN:VEVENT
+UID:coloquio-internacional-paisagem-representacao-percecao-e-ide-a12d8-2027
+ -04-17@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Colóquio Internacional: Paisagem\, Representação\, Perceção e 
+ Identidade
+LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
+DESCRIPTION:https://ciac.pt/evento/coloquio-internacional-paisagem-represen
+ tacao-percecao-e-identidade/
+URL:https://lykeion.pt/e/coloquio-internacional-paisagem-representacao-perc
+ ecao-e-ide-a12d8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iv-coloquio-cinemas-do-mediterraneo-o-cinema-da-europa-medit-e571e-2027
  -04-17@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:IV Colóquio Cinemas do Mediterrâneo – O Cinema da Europa Medite
  rrânea. Novas perspectivas para o século XXI

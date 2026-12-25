@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:INA (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:14-o-congresso-nacional-da-administracao-publica-b024e-2027-05-21@lagen
+ da.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270521T090000
+SUMMARY:14.º Congresso Nacional da Administração Pública
+LOCATION:Instituto Nacional de Administração
+DESCRIPTION:https://www.ina.pt/blog/eventos/14-o-congresso-nacional-da-admi
+ nistracao-publica/
+URL:https://lykeion.pt/e/14-o-congresso-nacional-da-administracao-publica-b
+ 024e.html
+END:VEVENT
+END:VCALENDAR

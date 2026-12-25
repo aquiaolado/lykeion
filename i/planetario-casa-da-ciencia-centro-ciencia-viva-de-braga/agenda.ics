@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Planetário - Casa da Ciência - Centro Ciência Viva de Braga
+  (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:feliz-natal-4f34c-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20261225T150000
+SUMMARY:Feliz Natal
+LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
+ raga
+DESCRIPTION:https://www.casacienciabraga.org/single-post/feliz-natal
+URL:https://lykeion.pt/e/feliz-natal-4f34c.html
+END:VEVENT
+END:VCALENDAR

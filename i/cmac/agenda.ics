@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CMAC (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:dia-aberto-ourem-386fa-2027-05-23@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270523
+SUMMARY:DIA Aberto - Ourém
+LOCATION:Conservatório de Música e Artes do Centro\, Ourém
+DESCRIPTION:https://www.cmac.pt/eventos/dia-aberto-ourem
+URL:https://lykeion.pt/e/dia-aberto-ourem-386fa.html
+END:VEVENT
+END:VCALENDAR

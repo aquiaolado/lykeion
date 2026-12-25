@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:magic-monthly-meetings-ines-veiga-f3e9f-2027-01-08@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:MagIC Monthly Meetings: Inês Veiga
 LOCATION:MagIC Research Center
@@ -18,7 +18,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminars-preventing-zoonotic-spillover-outcomes-of-a-literac-f3e9f-2027
  -01-08@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Seminars: Preventing zoonotic spillover: outcomes of a literacy int
  ervention in rural Thailand
@@ -27,5 +27,19 @@ DESCRIPTION:https://magic.novaims.unl.pt/en/society/events/magic-monthly-me
  etings-ines-veiga/
 URL:https://lykeion.pt/e/seminars-preventing-zoonotic-spillover-outcomes-of
  -a-literac-f3e9f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-data-science-machine-learning-and-artificial-intelli-ffb79-2027
+ -05-22@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270522
+SUMMARY:Lecture: Data Science\, Machine Learning\, and Artificial Intellige
+ nce: Your Key to Unlocking the Future
+LOCATION:NOVA IMS
+DESCRIPTION:https://novaims.unl.pt/en/here-now/events/lecture-data-science-
+ machine-learning-and-artificial-intelligence-your-key-to-unlocking-the-fut
+ ure/
+URL:https://lykeion.pt/e/lecture-data-science-machine-learning-and-artifici
+ al-intelli-ffb79.html
 END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,17 @@ X-WR-CALNAME:Congressos e colóquios de humanidades (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:encontro-cycles-sujets-sensibles-3-cf99c-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Encontro: Cycles Sujets Sensibles 3
+LOCATION:Faculdade de Letras da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/cycles-sujets-sensibles-3
+URL:https://lykeion.pt/e/encontro-cycles-sujets-sensibles-3-cf99c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:coloquio-32ab4-2027-01-06@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T090000
 SUMMARY:Colóquio novos caminhos nos estudos Comparatistas
 LOCATION:Faculdade de Letras da Universidade de Lisboa
@@ -16,21 +25,21 @@ DESCRIPTION:https://www.letras.ulisboa.pt/pt/agenda/coloquio-novos-caminhos
 URL:https://lykeion.pt/e/coloquio-32ab4.html
 END:VEVENT
 BEGIN:VEVENT
-UID:congresso-comunidade-surda-e-saude-mental-em-portugal-desafi-b903d-2027
+UID:congresso-comunidade-surda-e-saude-mental-em-portugal-desafi-a7803-2027
  -01-08@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Congresso: Comunidade Surda e Saúde Mental em Portugal: Desafios\,
   Experiências e Caminhos para a Mudança
 LOCATION:Centro de Investigação e Inovação em Educação\, Porto
-DESCRIPTION:https://ined.ese.ipp.pt/index.php/pt/eventos/comunidade-surda-e
- -saude-mental-em-portugal-desafios-experiencias-e-caminhos-para-mudanca
+DESCRIPTION:https://ined.ese.ipp.pt/pt/eventos/comunidade-surda-e-saude-men
+ tal-em-portugal-desafios-experiencias-e-caminhos-para-mudanca
 URL:https://lykeion.pt/e/congresso-comunidade-surda-e-saude-mental-em-portu
- gal-desafi-b903d.html
+ gal-desafi-a7803.html
 END:VEVENT
 BEGIN:VEVENT
 UID:i-encontro-da-galeria-de-arte-urbana-e406e-2027-01-14@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:I Encontro da Galeria de Arte Urbana
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Avenidas 
@@ -40,8 +49,20 @@ DESCRIPTION:https://www.agendalx.pt/events/event/i-encontro-da-galeria-de-a
 URL:https://lykeion.pt/e/i-encontro-da-galeria-de-arte-urbana-e406e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:women-leaders-forum-mulheres-que-transformam-3c1e7-2027-01-15@lagenda.p
+ t
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T123000
+SUMMARY:Women Leaders Forum | Mulheres que transformam
+LOCATION:AESE Business School
+DESCRIPTION:https://www.aese.pt/agenda/women-leaders-forum-mulheres-que-tra
+ nsformam/
+URL:https://lykeion.pt/e/women-leaders-forum-mulheres-que-transformam-3c1e7
+ .html
+END:VEVENT
+BEGIN:VEVENT
 UID:douro-lugar-de-um-encontro-feliz-ddd06-2027-01-16@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270116T170000
 SUMMARY:Douro - Lugar de um encontro feliz
 LOCATION:Universidade de Trás-os-Montes e Alto Douro\, Peso da Régua
@@ -50,9 +71,21 @@ DESCRIPTION:https://www.museudodouro.pt/exposicoes/presente/douro-lugar-de-
 URL:https://lykeion.pt/e/douro-lugar-de-um-encontro-feliz-ddd06.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2o-congresso-internacional-portugues-como-lingua-global-8ce23-2027-01-1
+ 9@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:2o Congresso Internacional “Português como Língua Global
+LOCATION:Universidade NOVA de Lisboa
+DESCRIPTION:https://www.unl.pt/eventos/2o-congresso-internacional-portugues
+ -como-lingua-global/
+URL:https://lykeion.pt/e/2o-congresso-internacional-portugues-como-lingua-g
+ lobal-8ce23.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciac-pldis-promove-3-o-summit-internacional-sobre-literacia-045ab-2027-
  01-19@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:CIAC-PLDIS promove 3.º Summit Internacional sobre Literacia Digita
  l e Inclusão Social e lança Chamada para Artigos Científicos
@@ -64,21 +97,9 @@ URL:https://lykeion.pt/e/ciac-pldis-promove-3-o-summit-internacional-sobre-
  literacia-045ab.html
 END:VEVENT
 BEGIN:VEVENT
-UID:congresso-internacional-debate-portugues-como-lingua-global-32d3b-2027-
- 01-19@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270119
-SUMMARY:Congresso Internacional debate Português como Língua Global
-LOCATION:Universidade Aberta
-DESCRIPTION:https://portal.uab.pt/noticias/congresso-internacional-debate-p
- ortugues-como-lingua-global/
-URL:https://lykeion.pt/e/congresso-internacional-debate-portugues-como-ling
- ua-global-32d3b.html
-END:VEVENT
-BEGIN:VEVENT
 UID:circulo-ifs-2o-encontro-de-psicoterapeutas-ifs-de-lingua-por-b23ba-2027
  -01-22@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T090000
 SUMMARY:CÍRCULO IFS - 2o Encontro de Psicoterapeutas IFS de Lingua Portugu
  esa - Jan 2027
@@ -90,7 +111,7 @@ URL:https://lykeion.pt/e/circulo-ifs-2o-encontro-de-psicoterapeutas-ifs-de-
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-congresso-karl-marx-51ec1-2027-01-22@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:IV Congresso Karl Marx
 LOCATION:Instituto de História Contemporânea
@@ -98,9 +119,22 @@ DESCRIPTION:https://ihc.fcsh.unl.pt/events/karl-marx-2027/
 URL:https://lykeion.pt/e/iv-congresso-karl-marx-51ec1.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontros-nas-margens-do-possivel-grupo-de-discussao-de-ficc-d1382-2027
+ -02-10@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270210T183000
+SUMMARY:Encontros: Nas Margens do Possível | Grupo de discussão de ficç
+ ão científica
+LOCATION:Instituto de Historia da Arte
+DESCRIPTION:https://institutodehistoriadaarte.com/event/nas-margens-do-poss
+ ivel-grupo-de-discussao-de-ficcao-cientifica/
+URL:https://lykeion.pt/e/encontros-nas-margens-do-possivel-grupo-de-discuss
+ ao-de-ficc-d1382.html
+END:VEVENT
+BEGIN:VEVENT
 UID:congresso-internacional-a-revolta-de-fevereiro-de-1927-e-a-r-784f8-2027
  -02-25@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Congresso Internacional “A Revolta de Fevereiro de 1927 e a Resis
  tência às Ditaduras: Perspetivas\, representações\, novas leituras
@@ -114,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -125,7 +159,7 @@ URL:https://lykeion.pt/e/iii-simposio-internacional-de-harmonizacao-orofaci
 END:VEVENT
 BEGIN:VEVENT
 UID:praxis-research-forum-2aabc-2027-03-12@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:Praxis Research Forum
 LOCATION:Praxis – Centro de Filosofia\, Política e Cultura\, Covilhã
@@ -134,9 +168,21 @@ DESCRIPTION:https://www.praxis.ubi.pt/pt/detail/events/outros/praxis-resear
 URL:https://lykeion.pt/e/praxis-research-forum-2aabc.html
 END:VEVENT
 BEGIN:VEVENT
+UID:iv-jornadas-internacionais-memorias-do-carvao-9c8b1-2027-03-18@lagenda.
+ pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:IV Jornadas Internacionais ‘Memórias do Carvão
+LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/iv-jornadas-internacionais-memorias-do
+ -carvao/
+URL:https://lykeion.pt/e/iv-jornadas-internacionais-memorias-do-carvao-9c8b
+ 1.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aerobest-2027-iv-eccomas-thematic-conference-on-multidiscipl-e4255-2027
  -03-25@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:AeroBest 2027 – IV ECCOMAS Thematic Conference on Multidisciplina
  ry Design Optimization of Aerospace Systems
@@ -149,7 +195,7 @@ URL:https://lykeion.pt/e/aerobest-2027-iv-eccomas-thematic-conference-on-mu
 END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-de-homenagem-a-vanda-anastacio-65f99-2027-04-07@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Colóquio de Homenagem a Vanda Anastácio
 LOCATION:Centro de Estudos Clássicos
@@ -160,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-42f49-2027
  -04-08@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
 LOCATION:Laboratório Associado TERRA
@@ -170,9 +216,24 @@ URL:https://lykeion.pt/e/vii-encontro-memoria-para-todos-para-que-serve-a-h
  istoria-or-42f49.html
 END:VEVENT
 BEGIN:VEVENT
+UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-a1cef-2027
+ -04-08@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270408
+SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
+  Da Memória ao Conhecimento: Investigação\, Interpretação e Participa
+ ção
+LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/vii-encontro-memoria-para-todos-para-q
+ ue-serve-a-historia-oral-da-memoria-ao-conhecimento-investigacao-interpret
+ acao-e-participacao/
+URL:https://lykeion.pt/e/vii-encontro-memoria-para-todos-para-que-serve-a-h
+ istoria-or-a1cef.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iv-conferencia-internacional-de-investigacao-em-saude-na-res-59372-2027
  -04-10@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:IV Conferência Internacional de Investigação em Saúde: na respo
  sta ao mundo em mudança
@@ -186,7 +247,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:legalpl-coloquio-final-pluralismo-juridico-no-imperio-portug-62d32-2027
  -04-11@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270411T090000
 SUMMARY:LEGALPL | Colóquio final – Pluralismo Jurídico no Império Port
  uguês (séculos XVIII-XX)
@@ -199,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-como-fazer-uma-apresentacao-de-sucesso-via-zoom-meet-8bb2b-2027
  -04-15@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270415T100000
 SUMMARY:Webinar – Como fazer uma apresentação de sucesso – via Zoom m
  eeting
@@ -212,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxi-forum-de-partilha-linguistica-chamada-de-trabalhos-25fbb-2027-04-15
  @lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:XXI Fórum de Partilha Linguística: Chamada de Trabalhos
 LOCATION:Centro de Linguística
@@ -221,9 +282,22 @@ URL:https://lykeion.pt/e/xxi-forum-de-partilha-linguistica-chamada-de-traba
  lhos-25fbb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:coloquio-internacional-paisagem-representacao-percecao-e-ide-a12d8-2027
+ -04-17@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:Colóquio Internacional: Paisagem\, Representação\, Perceção e 
+ Identidade
+LOCATION:Centro de Investigação em Artes e Comunicação\, Faro
+DESCRIPTION:https://ciac.pt/evento/coloquio-internacional-paisagem-represen
+ tacao-percecao-e-identidade/
+URL:https://lykeion.pt/e/coloquio-internacional-paisagem-representacao-perc
+ ecao-e-ide-a12d8.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iv-coloquio-cinemas-do-mediterraneo-o-cinema-da-europa-medit-e571e-2027
  -04-17@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:IV Colóquio Cinemas do Mediterrâneo – O Cinema da Europa Medite
  rrânea. Novas perspectivas para o século XXI
@@ -236,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:26-e-27-de-abril-16-o-congresso-nacional-e-9-o-forum-luso-br-b652f-2027
  -04-26@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270426T120000
 SUMMARY:16.º Congresso Nacional e 9.º Fórum Luso-Brasileiro: Ética e In
  tegridade Científica
@@ -249,7 +323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-e-30-de-abril-vi-condilp-congresso-do-direito-de-lingua-p-4679b-2027
  -04-29@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270429T120000
 SUMMARY:VI CONDILP - Congresso do Direito de Língua Portuguesa
 LOCATION:Centro de Investigacao e Desenvolvimento sobre Direito e Sociedade
@@ -261,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-introducao-ao-zotero-via-zoom-meeting-770e6-2027-05-02@lagenda.
  pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270502
 SUMMARY:Webinar – Introdução ao Zotero – via Zoom meeting
 LOCATION:Instituto Superior Técnico
@@ -273,7 +347,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nova-contemporary-music-meeting-2027-displaced-sounds-music-9bbc1-2027-
  05-05@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T110000
 SUMMARY:Nova Contemporary Music Meeting 2027 – Displaced Sounds: Music an
  d Algorithms
@@ -286,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:webinar-revistas-cientificas-onde-publicar-via-zoom-meeting-5e6cb-2027-
  05-13@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270513T100000
 SUMMARY:Webinar – Revistas científicas: onde publicar? – via Zoom meet
  ing
@@ -298,7 +372,7 @@ URL:https://lykeion.pt/e/webinar-revistas-cientificas-onde-publicar-via-zoo
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-6dbef-2027-05-31@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:Congresso a casa senhorial anatomia dos interiores realidades e mat
  erialidades
@@ -310,7 +384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:forum-internacional-care-contemporary-arts-activism-for-repr-8e082-2027
  -06-14@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270614
 SUMMARY:Fórum Internacional CARE – Contemporary Arts Activism for Reprod
  uctive Healthcare

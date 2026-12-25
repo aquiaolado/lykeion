@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2026
- -12-24@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
+ -12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
 SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
  as
 LOCATION:Universidade do Minho\, Braga
@@ -19,22 +19,53 @@ URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
  e-conferen-9d57d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-pelo-corpo-e0e7e-2026-
- 12-24@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-SUMMARY:Exposição “rio Seiva Vapor – do RIO AO Mar\, Passando Pelo Co
- rpo
-LOCATION:Universidade do Minho\, Guimarães
-DESCRIPTION:https://www.eaad.uminho.pt/pt/comunicacao/_layouts/15/UMinho.Po
- rtaisUOEI.UI/Pages/EventsDetail.aspx?id=69935
-URL:https://lykeion.pt/e/exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-p
- elo-corpo-e0e7e.html
+UID:ciclo-de-conferencias-enfermagem-forense-b2c07-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Ciclo de Conferências «Enfermagem Forense»
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69225
+URL:https://lykeion.pt/e/ciclo-de-conferencias-enfermagem-forense-b2c07.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-nocturnos-objectos-unicos-em-forma-de-livro-e-port-91126-2026
+ -12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Exposição “Nocturnos: objectos únicos em forma de livro e port
+ efólios”\, de Carlos Corais\, na Casa Museu de Monção
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69585
+URL:https://lykeion.pt/e/exposicao-nocturnos-objectos-unicos-em-forma-de-li
+ vro-e-port-91126.html
+END:VEVENT
+BEGIN:VEVENT
+UID:feliz-natal-4f34c-2026-12-25@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20261225T150000
+SUMMARY:Feliz Natal
+LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
+ raga
+DESCRIPTION:https://www.casacienciabraga.org/single-post/feliz-natal
+URL:https://lykeion.pt/e/feliz-natal-4f34c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-de-alumni-uminho-na-madeira-08d94-2026-12-28@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:Encontro de Alumni UMinho na Madeira
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69580
+URL:https://lykeion.pt/e/encontro-de-alumni-uminho-na-madeira-08d94.html
 END:VEVENT
 BEGIN:VEVENT
 UID:chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b-2026-12-31@lagenda.p
  t
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Chamada de trabalhos para a Revista PSIAX#10
 LOCATION:Laboratório de Paisagens Património e Território\, Guimarães
@@ -45,7 +76,7 @@ URL:https://lykeion.pt/e/chamada-de-trabalhos-para-a-revista-psiax-10-b1c3b
 END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-ad233-2027-01-15@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T210000
 SUMMARY:Amor em busca de si mesmo
 LOCATION:Espaço Vita\, Braga
@@ -55,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vanesa-trivino-beyond-construction-and-biology-an-emergentis-55983-2027
  -01-15@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T100000
 SUMMARY:Vanesa Triviño // Beyond Construction and Biology: An Emergentist 
  Account of Sex-Gender Classes
@@ -67,7 +98,7 @@ URL:https://lykeion.pt/e/vanesa-trivino-beyond-construction-and-biology-an-
 END:VEVENT
 BEGIN:VEVENT
 UID:ars-em-salas-de-aula-b778c-2027-01-24@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270124
 SUMMARY:ARS em salas de aula
 LOCATION:Centro IDEA\, Braga
@@ -75,20 +106,31 @@ DESCRIPTION:https://idea.uminho.pt/pt/agenda/Paginas/ARS24.aspx
 URL:https://lykeion.pt/e/ars-em-salas-de-aula-b778c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:symposium-climate-security-and-geoeconomic-dynamics-in-the-i-ef540-2027
- -01-28@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20270128T090000
-SUMMARY:Symposium: Climate Security and Geoeconomic Dynamics in the Indo-Pa
- cific
-LOCATION:United Nations University\, Guimarães
-DESCRIPTION:https://unu.edu/events
-URL:https://lykeion.pt/e/symposium-climate-security-and-geoeconomic-dynamic
- s-in-the-i-ef540.html
+UID:50-anos-do-instituto-de-educacao-da-uminho-ciclo-de-conferen-9d57d-2027
+ -01-29@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:50 Anos do Instituto de Educação da UMinho - Ciclo de Conferênci
+ as
+LOCATION:Universidade do Minho\, Braga
+DESCRIPTION:https://www.uminho.pt/PT/siga-a-uminho/Paginas/Detalhe-do-event
+ o.aspx?Codigo=69336
+URL:https://lykeion.pt/e/50-anos-do-instituto-de-educacao-da-uminho-ciclo-d
+ e-conferen-9d57d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ii-congresso-cuidadores-em-rede-947e5-2027-01-29@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:II Congresso «Cuidadores em Rede»
+LOCATION:Altice Forum Braga\, Braga
+DESCRIPTION:https://www.forumbraga.com/Detail/Index/a4e472a9-fec7-11f1-8317
+ -000d3ad7a4dc
+URL:https://lykeion.pt/e/ii-congresso-cuidadores-em-rede-947e5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bailar-fora-de-casa-c-fabio-krayze-fb76c-2027-02-03@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:Bailar Fora de Casa c/ Fábio Krayze
 LOCATION:Centro Cultural Vila Flor\, Guimarães
@@ -98,7 +140,7 @@ URL:https://lykeion.pt/e/bailar-fora-de-casa-c-fabio-krayze-fb76c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:short-training-course-in-sports-law-3c685-2027-02-06@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T180000
 SUMMARY:Short Training Course in Sports Law
 LOCATION:Centro de Investigação em Justiça e Governação\, Braga
@@ -109,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uma-ultima-vez-em-2026-a-exposicao-que-celebra-os-150-anos-d-6a4c8-2027
  -02-21@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:Uma última vez em 2026. A exposição que celebra os 150 anos da C
  GD pode ser vista até 21 FEV.
@@ -120,7 +162,7 @@ URL:https://lykeion.pt/e/uma-ultima-vez-em-2026-a-exposicao-que-celebra-os-
 END:VEVENT
 BEGIN:VEVENT
 UID:hugo-drochon-elites-and-democracy-26e36-2027-03-04@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270304T150000
 SUMMARY:Hugo Drochon // Elites and Democracy
 LOCATION:Centro de Ética Política e Sociedade\, Braga
@@ -131,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ii-jornadas-do-curso-de-gestao-de-unidades-de-saude-do-isave-ea6fe-2027
  -03-05@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270305T090000
 SUMMARY:II Jornadas do Curso de Gestão de Unidades de Saúde do ISAVE: Inv
  estigar\, Transformar e Inovar em Saúde
@@ -144,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-surpresa-co-6cf5d-2027
  -03-25@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:RoboParty 2026: de 25 a 27 de março. Há uma enorme surpresa com r
  obôs humanoides
@@ -156,7 +198,7 @@ URL:https://lykeion.pt/e/roboparty-2026-de-25-a-27-de-marco-ha-uma-enorme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:dresden-nexus-conference-2027-e536f-2027-04-27@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270427T090000
 SUMMARY:Dresden Nexus Conference 2027
 LOCATION:United Nations University\, Guimarães
@@ -165,22 +207,9 @@ DESCRIPTION:https://unu.edu/resource-nexus/conference/dresden-nexus-confere
 URL:https://lykeion.pt/e/dresden-nexus-conference-2027-e536f.html
 END:VEVENT
 BEGIN:VEVENT
-UID:9-o-congresso-internacional-de-servico-social-0aee4-2027-04-29@lagenda.
- pt
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270429
-SUMMARY:9.º Congresso Internacional de Serviço Social...
-LOCATION:CLISSIS\, Vila Nova de Famalicão
-DESCRIPTION:https://web3.lis.ulusiada.pt/news/Home/Detalhe/Detalhes/9186-co
- ngresso-internacional-de-servi231o-social-interseccionalidade-justi231a-so
- cial-e-cultura-de-paz-futuros-e-compromissos-do-servi231o-social
-URL:https://lykeion.pt/e/9-o-congresso-internacional-de-servico-social-0aee
- 4.html
-END:VEVENT
-BEGIN:VEVENT
 UID:apresentacao-do-estudo-mapeamento-aprendizagem-ativa-093cb-2027-05-10@l
  agenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270510
 SUMMARY:Apresentação do estudo: Mapeamento Aprendizagem Ativa
 LOCATION:Centro IDEA\, Braga
@@ -191,7 +220,7 @@ URL:https://lykeion.pt/e/apresentacao-do-estudo-mapeamento-aprendizagem-ati
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-das-comunidades-de-pratica-uminho-3c3eb-2027-05-15@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270515
 SUMMARY:Dia das Comunidades de Prática UMinho
 LOCATION:Centro IDEA\, Braga
@@ -201,7 +230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-seminar-challenges-of-humanitarian-action-toda-fb65b-2027
  -05-20@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270520T103000
 SUMMARY:International Seminar “Challenges of Humanitarian Action Today
 LOCATION:Universidade Fernando Pessoa\, Braga
@@ -212,8 +241,8 @@ URL:https://lykeion.pt/e/international-seminar-challenges-of-humanitarian-a
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-research-for-better-policy-bdad2-2027-05-24@lagenda.pt
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Lisbon:20270524T090000
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270524T130000
 SUMMARY:AI Research for Better Policy
 LOCATION:United Nations University Operating Unit on Policy-Driven Electron
  ic Governance\, Guimarães

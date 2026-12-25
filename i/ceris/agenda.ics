@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CERIS (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tecnico-innovation-summit-2027-80000-2027-02-03@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Lisbon:20270203T083000
+SUMMARY:Técnico Innovation Summit 2027
+LOCATION:Civil Engineering Research and Innovation for Sustainability
+DESCRIPTION:https://ceris.pt/event/tecnico-innovation-summit-2027/
+URL:https://lykeion.pt/e/tecnico-innovation-summit-2027-80000.html
+END:VEVENT
+END:VCALENDAR

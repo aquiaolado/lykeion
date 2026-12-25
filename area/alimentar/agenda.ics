@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:portugues-filha-do-minho-76cde-2027-01-06@lagenda.pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Filha do Minho
 LOCATION:Centro de Investigação e Desenvolvimento em Sistemas Agroaliment
@@ -17,9 +17,22 @@ DESCRIPTION:https://www.ipvc.pt/en/eventos/filha-do-minho-visita-ate-6-de-j
 URL:https://lykeion.pt/e/portugues-filha-do-minho-76cde.html
 END:VEVENT
 BEGIN:VEVENT
+UID:provas-de-mestrado-de-pedro-miguel-pego-lourenco-associacao-c1c68-2027-
+ 01-07@lagenda.pt
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Provas de mestrado de Pedro Miguel Pêgo Lourenço — Associação
+  entre a ingestão alimentar de ácidos gordos Ómega-3 e a sintomatologia
+  compatível com Doença de Olho Seco numa amostra de adultos portugue
+LOCATION:Universidade Lusófona
+DESCRIPTION:https://www.ulusofona.pt/teses
+URL:https://lykeion.pt/e/provas-de-mestrado-de-pedro-miguel-pego-lourenco-a
+ ssociacao-c1c68.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aplicar-principios-de-microbiologia-alimentar-6e007-2027-01-18@lagenda.
  pt
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T210000
 SUMMARY:Aplicar princípios de microbiologia alimentar
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
