@@ -6,9 +6,9 @@ X-WR-CALNAME:Astronomia e Espaço (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T100000
+UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
 SUMMARY:Antropo(cénico): No tempo dos Humanos
 LOCATION:Museu Nacional de História Natural e da Ciência\, Santo António
 DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
@@ -16,9 +16,9 @@ DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
 URL:https://lykeion.pt/e/antropo-cenico-no-tempo-dos-humanos-da89b.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-painel-vicente-78be9-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T090000
+UID:exposicao-painel-vicente-78be9-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T090000
 SUMMARY:Exposição Painel Vicente
 LOCATION:Escola Superior de Teatro e Cinema\, Amadora
 DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-painel-vicente-cendre
@@ -26,10 +26,19 @@ DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-painel-vicente-cendre
 URL:https://lykeion.pt/e/exposicao-painel-vicente-78be9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:planetario-do-porto-ha-formas-no-espaco-9fc64-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T150000
+SUMMARY:Planetário do Porto- Há Formas no Espaço
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:
+URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
+END:VEVENT
+BEGIN:VEVENT
 UID:requisite-e-leia-da-biblioteca-da-faculdade-de-ciencias-soci-34347-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Requisite e Leia da Biblioteca da Faculdade de Ciências Sociais e 
  Humanas dedicado à «Diversidade\, Inclusão e Solidariedade»
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Covilhã
@@ -38,18 +47,9 @@ URL:https://lykeion.pt/e/requisite-e-leia-da-biblioteca-da-faculdade-de-cie
  ncias-soci-34347.html
 END:VEVENT
 BEGIN:VEVENT
-UID:planetario-do-porto-ha-formas-no-espaco-9fc64-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T150000
-SUMMARY:Planetário do Porto- Há Formas no Espaço
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:
-URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
-END:VEVENT
-BEGIN:VEVENT
 UID:planetario-do-porto-buracos-negros-supermassivos-22b39-2026-12-30@lagen
  da.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261230T160000
 SUMMARY:Planetário do Porto: Buracos Negros Supermassivos
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -59,7 +59,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-buracos-negros-supermassivos-2
 END:VEVENT
 BEGIN:VEVENT
 UID:em-pleno-dia-astronomia-1f53f-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T121500
 SUMMARY:Em pleno dia... Astronomia
 LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
@@ -69,7 +69,7 @@ URL:https://lykeion.pt/e/em-pleno-dia-astronomia-1f53f.html
 END:VEVENT
 BEGIN:VEVENT
 UID:observacao-noturna-ace59-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T203000
 SUMMARY:Observação noturna | especial ano novo
 LOCATION:Centro Ciência Viva de Constância - Parque de Astronomia\, Const
@@ -80,7 +80,7 @@ URL:https://lykeion.pt/e/observacao-noturna-ace59.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-somos-os-guardioes-8f050-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T160000
 SUMMARY:Planetário do Porto- Somos os Guardiões
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -89,7 +89,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-somos-os-guardioes-8f050.html
 END:VEVENT
 BEGIN:VEVENT
 UID:noite-de-reis-observacao-astronomica-5bee0-2027-01-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T203000
 SUMMARY:Noite de Reis - Observação Astronómica
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -99,7 +99,7 @@ URL:https://lykeion.pt/e/noite-de-reis-observacao-astronomica-5bee0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:prp-summit-2027-600cf-2027-01-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T093000
 SUMMARY:PRP Summit 2027
 LOCATION:Instituto Politécnico de Viseu\, Viseu
@@ -108,7 +108,7 @@ URL:https://lykeion.pt/e/prp-summit-2027-600cf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-o-crivo-de-eratostenes-1f0d2-2027-01-07@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T121500
 SUMMARY:Palestra Equipa UAlg «O crivo de eratóstenes»
 LOCATION:Universidade do Algarve\, Faro
@@ -120,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joao-pires-cordeiro-da-terra-ao-espaco-0c75e-2027
  -01-08@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Provas de mestrado de João Pires Cordeiro — Da Terra ao Espaço:
   A Disputa Geopolítica pela Última Fronteira
@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-8e106-2027-01-09@lagend
  a.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270109T150000
 SUMMARY:Planetário do Porto- O Vitor e a Sofia vão à Lua
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -143,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-rui-joao-ramos-afonso-o-artico-e-as-ro-d7308-2027
  -01-14@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de mestrado de Rui João Ramos Afonso — O Ártico e as rot
  as da Passagem do Nordeste: reconfiguração e representações geopolíti
@@ -156,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:universidade-politecnica-de-santarem-participa-no-debate-que-d526a-2027
  -01-14@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Universidade Politécnica de Santarém participa no debate “Que f
  uturo para a CNIS?
@@ -169,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
  01-15@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T190000
 SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
   Ciência Viva de Lagos
@@ -181,7 +181,7 @@ URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-15-jane
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-cafe-forum-de-jovens-investigadores-cbdcf-2027-01-15@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T130000
 SUMMARY:Fórum Café - Fórum de Jovens Investigadores
 LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
@@ -192,7 +192,7 @@ URL:https://lykeion.pt/e/forum-cafe-forum-de-jovens-investigadores-cbdcf.ht
 END:VEVENT
 BEGIN:VEVENT
 UID:sessao-do-seminario-de-formacao-cehr-cc59b-2027-01-16@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Sessão do Seminário de formação CEHR
 LOCATION:Centro de Estudos de História Religiosa
@@ -203,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:colabor-organiza-conferencia-final-do-projeto-managender-a-2-87f95-2027
  -01-21@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:CoLABOR organiza conferência final do projeto ManaGENDER a 21 de j
  aneiro de 2027
@@ -216,7 +216,7 @@ URL:https://lykeion.pt/e/colabor-organiza-conferencia-final-do-projeto-mana
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-o-sol-a-nossa-estrela-bb673-2027-01-23@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270123T160000
 SUMMARY:Planetário do Porto- O Sol\, a nossa estrela
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -227,7 +227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-sonia-oreiro-biemmi-dinamicas-vitais-e-755eb-2027
  -01-26@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Provas de mestrado de Sonia Oreiro Biemmi — Dinâmicas vitais e c
  o-investigação com a infância: tempo\, espaço e identidade local
@@ -239,7 +239,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-sonia-oreiro-biemmi-dinamica
 END:VEVENT
 BEGIN:VEVENT
 UID:ciencia-e-sociedade-5645b-2027-01-29@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T100000
 SUMMARY:Ciência e Sociedade
 LOCATION:Centro em Rede de Investigacao em Antropologia
@@ -249,7 +249,7 @@ URL:https://lykeion.pt/e/ciencia-e-sociedade-5645b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:oficinas-de-natal-3a55d-2027-01-29@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T210000
 SUMMARY:Oficinas de Natal
 LOCATION:Sociedade Portuguesa de Biotecnologia\, Braga
@@ -259,7 +259,7 @@ URL:https://lykeion.pt/e/oficinas-de-natal-3a55d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-3clipse-03fd5-2027-01-30@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270130T160000
 SUMMARY:Planetário do Porto- 3CLIPSE
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -269,7 +269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-delfim-dos-santos-bismarck-alvares-991ae-2027
  -02-10@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Provas de doutoramento de Delfim dos Santos Bismarck Álvares Ferre
  ira — Aveiro e o seu termo - Espaço e Sociedade (Séculos X a XVI)
@@ -282,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uma-imagem-com-uma-arvore-no-centro-dividida-em-galhos-secos-85cfd-2027
  -02-23@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270223T150000
 SUMMARY:Uma imagem com uma árvore no centro\, dividida em galhos secos num
   campo seco e com folhas verdes na outra metade num campo verdejante
@@ -294,7 +294,7 @@ URL:https://lykeion.pt/e/uma-imagem-com-uma-arvore-no-centro-dividida-em-ga
 END:VEVENT
 BEGIN:VEVENT
 UID:protocols-of-planetary-sensibility-dc9a5-2027-05-12@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270512
 SUMMARY:Protocols of Planetary Sensibility
 LOCATION:Instituto de História Contemporânea

@@ -6,19 +6,10 @@ X-WR-CALNAME:Ciência para todos (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:25-dezembro-4b366-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:25 Dezembro
-LOCATION:Centro Ciência Viva do Algarve\, Faro
-DESCRIPTION:http://www.ccvalg.pt/public/even_table.php
-URL:https://lykeion.pt/e/25-dezembro-4b366.html
-END:VEVENT
-BEGIN:VEVENT
 UID:bolonha-e-milao-exposicao-revolucoes-guine-bissau-angola-e-p-6fb40-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Bolonha e Milão: Exposição “Revoluções. Guiné-Bissau\, Ango
  la e Portugal (1969-1974)
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -29,10 +20,10 @@ URL:https://lykeion.pt/e/bolonha-e-milao-exposicao-revolucoes-guine-bissau-
  angola-e-p-6fb40.html
 END:VEVENT
 BEGIN:VEVENT
-UID:cartografias-poeticas-por-helena-cardoso-exposicao-b2aba-2026-12-25@lag
+UID:cartografias-poeticas-por-helena-cardoso-exposicao-b2aba-2026-12-26@lag
  enda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Cartografias Poéticas por Helena Cardoso | Exposição
 LOCATION:Universidade do Porto\, Porto
 DESCRIPTION:http://www.up.pt/casacomum/eventos/cartografias-poeticas-por-he
@@ -41,22 +32,10 @@ URL:https://lykeion.pt/e/cartografias-poeticas-por-helena-cardoso-exposicao
  -b2aba.html
 END:VEVENT
 BEGIN:VEVENT
-UID:dcm-de-portas-abertas-para-58-alunos-do-ensino-secundario-4893e-2026-12
- -25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:DCM de portas abertas para 58 alunos do Ensino Secundário
-LOCATION:Departamento de Ciência dos Materiais da NOVA FCT\, Almada
-DESCRIPTION:https://www.dcm.fct.unl.pt/noticias/2026/11/dcm-de-portas-abert
- as-para-58-alunos-do-ensino-secundario
-URL:https://lykeion.pt/e/dcm-de-portas-abertas-para-58-alunos-do-ensino-sec
- undario-4893e.html
-END:VEVENT
-BEGIN:VEVENT
 UID:dublin-portugal-na-exposicao-vision-fotografia-contemporanea-3ef75-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Dublin: Portugal na Exposição “VISION” - Fotografia Contempor
  ânea dos Estados-Membros da União Europeia
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -67,9 +46,20 @@ URL:https://lykeion.pt/e/dublin-portugal-na-exposicao-vision-fotografia-con
  temporanea-3ef75.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-100-anos-da-ordem-dos-advogados-e4c0a-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+UID:explorastorias-dfa69-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T110000
+SUMMARY:Explorastórias
+LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
+ \, Coimbra
+DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/explorat%C3%
+ B3rias
+URL:https://lykeion.pt/e/explorastorias-dfa69.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-100-anos-da-ordem-dos-advogados-e4c0a-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Exposição 100 Anos da Ordem dos Advogados
 LOCATION:Biblioteca Nacional de Portugal\, Alvalade
 DESCRIPTION:https://www.agendalx.pt/events/event/exposicao-100-anos-da-orde
@@ -79,9 +69,9 @@ URL:https://lykeion.pt/e/exposicao-100-anos-da-ordem-dos-advogados-e4c0a.ht
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T083000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T083000
 SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
  9 de novembro a 31 de dezembro
 LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
@@ -91,22 +81,10 @@ URL:https://lykeion.pt/e/exposicao-100-anos-da-faculdade-de-engenharia-1926
  -2026-19-d-ba4ec.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-151-anos-da-sociedade-de-geografia-5147e-2026-12-25@lagenda.p
- t
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposição 151 anos da Sociedade de Geografia
-LOCATION:Sociedade de Geografia de Lisboa
-DESCRIPTION:https://www.agendalx.pt/events/event/exposicao-151-anos-da-soci
- edade-de-geografia/
-URL:https://lykeion.pt/e/exposicao-151-anos-da-sociedade-de-geografia-5147e
- .html
-END:VEVENT
-BEGIN:VEVENT
 UID:20-11-2026-31-12-2026-exposicao-90-anos-90-historias-90-voze-861f5-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Exposição 90 Anos\, 90 Histórias\, 90 Vozes\, Milhares de Memór
  ias
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
@@ -117,38 +95,10 @@ URL:https://lykeion.pt/e/20-11-2026-31-12-2026-exposicao-90-anos-90-histori
  as-90-voze-861f5.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-alexandre-estrela-f8b8e-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposição Alexandre Estrela
-LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
-DESCRIPTION:https://col-antoniocachola.com/?p=13478&lang=pt
-URL:https://lykeion.pt/e/exposicao-alexandre-estrela-f8b8e.html
-END:VEVENT
-BEGIN:VEVENT
-UID:exposicao-claudia-guerreiro-e-marta-castelo-e6686-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposição Cláudia Guerreiro e Marta Castelo
-LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
-DESCRIPTION:https://col-antoniocachola.com/?p=13617&lang=pt
-URL:https://lykeion.pt/e/exposicao-claudia-guerreiro-e-marta-castelo-e6686.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:exposicao-pedro-gomes-10c39-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-SUMMARY:Exposição Pedro Gomes
-LOCATION:Museu de Arte Contemporânea de Elvas\, Elvas
-DESCRIPTION:https://col-antoniocachola.com/?p=13622&lang=pt
-URL:https://lykeion.pt/e/exposicao-pedro-gomes-10c39.html
-END:VEVENT
-BEGIN:VEVENT
 UID:exposicao-de-arte-ceramica-a-terra-tambem-escreve-de-pedro-r-fdbd3-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Exposição de Arte Cerâmica «A Terra Também Escreve» de Pedro 
  Rafael N. Gomes
 LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
@@ -158,9 +108,9 @@ URL:https://lykeion.pt/e/exposicao-de-arte-ceramica-a-terra-tambem-escreve-
  de-pedro-r-fdbd3.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T170000
+UID:exposicao-de-fotografia-mundo-visivel-9c352-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T170000
 SUMMARY:Exposição de Fotografia | Mundo Visível
 LOCATION:Centro de Engenharia Mecânica e Sustentabilidade de Recursos\, Al
  mada
@@ -169,9 +119,9 @@ DESCRIPTION:https://www.fct.unl.pt/noticias/agenda/2026/11/exposicao-de-fot
 URL:https://lykeion.pt/e/exposicao-de-fotografia-mundo-visivel-9c352.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-de-pintura-de-dalila-martins-f3042-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T105600
+UID:exposicao-de-pintura-de-dalila-martins-f3042-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T105600
 SUMMARY:Exposição de pintura de Dalila Martins
 LOCATION:Sede da Ordem dos Médicos de Viana do Castelo - Rua da Bandeira n
   472 4900-561 Viana do Castelo\, Portugal\, Viana do Castelo
@@ -181,9 +131,9 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-de-dalila-martins-f3042.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-pintura-desenho-e-escultura-infinito-duplamente-cf56d-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T163000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T163000
 SUMMARY:Exposição de pintura\, desenho e escultura “Infinito Duplamente
   Simétrico
 LOCATION:Universidade de Aveiro\, Aveiro
@@ -194,10 +144,10 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-desenho-e-escultura-infinito-
  duplamente-cf56d.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-fotografica-o-natal-na-cidade-da-guarda-c3668-2026-12-25@lage
+UID:exposicao-fotografica-o-natal-na-cidade-da-guarda-c3668-2026-12-26@lage
  nda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T080000
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T080000
 SUMMARY:Exposição fotográfica “O Natal na Cidade da Guarda
 LOCATION:Instituto Politécnico da Guarda\, Guarda
 DESCRIPTION:https://politecnicoguarda.pt/eventos/exposicao-fotografica-o-na
@@ -206,10 +156,10 @@ URL:https://lykeion.pt/e/exposicao-fotografica-o-natal-na-cidade-da-guarda-
  c3668.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-damao-fogo-do-coracao-de-ana-janeiro-30838-2026-12-25@lagenda
+UID:exposicao-damao-fogo-do-coracao-de-ana-janeiro-30838-2026-12-26@lagenda
  .pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T170000
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T170000
 SUMMARY:Exposição | Damão Fogo do Coração\, de Ana Janeiro
 LOCATION:Instituto de Historia da Arte
 DESCRIPTION:https://institutodehistoriadaarte.com/event/exposicao-damao-fog
@@ -218,18 +168,18 @@ URL:https://lykeion.pt/e/exposicao-damao-fogo-do-coracao-de-ana-janeiro-308
  38.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-o-caminho-da-beleza-1d9fd-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T160000
+UID:exposicao-o-caminho-da-beleza-1d9fd-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T160000
 SUMMARY:Exposição | O Caminho da Beleza
 LOCATION:Faculdade de Ciências da Universidade do Porto\, Porto
 DESCRIPTION:https://www.up.pt/eventos/event/exposicao-caminho-beleza
 URL:https://lykeion.pt/e/exposicao-o-caminho-da-beleza-1d9fd.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-queridas-amigas-af305-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T180000
+UID:exposicao-queridas-amigas-af305-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T180000
 SUMMARY:Exposição | Queridas Amigas
 LOCATION:Instituto de Historia da Arte
 DESCRIPTION:https://institutodehistoriadaarte.com/event/exposicao-queridas-
@@ -237,10 +187,10 @@ DESCRIPTION:https://institutodehistoriadaarte.com/event/exposicao-queridas-
 URL:https://lykeion.pt/e/exposicao-queridas-amigas-af305.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-mundo-visivel-fotografia-de-joao-fazenda-38586-2026-12-25@lag
+UID:exposicao-mundo-visivel-fotografia-de-joao-fazenda-38586-2026-12-26@lag
  enda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T090000
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T090000
 SUMMARY:Exposição «Mundo Visível» (fotografia) de João fazenda
 LOCATION:Escola Superior de Teatro e Cinema\, Amadora
 DESCRIPTION:https://www.estc.upl.pt/eventos/exposicao-mundo-visivel-fotogra
@@ -250,9 +200,9 @@ URL:https://lykeion.pt/e/exposicao-mundo-visivel-fotografia-de-joao-fazenda
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-a-diaspora-transatlantica-da-regiao-de-leiria-sala-1993d-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Exposição “A Diáspora Transatlântica da Região de Leiria” 
  – Sala Berlenga (ESTM – Peniche) // Entrada Livre – até 15 de janei
  ro
@@ -264,9 +214,9 @@ URL:https://lykeion.pt/e/exposicao-a-diaspora-transatlantica-da-regiao-de-l
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-haizhuan-a-escrita-do-mar-entre-a-china-e-portugal-a5afb-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T173000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T173000
 SUMMARY:Exposição “Haizhuan\, a Escrita do Mar. Entre a China e Portuga
  l
 LOCATION:Centro Científico e Cultural de Macau
@@ -277,9 +227,9 @@ URL:https://lykeion.pt/e/exposicao-haizhuan-a-escrita-do-mar-entre-a-china-
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-nostalgia-observacoes-extradimensionais-inauguraca-672a9-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T150000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T150000
 SUMMARY:Exposição “Nostalgia — Observações extradimensionais” (In
  auguração – 29 de setembro na ULO)
 LOCATION:Politécnico de Leiria\, Leiria
@@ -290,9 +240,9 @@ URL:https://lykeion.pt/e/exposicao-nostalgia-observacoes-extradimensionais-
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-pelo-corpo-b2a34-2026-
- 12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ 12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Exposição “rio Seiva Vapor – do RIO AO Mar\, Passando Pelo Co
  rpo
 LOCATION:Universidade do Minho\, Braga
@@ -302,9 +252,9 @@ URL:https://lykeion.pt/e/exposicao-rio-seiva-vapor-do-rio-ao-mar-passando-p
  elo-corpo-b2a34.html
 END:VEVENT
 BEGIN:VEVENT
-UID:feliz-natal-4f34c-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T150000
+UID:feliz-natal-4f34c-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T150000
 SUMMARY:Feliz Natal
 LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
  raga
@@ -312,9 +262,9 @@ DESCRIPTION:https://www.casacienciabraga.org/single-post/feliz-natal
 URL:https://lykeion.pt/e/feliz-natal-4f34c.html
 END:VEVENT
 BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Floresta: Uma Experiência de Raiz
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
  ões
@@ -323,10 +273,20 @@ DESCRIPTION:https://www.agendalx.pt/events/event/floresta-uma-experiencia-d
 URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
 END:VEVENT
 BEGIN:VEVENT
+UID:gamelab-ponto-de-contacto-6f50c-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
+SUMMARY:GameLab - Ponto de ConTacto
+LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
+ \, Coimbra
+DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/game-lab-
+URL:https://lykeion.pt/e/gamelab-ponto-de-contacto-6f50c.html
+END:VEVENT
+BEGIN:VEVENT
 UID:haia-exposicao-rui-chafes-x-alberto-giacometti-gris-vide-cri-bd362-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Haia: Exposição “Rui Chafes X Alberto Giacometti. Gris\, Vide\,
   Cris III” no Museu Beelden aan Zee
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -337,9 +297,9 @@ URL:https://lykeion.pt/e/haia-exposicao-rui-chafes-x-alberto-giacometti-gri
  s-vide-cri-bd362.html
 END:VEVENT
 BEGIN:VEVENT
-UID:horarios-f1ecf-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+UID:horarios-f1ecf-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Horários
 LOCATION:Centro Ciência Viva de Constância - Parque de Astronomia\, Const
  ância
@@ -348,9 +308,9 @@ URL:https://lykeion.pt/e/horarios-f1ecf.html
 END:VEVENT
 BEGIN:VEVENT
 UID:istambul-artista-portuguesa-monica-baptista-na-exposicao-flo-6a1bf-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Istambul: Artista portuguesa Mónica Baptista na exposição Flowin
  g City
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -361,9 +321,9 @@ URL:https://lykeion.pt/e/istambul-artista-portuguesa-monica-baptista-na-exp
  osicao-flo-6a1bf.html
 END:VEVENT
 BEGIN:VEVENT
-UID:kit-1-a-vida-do-jardim-7d531-2026-12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T100000
+UID:kit-1-a-vida-do-jardim-7d531-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
 SUMMARY:Kit 1 a Vida do Jardim
 LOCATION:Galeria da Biodiversidade - Centro Ciência Viva\, Porto
 DESCRIPTION:
@@ -371,9 +331,9 @@ URL:https://lykeion.pt/e/kit-1-a-vida-do-jardim-7d531.html
 END:VEVENT
 BEGIN:VEVENT
 UID:londres-exposicao-sufragio-feminino-uma-historia-europeia-pa-8221c-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Londres: Exposição “Sufrágio Feminino – Uma História Europe
  ia Partilhada
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -385,9 +345,9 @@ URL:https://lykeion.pt/e/londres-exposicao-sufragio-feminino-uma-historia-e
 END:VEVENT
 BEGIN:VEVENT
 UID:madrid-exposicao-camoes-vida-obra-e-permanencia-na-cultura-h-0f0e2-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Madrid: Exposição: “Camões: vida\, obra e permanência na cult
  ura hispânica”\, na Biblioteca Nacional de Espanha
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -399,9 +359,9 @@ URL:https://lykeion.pt/e/madrid-exposicao-camoes-vida-obra-e-permanencia-na
 END:VEVENT
 BEGIN:VEVENT
 UID:nova-deli-exposicao-fotografica-still-goa-a-place-in-its-peo-51e99-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
 SUMMARY:Nova Deli: Exposição fotográfica «STILL/GOA – A Place in its 
  People»\, de Inês Gonçalves
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -412,10 +372,29 @@ URL:https://lykeion.pt/e/nova-deli-exposicao-fotografica-still-goa-a-place-
  in-its-peo-51e99.html
 END:VEVENT
 BEGIN:VEVENT
+UID:planettario-do-porto-biosfera-da-escuridao-96180-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T160000
+SUMMARY:Planettário do Porto- Biosfera da Escuridão
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:
+URL:https://lykeion.pt/e/planettario-do-porto-biosfera-da-escuridao-96180.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:planetario-do-porto-ha-formas-no-espaco-9fc64-2026-12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T150000
+SUMMARY:Planetário do Porto- Há Formas no Espaço
+LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
+DESCRIPTION:
+URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
+END:VEVENT
+BEGIN:VEVENT
 UID:varsovia-exposicao-as-plantas-na-obra-poetica-de-luis-vaz-de-40406-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T180000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T180000
 SUMMARY:Varsóvia: Exposição «As plantas na obra poética de Luís Vaz d
  e Camões»
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -427,9 +406,9 @@ URL:https://lykeion.pt/e/varsovia-exposicao-as-plantas-na-obra-poetica-de-l
 END:VEVENT
 BEGIN:VEVENT
 UID:visao-dupla-exposicao-de-fotografia-do-musico-marlon-18-12-2-c3507-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T180000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T180000
 SUMMARY:Visão Dupla Exposição de fotografia do músico Marlon 18.12.2026
   — 31.01.2027
 LOCATION:ESAD – Escola Superior de Artes e Design (Matosinhos)\, Matosinh
@@ -440,9 +419,9 @@ URL:https://lykeion.pt/e/visao-dupla-exposicao-de-fotografia-do-musico-marl
 END:VEVENT
 BEGIN:VEVENT
 UID:narrativas-visuais-o-cartaz-como-extensao-do-filme-em-exposi-0d462-2026
- -12-25@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261225T170000
+ -12-26@lagenda.pt
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Lisbon:20261226T170000
 SUMMARY:«Narrativas Visuais: O Cartaz como Extensão do Filme» em exposi
  ção na Biblioteca Municipal de Sardoal
 LOCATION:Instituto Politécnico de Tomar\, Tomar
@@ -453,48 +432,20 @@ URL:https://lykeion.pt/e/narrativas-visuais-o-cartaz-como-extensao-do-filme
  -em-exposi-0d462.html
 END:VEVENT
 BEGIN:VEVENT
-UID:explorastorias-dfa69-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T110000
-SUMMARY:Explorastórias
-LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
- \, Coimbra
-DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/explorat%C3%
- B3rias
-URL:https://lykeion.pt/e/explorastorias-dfa69.html
-END:VEVENT
-BEGIN:VEVENT
-UID:gamelab-ponto-de-contacto-6f50c-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T100000
-SUMMARY:GameLab - Ponto de ConTacto
-LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
- \, Coimbra
-DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/game-lab-
-URL:https://lykeion.pt/e/gamelab-ponto-de-contacto-6f50c.html
-END:VEVENT
-BEGIN:VEVENT
-UID:planettario-do-porto-biosfera-da-escuridao-96180-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T160000
-SUMMARY:Planettário do Porto- Biosfera da Escuridão
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:
-URL:https://lykeion.pt/e/planettario-do-porto-biosfera-da-escuridao-96180.h
- tml
-END:VEVENT
-BEGIN:VEVENT
-UID:planetario-do-porto-ha-formas-no-espaco-9fc64-2026-12-26@lagenda.pt
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Lisbon:20261226T150000
-SUMMARY:Planetário do Porto- Há Formas no Espaço
-LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
-DESCRIPTION:
-URL:https://lykeion.pt/e/planetario-do-porto-ha-formas-no-espaco-9fc64.html
+UID:exposicao-151-anos-da-sociedade-de-geografia-5147e-2026-12-28@lagenda.p
+ t
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:Exposição 151 anos da Sociedade de Geografia
+LOCATION:Sociedade de Geografia de Lisboa
+DESCRIPTION:https://www.agendalx.pt/events/event/exposicao-151-anos-da-soci
+ edade-de-geografia/
+URL:https://lykeion.pt/e/exposicao-151-anos-da-sociedade-de-geografia-5147e
+ .html
 END:VEVENT
 BEGIN:VEVENT
 UID:vamos-iluminar-o-natal-0918d-2026-12-29@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261229T130000
 SUMMARY:Vamos iluminar o Natal?
 LOCATION:Centro Ciência Viva do Algarve\, Faro
@@ -504,7 +455,7 @@ URL:https://lykeion.pt/e/vamos-iluminar-o-natal-0918d.html
 END:VEVENT
 BEGIN:VEVENT
 UID:engenhocarias-impossiveis-0918d-2026-12-30@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261230T170000
 SUMMARY:Engenhocarias impossíveis
 LOCATION:Centro Ciência Viva do Algarve\, Faro
@@ -515,7 +466,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-buracos-negros-supermassivos-22b39-2026-12-30@lagen
  da.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261230T160000
 SUMMARY:Planetário do Porto: Buracos Negros Supermassivos
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -525,7 +476,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-buracos-negros-supermassivos-2
 END:VEVENT
 BEGIN:VEVENT
 UID:bibliotecas-ips-exposicoes-patentes-6f8a9-2026-12-31@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T131500
 SUMMARY:Bibliotecas IPS | Exposições patentes
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -536,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-bibliografica-41-o-aniversario-da-ese-unips-1985-2-2c7db-2026
  -12-31@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Exposição Bibliográfica – 41.º Aniversário da ESE/UNIPS (198
  5-2026)
@@ -548,7 +499,7 @@ URL:https://lykeion.pt/e/exposicao-bibliografica-41-o-aniversario-da-ese-un
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-pintura-o-peso-leve-das-coisas-e99e5-2026-12-31@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T131500
 SUMMARY:Exposição de pintura “O Peso Leve das Coisas
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -559,7 +510,7 @@ URL:https://lykeion.pt/e/exposicao-de-pintura-o-peso-leve-das-coisas-e99e5.
 END:VEVENT
 BEGIN:VEVENT
 UID:em-pleno-dia-astronomia-1f53f-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T121500
 SUMMARY:Em pleno dia... Astronomia
 LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
@@ -570,7 +521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-fantasma-do-universo-a-procura-da-materia-escura-413df-2027-01-02@lag
  enda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T160000
 SUMMARY:O Fantasma do Universo - a procura da matéria escura
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -580,7 +531,7 @@ URL:https://lykeion.pt/e/o-fantasma-do-universo-a-procura-da-materia-escura
 END:VEVENT
 BEGIN:VEVENT
 UID:observacao-noturna-ace59-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T203000
 SUMMARY:Observação noturna | especial ano novo
 LOCATION:Centro Ciência Viva de Constância - Parque de Astronomia\, Const
@@ -591,7 +542,7 @@ URL:https://lykeion.pt/e/observacao-noturna-ace59.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-somos-os-guardioes-8f050-2027-01-02@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270102T160000
 SUMMARY:Planetário do Porto- Somos os Guardiões
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -600,7 +551,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-somos-os-guardioes-8f050.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-o-mar-por-objeto-d5b06-2027-01-05@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T160000
 SUMMARY:Exposição «O Mar por Objeto»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
@@ -609,7 +560,7 @@ URL:https://lykeion.pt/e/exposicao-o-mar-por-objeto-d5b06.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-manuel-gomes-guerreiro-1982-1986-a1adb-2027-01-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T150000
 SUMMARY:Exposição «Manuel Gomes Guerreiro: 1982 - 1986»
 LOCATION:Centro de Estudos em Património Paisagem e Construção\, Faro
@@ -619,7 +570,7 @@ URL:https://lykeion.pt/e/exposicao-manuel-gomes-guerreiro-1982-1986-a1adb.h
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-hoje-e-um-desses-dias-8a78e-2027-01-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Exposição: HOJE é um desses dias...
 LOCATION:Universidade da Madeira\, Funchal
@@ -628,7 +579,7 @@ URL:https://lykeion.pt/e/exposicao-hoje-e-um-desses-dias-8a78e.html
 END:VEVENT
 BEGIN:VEVENT
 UID:noite-de-reis-observacao-astronomica-5bee0-2027-01-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T203000
 SUMMARY:Noite de Reis - Observação Astronómica
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -639,7 +590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-a-pequena-forma-de-pollyanna-freire-reabertura-8-j-6ea14-2027
  -01-08@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270108T150000
 SUMMARY:Exposição «A Pequena Forma» de Pollyanna Freire\, Reabertura 8 
  Janeiro\, Ar.Co Xabregas
@@ -651,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-8e106-2027-01-09@lagend
  a.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270109T150000
 SUMMARY:Planetário do Porto- O Vitor e a Sofia vão à Lua
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -661,7 +612,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-o-vitor-e-a-sofia-vao-a-lua-8e
 END:VEVENT
 BEGIN:VEVENT
 UID:domingo-de-manha-na-barriga-do-caracol-6c773-2027-01-10@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270110T110000
 SUMMARY:Domingo de manhã na Barriga do Caracol
 LOCATION:Fábrica - Centro Ciência Viva de Aveiro\, Aveiro
@@ -671,7 +622,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:astronomia-no-centro-ciencia-viva-de-lagos-15-janeiro-19h00-6fa2d-2027-
  01-15@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T190000
 SUMMARY:Astronomia No Centro Ciência Viva de Lagos 15 janeiro 19h00 Centro
   Ciência Viva de Lagos
@@ -683,7 +634,7 @@ URL:https://lykeion.pt/e/astronomia-no-centro-ciencia-viva-de-lagos-15-jane
 END:VEVENT
 BEGIN:VEVENT
 UID:clube-dos-curiosos-1cab0-2027-01-16@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270116T103000
 SUMMARY:Clube dos Curiosos
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -693,7 +644,7 @@ URL:https://lykeion.pt/e/clube-dos-curiosos-1cab0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-fotografia-mundo-visivel-95fa8-2027-01-19@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Exposição de Fotografia | Mundo Visível
 LOCATION:Universidade NOVA de Lisboa
@@ -703,7 +654,7 @@ URL:https://lykeion.pt/e/exposicao-de-fotografia-mundo-visivel-95fa8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:117-o-cafe-de-ciencia-93f29-2027-01-22@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T213000
 SUMMARY:117.º Café de Ciência
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -714,7 +665,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-fotografia-para-todos-os-sentidos-a9015-2027-01-22@lagenda
  .pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T150000
 SUMMARY:Exposição de fotografia “Para todos os sentidos
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -725,7 +676,7 @@ URL:https://lykeion.pt/e/exposicao-de-fotografia-para-todos-os-sentidos-a90
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-o-sol-a-nossa-estrela-bb673-2027-01-23@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270123T160000
 SUMMARY:Planetário do Porto- O Sol\, a nossa estrela
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -735,7 +686,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-o-sol-a-nossa-estrela-bb673.ht
 END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-cinema-co2-observa-olha-conversa-9b05c-2027-01-24@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270124T100000
 SUMMARY:Ciclo de Cinema CO2 – Observa\, Olha\, Conversa
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -747,7 +698,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciencia-em-familia-segredos-vivos-24-janeiro-10h30-centro-ci-32559-2027
  -01-24@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270124T103000
 SUMMARY:Ciência Em Família | Segredos Vivos 24 janeiro 10h30 Centro Ciên
  cia Viva de Lagos
@@ -760,7 +711,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:museu-reabriu-ao-publico-com-duas-exposicoes-408b9-2027-01-26@lagenda.p
  t
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270126T180000
 SUMMARY:Museu reabriu ao público com duas exposições
 LOCATION:Museu Municipal Amadeo de Souza-Cardoso\, Amarante
@@ -771,7 +722,7 @@ URL:https://lykeion.pt/e/museu-reabriu-ao-publico-com-duas-exposicoes-408b9
 END:VEVENT
 BEGIN:VEVENT
 UID:32o-pubhd-braganca-aeca9-2027-01-28@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T210000
 SUMMARY:32o PubhD Bragança
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -782,7 +733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aniversario-do-centro-ciencia-viva-de-lagos-maior-de-idade-m-dd07d-2027
  -01-30@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270130T140000
 SUMMARY:Aniversário do Centro Ciência Viva de Lagos | Maior de idade\, ma
  s sempre curioso 30 janeiro 14h00 Centro Ciência Viva de Lagos
@@ -794,7 +745,7 @@ URL:https://lykeion.pt/e/aniversario-do-centro-ciencia-viva-de-lagos-maior-
 END:VEVENT
 BEGIN:VEVENT
 UID:planetario-do-porto-3clipse-03fd5-2027-01-30@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270130T160000
 SUMMARY:Planetário do Porto- 3CLIPSE
 LOCATION:Planetário do Porto - Centro Ciência Viva\, Porto
@@ -803,7 +754,7 @@ URL:https://lykeion.pt/e/planetario-do-porto-3clipse-03fd5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:vi-msc-open-day-9a928-2027-02-05@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270205T140000
 SUMMARY:VI MSc Open Day
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
@@ -813,7 +764,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
  -02-06@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T140000
 SUMMARY:Exposição "ODS – Agenda 2030: Pequenas Ações Locais\, Grandes
   Mudanças Globais
@@ -827,7 +778,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
  -02-20@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270220T140000
 SUMMARY:Exposição "ODS – Agenda 2030: Pequenas Ações Locais\, Grandes
   Mudanças Globais
@@ -841,7 +792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uma-ultima-vez-em-2026-a-exposicao-que-celebra-os-150-anos-d-6a4c8-2027
  -02-21@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:Uma última vez em 2026. A exposição que celebra os 150 anos da C
  GD pode ser vista até 21 FEV.
@@ -853,7 +804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:docente-helena-martins-apresenta-exposicao-de-pintura-circul-651ac-2027
  -02-28@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270228T090000
 SUMMARY:Docente Helena Martins apresenta exposição de pintura “Circular
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -865,7 +816,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-bibliografica-26-de-marco-dia-do-livro-portugues-2ae10-2027-0
  3-26@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270326T083000
 SUMMARY:Exposição Bibliográfica “26 de março – Dia do Livro Portugu
  ês
@@ -878,7 +829,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-cinema-onirico-com-inicio-a-27-de-marco-b9208-2027-03-27@lagen
  da.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270327T180000
 SUMMARY:Ciclo de Cinema “ONÍRICO” com início a 27 de março
 LOCATION:Faculdade de Psicologia da Universidade de Lisboa
@@ -890,7 +841,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-cinema-onirico-teve-a-sua-primeira-sessao-a-27-de-m-71cb7-2027
  -03-27@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270327T180000
 SUMMARY:Ciclo de Cinema “ONÍRICO” teve a sua primeira sessão a 27 de 
  março
@@ -902,7 +853,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-as-minas-na-cidade-dos-arquivos-chega-ao-lousal-62ca6-2027-03
  -28@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270328T170000
 SUMMARY:Exposição “As Minas na Cidade dos Arquivos” chega ao Lousal
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -914,7 +865,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-de-fotografia-para-todos-os-sentidos-25a74-2027-03-30@lagenda
  .pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270330T150000
 SUMMARY:Exposição de fotografia “Para todos os sentidos
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -925,7 +876,7 @@ URL:https://lykeion.pt/e/exposicao-de-fotografia-para-todos-os-sentidos-25a
 END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-murmurios-da-terra-561cd-2027-03-31@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270331T090000
 SUMMARY:Exposição Murmúrios da Terra
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -935,7 +886,7 @@ URL:https://lykeion.pt/e/exposicao-murmurios-da-terra-561cd.html
 END:VEVENT
 BEGIN:VEVENT
 UID:lusiada-open-day-96e72-2027-04-14@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T180000
 SUMMARY:Lusíada Open DAY
 LOCATION:Universidade Lusíada (Porto)\, Porto
@@ -945,7 +896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-manifesto-humano-rostos-com-dignidade-6ef9c-2027-04-15@lagend
  a.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270415T090000
 SUMMARY:Exposição “Manifesto humano\, rostos com dignidade
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -956,7 +907,7 @@ URL:https://lykeion.pt/e/exposicao-manifesto-humano-rostos-com-dignidade-6e
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-aberto-de-empreendedorismo-online-cbda8-2027-04-16@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:Dia Aberto de Empreendedorismo Online
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -967,7 +918,7 @@ URL:https://lykeion.pt/e/dia-aberto-de-empreendedorismo-online-cbda8.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-aberto-do-tecnico-2027-06b66-2027-04-17@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T093000
 SUMMARY:Dia Aberto do Técnico 2027
 LOCATION:Instituto Superior Técnico
@@ -977,7 +928,7 @@ URL:https://lykeion.pt/e/dia-aberto-do-tecnico-2027-06b66.html
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-transforma-o-teu-futuro-com-saude-d52c0-2027-04-17@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270417T103000
 SUMMARY:Open Day: Transforma o teu futuro com saúde
 LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
@@ -989,7 +940,7 @@ URL:https://lykeion.pt/e/open-day-transforma-o-teu-futuro-com-saude-d52c0.h
 END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-cinema-co2-383f9-2027-04-19@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270419T103000
 SUMMARY:Ciclo de Cinema CO2
 LOCATION:Instituto Politécnico de Setúbal\, Barreiro
@@ -998,7 +949,7 @@ URL:https://lykeion.pt/e/ciclo-de-cinema-co2-383f9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-of-iscte-on-22nd-april-2025-22090-2027-04-22@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:Open Day of Iscte on 22nd April\, 2025
 LOCATION:Iscte – Instituto Universitário de Lisboa
@@ -1008,7 +959,7 @@ URL:https://lykeion.pt/e/open-day-of-iscte-on-22nd-april-2025-22090.html
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-03e2f-2027-04-24@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270424T083000
 SUMMARY:Open Day · Universidade Católica Portuguesa
 LOCATION:Universidade Católica Portuguesa\, Sintra
@@ -1018,7 +969,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-proibido-por-inconveniente-materiais-da-censura-do-d5584-2027
  -04-30@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270430T173000
 SUMMARY:Exposição | Proibido por inconveniente – Materiais da censura d
  o Arquivo Ephemera
@@ -1030,7 +981,7 @@ URL:https://lykeion.pt/e/exposicao-proibido-por-inconveniente-materiais-da-
 END:VEVENT
 BEGIN:VEVENT
 UID:horarios-15235-2027-05-01@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270501T103000
 SUMMARY:Horários
 LOCATION:Centro Ciência Viva de Alviela\, Alcanena
@@ -1040,7 +991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centenario-luiz-pacheco-exposicao-nem-surrealista-ou-neo-abj-f19d8-2027
  -05-07@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:Centenário Luiz Pacheco: Exposição (Nem) Surrealista ou (Neo) Ab
  jeccionista
@@ -1052,7 +1003,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:centenario-luiz-pacheco-exposicao-arquivo-e-sonho-7782c-2027-05-07@lage
  nda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:Centenário Luiz Pacheco: Exposição Arquivo e Sonho
 LOCATION:Centro de Literaturas e Culturas Lusófonas e Europeias
@@ -1063,7 +1014,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-dialogos-possiveis-500-anos-de-camoes-daaa2-2027-05-16@lagend
  a.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270516T090000
 SUMMARY:Exposição “Diálogos possíveis: 500 anos de Camões
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -1075,7 +1026,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-mulheres-laureadas-com-o-premio-sakharov-92c67-2027-05-16@lag
  enda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270516T090000
 SUMMARY:Exposição “Mulheres Laureadas com o Prémio Sakharov
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -1086,7 +1037,7 @@ URL:https://lykeion.pt/e/exposicao-mulheres-laureadas-com-o-premio-sakharov
 END:VEVENT
 BEGIN:VEVENT
 UID:open-day-essatla-5a318-2027-05-21@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Lisbon:20270521T140000
 SUMMARY:Open Day ESSATLA
 LOCATION:Escola Superior de Saúde Atlântica\, Amadora
@@ -1095,7 +1046,7 @@ URL:https://lykeion.pt/e/open-day-essatla-5a318.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-aberto-ourem-386fa-2027-05-23@lagenda.pt
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270523
 SUMMARY:DIA Aberto - Ourém
 LOCATION:Conservatório de Música e Artes do Centro\, Ourém
