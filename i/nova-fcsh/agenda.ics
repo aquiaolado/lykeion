@@ -8,9 +8,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:o-cics-nova-e-a-nova-fcsh-estarao-encerrados-a-24-e-31-dezem-5d424-2026
- -12-29@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
+ -12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
 SUMMARY:O CICS.NOVA e a Nova Fcsh estarão encerrados a 24 e 31 dezembro. A
   Equipa de Gestão de Ciência estará em teletrabalho de 19 de dezembro a
   2 de janeiro. A newsletter estará de regresso em janeiro.
@@ -21,9 +21,9 @@ URL:https://lykeion.pt/e/o-cics-nova-e-a-nova-fcsh-estarao-encerrados-a-24-
 END:VEVENT
 BEGIN:VEVENT
 UID:requisite-e-leia-da-biblioteca-da-faculdade-de-ciencias-soci-34347-2026
- -12-29@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
+ -12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
 SUMMARY:Requisite e Leia da Biblioteca da Faculdade de Ciências Sociais e 
  Humanas dedicado à «Diversidade\, Inclusão e Solidariedade»
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Covilhã
@@ -33,7 +33,7 @@ URL:https://lykeion.pt/e/requisite-e-leia-da-biblioteca-da-faculdade-de-cie
 END:VEVENT
 BEGIN:VEVENT
 UID:rencontres-de-musicologie-medievale-6a759-2027-01-06@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T110000
 SUMMARY:Rencontres de musicologie médiévale
 LOCATION:Centro de Estudos em Música
@@ -42,8 +42,20 @@ DESCRIPTION:https://cesem.fcsh.unl.pt/event/rencontres-de-musicologie-medie
 URL:https://lykeion.pt/e/rencontres-de-musicologie-medievale-6a759.html
 END:VEVENT
 BEGIN:VEVENT
+UID:encontro-ix-mini-maratona-de-leitura-moby-dick-2a3dc-2027-01-09@lagenda
+ .pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270109T170000
+SUMMARY:Encontro: IX Mini Maratona de Leitura: Moby Dick
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
+DESCRIPTION:https://www.fcsh.unl.pt/eventos/ix-mini-maratona-de-leitura-mob
+ y-dick/
+URL:https://lykeion.pt/e/encontro-ix-mini-maratona-de-leitura-moby-dick-2a3
+ dc.html
+END:VEVENT
+BEGIN:VEVENT
 UID:i-encontro-da-galeria-de-arte-urbana-e406e-2027-01-14@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:I Encontro da Galeria de Arte Urbana
 LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Avenidas 
@@ -53,8 +65,21 @@ DESCRIPTION:https://www.agendalx.pt/events/event/i-encontro-da-galeria-de-a
 URL:https://lykeion.pt/e/i-encontro-da-galeria-de-arte-urbana-e406e.html
 END:VEVENT
 BEGIN:VEVENT
+UID:conferencia-historia-das-mulheres-e-estudos-de-genero-e-femi-c3087-2027
+ -01-20@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270120T150000
+SUMMARY:Conferência “História das Mulheres e Estudos de Género e Femin
+ istas: Percursos e Desafios em Portugal
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Coimbra
+DESCRIPTION:https://cfe.uc.pt/agenda/conferencia-historia-das-mulheres-e-es
+ tudos-de-genero-e-feministas-percursos-e-desafios-em-portugal/
+URL:https://lykeion.pt/e/conferencia-historia-das-mulheres-e-estudos-de-gen
+ ero-e-femi-c3087.html
+END:VEVENT
+BEGIN:VEVENT
 UID:iv-congresso-karl-marx-51ec1-2027-01-22@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:IV Congresso Karl Marx
 LOCATION:Instituto de História Contemporânea
@@ -63,7 +88,7 @@ URL:https://lykeion.pt/e/iv-congresso-karl-marx-51ec1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:infrastructuring-the-global-commons-4250a-2027-01-27@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Infrastructuring the Global Commons
 LOCATION:Instituto de História Contemporânea
@@ -71,9 +96,20 @@ DESCRIPTION:https://ihc.fcsh.unl.pt/events/infrastructuring-global-commons/
 URL:https://lykeion.pt/e/infrastructuring-the-global-commons-4250a.html
 END:VEVENT
 BEGIN:VEVENT
+UID:xvii-seminario-de-historia-indo-portuguesa-c0368-2027-02-15@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270215T090000
+SUMMARY:XVII Seminário de História Indo-Portuguesa
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas
+DESCRIPTION:https://www.fcsh.unl.pt/eventos/xvii-seminario-de-historia-indo
+ -portuguesa/
+URL:https://lykeion.pt/e/xvii-seminario-de-historia-indo-portuguesa-c0368.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:new-perspectives-on-soft-power-and-cultural-diplomacy-5379e-2027-02-24@
  lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:New Perspectives on Soft Power and Cultural Diplomacy
 LOCATION:Instituto de História Contemporânea\, Alvalade
@@ -83,7 +119,7 @@ URL:https://lykeion.pt/e/new-perspectives-on-soft-power-and-cultural-diplom
 END:VEVENT
 BEGIN:VEVENT
 UID:nas-margens-do-possivel-5-cef25-2027-03-10@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270310T063000
 SUMMARY:Nas Margens do Possível #5
 LOCATION:Instituto de História Contemporânea
@@ -93,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:revista-dobra-s-abre-chamada-para-artigos-sobre-terminologia-884e0-2027
  -03-31@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Revista dObra[s] abre chamada para artigos sobre terminologia e pat
  rimónio do vestuário em língua portuguesa
@@ -104,7 +140,7 @@ URL:https://lykeion.pt/e/revista-dobra-s-abre-chamada-para-artigos-sobre-te
 END:VEVENT
 BEGIN:VEVENT
 UID:nas-margens-do-possivel-6-5bf94-2027-04-14@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T063000
 SUMMARY:Nas Margens do Possível #6
 LOCATION:Instituto de História Contemporânea
@@ -114,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:xxi-forum-de-partilha-linguistica-chamada-de-trabalhos-25fbb-2027-04-15
  @lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:XXI Fórum de Partilha Linguística: Chamada de Trabalhos
 LOCATION:Centro de Linguística
@@ -125,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-de-ativismo-corporativo-regressam-a-nova-fcsh-em-966dd-2027
  -04-29@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:IV Jornadas de Ativismo Corporativo regressam à Nova Fcsh em abril
   de 2027
@@ -138,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nova-contemporary-music-meeting-2027-displaced-sounds-music-9bbc1-2027-
  05-05@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270505T110000
 SUMMARY:Nova Contemporary Music Meeting 2027 – Displaced Sounds: Music an
  d Algorithms
@@ -150,7 +186,7 @@ URL:https://lykeion.pt/e/nova-contemporary-music-meeting-2027-displaced-sou
 END:VEVENT
 BEGIN:VEVENT
 UID:nas-margens-do-possivel-7-a7afe-2027-05-12@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270512T063000
 SUMMARY:Nas Margens do Possível #7
 LOCATION:Instituto de História Contemporânea
@@ -159,7 +195,7 @@ URL:https://lykeion.pt/e/nas-margens-do-possivel-7-a7afe.html
 END:VEVENT
 BEGIN:VEVENT
 UID:protocols-of-planetary-sensibility-dc9a5-2027-05-12@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270512
 SUMMARY:Protocols of Planetary Sensibility
 LOCATION:Instituto de História Contemporânea
@@ -168,7 +204,7 @@ URL:https://lykeion.pt/e/protocols-of-planetary-sensibility-dc9a5.html
 END:VEVENT
 BEGIN:VEVENT
 UID:the-constitutional-road-to-authoritarianism-a8362-2027-05-13@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270513
 SUMMARY:The Constitutional Road to Authoritarianism
 LOCATION:Instituto de História Contemporânea
@@ -176,5 +212,17 @@ DESCRIPTION:https://ihc.fcsh.unl.pt/events/constitutional-road-authoritaria
  nism/
 URL:https://lykeion.pt/e/the-constitutional-road-to-authoritarianism-a8362.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-sobre-diplomacia-de-cidades-29-maio-fcsh-a0002-2027-05-29@l
+ agenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270529T100000
+SUMMARY:Aula aberta sobre diplomacia de cidades (29 maio\, FCSH)
+LOCATION:NOVA FCSH – Faculdade de Ciências Sociais e Humanas\, Covilhã
+DESCRIPTION:https://www.praxis.ubi.pt/pt/detail/events/outros/aula-aberta-s
+ obre-diplomacia-de-cidades-29-maio-fcsh
+URL:https://lykeion.pt/e/aula-aberta-sobre-diplomacia-de-cidades-29-maio-fc
+ sh-a0002.html
 END:VEVENT
 END:VCALENDAR

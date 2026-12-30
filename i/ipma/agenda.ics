@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:IPMA (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:evento-reune-ciencia-academia-e-industria-4db60-2027-01-18@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Evento reúne ciência\, academia e indústria
+LOCATION:Instituto Português do Mar e da Atmosfera
+DESCRIPTION:https://www.ipma.pt/pt/media/noticias/news.detail.jsp?y=2026&f=
+ Eumetsat_industry_day_2027.html
+URL:https://lykeion.pt/e/evento-reune-ciencia-academia-e-industria-4db60.ht
+ ml
+END:VEVENT
+END:VCALENDAR

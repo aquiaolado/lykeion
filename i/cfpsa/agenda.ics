@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:lingua-estrangeira-iniciacao-ingles-d963b-2027-01-11@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T120000
 SUMMARY:Língua estrangeira - iniciação - inglês
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -16,9 +16,41 @@ DESCRIPTION:https://www.cfpsa.pt/courses/show/7438.html?order_by=-1
 URL:https://lykeion.pt/e/lingua-estrangeira-iniciacao-ingles-d963b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:engenharia-de-custos-e-fichas-tecnicas-na-restauracao-4fed5-2027-01-12@
+ lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T120000
+SUMMARY:Engenharia de Custos e Fichas Técnicas na Restauração
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18519.html?order_by=-1
+URL:https://lykeion.pt/e/engenharia-de-custos-e-fichas-tecnicas-na-restaura
+ cao-4fed5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lingua-estrangeira-continuacao-italiano-e0665-2027-01-12@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270112T213000
+SUMMARY:Língua estrangeira - continuação - italiano
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/15708.html?order_by=-1
+URL:https://lykeion.pt/e/lingua-estrangeira-continuacao-italiano-e0665.html
+END:VEVENT
+BEGIN:VEVENT
+UID:lingua-estrangeira-iniciacao-frances-eb5fa-2027-01-13@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270113T123000
+SUMMARY:Língua estrangeira - iniciação - francês
+LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
+ as
+DESCRIPTION:https://www.cfpsa.pt/courses/show/8003.html?order_by=-1
+URL:https://lykeion.pt/e/lingua-estrangeira-iniciacao-frances-eb5fa.html
+END:VEVENT
+BEGIN:VEVENT
 UID:perfil-e-potencial-do-empreendedor-diagnostico-desenvolvimen-547f6-2027
  -01-13@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Perfil e Potencial do Empreendedor - Diagnóstico / Desenvolvimento
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -28,44 +60,18 @@ URL:https://lykeion.pt/e/perfil-e-potencial-do-empreendedor-diagnostico-des
  envolvimen-547f6.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aplicar-principios-de-microbiologia-alimentar-6e007-2027-01-18@lagenda.
- pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20270118T210000
-SUMMARY:Aplicar princípios de microbiologia alimentar
+UID:executar-servicos-especiais-de-cozinha-a06a2-2027-01-18@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270118T200000
+SUMMARY:Executar serviços especiais de cozinha
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
  as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/18195.html?order_by=-1
-URL:https://lykeion.pt/e/aplicar-principios-de-microbiologia-alimentar-6e00
- 7.html
-END:VEVENT
-BEGIN:VEVENT
-UID:aplicacoes-informaticas-na-otica-do-utilizador-839d8-2027-01-18@lagenda
- .pt
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270118
-SUMMARY:Aplicações informáticas na ótica do utilizador
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/13832.html?order_by=-1
-URL:https://lykeion.pt/e/aplicacoes-informaticas-na-otica-do-utilizador-839
- d8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:participar-na-implementacao-de-um-sistema-de-gestao-da-quali-0fa78-2027
- -01-18@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20270118T210000
-SUMMARY:Participar na implementação de um sistema de gestão da qualidade
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/18204.html?order_by=-1
-URL:https://lykeion.pt/e/participar-na-implementacao-de-um-sistema-de-gesta
- o-da-quali-0fa78.html
+DESCRIPTION:https://www.cfpsa.pt/courses/show/18340.html?order_by=-1
+URL:https://lykeion.pt/e/executar-servicos-especiais-de-cozinha-a06a2.html
 END:VEVENT
 BEGIN:VEVENT
 UID:planear-e-organizar-a-producao-de-cozinha-58103-2027-01-18@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T210000
 SUMMARY:Planear e organizar a produção de cozinha
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -77,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:projetos-de-organizacao-de-eventos-planeamento-e-gestao-85517-2027-01-1
  8@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Projetos de Organização de Eventos - Planeamento e Gestão
 LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
@@ -85,15 +91,5 @@ LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
 DESCRIPTION:https://www.cfpsa.pt/courses/show/8568.html?order_by=-1
 URL:https://lykeion.pt/e/projetos-de-organizacao-de-eventos-planeamento-e-g
  estao-85517.html
-END:VEVENT
-BEGIN:VEVENT
-UID:saber-comer-para-bem-viver-337b6-2027-01-18@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20270118T120000
-SUMMARY:Saber comer para bem viver
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/17808.html?order_by=-1
-URL:https://lykeion.pt/e/saber-comer-para-bem-viver-337b6.html
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Académico (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:exposicao-museu-nacional-de-historia-natural-e-da-ciencia-2d4c2-2027-05
+ -29@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270529T100000
+SUMMARY:Exposição Museu Nacional de História Natural e da Ciência
+LOCATION:Departamento de Académico\, Santo António
+DESCRIPTION:https://www.ulisboa.pt/evento/antropocenico-no-tempo-dos-humano
+ s
+URL:https://lykeion.pt/e/exposicao-museu-nacional-de-historia-natural-e-da-
+ ciencia-2d4c2.html
+END:VEVENT
+END:VCALENDAR

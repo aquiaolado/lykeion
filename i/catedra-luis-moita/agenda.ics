@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:a-estrategia-de-governacao-da-diaspora-venezuelana-b6a63-2027-01-10@lag
  enda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270110T113000
 SUMMARY:A estratégia de governação da diáspora venezuelana
 LOCATION:Cátedra Luís Moita
@@ -16,5 +16,17 @@ DESCRIPTION:https://observare.autonoma.pt/catedra-luis-moita/a-estrategia-d
  e-governacao-da-diaspora-venezuelana/
 URL:https://lykeion.pt/e/a-estrategia-de-governacao-da-diaspora-venezuelana
  -b6a63.html
+END:VEVENT
+BEGIN:VEVENT
+UID:o-brasil-e-a-america-latina-frente-ao-mundo-maga-de-donald-t-7af79-2027
+ -05-28@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270528T160000
+SUMMARY:O Brasil e a América Latina frente ao Mundo Maga de Donald Trump
+LOCATION:Cátedra Luís Moita
+DESCRIPTION:https://observare.autonoma.pt/catedra-luis-moita/o-brasil-e-a-a
+ merica-latina-frente-ao-mundo-maga-de-donald-trump/
+URL:https://lykeion.pt/e/o-brasil-e-a-america-latina-frente-ao-mundo-maga-d
+ e-donald-t-7af79.html
 END:VEVENT
 END:VCALENDAR

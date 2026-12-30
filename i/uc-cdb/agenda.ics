@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UC CDB (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T093000
+SUMMARY:Congresso: Direito da Saúde em Transição
+LOCATION:Centro de Direito Biomédico\, Coimbra
+DESCRIPTION:https://centrodedireitobiomedico.org/curso/congresso-direito-da
+ -saude-em-transicao/32/
+URL:https://lykeion.pt/e/congresso-direito-da-saude-em-transicao-9335d.html
+END:VEVENT
+END:VCALENDAR

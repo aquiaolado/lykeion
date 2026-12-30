@@ -6,9 +6,9 @@ X-WR-CALNAME:Biologia e Ambiente (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-29@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20261229T100000
+UID:antropo-cenico-no-tempo-dos-humanos-da89b-2026-12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20261230T100000
 SUMMARY:Antropo(cénico): No tempo dos Humanos
 LOCATION:Museu Nacional de História Natural e da Ciência\, Santo António
 DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
@@ -16,10 +16,21 @@ DESCRIPTION:https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos
 URL:https://lykeion.pt/e/antropo-cenico-no-tempo-dos-humanos-da89b.html
 END:VEVENT
 BEGIN:VEVENT
+UID:apresentacao-de-livro-os-majores-de-maio-a4a85-2026-12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20261230T150000
+SUMMARY:Apresentação de livro “Os Majores de Maio
+LOCATION:Museu do Abade de Baçal\, Bragança
+DESCRIPTION:https://www.mabadebacal.gov.pt/event-item/apresentacao-de-livro
+ -os-majores-de-maio/
+URL:https://lykeion.pt/e/apresentacao-de-livro-os-majores-de-maio-a4a85.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:bolonha-e-milao-exposicao-revolucoes-guine-bissau-angola-e-p-6fb40-2026
- -12-29@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
+ -12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
 SUMMARY:Bolonha e Milão: Exposição “Revoluções. Guiné-Bissau\, Ango
  la e Portugal (1969-1974)
 LOCATION:Camões - Instituto da Cooperação e da Língua
@@ -30,21 +41,31 @@ URL:https://lykeion.pt/e/bolonha-e-milao-exposicao-revolucoes-guine-bissau-
  angola-e-p-6fb40.html
 END:VEVENT
 BEGIN:VEVENT
+UID:call-for-full-papers-2-o-congresso-internacional-fibentech-bb266-2026-1
+ 2-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:Call for Full Papers: 2.º Congresso Internacional Fibentech
+LOCATION:Departamento de Ciências Médicas\, Covilhã
+DESCRIPTION:https://www.ubi.pt/Evento/24282
+URL:https://lykeion.pt/e/call-for-full-papers-2-o-congresso-internacional-f
+ ibentech-bb266.html
+END:VEVENT
+BEGIN:VEVENT
 UID:botanica-em-destaque-no-requisite-e-leia-da-biblioteca-da-fa-bdbbe-2026
- -12-29@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
+ -12-30@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
 SUMMARY:«Botânica» em destaque no Requisite e Leia da Biblioteca da Facu
  ldade de Ciências da Saúde
-LOCATION:Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais\, Cov
- ilhã
+LOCATION:Departamento de Ciências Médicas\, Covilhã
 DESCRIPTION:https://www.ubi.pt/Evento/24256
 URL:https://lykeion.pt/e/botanica-em-destaque-no-requisite-e-leia-da-biblio
  teca-da-fa-bdbbe.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bibliotecas-ips-exposicoes-patentes-6f8a9-2026-12-31@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T131500
 SUMMARY:Bibliotecas IPS | Exposições patentes
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -54,7 +75,7 @@ URL:https://lykeion.pt/e/bibliotecas-ips-exposicoes-patentes-6f8a9.html
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-publicas-de-mestrado-e3dc2-2026-12-31@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20261231T090000
 SUMMARY:Provas Públicas de Mestrado
 LOCATION:Escola Superior de Tecnologia e Gestão\, Felgueiras
@@ -65,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pequenas-arvores-grandes-descobertas-um-seminario-dinamizado-3e5d1-2027
  -01-04@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T093000
 SUMMARY:Pequenas «Árvores»\, Grandes Descobertas: Um seminário dinamiza
  do por estudantes
@@ -79,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:small-trees-big-discoveries-student-led-seminar-a42a1-2027-01-04@lagend
  a.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270104T093000
 SUMMARY:Small «Trees»\, Big Discoveries: Student-Led Seminar
 LOCATION:Instituto Politécnico da Lusofonia
@@ -91,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-joana-simoes-carvalho-acompanhamento-t-7038b-2027
  -01-06@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T100000
 SUMMARY:Provas de mestrado de Joana Simões Carvalho — Acompanhamento Té
  cnico da Cultura da Batata (Solanum tuberosum L.):Desenvolvimento\, Produt
@@ -105,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-tiago-andre-querido-nicolau-implementa-e07a6-2027
  -01-06@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Provas de mestrado de Tiago André Querido Nicolau — Implementati
  on and ISO 15189 Accreditation of a Clinical Genetic Testing for Familial 
@@ -118,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:palestra-equipa-ualg-biodiversidade-e-alteracoes-climaticas-73b17-2027-
  01-07@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T092000
 SUMMARY:Palestra Equipa UAlg «Biodiversidade e alterações climáticas: u
  m relação em risco»
@@ -129,9 +150,20 @@ URL:https://lykeion.pt/e/palestra-equipa-ualg-biodiversidade-e-alteracoes-c
  limaticas-73b17.html
 END:VEVENT
 BEGIN:VEVENT
+UID:mercadinhos-f18c6-2027-01-10@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270110T100000
+SUMMARY:Mercadinhos da margem esquerda
+LOCATION:UC Exploratório - Centro Ciência Viva da Universidade de Coimbra
+ \, Coimbra
+DESCRIPTION:https://www.exploratorio.pt/com-dia-e-hora-marcada/mercadinhos-
+ da-margem-esquerda
+URL:https://lykeion.pt/e/mercadinhos-f18c6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:bioinformatics-analysis-of-biological-sequences-2026-2027-194a3-2027-01
  -11@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270111T090000
 SUMMARY:Bioinformatics analysis of biological sequences 2026-2027
 LOCATION:Centro de Ecologia Evolução e Alterações Ambientais
@@ -142,7 +174,7 @@ URL:https://lykeion.pt/e/bioinformatics-analysis-of-biological-sequences-20
 END:VEVENT
 BEGIN:VEVENT
 UID:introducao-pratica-a-ia-na-gestao-ambiental-29125-2027-01-12@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Introdução Prática à IA na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -154,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-mafalda-filipa-povoa-monteiro-fast-fas-50f46-2027
  -01-13@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270113T113000
 SUMMARY:Provas de mestrado de Mafalda Filipa Póvoa Monteiro — Fast Fashi
  on e Sustentabilidade Ambiental: Desafios e Caminhos para a Economia Circu
@@ -167,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vanesa-trivino-beyond-construction-and-biology-an-emergentis-55983-2027
  -01-15@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270115T100000
 SUMMARY:Vanesa Triviño // Beyond Construction and Biology: An Emergentist 
  Account of Sex-Gender Classes
@@ -179,7 +211,7 @@ URL:https://lykeion.pt/e/vanesa-trivino-beyond-construction-and-biology-an-
 END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-de-terapia-do-riso-2bdab-2027-01-16@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270116T130000
 SUMMARY:Aula Aberta de Terapia do Riso
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -188,21 +220,19 @@ DESCRIPTION:https://www.unips.pt/eventos/aula-aberta-de-terapia-do-riso-ins
 URL:https://lykeion.pt/e/aula-aberta-de-terapia-do-riso-2bdab.html
 END:VEVENT
 BEGIN:VEVENT
-UID:aplicar-principios-de-microbiologia-alimentar-6e007-2027-01-18@lagenda.
- pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20270118T210000
-SUMMARY:Aplicar princípios de microbiologia alimentar
-LOCATION:Centro de Formação Profissional para o Sector Alimentar\, Odivel
- as
-DESCRIPTION:https://www.cfpsa.pt/courses/show/18195.html?order_by=-1
-URL:https://lykeion.pt/e/aplicar-principios-de-microbiologia-alimentar-6e00
- 7.html
+UID:manhas-de-ciencia-093f1-2027-01-16@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+SUMMARY:Manhãs de Ciência
+LOCATION:Centro Ciência Viva do Algarve\, Faro
+DESCRIPTION:https://reservas.ccvalg.pt/pt-pt/publico-geral/oficinas-de-cien
+ cia/manhas-de-ciencia
+URL:https://lykeion.pt/e/manhas-de-ciencia-093f1.html
 END:VEVENT
 BEGIN:VEVENT
 UID:introduction-to-remote-sensing-of-the-environment-a-practica-4c032-2027
  -01-18@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270118T090000
 SUMMARY:Introduction to remote sensing of the environment: a practical cour
  se 2026-2027
@@ -215,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:morphological-and-functional-differences-between-native-and-b7a69-2027-
  01-19@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T110000
 SUMMARY:Morphological and functional differences between native and invasiv
  e populations of Oenothera drummondii
@@ -229,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-em-historia-da-arte-especialidade-em-d4a6f-2027-
  01-19@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270119T170000
 SUMMARY:Provas de doutoramento em História da Arte / Especialidade em Hist
  ória da Arte de Maria da Luz Quintão de Jesus Pinheiro — Do Estudo da 
@@ -242,7 +272,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-em-historia-da-arte-especia
 END:VEVENT
 BEGIN:VEVENT
 UID:117-o-cafe-de-ciencia-93f29-2027-01-22@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T213000
 SUMMARY:117.º Café de Ciência
 LOCATION:Centro Ciência Viva de Bragança\, Bragança
@@ -251,9 +281,21 @@ DESCRIPTION:https://braganca.cienciaviva.pt/18009/117-_-cafe-de-ciencia---2
 URL:https://lykeion.pt/e/117-o-cafe-de-ciencia-93f29.html
 END:VEVENT
 BEGIN:VEVENT
+UID:a-educacao-ambiental-critica-em-livros-didaticos-de-ciencias-21427-2027
+ -01-22@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T153000
+SUMMARY:A Educação Ambiental Crítica em Livros Didáticos de Ciências
+LOCATION:Centro de Investigação em Educação\, Braga
+DESCRIPTION:https://cied.uminho.pt/evento-conferencia/a-educacao-ambiental-
+ critica-em-livros-didaticos-de-ciencias/
+URL:https://lykeion.pt/e/a-educacao-ambiental-critica-em-livros-didaticos-d
+ e-ciencias-21427.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ciclo-de-seminarios-inovacao-por-meio-de-aliancas-com-povos-7f107-2027-
  01-26@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270126T183000
 SUMMARY:Ciclo de Seminários | Inovação por Meio de Alianças com Povos e
   Comunidades Tradicionais na Amazónia
@@ -266,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carlos-tadashi-kunioka-ecologia-e-2413c-2027-
  01-27@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Provas de doutoramento de Carlos Tadashi Kunioka — Ecologia e Sa
  úde Ambiental
@@ -278,7 +320,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-karina-patricia-cassua-marques-mendes-65af2-2027-
  01-27@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Provas de mestrado de Karina Patrícia Cassua Marques Mendes: Lic.
  ª Karina Patrícia Cassua Marques Mendes
@@ -293,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco-safety-speed-talks-regulamento-ppwr-novas-regras-para-as-0c3d4-2027
  -01-28@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T100000
 SUMMARY:Eco & Safety Speed Talks – Regulamento PPWR: Novas Regras para as
   Embalagens
@@ -305,7 +347,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-mestrado-de-fernanda-eugenia-puga-de-magalhaes-a-e-5116d-2027
  -02-01@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:Provas de mestrado de Fernanda Eugénia Puga de Magalhães — A ev
  olução do sistema viário em Braga: desde a cidade romana à cidade mode
@@ -319,7 +361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-everaldo-correia-de-lima-junior-ec-3eba2-2027
  -02-03@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:Provas de doutoramento de Everaldo Correia de Lima Júnior — Ecol
  ogia e Saúde Ambiental
@@ -331,7 +373,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cursos-livres-grandes-narrativas-de-africa-modulo-ii-a8c09-2027-02-05@l
  agenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270205T180000
 SUMMARY:Cursos Livres: Grandes Narrativas de África – Módulo II
 LOCATION:Centro Nacional de Cultura\, Misericórdia
@@ -342,7 +384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-alberto-correa-blaite-estudo-sobre-97fc4-2027
  -02-05@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Provas de doutoramento de Alberto Correa Blaite — Estudo Sobre a 
  Evolução das Redes de Companhias Aéreas
@@ -354,7 +396,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-alberto-correa-blaite-es
 END:VEVENT
 BEGIN:VEVENT
 UID:microbiologia-para-os-nao-microbiologos-e27da-2027-02-15@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:Microbiologia para os não Microbiólogos
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -365,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cursos-livres-arquitetos-modernistas-da-geracao-de-90-fd522-2027-02-16@
  lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270216T183000
 SUMMARY:Cursos Livres: Arquitetos Modernistas da Geração de ’90
 LOCATION:Centro Nacional de Cultura\, Misericórdia
@@ -374,19 +416,9 @@ URL:https://lykeion.pt/e/cursos-livres-arquitetos-modernistas-da-geracao-de
  -90-fd522.html
 END:VEVENT
 BEGIN:VEVENT
-UID:encontros-de-investigacao-2027-202ed-2027-02-19@lagenda.pt
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Lisbon:20270219T084500
-SUMMARY:Encontros de Investigação 2027
-LOCATION:Instituto Português de Oncologia Francisco Gentil
-DESCRIPTION:https://www.ipolisboa.min-saude.pt/noticias/encontros-de-invest
- igacao-2027/
-URL:https://lykeion.pt/e/encontros-de-investigacao-2027-202ed.html
-END:VEVENT
-BEGIN:VEVENT
 UID:provas-de-doutoramento-de-eduardo-henrique-bastos-motta-ecol-1320e-2027
  -02-20@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:Provas de doutoramento de Eduardo Henrique Bastos Motta — Ecologi
  a e Saúde Ambiental
@@ -398,7 +430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gestao-da-seguranca-em-ambiente-industrial-e-construcao-c7670-2027-02-2
  3@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Gestão da Segurança em Ambiente Industrial e Construção
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -410,7 +442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:prova-publica-de-mestrado-em-seguranca-e-higiene-no-trabalho-43c74-2027
  -02-25@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270225T100000
 SUMMARY:Prova Pública de Mestrado em Segurança e Higiene no Trabalho
 LOCATION:Instituto Politécnico de Setúbal\, Setúbal
@@ -421,7 +453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-dealing-with-the-past-in-transitional-societies-ex-86b00-2027
  -03-07@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T120000
 SUMMARY:Seminário: Dealing With the Past in Transitional Societies: Examin
  ing the Processes in Colombia\, Nepal and South Africa
@@ -434,7 +466,7 @@ URL:https://lykeion.pt/e/seminario-dealing-with-the-past-in-transitional-so
 END:VEVENT
 BEGIN:VEVENT
 UID:ia-avancada-na-gestao-ambiental-d242b-2027-03-10@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:IA Avançada na Gestão Ambiental
 LOCATION:CENERTEC Centro de Energia e Tecnologia\, Gondomar
@@ -443,7 +475,7 @@ URL:https://lykeion.pt/e/ia-avancada-na-gestao-ambiental-d242b.html
 END:VEVENT
 BEGIN:VEVENT
 UID:13th-mcbiology-symposium-719b8-2027-03-18@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:13th MCBiology Symposium
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
@@ -453,7 +485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-disponibiliza-novos-cadernos-cientificos-no-ambito-do-e-51c04-2027
  -03-26@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:SPSP disponibiliza novos Cadernos Científicos no âmbito do Encont
  ro “One Health
@@ -466,7 +498,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:concepts-and-applications-in-macroecology-2026-2027-431f9-2027-03-29@la
  genda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270329T090000
 SUMMARY:Concepts and Applications in Macroecology 2026-2027
 LOCATION:Centro de Ecologia Evolução e Alterações Ambientais
@@ -478,7 +510,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:from-29-mar-2027-until-02-apr-2027-faculdade-ciencias-da-uni-5dc9f-2027
  -03-29@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270329
 SUMMARY:From 29 Mar 2027 until 02 Apr 2027 Faculdade Ciências da Universid
  ade Porto (Face-to-Face) Nature-based Solutions for Ecological Restoration
@@ -492,7 +524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hands-on-functional-diversity-from-ecological-indicators-to-54b27-2027-
  05-10@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270510T090000
 SUMMARY:Hands on Functional Diversity: from Ecological Indicators to Ecosys
  tem Services 2026-2027
@@ -503,9 +535,22 @@ URL:https://lykeion.pt/e/hands-on-functional-diversity-from-ecological-indi
  cators-to-54b27.html
 END:VEVENT
 BEGIN:VEVENT
+UID:30th-congress-ebcog-european-congress-of-obstetrics-and-gyna-877a5-2027
+ -05-12@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270512T210000
+SUMMARY:30th Congress EBCOG – European Congress of Obstetrics and Gynaeco
+ logy
+LOCATION:Sociedade Portuguesa de Obstetrícia e Medicina Materno-Fetal
+DESCRIPTION:https://www.spommf.pt/evento/30th-congress-ebcog-european-congr
+ ess-of-obstetrics-and-gynaecology/
+URL:https://lykeion.pt/e/30th-congress-ebcog-european-congress-of-obstetric
+ s-and-gyna-877a5.html
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-techniques-in-the-21st-century-2026-2027-e7e17-2027-05-14@lagend
  a.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270514T090000
 SUMMARY:Museum Techniques in the 21st Century 2026-2027
 LOCATION:Centro de Ecologia Evolução e Alterações Ambientais
@@ -517,7 +562,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:advances-in-the-population-ecology-of-stream-d84ff-2027-05-17@lagenda.p
  t
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270517
 SUMMARY:Advances in the Population Ecology of Stream...
 LOCATION:Universidade de Évora\, Évora
@@ -528,7 +573,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:insights-into-functional-genomics-exploring-phenotype-evolut-66ec7-2027
  -05-17@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270517T093000
 SUMMARY:Insights into functional genomics: Exploring Phenotype Evolution in
   Non-Model Organisms
@@ -542,7 +587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:policrisis-horizons-and-directions-for-sustainable-futures-a-19ad4-2027
  -05-17@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270517T093000
 SUMMARY:Policrisis\, Horizons and Directions for sustainable futures - A So
  cio-Ecological toolkit for impactful doctoral research 2026-2027
@@ -556,7 +601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:strategies-for-citizen-engagement-in-science-communication-2-48406-2027
  -05-21@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270521T100000
 SUMMARY:Strategies for citizen engagement in science communication 2026-202
  7
@@ -569,7 +614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:landscape-ecology-a-toolbox-to-understand-patterns-processes-63777-2027
  -05-24@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270524T210000
 SUMMARY:Landscape ecology: a toolbox to understand patterns\, processes\, a
  nd dynamics in rural landscapes
@@ -583,7 +628,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:museum-techniques-in-the-21st-century-2026-2027-e7e17-2027-06-14@lagend
  a.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270614T090000
 SUMMARY:Museum Techniques in the 21st Century 2026-2027
 LOCATION:Centro de Ecologia Evolução e Alterações Ambientais
@@ -595,7 +640,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:15-06-2027-18-06-2027-conferencia-internacional-world-ecolog-aedce-2027
  -06-15@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T170000
 SUMMARY:Conferência Internacional World-Ecology 2027 | Call for Papers 15 
  junho 2027 Gratuito Universidade de Coimbra
@@ -609,7 +654,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:strategies-for-citizen-engagement-in-science-communication-2-48406-2027
  -06-21@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270621T100000
 SUMMARY:Strategies for citizen engagement in science communication 2026-202
  7
@@ -618,5 +663,19 @@ DESCRIPTION:https://www.ce3c.pt/en/agenda/advanced-courses/strategies-for-c
  itizen-engagement-in-science-communication-2026-2027
 URL:https://lykeion.pt/e/strategies-for-citizen-engagement-in-science-commu
  nication-2-48406.html
+END:VEVENT
+BEGIN:VEVENT
+UID:introduction-to-genomic-data-analysis-from-raw-data-to-varia-9a8cc-2027
+ -06-28@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270628T093000
+SUMMARY:Introduction to genomic data analysis: from raw data to variant dis
+ covery
+LOCATION:Centro de Investigação em Biodiversidade e Recursos Genéticos\,
+  Porto
+DESCRIPTION:https://cibio.up.pt/en/events/introduction-to-genomic-data-anal
+ ysis-from-raw-data-to-variant-discovery-2/
+URL:https://lykeion.pt/e/introduction-to-genomic-data-analysis-from-raw-dat
+ a-to-varia-9a8cc.html
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:cuidin-2-0-avaliar-saude-mental-dos-cuidadores-informais-3f479-2027-01-
  16@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:CuidIn 2.0: Avaliar saúde mental dos cuidadores informais
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -20,7 +20,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esac-auditorio-principal-bloco-e-seminario-tecnico-de-viticu-3f3e5-2027
  -01-21@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Lisbon:20270121T090000
 SUMMARY:ESAC\, Auditório principal (Bloco E) Seminário Técnico de Viticu
  ltura: Sanidade na Vinha – Vetores\, Vírus\, Nemátodes e Doenças do L
@@ -32,9 +32,47 @@ URL:https://lykeion.pt/e/esac-auditorio-principal-bloco-e-seminario-tecnico
  -de-viticu-3f3e5.html
 END:VEVENT
 BEGIN:VEVENT
+UID:21-01-2027-22-01-2027-ii-congresso-internacional-de-enfermag-dd8e7-2027
+ -01-21@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:II Congresso Internacional de Enfermagem de Saúde Infantil e Pedi
+ átrica - Garantir Direitos\, Humanizar Cuidados\, Transformar Vidas Congr
+ esso Internacional dedicado à Enfermagem d
+LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/eseuc/agenda/ii-congresso-internacional-enf-s
+ aude-infantil-pediatrica/
+URL:https://lykeion.pt/e/21-01-2027-22-01-2027-ii-congresso-internacional-d
+ e-enfermag-dd8e7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Lisbon:20270122T093000
+SUMMARY:Congresso: Direito da Saúde em Transição
+LOCATION:Centro de Direito Biomédico\, Coimbra
+DESCRIPTION:https://centrodedireitobiomedico.org/curso/congresso-direito-da
+ -saude-em-transicao/32/
+URL:https://lykeion.pt/e/congresso-direito-da-saude-em-transicao-9335d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:03-02-2027-05-02-2027-iv-congresso-internacional-de-enfermag-c7c83-2027
+ -02-03@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270203
+SUMMARY:IV Congresso Internacional de Enfermagem Médico-Cirúrgica Cuidar 
+ com Inovação: Tecnologia\, Evidência e Humanização na Resposta à Com
+ plexidade…
+LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/eseuc/agenda/iv-congresso-internacional-de-en
+ fermagem-medico-cirurgica-cuidar-com-inovacao/
+URL:https://lykeion.pt/e/03-02-2027-05-02-2027-iv-congresso-internacional-d
+ e-enfermag-c7c83.html
+END:VEVENT
+BEGIN:VEVENT
 UID:longevidade-e-saude-oral-comunitaria-intervencao-em-odontoge-23014-2027
  -02-18@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Longevidade e Saúde Oral Comunitária: Intervenção em Odontogeri
  atria no Grande Porto
@@ -47,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -59,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:oncofem-2027-congresso-luso-brasileiro-de-oncologia-feminina-182b4-2027
  -03-12@lagenda.pt
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:OncoFem 2027 – Congresso Luso-Brasileiro de Oncologia Feminina
 LOCATION:Sociedade Portuguesa de Genética Humana\, Coimbra
@@ -67,5 +105,32 @@ DESCRIPTION:https://spgh.net/oncofem-2027-congresso-luso-brasileiro-de-onco
  logia-feminina/
 URL:https://lykeion.pt/e/oncofem-2027-congresso-luso-brasileiro-de-oncologi
  a-feminina-182b4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1o-forum-internacional-de-investigacao-de-enfermagem-em-doen-55a9e-2027
+ -04-13@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270413
+SUMMARY:1o Forúm Internacional de Investigação de Enfermagem em Doente C
+ rítico
+LOCATION:Sociedade Portuguesa de Enfermagem em Doente Crítico\, Coimbra
+DESCRIPTION:https://spedc.pt/event/1o-forum-internacional-de-investigacao-d
+ e-enfermagem-em-doente-critico/
+URL:https://lykeion.pt/e/1o-forum-internacional-de-investigacao-de-enfermag
+ em-em-doen-55a9e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:16-06-2027-18-06-2027-v-congresso-internacional-de-enfermage-096c3-2027
+ -06-16@lagenda.pt
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:V Congresso Internacional de Enfermagem de Reabilitação: Promoven
+ do capacidades\, transformando vidas Três dias dedicados à partilha de c
+ onhecimento\, à inovação e ao futuro da Enf
+LOCATION:Escola Superior de Enfermagem de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/eseuc/agenda/v-congresso-internacional-de-enf
+ ermagem-de-reabilitacao/
+URL:https://lykeion.pt/e/16-06-2027-18-06-2027-v-congresso-internacional-de
+ -enfermage-096c3.html
 END:VEVENT
 END:VCALENDAR
