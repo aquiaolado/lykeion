@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SPDV (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:1-o-congresso-meetderma-c83f3-2027-01-15@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T090000
+SUMMARY:1.º Congresso MeetDerma
+LOCATION:Sociedade Portuguesa de Dermatologia e Venereologia
+DESCRIPTION:https://www.spdv.pt/_1o_congresso_meetderma
+URL:https://lykeion.pt/e/1-o-congresso-meetderma-c83f3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:30th-annual-meeting-of-the-european-dermatology-forum-14c82-2027-01-15@
+ lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T090000
+SUMMARY:30th Annual Meeting of the European Dermatology Forum
+LOCATION:Sociedade Portuguesa de Dermatologia e Venereologia
+DESCRIPTION:https://www.spdv.pt/_30th_annual_meeting_of_the_european_dermat
+ ology_forum
+URL:https://lykeion.pt/e/30th-annual-meeting-of-the-european-dermatology-fo
+ rum-14c82.html
+END:VEVENT
+BEGIN:VEVENT
+UID:30th-annual-meeting-of-the-european-dermatology-forum-14c82-2027-01-21@
+ lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270121T090000
+SUMMARY:30th Annual Meeting of the European Dermatology Forum
+LOCATION:Sociedade Portuguesa de Dermatologia e Venereologia
+DESCRIPTION:https://www.spdv.pt/_30th_annual_meeting_of_the_european_dermat
+ ology_forum
+URL:https://lykeion.pt/e/30th-annual-meeting-of-the-european-dermatology-fo
+ rum-14c82.html
+END:VEVENT
+END:VCALENDAR

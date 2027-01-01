@@ -6,8 +6,40 @@ X-WR-CALNAME:Congressos de ciências exatas e naturais (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:call-for-full-papers-2-o-congresso-internacional-fibentech-bb266-2027-0
+ 1-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Call for Full Papers: 2.º Congresso Internacional Fibentech
+LOCATION:Departamento de Arquitetura\, Covilhã
+DESCRIPTION:https://www.ubi.pt/Evento/24282
+URL:https://lykeion.pt/e/call-for-full-papers-2-o-congresso-internacional-f
+ ibentech-bb266.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencia-internacional-natureza-em-rede-89b95-2027-01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Conferência Internacional – Natureza em Rede
+LOCATION:Auditório do Parque Natural do Vale do Guadiana\, em Mértola\, S
+ antiago do Cacém
+DESCRIPTION:https://www.cm-santiagocacem.pt/evento/conferencia-internaciona
+ l-natureza-em-rede/
+URL:https://lykeion.pt/e/conferencia-internacional-natureza-em-rede-89b95.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-nacional-eventos-mais-proximos-624eb-2027-01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Encontro Nacional: Eventos mais próximos
+LOCATION:Sociedade Portuguesa de Química
+DESCRIPTION:https://www.spq.pt
+URL:https://lykeion.pt/e/encontro-nacional-eventos-mais-proximos-624eb.html
+END:VEVENT
+BEGIN:VEVENT
 UID:prp-summit-2027-600cf-2027-01-06@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270106T093000
 SUMMARY:PRP Summit 2027
 LOCATION:Instituto Politécnico de Viseu\, Viseu
@@ -17,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:first-lisbon-research-workshop-on-economics-and-econometrics-92dae-2027
  -01-07@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:First Lisbon Research Workshop on Economics and Econometrics of Edu
  cation
@@ -27,20 +59,31 @@ URL:https://lykeion.pt/e/first-lisbon-research-workshop-on-economics-and-ec
  onometrics-92dae.html
 END:VEVENT
 BEGIN:VEVENT
-UID:forum-cafe-forum-de-jovens-investigadores-cbdcf-2027-01-15@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20270115T130000
-SUMMARY:Fórum Café - Fórum de Jovens Investigadores
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/forum-cafe-2027-01-15
-URL:https://lykeion.pt/e/forum-cafe-forum-de-jovens-investigadores-cbdcf.ht
- ml
+UID:symposium-d06c6-2027-01-07@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Symposium
+LOCATION:Departamento de Matemática (DM)
+DESCRIPTION:https://symposium.math.tecnico.ulisboa.pt
+URL:https://lykeion.pt/e/symposium-d06c6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-como-usar-a-inteligencia-artificial-na-investigacao-45b90-2027
+ -01-13@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270113T110000
+SUMMARY:Encontro: Como Usar a Inteligência Artificial na Investigação Ci
+ entífica sem Comprometer a Ética
+LOCATION:Faculdade de Desporto da Universidade do Porto\, Porto
+DESCRIPTION:https://www.up.pt/eventos/event/como-usar-a-inteligencia-artifi
+ cial-na-investigaca
+URL:https://lykeion.pt/e/encontro-como-usar-a-inteligencia-artificial-na-in
+ vestigacao-45b90.html
 END:VEVENT
 BEGIN:VEVENT
 UID:second-lisbon-research-workshop-on-economics-statistics-and-f3d08-2027-
  01-18@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Second Lisbon Research Workshop on Economics\, Statistics and Econo
  metrics of Education
@@ -51,7 +94,7 @@ URL:https://lykeion.pt/e/second-lisbon-research-workshop-on-economics-stati
 END:VEVENT
 BEGIN:VEVENT
 UID:6th-one-day-meeting-on-dynamical-systems-3bb7e-2027-01-19@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:6th One Day Meeting on Dynamical Systems
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -62,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lneg-participa-no-winter-meeting-2027-do-inesc-brussels-hub-e55b1-2027-
  01-20@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:LNEG participa no Winter Meeting 2027 do INESC Brussels HUB
 LOCATION:Laboratório Nacional de Energia e Geologia
@@ -73,7 +116,7 @@ URL:https://lykeion.pt/e/lneg-participa-no-winter-meeting-2027-do-inesc-bru
 END:VEVENT
 BEGIN:VEVENT
 UID:combinatorial-game-theory-colloquium-ii-b41af-2027-01-25@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Combinatorial Game Theory Colloquium II
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -82,7 +125,7 @@ URL:https://lykeion.pt/e/combinatorial-game-theory-colloquium-ii-b41af.html
 END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-da-eli-santo-tirso-trofa-099a6-2027-01-27@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:IV Jornadas da ELI Santo Tirso/Trofa
 LOCATION:Unidade Hospitalar de Famalicão\, Vila Nova de Famalicão
@@ -93,7 +136,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-conference-ethics-in-the-eu-ai-act-4fb5e-2027-01-29@lagen
  da.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:International Conference | 'Ethics in the EU AI Act'
 LOCATION:Centro de Estudos e Investigação em Direito
@@ -103,30 +146,8 @@ URL:https://lykeion.pt/e/international-conference-ethics-in-the-eu-ai-act-4
  fb5e.html
 END:VEVENT
 BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-10@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20270210T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
-END:VEVENT
-BEGIN:VEVENT
-UID:xxxiv-coloquio-da-afirse-portugal-1dbd0-2027-02-12@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20270212T130000
-SUMMARY:XXXIV Colóquio da AFIRSE Portugal
-LOCATION:Unidade de Investigação e Desenvolvimento em Educação e Forma
- ção
-DESCRIPTION:https://www.ie.ulisboa.pt/evento/afirse2026-para-uma-educacao-h
- umanizadora
-URL:https://lykeion.pt/e/xxxiv-coloquio-da-afirse-portugal-1dbd0.html
-END:VEVENT
-BEGIN:VEVENT
 UID:microscopy-symposium-2027-ecr-edition-6c7ed-2027-02-26@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:Microscopy Symposium 2027 – ECR Edition
 LOCATION:ITQB NOVA\, Oeiras
@@ -137,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:swisstext-is-switzerland-s-leading-conference-on-natural-lan-cba7d-2027
  -03-01@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:SwissText is Switzerland's leading conference on Natural Language P
  rocessing\, Language Technology\, and related AI research. Submission dead
@@ -149,7 +170,7 @@ URL:https://lykeion.pt/e/swisstext-is-switzerland-s-leading-conference-on-n
 END:VEVENT
 BEGIN:VEVENT
 UID:13th-mcbiology-symposium-719b8-2027-03-18@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:13th MCBiology Symposium
 LOCATION:i3S – Instituto de Investigação e Inovação em Saúde\, Porto
@@ -159,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spsp-disponibiliza-novos-cadernos-cientificos-no-ambito-do-e-51c04-2027
  -03-26@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:SPSP disponibiliza novos Cadernos Científicos no âmbito do Encont
  ro “One Health
@@ -171,7 +192,7 @@ URL:https://lykeion.pt/e/spsp-disponibiliza-novos-cadernos-cientificos-no-a
 END:VEVENT
 BEGIN:VEVENT
 UID:17-o-encontro-nacional-de-quimica-fisica-faef1-2027-03-30@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:17.º Encontro Nacional de Química Física
 LOCATION:Sociedade Portuguesa de Química
@@ -182,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unforseen-paths-symposium-transcending-boundaries-and-sharin-a430f-2027
  -04-05@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Unforseen Paths Symposium – Transcending Boundaries and Sharing C
  ritical Approaches to Architectural Heritage – took place on 5th April
@@ -197,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:12th-international-conference-on-internet-of-things-big-data-7f40a-2027
  -04-18@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:12th International Conference on Internet of Things\, Big Data and 
  Security
@@ -210,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:22nd-international-conference-on-evaluation-of-novel-approac-38281-2027
  -04-20@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:22nd International Conference on Evaluation of Novel Approaches to 
  Software Engineering
@@ -223,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:30th-congress-ebcog-european-congress-of-obstetrics-and-gyna-877a5-2027
  -05-12@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270512T210000
 SUMMARY:30th Congress EBCOG – European Congress of Obstetrics and Gynaeco
  logy
@@ -235,7 +256,7 @@ URL:https://lykeion.pt/e/30th-congress-ebcog-european-congress-of-obstetric
 END:VEVENT
 BEGIN:VEVENT
 UID:2nd-workshop-on-arc-routing-problems-e20d4-2027-05-22@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270522
 SUMMARY:2nd Workshop on Arc Routing Problems
 LOCATION:Centro de Matematica Aplicada à Previsão e Decisão Económica
@@ -243,9 +264,22 @@ DESCRIPTION:https://cemapre.iseg.ulisboa.pt/events/event.php?id=162
 URL:https://lykeion.pt/e/2nd-workshop-on-arc-routing-problems-e20d4.html
 END:VEVENT
 BEGIN:VEVENT
+UID:16th-edsi-annual-conference-human-centric-and-ai-enabled-sup-470de-2027
+ -06-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:16th EDSI Annual Conference - Human-Centric and AI-Enabled Supply C
+ hains
+LOCATION:Centre for Research in Management & Economics (CEGE)\, Porto
+DESCRIPTION:https://cege.cpsbe.porto.ucp.pt/events/16th-edsi-annual-confere
+ nce-human-centric-and-ai-enabled-supply-chains
+URL:https://lykeion.pt/e/16th-edsi-annual-conference-human-centric-and-ai-e
+ nabled-sup-470de.html
+END:VEVENT
+BEGIN:VEVENT
 UID:v-conferencia-internacional-de-politicas-publicas-e-ciencia-1901c-2027-
  06-01@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270601
 SUMMARY:V Conferência Internacional de Políticas Públicas e Ciência de 
  Dados já tem data e local marcados
@@ -256,17 +290,45 @@ URL:https://lykeion.pt/e/v-conferencia-internacional-de-politicas-publicas-
  e-ciencia-1901c.html
 END:VEVENT
 BEGIN:VEVENT
+UID:i-jornadas-enfermagem-de-reabilitacao-prescricao-de-exercici-cc563-2027
+ -06-14@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270614T083000
+SUMMARY:I Jornadas Enfermagem de Reabilitação: Prescrição de exercício
+  físico
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/i-jornadas-enfermagem-reabili
+ tacao/
+URL:https://lykeion.pt/e/i-jornadas-enfermagem-de-reabilitacao-prescricao-d
+ e-exercici-cc563.html
+END:VEVENT
+BEGIN:VEVENT
 UID:15-06-2027-18-06-2027-conferencia-internacional-world-ecolog-aedce-2027
  -06-15@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T170000
 SUMMARY:Conferência Internacional World-Ecology 2027 | Call for Papers 15 
- junho 2027 Gratuito Universidade de Coimbra
+ junho Gratuito Universidade de Coimbra
 LOCATION:Faculdade de Ciências e Tecnologia da Universidade de Coimbra\, C
  oimbra
 DESCRIPTION:https://www.uc.pt/fctuc/dcv/eventos/conferencia-internacional-w
  orld-ecology-2027-call-for-papers/
 URL:https://lykeion.pt/e/15-06-2027-18-06-2027-conferencia-internacional-wo
  rld-ecolog-aedce.html
+END:VEVENT
+BEGIN:VEVENT
+UID:on-the-21st-of-june-istar-will-host-the-istars-research-day-78509-2027-
+ 06-21@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270621T090000
+SUMMARY:On the 21st of June ISTAR Will Host the ISTAR’s Research Day Meet
+ ing
+LOCATION:Centro de Investigação em Ciências da Informação Tecnologias 
+ e Arquitetura
+DESCRIPTION:https://istar.iscte-iul.pt/news-posts/on-the-21st-of-june-istar
+ -will-host-the-istars-research-day-meeting/
+URL:https://lykeion.pt/e/on-the-21st-of-june-istar-will-host-the-istars-res
+ earch-day-78509.html
 END:VEVENT
 END:VCALENDAR

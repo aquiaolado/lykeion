@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:classics-in-the-public-sphere-education-outreach-and-engagem-6b1b8-2027
  -04-03@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:Classics in the Public Sphere: Education\, Outreach and Engagement 
  CFP
@@ -20,12 +20,25 @@ URL:https://lykeion.pt/e/classics-in-the-public-sphere-education-outreach-a
 END:VEVENT
 BEGIN:VEVENT
 UID:coloquio-de-homenagem-a-vanda-anastacio-65f99-2027-04-07@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Colóquio de Homenagem a Vanda Anastácio
 LOCATION:Centro de Estudos Clássicos
 DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/coloquio-de-hom
  enagem-a-vanda-anastacio/
 URL:https://lykeion.pt/e/coloquio-de-homenagem-a-vanda-anastacio-65f99.html
+END:VEVENT
+BEGIN:VEVENT
+UID:quando-a-infancia-esta-em-risco-da-grecia-antiga-aos-nossos-b5690-2027-
+ 05-27@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270527T183000
+SUMMARY:Quando a infância está em risco: da Grécia Antiga aos nossos dia
+ s
+LOCATION:Centro de Estudos Clássicos
+DESCRIPTION:https://centroclassicos.letras.ulisboa.pt/event/quando-a-infanc
+ ia-esta-em-risco-da-grecia-antiga-aos-nossos-dias/
+URL:https://lykeion.pt/e/quando-a-infancia-esta-em-risco-da-grecia-antiga-a
+ os-nossos-b5690.html
 END:VEVENT
 END:VCALENDAR

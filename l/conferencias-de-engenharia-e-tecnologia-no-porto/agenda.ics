@@ -7,34 +7,52 @@ X-WR-CALNAME:Conferências e seminários de engenharia e tecnologia no Port
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-100-anos-da-faculdade-de-engenharia-1926-2026-19-d-ba4ec-2026
- -12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T083000
-SUMMARY:Exposição 100 anos da Faculdade de Engenharia (1926 – 2026) | 1
- 9 de novembro a 31 de dezembro
-LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
-DESCRIPTION:https://www.up.pt/eventos/event/exposicao-100-anos-da-faculdade
- -de-engenharia-1926
-URL:https://lykeion.pt/e/exposicao-100-anos-da-faculdade-de-engenharia-1926
- -2026-19-d-ba4ec.html
+UID:exposicao-estacao-clareira-de-isabel-carvalho-e-gas-cohen-e6b61-2027-01
+ -08@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Exposição | 'Estação Clareira'\, de Isabel Carvalho e Gas Cohen
+LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
+ 50408
+URL:https://lykeion.pt/e/exposicao-estacao-clareira-de-isabel-carvalho-e-ga
+ s-cohen-e6b61.html
 END:VEVENT
 BEGIN:VEVENT
-UID:eco-safety-speed-talks-regulamento-ppwr-novas-regras-para-as-0c3d4-2027
- -01-28@lagenda.pt
-DTSTAMP:20261231T000000Z
+UID:exposicao-e6b61-2027-01-08@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Exposição · Faculdade de Belas Artes da Universidade do Porto
+LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
+ 50408
+URL:https://lykeion.pt/e/exposicao-e6b61.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eco-safety-speed-talks-regulamento-ppwr-novas-regras-0c3d4-2027-01-28@l
+ agenda.pt
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270128T100000
-SUMMARY:Eco & Safety Speed Talks – Regulamento PPWR: Novas Regras para as
-  Embalagens
+SUMMARY:Eco & Safety Speed Talks – Regulamento PPWR: Novas Regras...
 LOCATION:Centro de Apoio Tecnológico à Indústria Metalomecânica\, Porto
 DESCRIPTION:https://catim.pt/eventos/eco-safety-speedtalks-regulamento-ppwr
 URL:https://lykeion.pt/e/eco-safety-speed-talks-regulamento-ppwr-novas-regr
- as-para-as-0c3d4.html
+ as-0c3d4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:encontro-de-inovacao-pedagogica-2027-5ecb6-2027-01-28@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Encontro de Inovação Pedagógica 2027
+LOCATION:Faculdade de Engenharia da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/feup/pt/noticias_geral.ver_noticia?P_NR=2
+ 04382
+URL:https://lykeion.pt/e/encontro-de-inovacao-pedagogica-2027-5ecb6.html
 END:VEVENT
 BEGIN:VEVENT
 UID:save-the-date-biotech-transfer-day-2027-from-health-innovati-3b48f-2027
  -02-17@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:Save The Date: Biotech Transfer Day 2027: From Health Innovation to
   Impact—Building a Sustainable Future
@@ -47,12 +65,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:moderacao-do-seminario-biometano-perspetivas-para-portugal-2924f-2027-0
  3-20@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:Moderação do Seminário «Biometano: Perspetivas para Portugal»
 LOCATION:CoLAB BIOREF\, Porto
 DESCRIPTION:https://www.bioref-colab.pt/pt/news-pt/seminario-biometano-ape
 URL:https://lykeion.pt/e/moderacao-do-seminario-biometano-perspetivas-para-
  portugal-2924f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:debate-sobre-os-desafios-da-automacao-na-industria-1772a-2027-06-30@lag
+ enda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270630T140000
+SUMMARY:Debate sobre os desafios da automação na indústria
+LOCATION:Institute for Systems and Computer Engineering\, Technology and Sc
+ ience\, Porto
+DESCRIPTION:https://www.inesctec.pt/pt-PT/comunicacao/noticias-e-eventos/ev
+ entos/debate-sobre-os-desafios-da-automacao-na-industria
+URL:https://lykeion.pt/e/debate-sobre-os-desafios-da-automacao-na-industria
+ -1772a.html
 END:VEVENT
 END:VCALENDAR

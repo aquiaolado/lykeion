@@ -7,9 +7,9 @@ X-WR-CALNAME:Conferências e seminários de ciências agrárias e veteriná
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:floresta-uma-experiencia-de-raiz-8dd00-2026-12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
+UID:floresta-uma-experiencia-de-raiz-8dd00-2027-01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
 SUMMARY:Floresta: Uma Experiência de Raiz
 LOCATION:Pavilhão do Conhecimento - Centro Ciência Viva\, Parque das Naç
  ões
@@ -19,7 +19,7 @@ URL:https://lykeion.pt/e/floresta-uma-experiencia-de-raiz-8dd00.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ciuhct-annual-meeting-2027-3871e-2027-01-12@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 SUMMARY:CIUHCT Annual Meeting 2027
 LOCATION:Centro Interuniversitário de História das Ciências e da Tecnolo
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:horizon-europe-info-dayscluster-6-food-bioeconomy-natural-re-ed404-2027
  -01-13@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Horizon Europe info days—Cluster 6 Food\, Bioeconomy\, Natural Re
  sources\, Agriculture and Environment
@@ -42,7 +42,7 @@ URL:https://lykeion.pt/e/horizon-europe-info-dayscluster-6-food-bioeconomy-
 END:VEVENT
 BEGIN:VEVENT
 UID:um-seminario-ruidoso-a24fd-2027-01-15@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:UM Seminário Ruidoso
 LOCATION:Lisboa
@@ -51,8 +51,20 @@ DESCRIPTION:https://artistasunidos.pt/um-seminario-ruidoso-ciclo-de-convers
 URL:https://lykeion.pt/e/um-seminario-ruidoso-a24fd.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ciclo-de-palestras-e-webinars-de-engenharia-florestal-1355b-2027-01-27@
+ lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270127T180000
+SUMMARY:Ciclo de Palestras e Webinars de Engenharia Florestal
+LOCATION:Ordem dos Engenheiros
+DESCRIPTION:https://www.ordemdosengenheiros.pt/pt/eventos/ciclo-de-palestra
+ s-e-webinars-de-engenharia-florestal/
+URL:https://lykeion.pt/e/ciclo-de-palestras-e-webinars-de-engenharia-flores
+ tal-1355b.html
+END:VEVENT
+BEGIN:VEVENT
 UID:open-day-dia-aberto-fmv-2026-0ef06-2027-05-06@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270506T140000
 SUMMARY:Open DAY / DIA Aberto FMV 2026
 LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
@@ -63,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primeira-cimeira-europeia-de-bem-estar-mental-na-medicina-ve-28d5b-2027
  -05-06@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270506
 SUMMARY:Primeira Cimeira Europeia de Bem-estar Mental na Medicina Veteriná
  ria - Faro\, 06 e 07 de maio de 2027
@@ -72,5 +84,18 @@ DESCRIPTION:https://www.omv.pt/publicacoes/agenda/primeira-cimeira-europeia
  -de-bem-estar-mental-na-medicina-veterinaria-faro-06-e-07-de-maio-de-2027
 URL:https://lykeion.pt/e/primeira-cimeira-europeia-de-bem-estar-mental-na-m
  edicina-ve-28d5b.html
+END:VEVENT
+BEGIN:VEVENT
+UID:congresso-cerimonia-de-entrega-dos-premios-cientificos-ulisb-db4d4-2027
+ -06-16@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:Congresso: Cerimónia de Entrega dos Prémios Científicos ULisboa/
+ CGD 2026
+LOCATION:Faculdade de Medicina Veterinária da Universidade de Lisboa
+DESCRIPTION:https://www.fmv.ulisboa.pt/pt/noticias/faculdade/cerimonia-de-e
+ ntrega-dos-premios-cientificos-ulisboa-cgd-2026
+URL:https://lykeion.pt/e/congresso-cerimonia-de-entrega-dos-premios-cientif
+ icos-ulisb-db4d4.html
 END:VEVENT
 END:VCALENDAR

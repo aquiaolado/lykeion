@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faculdade de Economia da Universidade de Coimbra (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:05-01-27-prova-de-doutoramento-05-janeiro-gratuito-faculdade-73754-2027
+ -01-05@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Prova de Doutoramento 05 janeiro Gratuito Faculdade de Economia da 
+ Universidade de Coimbra - Sala dos Atos
+LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/feuc/eventos/prova-de-doutoramento-168/
+URL:https://lykeion.pt/e/05-01-27-prova-de-doutoramento-05-janeiro-gratuito
+ -faculdade-73754.html
+END:VEVENT
+BEGIN:VEVENT
+UID:07-01-27-prova-de-doutoramento-07-janeiro-gratuito-faculdade-2449a-2027
+ -01-07@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Prova de Doutoramento 07 janeiro Gratuito Faculdade de Economia da 
+ Universidade de Coimbra - Sala dos Atos
+LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/feuc/eventos/prova-de-doutoramento-169/
+URL:https://lykeion.pt/e/07-01-27-prova-de-doutoramento-07-janeiro-gratuito
+ -faculdade-2449a.html
+END:VEVENT
+END:VCALENDAR

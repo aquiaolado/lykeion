@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UNL GHTM (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ttp12-2027-abstract-submission-open-until-31-march-545b3-2027-03-31@lag
+ enda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:TTP12 2027: Abstract Submission Open Until 31 March
+LOCATION:Saúde Global e Medicina Tropical
+DESCRIPTION:https://ghtm.ihmt.unl.pt/ttp12-2027-abstract-submission-open-un
+ til-31-march/
+URL:https://lykeion.pt/e/ttp12-2027-abstract-submission-open-until-31-march
+ -545b3.html
+END:VEVENT
+END:VCALENDAR

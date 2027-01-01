@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Arquitetura (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:call-for-full-papers-2-o-congresso-internacional-fibentech-bb266-2027-0
+ 1-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Call for Full Papers: 2.º Congresso Internacional Fibentech
+LOCATION:Departamento de Arquitetura\, Covilhã
+DESCRIPTION:https://www.ubi.pt/Evento/24282
+URL:https://lykeion.pt/e/call-for-full-papers-2-o-congresso-internacional-f
+ ibentech-bb266.html
+END:VEVENT
+BEGIN:VEVENT
+UID:debate-o-legado-do-4-de-fevereiro-e-as-interrogacoes-do-pres-e27b5-2027
+ -02-04@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270204T153000
+SUMMARY:Debate: “O legado do 4 de fevereiro e as interrogações do prese
+ nte
+LOCATION:Departamento de Arquitetura\, Covilhã
+DESCRIPTION:https://www.ubi.pt/Evento/23615
+URL:https://lykeion.pt/e/debate-o-legado-do-4-de-fevereiro-e-as-interrogaco
+ es-do-pres-e27b5.html
+END:VEVENT
+END:VCALENDAR

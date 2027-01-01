@@ -6,10 +6,19 @@ X-WR-CALNAME:Universidade Lusíada (Porto) (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:sunset-alumni-40-anos-lusiada-c7aa6-2027-01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Sunset Alumni - 40 Anos Lusíada
+LOCATION:Universidade Lusíada (Porto)\, Porto
+DESCRIPTION:https://www.por.ulusiada.pt/noticias/eventos.php
+URL:https://lykeion.pt/e/sunset-alumni-40-anos-lusiada-c7aa6.html
+END:VEVENT
+BEGIN:VEVENT
 UID:provas-de-mestrado-de-ruben-filipe-braga-botelho-da-silva-a-e3772-2027-
  01-05@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20270105T140000
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270105T100000
 SUMMARY:Provas de mestrado de Ruben Filipe Braga Botelho da Silva — A rel
  ação entre desempenho financeiro e sustentabilidade: um estudo do setor 
  do café\, em Portugal
@@ -20,7 +29,7 @@ URL:https://lykeion.pt/e/provas-de-mestrado-de-ruben-filipe-braga-botelho-d
 END:VEVENT
 BEGIN:VEVENT
 UID:lusiada-open-day-96e72-2027-04-14@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270414T180000
 SUMMARY:Lusíada Open DAY
 LOCATION:Universidade Lusíada (Porto)\, Porto

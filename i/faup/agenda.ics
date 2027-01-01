@@ -6,10 +6,10 @@ X-WR-CALNAME:Faculdade de Arquitetura da Universidade do Porto (Lykeion)
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:inteligencia-arquitetonica-exposicao-anuaria-25-26-inteligen-a9a54-2026
- -12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T090000
+UID:inteligencia-arquitetonica-exposicao-anuaria-25-26-inteligen-a9a54-2027
+ -01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270101T090000
 SUMMARY:Exposição | Anuária 25.26 - Inteligência Arquitetónica
 LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
 DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
@@ -18,13 +18,35 @@ URL:https://lykeion.pt/e/inteligencia-arquitetonica-exposicao-anuaria-25-26
  -inteligen-a9a54.html
 END:VEVENT
 BEGIN:VEVENT
-UID:exposicao-a9a54-2026-12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T090000
+UID:exposicao-a9a54-2027-01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270101T090000
 SUMMARY:Exposição · Faculdade de Arquitetura da Universidade do Porto
 LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
 DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
  5485
 URL:https://lykeion.pt/e/exposicao-a9a54.html
+END:VEVENT
+BEGIN:VEVENT
+UID:inteligencia-arquitetonica-exposicao-anuaria-25-26-inteligen-bbd74-2027
+ -01-28@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270128T090000
+SUMMARY:Exposição | Anuária 25.26 - Inteligência Arquitetónica
+LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
+ 5485
+URL:https://lykeion.pt/e/inteligencia-arquitetonica-exposicao-anuaria-25-26
+ -inteligen-bbd74.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wellbeh-seminar-d1dd2-2027-01-28@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270128T140000
+SUMMARY:WellBEH Seminar
+LOCATION:Faculdade de Arquitetura da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/faup/pt/noticias_geral.ver_noticia?P_NR=9
+ 7225
+URL:https://lykeion.pt/e/wellbeh-seminar-d1dd2.html
 END:VEVENT
 END:VCALENDAR

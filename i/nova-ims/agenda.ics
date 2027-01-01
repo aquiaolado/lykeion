@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:lecture-data-science-machine-learning-and-artificial-intelli-ffb79-2027
  -05-22@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270522
 SUMMARY:Lecture: Data Science\, Machine Learning\, and Artificial Intellige
  nce: Your Key to Unlocking the Future
@@ -18,5 +18,17 @@ DESCRIPTION:https://novaims.unl.pt/en/here-now/events/lecture-data-science-
  ure/
 URL:https://lykeion.pt/e/lecture-data-science-machine-learning-and-artifici
  al-intelli-ffb79.html
+END:VEVENT
+BEGIN:VEVENT
+UID:webinar-data-science-impact-in-scm-nova-exed-a63b2-2027-06-28@lagenda.p
+ t
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270628
+SUMMARY:WEBINAR - Data Science impact in SCM - Nova & Exed
+LOCATION:NOVA IMS
+DESCRIPTION:https://novaims.unl.pt/en/here-now/events/webinar-data-science-
+ impact-in-scm-nova-exed/
+URL:https://lykeion.pt/e/webinar-data-science-impact-in-scm-nova-exed-a63b2
+ .html
 END:VEVENT
 END:VCALENDAR

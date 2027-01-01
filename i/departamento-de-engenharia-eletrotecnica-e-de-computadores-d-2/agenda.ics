@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Departamento de Engenharia Eletrotécnica e de Computadores da
+  NOVA FCT (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:nova-fct-acolhe-workshop-de-robotica-de-enxame-com-especiali-c6692-2027
+ -05-19@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:NOVA FCT Acolhe Workshop de Robótica de Enxame com Especialista de
+  Turim
+LOCATION:Departamento de Engenharia Eletrotécnica e de Computadores da NOV
+ A FCT\, Almada
+DESCRIPTION:https://www.dee.fct.unl.pt/noticias/2026/05/nova-fct-acolhe-wor
+ kshop-de-robotica-de-enxame-com-especialista-de-turim
+URL:https://lykeion.pt/e/nova-fct-acolhe-workshop-de-robotica-de-enxame-com
+ -especiali-c6692.html
+END:VEVENT
+END:VCALENDAR

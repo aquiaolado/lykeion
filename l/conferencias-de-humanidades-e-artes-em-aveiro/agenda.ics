@@ -7,10 +7,10 @@ X-WR-CALNAME:Conferências e seminários de humanidades e artes em Aveiro (
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:exposicao-de-pintura-desenho-e-escultura-infinito-duplamente-cf56d-2026
- -12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T163000
+UID:exposicao-de-pintura-desenho-e-escultura-infinito-duplamente-cf56d-2027
+ -01-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270101T163000
 SUMMARY:Exposição de pintura\, desenho e escultura “Infinito Duplamente
   Simétrico
 LOCATION:Universidade de Aveiro\, Aveiro
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:empreendedorismo-na-primeira-pessoa-o-caso-avaz-atelier-be25d-2027-01-0
  7@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270107T183000
 SUMMARY:Empreendedorismo na Primeira Pessoa: O Caso “AVAZ Atelier
 LOCATION:Instituto Superior de Entre Douro e Vouga\, Santa Maria da Feira
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
  -02-06@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270206T140000
 SUMMARY:Exposição "ODS – Agenda 2030: Pequenas Ações Locais\, Grandes
   Mudanças Globais
@@ -49,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aula-aberta-da-reabilitacao-a-inclusao-da-pessoa-com-deficie-5fd20-2027
  -02-15@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270215T150000
 SUMMARY:Aula Aberta «Da Reabilitação à Inclusão da Pessoa com Deficiê
  ncia: Perspetivas (inter)nacionais»
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:exposicao-ods-agenda-2030-pequenas-acoes-locais-grandes-muda-17086-2027
  -02-20@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270220T140000
 SUMMARY:Exposição "ODS – Agenda 2030: Pequenas Ações Locais\, Grandes
   Mudanças Globais
@@ -77,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-conferencia-internacional-de-investigacao-em-saude-na-res-59372-2027
  -04-10@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:IV Conferência Internacional de Investigação em Saúde: na respo
  sta ao mundo em mudança
@@ -87,5 +87,60 @@ DESCRIPTION:https://essnortecvp.pt/pt/eventos/iv-conferencia-internacional-
  de-investigacao-em-saude-na-resposta-ao-mundo-em-mudanca/
 URL:https://lykeion.pt/e/iv-conferencia-internacional-de-investigacao-em-sa
  ude-na-res-59372.html
+END:VEVENT
+BEGIN:VEVENT
+UID:i-congresso-internacional-abordagem-multidisciplinar-a-pesso-de7d2-2027
+ -06-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270601T090000
+SUMMARY:I Congresso Internacional Abordagem Multidisciplinar à Pessoa em S
+ ituação Crónica
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/i-congresso-pessoa-situacao-c
+ ronica/
+URL:https://lykeion.pt/e/i-congresso-internacional-abordagem-multidisciplin
+ ar-a-pesso-de7d2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:coloquio-violencia-contra-a-pessoa-idosa-ver-ouvir-agir-2383c-2027-06-1
+ 7@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Colóquio «Violência Contra a Pessoa Idosa: Ver\, Ouvir\, Agir»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/violencia-contra-a-pessoa-ido
+ sa-ver-ouvir-agir/
+URL:https://lykeion.pt/e/coloquio-violencia-contra-a-pessoa-idosa-ver-ouvir
+ -agir-2383c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-modelos-de-prestacao-de-cuidados-a-pessoa-em-sit-d2dca-2027
+ -06-19@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270619T160000
+SUMMARY:Aula Aberta «Modelos de Prestação de Cuidados à Pessoa em situa
+ ção Crónica»
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/aula-aberta-modelos-de-presta
+ cao-de-cuidados-a-pessoa-em-situacao-cronica/
+URL:https://lykeion.pt/e/aula-aberta-modelos-de-prestacao-de-cuidados-a-pes
+ soa-em-sit-d2dca.html
+END:VEVENT
+BEGIN:VEVENT
+UID:xvi-encontro-cientifico-pessoa-com-doenca-cronica-perspetiva-a6078-2027
+ -06-29@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Lisbon:20270629T090000
+SUMMARY:XVI Encontro Científico Pessoa com Doença Crónica - Perspetiva a
+ o Longo do Ciclo Vital
+LOCATION:Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa\, Oliv
+ eira de Azeméis
+DESCRIPTION:https://essnortecvp.pt/pt/eventos/xvi-encontro-cientifico-pesso
+ a-com-doenca-cronica-perspetiva-ao-longo-do-ciclo-vital/
+URL:https://lykeion.pt/e/xvi-encontro-cientifico-pessoa-com-doenca-cronica-
+ perspetiva-a6078.html
 END:VEVENT
 END:VCALENDAR

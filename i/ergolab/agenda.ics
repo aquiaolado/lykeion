@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ERGOLAB (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:seguranca-e-saude-no-trabalho-1b7fa-2027-04-28@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+SUMMARY:Segurança e Saúde no Trabalho
+LOCATION:Laboratório de Ergonomia\, Oeiras
+DESCRIPTION:https://ergolab.fmh.ulisboa.pt/eventos/seminarios/item/39-segur
+ anca-e-saude-no-trabalho
+URL:https://lykeion.pt/e/seguranca-e-saude-no-trabalho-1b7fa.html
+END:VEVENT
+END:VCALENDAR

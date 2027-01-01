@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:politecnico-de-portalegre-distinguiu-investigadores-no-polit-147db-2027
  -02-27@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:Politécnico de Portalegre distinguiu investigadores no Politécnic
  o de Excelência
@@ -18,5 +18,15 @@ LOCATION:Valoriza Centro de Investigação para a Valorização de Recursos
 DESCRIPTION:https://valoriza.ipportalegre.pt/news/
 URL:https://lykeion.pt/e/politecnico-de-portalegre-distinguiu-investigadore
  s-no-polit-147db.html
+END:VEVENT
+BEGIN:VEVENT
+UID:conferencia-anual-de-investigacao-e10a3-2027-06-24@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270624
+SUMMARY:Conferência Anual de Investigação
+LOCATION:Valoriza Centro de Investigação para a Valorização de Recursos
+  Endógenos\, Portalegre
+DESCRIPTION:https://valoriza.ipportalegre.pt/news/
+URL:https://lykeion.pt/e/conferencia-anual-de-investigacao-e10a3.html
 END:VEVENT
 END:VCALENDAR

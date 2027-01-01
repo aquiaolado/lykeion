@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:lancamento-oficial-da-5a-edicao-do-congresso-internacional-8d0a0-2027-0
  4-29@lagenda.pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Lançamento Oficial da 5a Edição do Congresso Internacional
 LOCATION:Instituto Superior Politécnico Gaya\, Vila Nova de Gaia
@@ -20,7 +20,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primeiro-seminario-contabilidade-em-movimento-8ea9e-2027-05-19@lagenda.
  pt
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Lisbon:20270519T180000
 SUMMARY:Primeiro Seminário: Contabilidade em Movimento
 LOCATION:Instituto Superior Politécnico Gaya\, Vila Nova de Gaia
@@ -28,5 +28,18 @@ DESCRIPTION:https://ispgaya.pt/pt/vida-academica/eventos/primeiro-seminario
  -contabilidade-em-movimento
 URL:https://lykeion.pt/e/primeiro-seminario-contabilidade-em-movimento-8ea9
  e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aula-aberta-publico-nao-e-multidao-segmentacao-personas-e-ca-0c069-2027
+ -06-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:Aula aberta: «Público não é multidão. Segmentação\, personas
+  e campanhas com mais foco»
+LOCATION:Instituto Superior Politécnico Gaya\, Vila Nova de Gaia
+DESCRIPTION:https://ispgaya.pt/pt/vida-academica/eventos/publico-nao-e-mult
+ idao-segmentacao-personas-e-campanhas-com-mais-foco
+URL:https://lykeion.pt/e/aula-aberta-publico-nao-e-multidao-segmentacao-per
+ sonas-e-ca-0c069.html
 END:VEVENT
 END:VCALENDAR

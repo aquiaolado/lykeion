@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faculdade de Medicina da Universidade de Coimbra (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:07-01-2027-25-05-2027-ciclo-de-conferencias-em-saude-77e3c-2027-01-07@l
+ agenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Ciclo de Conferências em Saúde
+LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/fmuc/agenda-fmuc/ciclo-de-conferencias-em-sau
+ de-2027/
+URL:https://lykeion.pt/e/07-01-2027-25-05-2027-ciclo-de-conferencias-em-sau
+ de-77e3c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:29-01-27-seminario-novos-horizontes-na-vigilancia-do-carcino-97507-2027
+ -01-29@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Seminário Novos horizontes na Vigilância do Carcinoma Orofarínge
+ o
+LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
+DESCRIPTION:https://www.uc.pt/fmuc/agenda-fmuc/novos-horizontes/
+URL:https://lykeion.pt/e/29-01-27-seminario-novos-horizontes-na-vigilancia-
+ do-carcino-97507.html
+END:VEVENT
+END:VCALENDAR

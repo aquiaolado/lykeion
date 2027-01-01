@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CARME (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:collaboration-protocol-for-the-cientificamente-provavel-prog-cc54b-2027
+ -06-05@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270605
+SUMMARY:Collaboration Protocol for the “Cientificamente Provável” Prog
+ ramme.
+LOCATION:Centro de Investigação Aplicada em Gestão e Economia\, Leiria
+DESCRIPTION:https://carme.ipleiria.pt/noticias/
+URL:https://lykeion.pt/e/collaboration-protocol-for-the-cientificamente-pro
+ vavel-prog-cc54b.html
+END:VEVENT
+END:VCALENDAR

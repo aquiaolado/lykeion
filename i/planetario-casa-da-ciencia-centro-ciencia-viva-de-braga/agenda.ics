@@ -7,13 +7,25 @@ X-WR-CALNAME:Planetário - Casa da Ciência - Centro Ciência Viva de Braga
 X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:feliz-natal-4f34c-2026-12-31@lagenda.pt
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Lisbon:20261231T150000
-SUMMARY:Feliz Natal
+UID:dia-nacional-dos-cientistas-14f0c-2027-05-16@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:Dia Nacional dos Cientistas
 LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
  raga
-DESCRIPTION:https://www.casacienciabraga.org/single-post/feliz-natal
-URL:https://lykeion.pt/e/feliz-natal-4f34c.html
+DESCRIPTION:https://www.casacienciabraga.org/single-post/dia-nacional-dos-c
+ ientistas
+URL:https://lykeion.pt/e/dia-nacional-dos-cientistas-14f0c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-mundial-da-crianca-7db2c-2027-06-01@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:Dia Mundial da Criança
+LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
+ raga
+DESCRIPTION:https://www.casacienciabraga.org/single-post/dia-mundial-da-cri
+ an%C3%A7a
+URL:https://lykeion.pt/e/dia-mundial-da-crianca-7db2c.html
 END:VEVENT
 END:VCALENDAR

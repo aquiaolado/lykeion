@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lykeion//Agenda academica//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Faculdade de Belas Artes da Universidade do Porto (Lykeion)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:exposicao-estacao-clareira-de-isabel-carvalho-e-gas-cohen-e6b61-2027-01
+ -08@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Exposição | 'Estação Clareira'\, de Isabel Carvalho e Gas Cohen
+LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
+ 50408
+URL:https://lykeion.pt/e/exposicao-estacao-clareira-de-isabel-carvalho-e-ga
+ s-cohen-e6b61.html
+END:VEVENT
+BEGIN:VEVENT
+UID:exposicao-e6b61-2027-01-08@lagenda.pt
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Exposição · Faculdade de Belas Artes da Universidade do Porto
+LOCATION:Faculdade de Belas Artes da Universidade do Porto\, Porto
+DESCRIPTION:https://sigarra.up.pt/fbaup/pt/noticias_geral.ver_noticia?P_NR=
+ 50408
+URL:https://lykeion.pt/e/exposicao-e6b61.html
+END:VEVENT
+END:VCALENDAR
