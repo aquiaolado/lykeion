@@ -8,8 +8,8 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:dia-nacional-dos-cientistas-14f0c-2027-05-16@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270516
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270516T150000
 SUMMARY:Dia Nacional dos Cientistas
 LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
  raga
@@ -19,8 +19,8 @@ URL:https://lykeion.pt/e/dia-nacional-dos-cientistas-14f0c.html
 END:VEVENT
 BEGIN:VEVENT
 UID:dia-mundial-da-crianca-7db2c-2027-06-01@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270601
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270601T143000
 SUMMARY:Dia Mundial da Criança
 LOCATION:Planetário - Casa da Ciência - Centro Ciência Viva de Braga\, B
  raga

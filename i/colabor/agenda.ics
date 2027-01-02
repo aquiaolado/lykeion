@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:colabor-organiza-conferencia-final-do-projeto-managender-a-2-87f95-2027
  -01-21@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:CoLABOR organiza conferência final do projeto ManaGENDER a 21 de j
  aneiro de 2027
@@ -22,8 +22,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-e-debate-do-relatorio-emprego-em-portugal-polit-6bce2-2027
  -05-26@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270526
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270526T143000
 SUMMARY:Apresentação e debate do Relatório Emprego em Portugal: Polític
  as Públicas e Estratégias Empresariais
 LOCATION:Laboratório Colaborativo para o Trabalho\, Emprego e Proteção S

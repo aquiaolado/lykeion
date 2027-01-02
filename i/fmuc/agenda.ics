@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:07-01-2027-25-05-2027-ciclo-de-conferencias-em-saude-77e3c-2027-01-07@l
  agenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Ciclo de Conferências em Saúde
 LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
@@ -20,8 +20,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-01-27-seminario-novos-horizontes-na-vigilancia-do-carcino-97507-2027
  -01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270129
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T093000
 SUMMARY:Seminário Novos horizontes na Vigilância do Carcinoma Orofarínge
  o
 LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra

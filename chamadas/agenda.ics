@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:cham-agendas-call-for-papers@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Prazo: Call for Papers
@@ -18,7 +18,7 @@ URL:https://www.letras.ulisboa.pt/pt/agenda/call-for-papers-conferencia-anu
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-confer-ncia-interna-do-mestrado-de-engen@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Prazo: Conferência Interna do Mestrado de Engenharia Informática 
@@ -28,7 +28,7 @@ URL:https://easychair.org/cfp/cimei27
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-international-symposium-on-occupational-@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Prazo: International Symposium on Occupational Safety and Hygiene 2
@@ -38,7 +38,7 @@ URL:https://easychair.org/cfp/SHO2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-sociedades-congresso-spdmov-2027@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: Congresso SPDMov 2027
@@ -47,7 +47,7 @@ URL:https://www.spdmov.org/7069-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-agendas-i-congresso-internacional-em-ci-ncias-hu@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: I Congresso Internacional em Ciências Humanas-TIC: Corpo\, 
@@ -59,7 +59,7 @@ URL:https://www.uma.pt/noticias/i-congresso-internacional-em-ciencias-human
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-agendas-confer-ncia-anual-da-eastap-lisboa-2027-@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Prazo: Conferência Anual da EASTAP – Lisboa 2027 Call for Papers
@@ -72,7 +72,7 @@ URL:https://ceteatro.pt/call-for-papers-conferencia-anual-da-eastap-lisboa-
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-agendas-eastap-2027-lisboa-chamada-de-comunica-e@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Prazo: EASTAP 2027 – Lisboa | Chamada de Comunicações até 29 d
@@ -87,7 +87,7 @@ URL:https://ceteatro.pt/eastap-2027-lisboa-chamada-de-comunicacoes-ate-29-d
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-world-conference-on-artificial-intellige@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Prazo: World Conference on Artificial Intelligence\, Talent\, Healt
@@ -97,7 +97,7 @@ URL:https://easychair.org/cfp/aither2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-revistas-conimbriga-chamada-de-artigos-volume-lxv@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Prazo: Conimbriga: Chamada de artigos - volume LXVI (2027)
@@ -107,7 +107,7 @@ URL:https://impactum-journals.uc.pt/conimbriga/announcement/view/364
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-revistas-convite-apresenta-o-de-artigos-n-58-2027@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Prazo: Convite à apresentação de artigos n.º 58 | 2027 da Revis
@@ -117,8 +117,20 @@ DESCRIPTION:Prazo de submissão. https://impactum-journals.uc.pt/rph/announ
 URL:https://impactum-journals.uc.pt/rph/announcement/view/366
 END:VEVENT
 BEGIN:VEVENT
+UID:cham-revistas-international-journal-of-film-and-media-@lykeion.pt
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Prazo: International Journal of Film and Media Arts: [Open] CALL FO
+ R PAPERS Vol. 13 No. 2 (2028) Algorithmic Cinema and Screen Media: Artisti
+ c Research under the audiovisual conditions of artificial intelligence
+DESCRIPTION:Prazo de submissão. https://revistas.ulusofona.pt/index.php/ij
+ fma/announcement/view/268
+URL:https://revistas.ulusofona.pt/index.php/ijfma/announcement/view/268
+END:VEVENT
+BEGIN:VEVENT
 UID:cham-easychair-ieee-international-conference-on-autonom@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Prazo: IEEE International Conference on Autonomous Robot Systems an
@@ -128,7 +140,7 @@ URL:https://easychair.org/cfp/ICARSC2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-13th-international-conference-on-rigorou@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: 13th International Conference on Rigorous State Based Method
@@ -138,7 +150,7 @@ URL:https://easychair.org/cfp/ABZ2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-13th-joint-eurosoi-workshop-and-internat@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: 13th Joint EuroSOI Workshop and International Conference on 
@@ -147,8 +159,19 @@ DESCRIPTION:Prazo de submissão. https://easychair.org/cfp/eurosoi2027
 URL:https://easychair.org/cfp/eurosoi2027
 END:VEVENT
 BEGIN:VEVENT
+UID:cham-revistas-the-international-journal-of-games-and-s@lykeion.pt
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Prazo: The International Journal of Games and Social Impact: Call f
+ or Papers - Vol. 6\, No. 1
+DESCRIPTION:Prazo de submissão. https://revistas.ulusofona.pt/index.php/ij
+ gsi/announcement/view/269
+URL:https://revistas.ulusofona.pt/index.php/ijgsi/announcement/view/269
+END:VEVENT
+BEGIN:VEVENT
 UID:cham-easychair-international-conference-on-teacher-educ@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Prazo: International Conference on Teacher Education
@@ -157,7 +180,7 @@ URL:https://easychair.org/cfp/incte27
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-revistas-anais-de-hist-ria-de-al-m-mar-chamadas-a@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Prazo: Anais de História de Além-Mar: Chamadas abertas
@@ -167,7 +190,7 @@ URL:https://revistas.rcaap.pt/aham/announcement/view/334
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-revistas-anais-de-hist-ria-de-al-m-mar-dossier-te@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Prazo: Anais de História de Além-Mar: Dossier Temático | Represe
@@ -178,7 +201,7 @@ URL:https://revistas.rcaap.pt/aham/announcement/view/324
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-ii-international-congress-of-accounting-@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: II International Congress of Accounting History
@@ -187,7 +210,7 @@ URL:https://easychair.org/cfp/2ICAH
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-wikicfp-10th-international-conference-of-contemp@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Prazo: 10th International Conference of Contemporary Affairs in Arc
@@ -198,7 +221,7 @@ URL:http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203629
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-corporate-purpose-international-conferen@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Prazo: Corporate Purpose International Conference 2027
@@ -207,7 +230,7 @@ URL:https://easychair.org/cfp/cpic2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-xxi-cica-2027-international-accounting-a@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Prazo: XXI CICA 2027 - International Accounting and Auditing Congre
@@ -217,7 +240,7 @@ URL:https://easychair.org/cfp/XXICICA2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-agendas-15-06-2027-18-06-2027-confer-ncia-intern@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Prazo: 15.06.2027 18.06.2027 Conferência Internacional World-Ecolo
@@ -229,7 +252,7 @@ URL:https://www.uc.pt/fctuc/dcv/eventos/conferencia-internacional-world-eco
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-workshop-on-dictionaries@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Prazo: Workshop on Dictionaries
@@ -237,8 +260,19 @@ DESCRIPTION:Prazo de submissão. https://easychair.org/cfp/WorDic27
 URL:https://easychair.org/cfp/WorDic27
 END:VEVENT
 BEGIN:VEVENT
+UID:cham-revistas-international-journal-on-stereo-immersiv@lykeion.pt
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: International Journal on Stereo & Immersive Media: Extended 
+ deadline for: IJSIM Call for Papers Vol. 10 2026
+DESCRIPTION:Prazo de submissão. https://revistas.ulusofona.pt/index.php/st
+ ereo/announcement/view/261
+URL:https://revistas.ulusofona.pt/index.php/stereo/announcement/view/261
+END:VEVENT
+BEGIN:VEVENT
 UID:cham-revistas-anais-de-hist-ria-de-al-m-mar-dossier-te@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Prazo: Anais de História de Além-Mar: Dossier Temático | Socieda
@@ -249,7 +283,7 @@ URL:https://revistas.rcaap.pt/aham/announcement/view/333
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-easychair-humanities-at-play-1st-international-con@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Prazo: Humanities at Play: 1st International Conference on Video Ga
@@ -259,7 +293,7 @@ URL:https://easychair.org/cfp/hap27
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-agendas-encontro-iberoamericano-de-direito-e-des@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: Encontro Iberoamericano de Direito e Desenvolvimento
@@ -269,8 +303,20 @@ URL:https://cedis.novalaw.unl.pt/eventos/chamada-para-trabalhos-encontro-ib
  eroamericano-de-direito-e-desenvolvimento
 END:VEVENT
 BEGIN:VEVENT
+UID:cham-revistas-international-journal-of-film-and-media-@lykeion.pt
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Prazo: International Journal of Film and Media Arts: [closed] The T
+ ransformative Power of Conscience in Twenty-First Century Cinema - IJFMA V
+ ol. 11 No. 4 (2026) Call for Papers
+DESCRIPTION:Prazo de submissão. https://revistas.ulusofona.pt/index.php/ij
+ fma/announcement/view/240
+URL:https://revistas.ulusofona.pt/index.php/ijfma/announcement/view/240
+END:VEVENT
+BEGIN:VEVENT
 UID:cham-revistas-redis-revista-de-estudos-do-discurso-cha@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Prazo: Redis: Revista de Estudos do Discurso: Chamada de artigos pa
@@ -281,7 +327,7 @@ URL:https://ojs.letras.up.pt/index.php/re/announcement/view/157
 END:VEVENT
 BEGIN:VEVENT
 UID:cham-revistas-extens-o-de-prazo-chamada-para-artigos-9@lykeion.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Prazo: Extensão de prazo | Chamada para Artigos 9.ª ed. Cadernos 

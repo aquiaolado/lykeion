@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:nova-fct-acolhe-workshop-de-robotica-de-enxame-com-especiali-c6692-2027
  -05-19@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270519
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270519T100000
 SUMMARY:NOVA FCT Acolhe Workshop de Robótica de Enxame com Especialista de
   Turim
 LOCATION:Departamento de Engenharia Eletrotécnica e de Computadores da NOV

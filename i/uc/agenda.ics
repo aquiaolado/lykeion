@@ -7,9 +7,9 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:colecoes-no-jango-encontros-entre-as-comunidades-angolanas-e-71940-2027
- -01-01@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
+ -01-02@lagenda.pt
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
 SUMMARY:Coleções no JANGO: Encontros entre as comunidades angolanas e o p
  atrimónio cultural e natural na Universidade de Coimbra
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:05-01-2027-17-02-2027-ciclo-de-oficinas-de-desenvolvimento-p-0495b-2027
  -01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Ciclo de Oficinas de Desenvolvimento Pedagógico e Supervisivo [ No
  vas datas a definir ] Oficinas gratuitas\, em formato online\, dedicado à
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-lisboa-ed588-2027-01-05
  @lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Lisboa)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -46,8 +46,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:05-01-27-prova-de-doutoramento-05-janeiro-gratuito-faculdade-73754-2027
  -01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270105
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270105T143000
 SUMMARY:Prova de Doutoramento 05 janeiro Gratuito Faculdade de Economia da 
  Universidade de Coimbra - Sala dos Atos
 LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-dos-reis-castilho-o-papel-08f23-2027-
  01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de doutoramento de Daniela dos Reis Castilho — O Papel dos
   Investimentos em Turismo no Caminho para a Sustentabilidade
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-helder-danilo-pereira-de-sousa-a-m-a31f7-2027
  -01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de doutoramento de Helder Danilo Pereira de Sousa — A mús
  ica para tecla em Portugal no século XVII: uma cartografia das fontes e d
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-rogerio-paulo-pais-da-costa-87fc4-2027-01-05@
  lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Provas de doutoramento de Rogério Paulo Pais da Costa
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-racismo-eugenia-e-violencia-de-estado-representaco-91abc-2027
  -01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270105T140000
 SUMMARY:Seminário: Racismo\, Eugenia e Violência de Estado: representaç
  ões sociais e resistências
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:07-01-2027-25-05-2027-ciclo-de-conferencias-em-saude-77e3c-2027-01-07@l
  agenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Ciclo de Conferências em Saúde
 LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
@@ -123,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:doctoral-thesis-defense-rita-alexandra-brilha-ribeiro-cea10-2027-01-07@
  lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Doctoral Thesis Defense – Rita Alexandra Brilha Ribeiro
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -135,8 +135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:07-01-27-prova-de-doutoramento-07-janeiro-gratuito-faculdade-2449a-2027
  -01-07@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T144500
 SUMMARY:Prova de Doutoramento 07 janeiro Gratuito Faculdade de Economia da 
  Universidade de Coimbra - Sala dos Atos
 LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
@@ -147,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-milene-francisco-dos-santos-ingles-8c966-2027
  -01-07@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Provas de doutoramento de Milene Francisco dos Santos — Inglês: 
  Discontinuous Galerkin method for curved boundary domains
@@ -160,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-shahab-mohammad-beyki-gestao-e-pla-14027-2027
  -01-07@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Provas de doutoramento de Shahab Mohammad Beyki — Gestão e Plane
  amento de Evacuação em Caso de Incêndios Florestais
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-hugo-miguel-mendes-coelho-amaral-d-3272e-2027
  -01-08@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Provas de doutoramento de Hugo Miguel Mendes Coelho Amaral — Derr
  ida - a Escrita ou o Desejo em Tradução
@@ -186,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sandra-catarina-mota-de-frias-imag-8050b-2027
  -01-08@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Provas de doutoramento de Sandra Catarina Mota de Frias — Imagem 
  de Destino e Experiência Turística Memorável na Rota da Estrada Naciona
@@ -200,7 +200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-joana-filipa-simoes-costa-desenvol-ed437-2027
  -01-11@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Provas de doutoramento de Joana Filipa Simões Costa — Desenvolvi
  mento de poliésteres biobaseados e degradáveis para bioplásticos
@@ -213,7 +213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sandra-de-freitas-moreira-da-silva-54236-2027
  -01-11@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Provas de doutoramento de Sandra de Freitas Moreira da Silva e Nogu
  eira — A Inteligência Artificial na Decisão Penal: a Avaliação de Ri
@@ -227,7 +227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-sandra-de-freitas-moreira-da-silva-25fa9-2027
  -01-11@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Provas de doutoramento de Sandra de Freitas Moreira da Silva e Nogu
  eira — Doutoramento em Ciências Jurídico-Criminais
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carolina-vanessa-gomes-coelho-cc30f-2027-01-1
  2@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Provas de doutoramento de Carolina Vanessa Gomes Coelho
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -252,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-patrice-mendes-pacheco-ser-sentir-8c3ad-2027-
  01-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Provas de doutoramento de Patrice Mendes Pacheco — Ser\, sentir e
   pensar: As emoções e a aprendizagem em José Saramago
@@ -265,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-paula-uematsu-arruda-da-autoconten-a386e-2027
  -01-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Provas de doutoramento de Paula Uematsu Arruda — Da autocontenç
  ão ao ativismo na jurisprudência da Corte Interamericana de Direitos Hum
@@ -279,7 +279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-paula-uematsu-arruda-doutoramento-54c6b-2027-
  01-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Provas de doutoramento de Paula Uematsu Arruda — Doutoramento em 
  Direito Público
@@ -291,7 +291,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-jobson-hugo-de-sousa-soares-a6a0d-2027-01-13@
  lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Provas de doutoramento de Jobson Hugo de Sousa Soares
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -304,7 +304,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-omar-magalhaes-dias-plataformas-de-095ff-2027
  -01-14@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de doutoramento de Omar Magalhães Dias — Plataformas de I
  nternet E Trabalhadores Autónomos: Uma Visão Relacional
@@ -317,7 +317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-solange-imaginario-lima-o-ato-iloc-6f3aa-2027
  -01-14@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de doutoramento de Solange Imaginário Lima — O Ato Ilocut
  ório de Elogio em Português Língua Não Materna
@@ -330,7 +330,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-tiago-antonio-principe-ferreira-da-16ad8-2027
  -01-14@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Provas de doutoramento de Tiago António Príncipe Ferreira da Fons
  eca Ramos — Contributos para a História da Psicoterapia em Portugal
@@ -343,7 +343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ana-carolina-pinheiro-da-silva-des-524b5-2027
  -01-15@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Provas de doutoramento de Ana Carolina Pinheiro da Silva — Desenv
  olvimento de uma terapia alelo-específica mediada por AAVs\, para a docen
@@ -357,7 +357,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-keynesmenio-sousa-afonso-neto-patr-5ff4c-2027
  -01-15@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Provas de doutoramento de Keynesménio Sousa Afonso Neto — Patrim
  ónio Geológico de São Tomé e Príncipe
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuidin-2-0-avaliar-saude-mental-dos-cuidadores-informais-3f479-2027-01-
  16@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:CuidIn 2.0: Avaliar saúde mental dos cuidadores informais
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -382,7 +382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-fernando-richter-vidal-avancando-a-7b4d7-2027
  -01-18@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Provas de doutoramento de Fernando Richter Vidal — Avançando a S
  egurança de Blockchain através da Classificação de Vulnerabilidades\, 
@@ -396,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-catarina-helena-branco-simoes-da-silv-0aaa5-2027
  -01-19@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Provas de agregação de Catarina Helena Branco Simões da Silva 
  — Lição/Seminário
@@ -409,7 +409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-claudia-sofia-fernandes-da-silva-a-5ca9c-2027
  -01-19@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Provas de doutoramento de Cláudia Sofia Fernandes da Silva Abreu F
  eteira
@@ -423,7 +423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-francisco-andre-dos-santos-cruz-eq-916d3-2027
  -01-19@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Provas de doutoramento de Francisco André dos Santos Cruz — Equi
  pas heterogéneas Homem-Robô operando em sistemas de produção flexívei
@@ -437,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-gilmar-kruchinski-junior-paradoxo-0382e-2027-
  01-20@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Provas de doutoramento de Gilmar Kruchinski Junior — Paradoxo e O
  ntologia: Uma releitura filosófica do Tempo e do Movimento a partir de Ze
@@ -451,7 +451,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-monica-garcia-gestao-de-acervos-da-d77e2-2027
  -01-20@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Provas de doutoramento de Mônica Garcia — Gestão de Acervos da 
  Fiocruz na Perspectiva da Ciência Aberta
@@ -464,7 +464,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:21-01-2027-22-01-2027-ii-congresso-internacional-de-enfermag-dd8e7-2027
  -01-21@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:II Congresso Internacional de Enfermagem de Saúde Infantil e Pedi
  átrica - Garantir Direitos\, Humanizar Cuidados\, Transformar Vidas Congr
@@ -477,7 +477,7 @@ URL:https://lykeion.pt/e/21-01-2027-22-01-2027-ii-congresso-internacional-d
 END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-fc6be-2027-01-21@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Provas de Agregação
 LOCATION:Faculdade de Direito da Universidade de Coimbra\, Coimbra
@@ -487,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-jaqueline-moraes-de-almeida-nao-se-32ad5-2027
  -01-21@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Provas de doutoramento de Jaqueline Moraes de Almeida — Não sere
  i eu feminista? As disputas em torno da posição sujeito feminista\, Bras
@@ -500,7 +500,7 @@ URL:https://lykeion.pt/e/provas-de-doutoramento-de-jaqueline-moraes-de-alme
 END:VEVENT
 BEGIN:VEVENT
 UID:congresso-direito-da-saude-em-transicao-9335d-2027-01-22@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270122T093000
 SUMMARY:Congresso: Direito da Saúde em Transição
 LOCATION:Centro de Direito Biomédico\, Coimbra
@@ -511,7 +511,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-daniela-carolina-da-costa-silva-mi-4a920-2027
  -01-25@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Provas de doutoramento de Daniela Carolina da Costa Silva — Micro
  plásticos\, PAHs e metais em bivalves em aquaculturas e potenciais impact
@@ -525,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ian-pimentel-gameiro-doutoramento-bed5d-2027-
  01-25@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Provas de doutoramento de Ian Pimentel Gameiro — Doutoramento em 
  Ciências Jurídico-Filosóficas
@@ -537,7 +537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ian-pimentel-gameiro-pluralismo-s-9b40f-2027-
  01-25@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Provas de doutoramento de Ian Pimentel Gameiro — Pluralismo(s) Ju
  rídico(s)\, Unidade e Sentido: Uma Proposta de Concretização Semiótico
@@ -551,7 +551,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-katia-aline-lopes-rodrigues-cardos-f8e5d-2027
  -01-27@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Provas de doutoramento de Katia Aline Lopes Rodrigues Cardoso — C
  abo Verde: (pós)colónia penal: A deportação de cabo-verdianos dos EUA 
@@ -565,7 +565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-simone-rodrigues-laureano-27301-2027-01-28@la
  genda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Provas de doutoramento de Simone Rodrigues Laureano
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -578,7 +578,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-ana-catarina-santos-pereira-licao-sem-d87d6-2027
  -01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Provas de agregação de Ana Catarina Santos Pereira — Lição/Se
  minário
@@ -591,7 +591,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-raquel-rosa-varandas-controlo-dos-6566b-2027-
  01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Provas de doutoramento de Raquel Rosa Varandas — Controlo dos nem
  átodes-de-quisto da batateira\, Globodera spp. uma abordagem sustentável
@@ -604,7 +604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ricardo-coelho-guerreiro-da-silva-4bff7-2027-
  01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Provas de doutoramento de Ricardo Coelho Guerreiro da Silva Camacho
   — Sem a cidade: a prática translocal de arquitectura de António Teixe
@@ -618,8 +618,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29-01-27-seminario-novos-horizontes-na-vigilancia-do-carcino-97507-2027
  -01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270129
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270129T093000
 SUMMARY:Seminário Novos horizontes na Vigilância do Carcinoma Orofarínge
  o
 LOCATION:Faculdade de Medicina da Universidade de Coimbra\, Coimbra
@@ -630,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-nowtopias-speculative-stories-for-a-brighter-futur-e6ce8-2027
  -01-29@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270129T110000
 SUMMARY:Seminário: Nowtopias: speculative stories for a brighter future
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -641,7 +641,7 @@ URL:https://lykeion.pt/e/seminario-nowtopias-speculative-stories-for-a-brig
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-4-a2bab-2027-02-03@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270203T170000
 SUMMARY:Encontro 4
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -652,7 +652,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:03-02-2027-05-02-2027-iv-congresso-internacional-de-enfermag-c7c83-2027
  -02-03@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:IV Congresso Internacional de Enfermagem Médico-Cirúrgica Cuidar 
  com Inovação: Tecnologia\, Evidência e Humanização na Resposta à Com
@@ -666,7 +666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-carla-maria-seixas-da-silva-olhare-15b83-2027
  -02-04@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Provas de doutoramento de Carla Maria Seixas da Silva — Olhares s
  obre a função parental no desemprego: um estudo com mães ou pais e filh
@@ -680,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-marine-carriere-de-miranda-doutora-876d9-2027
  -02-04@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Provas de doutoramento de Marine Carriere de Miranda — Doutoramen
  to em Ciências Jurídico-Criminais
@@ -692,7 +692,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-marine-carriere-de-miranda-o-domin-5eb9f-2027
  -02-04@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Provas de doutoramento de Marine Carriere de Miranda — O domínio
   do facto na comparticipação\, l’auteur moral e a criminalidade de emp
@@ -706,7 +706,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-alexandre-guilherme-barroso-de-matos-856ff-2027-
  02-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Provas de agregação de Alexandre Guilherme Barroso de Matos Franc
  o de Sá — Lição/Seminário
@@ -719,7 +719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-alberto-correa-blaite-estudo-sobre-97fc4-2027
  -02-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Provas de doutoramento de Alberto Correa Blaite — Estudo Sobre a 
  Evolução das Redes de Companhias Aéreas
@@ -732,7 +732,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-mercone-olhar-de-dentro-o-pa-228b0-2027
  -02-08@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Provas de doutoramento de Maria Mercone — Olhar de Dentro: O Pape
  l da Escrita da Prisão na Luta pela Justiça Racial dos Afro-Americanos
@@ -745,7 +745,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-delfim-dos-santos-bismarck-alvares-991ae-2027
  -02-10@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Provas de doutoramento de Delfim dos Santos Bismarck Álvares Ferre
  ira — Aveiro e o seu termo - Espaço e Sociedade (Séculos X a XVI)
@@ -758,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-ines-de-jesus-gaspar-cardoso-arauj-5ea01-2027
  -02-10@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Provas de doutoramento de Inês de Jesus Gaspar Cardoso Araújo
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -771,7 +771,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-joao-do-amaral-antonio-1691e-2027-02-11@lagen
  da.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:Provas de doutoramento de João do Amaral António
 LOCATION:Faculdade de Psicologia e de Ciências da Educação da Universida
@@ -784,7 +784,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:relatorio-sns-em-foco-expectativas-e-realidade-do-observator-73a7e-2027
  -02-13@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:Relatório «SNS em FOCO: Expectativas e Realidade» do Observatór
  io
@@ -797,7 +797,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-catarina-costa-e-silva-choregraphi-a8fc4-2027
  -02-17@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:Provas de doutoramento de Catarina Costa e Silva — Choregraphie o
   arte para saber danzar todas suertes de danzas... de Felix Kinski (1751):
@@ -811,7 +811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:longevidade-e-saude-oral-comunitaria-intervencao-em-odontoge-23014-2027
  -02-18@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Longevidade e Saúde Oral Comunitária: Intervenção em Odontogeri
  atria no Grande Porto
@@ -824,7 +824,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-fernando-manuel-goncalves-ribeiro-c566b-2027-
  02-18@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Provas de doutoramento de Fernando Manuel Gonçalves Ribeiro Martin
  s — Integração de princípios de eficiência energética na avaliaçã
@@ -838,7 +838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-oluwapelumi-oluwaseun-egunjobi-ges-f6cf1-2027
  -02-22@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Provas de doutoramento de Oluwapelumi Oluwaseun Egunjobi — Gestã
  o da Flexibilidade de Veículos Elétricos do Controlo Centralizado à Coo
@@ -852,7 +852,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:doctoral-thesis-defense-alexandra-isabel-morgadinho-lino-92a3d-2027-02-
  25@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Doctoral Thesis Defense – Alexandra Isabel Morgadinho Lino
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -864,7 +864,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:doctoral-thesis-defense-ana-claudia-alves-nogueira-917ef-2027-02-25@lag
  enda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Doctoral Thesis Defense – Ana Cláudia Alves Nogueira
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -875,7 +875,7 @@ URL:https://lykeion.pt/e/doctoral-thesis-defense-ana-claudia-alves-nogueira
 END:VEVENT
 BEGIN:VEVENT
 UID:encontro-5-16bc1-2027-03-03@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270303T173000
 SUMMARY:Encontro 5
 LOCATION:Centro de Estudos Sociais\, Coimbra
@@ -886,7 +886,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-braga-7049a-2027-03-04@
  lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Braga)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -897,7 +897,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:h2oforall-nominated-for-the-ersar-innovation-award-2025-c657c-2027-03-0
  4@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:H2OforAll Nominated for the ERSAR Innovation Award 2025
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -910,7 +910,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:o-emissor-radiofonico-do-laboratorio-de-fisica-1932-23c10-2027-03-04@la
  genda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:O Emissor Radiofónico do Laboratório de Física (1932)
 LOCATION:Centro de Física\, Coimbra
@@ -921,7 +921,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-doutoramento-de-maria-amelia-teixeira-da-silva-pra-91606-2027
  -03-08@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:Provas de doutoramento de Maria Amelia Teixeira da Silva — Práti
  cas de Reconhecimento de Diplomas Estrangeiros: Um Estudo em Universidades
@@ -935,7 +935,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iii-simposio-internacional-de-harmonizacao-orofacial-b2f7c-2027-03-10@l
  agenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:III Simpósio Internacional de Harmonização Orofacial
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -947,7 +947,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-susana-maria-aires-de-sousa-licao-sem-d4975-2027
  -03-11@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Provas de agregação de Susana Maria Aires de Sousa — Lição/Se
  minário
@@ -960,7 +960,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-susana-maria-aires-de-sousa-provas-de-a4572-2027
  -03-11@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Provas de agregação de Susana Maria Aires de Sousa — Provas de 
  Agregação em Ciências Jurídico-Criminais
@@ -972,7 +972,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:provas-de-agregacao-de-susana-maria-aires-de-sousa-licao-sem-eb47b-2027
  -03-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:Provas de agregação de Susana Maria Aires de Sousa — Lição/Se
  minário
@@ -985,7 +985,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seminario-novas-abordagens-velhas-geografias-os-estudos-afri-4d7ba-2027
  -03-17@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270317T150000
 SUMMARY:Seminário: Novas abordagens\, velhas geografias: os estudos africa
  nos em Portugal nos últimos 30 anos
@@ -998,7 +998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iv-jornadas-internacionais-memorias-do-carvao-9c8b1-2027-03-18@lagenda.
  pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:IV Jornadas Internacionais ‘Memórias do Carvão
 LOCATION:Centro de Ecologia Funcional (CFE)\, Coimbra
@@ -1009,7 +1009,7 @@ URL:https://lykeion.pt/e/iv-jornadas-internacionais-memorias-do-carvao-9c8b
 END:VEVENT
 BEGIN:VEVENT
 UID:seminario-miguel-bandeira-jeronimo-f2b84-2027-04-05@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:Seminário: Miguel Bandeira Jerónimo
 LOCATION:Centro de História da Sociedade e da Cultura\, Coimbra
@@ -1019,7 +1019,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:como-acabar-com-o-sns-em-nove-passos-dicas-para-uma-governac-7c5cd-2027
  -04-06@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:Como acabar com o SNS em nove passos: dicas para uma governação e
  fetiva
@@ -1032,7 +1032,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vii-encontro-memoria-para-todos-para-que-serve-a-historia-or-a1cef-2027
  -04-08@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:VII Encontro Memória para Todos | Para que serve a História Oral?
   Da Memória ao Conhecimento: Investigação\, Interpretação e Participa
@@ -1047,7 +1047,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cibb-classificado-como-excelente-na-avaliacao-de-unidades-de-31ba1-2027
  -04-16@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:CiBB classificado como Excelente na avaliação de Unidades de I&D 
  da FCT
@@ -1059,7 +1059,7 @@ URL:https://lykeion.pt/e/cibb-classificado-como-excelente-na-avaliacao-de-u
 END:VEVENT
 BEGIN:VEVENT
 UID:phd-defence-29abc-2027-04-29@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:Provas de doutoramento Beatriz Sales bandarra
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -1070,7 +1070,7 @@ URL:https://lykeion.pt/e/phd-defence-29abc.html
 END:VEVENT
 BEGIN:VEVENT
 UID:phd-defence-8f440-2027-05-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270512
 SUMMARY:Provas de doutoramento Beatriz Sales bandarra
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -1082,7 +1082,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:livro-de-resumos-iv-congresso-internacional-cineicc-eb9bf-2027-05-22@la
  genda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270522
 SUMMARY:Livro de Resumos IV Congresso Internacional - CINEICC
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -1094,7 +1094,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:apresentacao-do-projeto-da-nova-biblioteca-da-fduc-87f79-2027-05-26@lag
  enda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270526T120000
 SUMMARY:Apresentação do Projeto da Nova Biblioteca da FDUC
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -1106,7 +1106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:european-congress-of-the-european-association-for-forensic-c-663d1-2027
  -05-31@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:European Congress of the European Association for Forensic Child an
  d Adolescent Psychiatry and Psychology and Other Involved Professions 2024
@@ -1120,7 +1120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-coimbra-7bdf0-2027-06-0
  1@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270601
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Coimbra)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -1131,7 +1131,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:from-data-to-value-in-the-process-industry-a-challenging-jou-a8555-2027
  -06-02@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270602
 SUMMARY:From Data TO Value IN The Process Industry: a Challenging Journey\,
   BUT Finally With a Roadmap
@@ -1145,7 +1145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:estados-gerais-salvaguardar-e-transformar-o-sns-aveiro-dc4cb-2027-06-03
  @lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270603
 SUMMARY:Estados Gerais - Salvaguardar e Transformar o SNS (Aveiro)
 LOCATION:Centro de Estudos e Investigação em Saúde\, Coimbra
@@ -1157,7 +1157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:defesa-de-tese-de-doutoramento-cristiana-de-campos-marques-9b0e1-2027-0
  6-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270612
 SUMMARY:Defesa de Tese de Doutoramento - Cristiana de Campos Marques
 LOCATION:Universidade de Coimbra\, Coimbra
@@ -1168,7 +1168,7 @@ URL:https://lykeion.pt/e/defesa-de-tese-de-doutoramento-cristiana-de-campos
 END:VEVENT
 BEGIN:VEVENT
 UID:travessia-evocando-nuno-judice-d93c0-2027-06-12@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270612
 SUMMARY:Travessia. Evocando Nuno Júdice
 LOCATION:Centro de Estudos Clássicos e Humanísticos\, Coimbra
@@ -1179,7 +1179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:15-06-2027-18-06-2027-conferencia-internacional-world-ecolog-aedce-2027
  -06-15@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Lisbon:20270615T170000
 SUMMARY:Conferência Internacional World-Ecology 2027 | Call for Papers 15 
  junho Gratuito Universidade de Coimbra
@@ -1193,7 +1193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:16-06-2027-18-06-2027-v-congresso-internacional-de-enfermage-096c3-2027
  -06-16@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270616
 SUMMARY:V Congresso Internacional de Enfermagem de Reabilitação: Promoven
  do capacidades\, transformando vidas Três dias dedicados à partilha de c
@@ -1206,7 +1206,7 @@ URL:https://lykeion.pt/e/16-06-2027-18-06-2027-v-congresso-internacional-de
 END:VEVENT
 BEGIN:VEVENT
 UID:phd-defence-896e6-2027-06-18@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270618
 SUMMARY:Provas de doutoramento Beatriz Sales bandarra
 LOCATION:Centro de Engenharia Química e Recursos Renováveis para a Susten
@@ -1218,7 +1218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:professor-oscar-goncalves-eleito-membro-da-academia-das-cien-08971-2027
  -06-20@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270620
 SUMMARY:Professor Óscar Gonçalves eleito membro da Academia das Ciências
   de Lisboa
@@ -1231,7 +1231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scientific-meeting-mental-health-in-the-reproductive-cycle-a-60f7c-2027
  -06-30@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Scientific Meeting: Mental Health in the Reproductive Cycle and Par
  enting

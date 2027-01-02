@@ -8,8 +8,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:apresentacao-de-estudo-2027-politica-economia-e-sociedade-em-38963-2027
  -01-06@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270106
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270106T160000
 SUMMARY:Apresentação de estudo: 2027: Política\, economia e sociedade em
   Portugal
 LOCATION:Departamento de Documentos Institucionais
@@ -21,8 +21,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ciclo-de-seminarios-a-vida-e-como-se-apresenta-f543e-2027-01-11@lagenda
  .pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270111
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270111T143000
 SUMMARY:Ciclo de Seminários: A vida é como se apresenta
 LOCATION:Departamento de Documentos Institucionais
 DESCRIPTION:https://www.iscte-iul.pt/evento/vida-como-se-apresenta
@@ -32,8 +32,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:workshop-etnografias-urbanas-explorando-cidades-contemporane-cad42-2027
  -01-15@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270115
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270115T163000
 SUMMARY:Workshop: Etnografias urbanas: explorando cidades contemporâneas
 LOCATION:Departamento de Documentos Institucionais
 DESCRIPTION:https://www.iscte-iul.pt/evento/etnografias-urbanas-explorando-
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conferencia-internacional-reforcar-os-mercados-de-trabalho-i-62c79-2027
  -01-21@lagenda.pt
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Conferência Internacional: Reforçar os mercados de trabalho inclu
  sivos através da colaboração regional

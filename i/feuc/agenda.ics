@@ -8,8 +8,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:05-01-27-prova-de-doutoramento-05-janeiro-gratuito-faculdade-73754-2027
  -01-05@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270105
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270105T143000
 SUMMARY:Prova de Doutoramento 05 janeiro Gratuito Faculdade de Economia da 
  Universidade de Coimbra - Sala dos Atos
 LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
@@ -20,8 +20,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:07-01-27-prova-de-doutoramento-07-janeiro-gratuito-faculdade-2449a-2027
  -01-07@lagenda.pt
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270107
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Lisbon:20270107T144500
 SUMMARY:Prova de Doutoramento 07 janeiro Gratuito Faculdade de Economia da 
  Universidade de Coimbra - Sala dos Atos
 LOCATION:Faculdade de Economia da Universidade de Coimbra\, Coimbra
